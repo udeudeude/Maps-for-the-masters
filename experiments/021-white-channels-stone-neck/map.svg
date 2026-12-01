@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="740" viewBox="117 115 410 390">
+<title>021 | White channels in a stone neck</title>
+<desc>An individually drawn pen-and-ink study of a compressed stone neck. The white forks in the hatch field are planned as shapes. All marks are editable paths.</desc>
+<rect width="800" height="740" fill="white"/>
+<!-- Two masonry faces compress the stone field. It is no longer a radial fringe. -->
+<g id="faceted-ink" fill="none" stroke="#101010" stroke-linecap="square" stroke-linejoin="bevel">
+<g id="high-left-fold" stroke-width="3.4">
+<path d="M185 162 L218 185 L245 188 L264 210"/>
+<path d="M184 174 L211 191 L238 195 L255 214"/>
+<path d="M187 189 L214 204 L232 204 L244 217"/>
+<path d="M196 212 L214 221 L231 223 L245 238"/>
+<path d="M205 235 L226 242 L241 257"/>
+<path d="M186 233 L206 245 L217 262"/>
+<path d="M175 251 L195 266 L211 279"/>
+</g>
+<g id="high-right-fold" stroke-width="3.3">
+<path d="M316 160 L301 182 L290 200 L270 220 L260 246"/>
+<path d="M322 179 L308 197 L295 213 L282 231 L267 255"/>
+<path d="M326 198 L312 215 L306 230 L292 253"/>
+<path d="M326 221 L315 239 L308 255 L297 273"/>
+<path d="M326 246 L313 264 L304 282"/>
+<path d="M324 265 L315 279 L306 290"/>
+</g>
+<!-- The upper Y is a WHITE valley formed by the two families. -->
+<g id="upper-braid" stroke-width="2.8">
+<path d="M221 171 L239 188 L254 207 L267 228"/>
+<path d="M228 162 L249 184 L263 203 L273 215"/>
+<path d="M242 158 L256 179 L274 195 L279 208"/>
+<path d="M251 171 L264 187 L279 195"/>
+<path d="M266 167 L277 185 L291 196"/>
+<path d="M201 269 L224 279 L244 287 L260 303"/>
+<path d="M194 281 L218 290 L236 297 L253 314"/>
+<path d="M187 293 L215 306 L232 319 L247 330"/>
+</g>
+<g id="middle-knot" stroke-width="3.4">
+<path d="M331 298 L311 303 L293 315 L276 329 L259 342"/>
+<path d="M331 310 L309 316 L291 329 L273 342 L257 355"/>
+<path d="M330 327 L311 333 L297 343 L281 356 L265 370"/>
+<path d="M330 345 L313 351 L297 367 L286 378"/>
+<path d="M323 360 L309 375 L295 388"/>
+<path d="M186 320 L207 326 L227 339 L241 356 L257 372"/>
+<path d="M187 337 L208 346 L223 359 L242 381"/>
+<path d="M189 356 L209 367 L224 382"/>
+<path d="M203 378 L225 389 L239 401"/>
+</g>
+<!-- One counterfold passes almost parallel to the wall before turning left. -->
+<g id="lower-countergrain" stroke-width="3.2">
+<path d="M327 390 L311 402 L292 412 L274 413 L254 419"/>
+<path d="M328 403 L310 414 L289 424 L273 427"/>
+<path d="M327 418 L310 429 L291 436"/>
+<path d="M323 435 L307 446 L291 453 L277 465"/>
+<path d="M309 460 L291 469 L277 481"/>
+<path d="M208 415 L227 419 L247 425 L265 436"/>
+<path d="M205 429 L223 435 L240 443 L253 457"/>
+<path d="M213 449 L233 453 L247 467"/>
+<path d="M229 470 L245 480"/>
+</g>
+<!-- Interstitial decisions: dark cuts reinforce the particular WHITE junctions, not a fill pattern. -->
+<g id="short-nib-lines" stroke-width="2.1">
+<path d="M181 206 L193 219 M208 191 L224 200 M233 232 L242 239 M245 245 L252 256"/>
+<path d="M304 179 L292 198 M287 238 L275 252 M316 271 L303 291"/>
+<path d="M190 306 L210 314 M220 315 L231 327 M236 346 L249 358"/>
+<path d="M295 300 L281 318 M278 303 L265 318 M287 348 L275 361"/>
+<path d="M197 394 L216 405 M223 407 L241 418 M256 393 L273 401"/>
+<path d="M270 440 L283 431 M259 450 L271 443 M260 476 L276 467"/>
+</g>
+</g>
+<!-- The second, quieter pass follows the white gullies discovered in the first. -->
+<g id="secondary-hand-cuts" stroke="#111" fill="none" stroke-linecap="square" stroke-linejoin="bevel">
+<g stroke-width="2.9">
+<path d="M182 198 L209 216 L229 219 L247 240"/>
+<path d="M184 220 L202 234 L218 241 L234 258"/>
+<path d="M199 251 L216 259 L232 275"/>
+<path d="M185 273 L204 287 L219 296 L236 312"/>
+<path d="M185 302 L205 313 L221 326 L240 346"/>
+<path d="M187 326 L208 338 L228 357 L241 373"/>
+<path d="M193 370 L207 378 L221 396 L239 415"/>
+<path d="M196 406 L214 418 L235 426 L254 443"/>
+<path d="M208 442 L225 448 L242 460"/>
+<path d="M219 465 L237 473 L254 486"/>
+<path d="M328 165 L314 186 L302 204 L284 226 L274 246"/>
+<path d="M327 210 L315 226 L307 245 L291 267"/>
+<path d="M327 235 L316 252 L309 271 L299 284"/>
+<path d="M329 286 L312 295 L295 309 L282 323"/>
+<path d="M327 320 L308 327 L288 340 L272 353"/>
+<path d="M328 372 L311 384 L293 396 L278 405"/>
+<path d="M329 425 L310 438 L290 446 L279 460"/>
+<path d="M317 475 L301 484 L284 488"/>
+</g>
+<g stroke-width="2.0">
+<path d="M189 240 L208 250 M217 272 L233 286 M184 288 L201 298"/>
+<path d="M197 353 L217 368 M218 395 L236 407 M237 436 L255 451"/>
+<path d="M312 189 L299 208 M294 234 L281 251 M286 266 L275 279"/>
+<path d="M316 288 L298 302 M310 346 L289 362 M305 416 L291 426"/>
+<path d="M274 382 L287 373 M263 400 L274 388 M261 468 L275 454"/>
+</g>
+</g>
+<!-- The white fork narrows to a real channel instead of opening into an arbitrary blank lozenge. -->
+<g id="junction-banks" stroke="#111" fill="none" stroke-linecap="square" stroke-linejoin="bevel">
+<path stroke-width="3.1" d="M220 280 L240 294 L254 311 L263 325 M222 291 L235 306 L253 322 L263 338 M229 310 L246 328 L255 341"/>
+<path stroke-width="3.5" d="M329 289 L312 299 L298 310 L287 326 M323 306 L307 316 L292 328 L279 341 M323 324 L307 333 L290 347 L280 358"/>
+<path stroke-width="2.1" d="M247 302 L257 316 M244 319 L253 331 M299 317 L287 331 M311 331 L297 340"/>
+</g>
+<g id="dark-contacts" fill="#101010">
+<path d="M250 289 l-9 -11 -10 -5 12 15z M262 319 l12 -13 6 -2 -14 17z M254 349 l-11 -13 -7 -6 9 16z"/>
+<path d="M274 370 l13 -13 -5 13 -10 9z M296 388 l11 -12 -2 11 -8 7z M268 419 l-8 -10 -10 -4 12 13z"/>
+<path d="M302 291 l10 -17 5 -5 -8 21z M242 239 l-9 -12 -7 -4 9 13z"/>
+</g>
+<g id="external-ink-grit" fill="#111">
+<path d="M158 191 l4 -4 5 4 -2 5z M172 275 l5 -4 4 5 -3 5z M176 407 l5 -4 4 4 -4 6z M193 481 l5 -4 4 5 -2 5z"/>
+<path d="M253 147 l4 -4 4 5 -3 5z M304 145 l4 -4 4 4 -3 5z"/>
+</g>
+<!-- The limits of the solid stone are legible even though its interior contains several kinds of movement. -->
+<path id="north-wall-face" d="M331 151 L331 492" fill="none" stroke="#b9b9b9" stroke-width="3" opacity=".65"/>
+<path id="hard-cut-face" d="M331 137 L331 491" fill="none" stroke="#111" stroke-width="7.4"/>
+<path id="opposite-face" d="M179 145 L179 490" fill="none" stroke="#111" stroke-width="5.3"/>
+<g id="inside-floor" stroke="#aaa" stroke-width=".65" fill="none" opacity=".5">
+<path d="M431 165 L431 265 M431 278 L431 391 M431 402 L431 503 M531 160 L531 503"/>
+<path d="M346 243 L417 243 M438 243 L540 243 M343 343 L411 343 M423 343 L541 343 M344 443 L410 443 M424 443 L541 443"/>
+</g>
+</svg>
