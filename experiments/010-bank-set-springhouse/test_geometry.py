@@ -51,6 +51,12 @@ class Tests(unittest.TestCase):
     def test_reject_excavation_that_changes_nothing(self):
         s=copy.deepcopy(S);s['excavation']=[[20,21],[22,21],[22,24],[20,24]]
         self.assertIn('excavation has no meaningful effect on bedrock',check(s,geometry(s)))
+    def test_stage_one_does_not_reveal_future_construction(self):
+        source=drawing(stage=1)
+        self.assertNotIn('SECTION / stair',source)
+        self.assertNotIn('DETAIL / springhouse',source)
+        self.assertNotIn('NORMAL BASIN',source)
+        self.assertIn('BEFORE EXCAVATION',source)
     def test_three_valid_vector_svg_files(self):
         for n in (1,2,3):
             src=drawing(stage=n);root=ET.fromstring(src)
