@@ -112,6 +112,8 @@ def check():
        'normal_source_level_m':STATIONS[0][2], 'flood_source_level_m':FLOOD_STATIONS[0][2]}
 
 def svg_path(geometry):
+    # Simplify ONLY the drawn contours; topology tests always use exact surfaces.
+    geometry = geometry.simplify(0.45, preserve_topology=True)
     if geometry.is_empty: return ''
     if geometry.geom_type=='Polygon':
         def ring(coordinates):return 'M '+' L '.join(f'{x:.2f},{y:.2f}' for x,y in coordinates)+' Z'
