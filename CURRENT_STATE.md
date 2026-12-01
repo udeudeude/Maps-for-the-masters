@@ -16,7 +16,7 @@ Updated: 2026-12-01
 
 ## Verified work
 
-- **13 local regression tests passed**, including negative mutations of backwater, flood-related stage ordering, a detached bridge, and disconnected access.
+- **13 local regression tests passed**, including negative mutations of uphill water, water below the bed, backwater, a detached bridge, and disconnected collector access.
 - Three editable SVGs were generated, rendered at 1300 pixels wide and inspected; an outlet/side-key defect was corrected and rerendered.
 - Canonical `sites.json`, `build.py`, `test_geometry.py`, `geometry.json` and **all three SVG files match tested local Git blob SHA-1s** on GitHub read-back.
 - The GitHub Actions publishing workflow committed exact generated SVGs in [commit c26ae3f](https://github.com/udeudeude/Maps-for-the-masters/commit/c26ae3f1a29409956fc087b4a461d10302e20ac5); subsequent workflow configuration was updated to pin Shapely 2.1.2. A later post-pin run's logs have not been separately inspected.
