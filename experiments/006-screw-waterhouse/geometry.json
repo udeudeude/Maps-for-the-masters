@@ -1,0 +1,34 @@
+{
+  "experiment": "006-screw-waterhouse",
+  "decision": "technical water-lift hypothesis only, no map promoted",
+  "datum": "hypothetical",
+  "units": "1 drawing unit = 0.25 m",
+  "predecessor": "005-collector-ledge/build.py",
+  "source": "https://www.fao.org/4/ah810e/ah810e06.htm",
+  "model": {
+    "landing_xy_units": [
+      297.761,
+      223.782
+    ],
+    "intake_xy_units": [
+      303.303,
+      240.11
+    ],
+    "horizontal_run_m": 4.311,
+    "vertical_lift_m": 2.4,
+    "axis_length_m": 4.934,
+    "inclination_deg": 29.106,
+    "normal_source_z_m": 18.0,
+    "flood_source_z_m": 19.15,
+    "intake_z_m": 17.85,
+    "outlet_z_m": 20.25,
+    "high_floor_z_m": 20.2,
+    "outlet_flood_freeboard_m": 1.1,
+    "normal_intake_submergence_m": 0.15,
+    "flood_intake_submergence_m": 1.3,
+    "walkway_clear_width_m": 1.5,
+    "raised_worksite_dry_at_modeled_flood": true,
+    "flood_pump_performance_verified": false,
+    "rock_support_verified": false
+  }
+}
