@@ -1,25 +1,25 @@
 # Current state
 
 Updated: 2026-11-30
-Status: repository scaffold and first three-stage vector experiment committed. **Experiment 001 rejected as a quality advance.**
+Status: **No architectural map promoted.** Experiment 001 rejected.
 
-## Work completed
-- Project charter, evaluation protocol, decision log and research register.
-- Experiment 001: three editable stage SVGs and an initial generator draft.
-- Independent Logos/Alexander critique recorded in experiments/001-spring-fault/EVALUATION.md.
+## New work
+- Experiment 002 source committed at experiments/002-topology-prototype/build.mjs.
+- The script defines named navigable regions, explicit connections, overlap assertions, reachability and a graph-cycle assertion, then emits three stage SVGs.
+- A separate local Shapely prototype has been executed successfully: 10 explicit region links pass positive-area intersection checks, one graph cycle is detected, and three SVGs were generated and rendered. Its files are available in the conversation but **not committed to this repository**.
+- The local rendered third stage remains architecturally weak: a rectangular bypass, ambiguous hydrology, and an unconvincing bridge. It is not accepted.
 
-## Important defect
-The build.mjs generator does not reproduce the committed SVGs exactly. There are no validated region/portal topology tests, hydrology elevations or rendered inspections. Do not represent the drawing pipeline as verified.
+## Caveats
+- Experiment 002's JavaScript source is committed but has not yet been executed from the GitHub copy. Its rectangles are bounding proxies, not polygonal floor geometry. Its overlap test is necessary but insufficient for actual traversability.
+- The local Shapely source and rendered SVGs must be imported and independently verified before they become canonical.
+- Neither method proves wall thickness, hydrology, or excellent architecture.
 
-## What failed
-The geological origin is visible, but the water house and later bypass remain imposed geometry. Connection logic and alternative routes are not proven. No evidence yet that Alexanderian transformations produced better architecture.
+## Next work
+1. Execute the committed Node prototype and preserve actual outputs.
+2. Import the locally verified Shapely prototype as the geometry engine.
+3. Upgrade topology from bounding boxes to exact polygon intersections and portal clearances.
+4. Replace imposed bypass geometry through constraints from real underground architecture.
+5. Compare against reference maps and reject unless both judges identify meaningful gains.
 
-## Next task
-1. Repair generator/output reproducibility and verify SVG rendering.
-2. Replace open contour sketches with explicit walkable region polygons, portals and solid stone.
-3. Add graph/topology tests and elevation constraints.
-4. Revise the architecture until a real alternative route and coherent water management are demonstrable.
-5. Apply both judges; promote only if both see a concrete improvement.
-
-## Scheduling
-Hourly automation has not been activated. Repository writing has been verified interactively, but not from a scheduled task.
+## Automation
+Hourly automation not yet active; scheduled GitHub write access remains untested.
