@@ -26,7 +26,7 @@ class GeometryContract(unittest.TestCase):
             with self.assertRaisesRegex(AssertionError, 'Undocumented adjacency'):
                 build.test()
 
-    def test_water_is_not_counted_as_traversable_floor(self):
+    def test_water_is_not_registered_as_a_floor_region(self):
         for names in build.stages.values():
             self.assertNotIn('drain', names)
         self.assertGreater(build.rooms['spring_cave'].intersection(build.rooms['drain']).area, 0)
