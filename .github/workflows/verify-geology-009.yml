@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install deterministic geometry dependency
-        run: python -m pip install "shapely>=2.0,<3.0"
+        run: python -m pip install -r experiments/009-geology-competition/requirements.txt
       - name: Check model and regenerate vector drawings
         working-directory: experiments/009-geology-competition
         run: |
