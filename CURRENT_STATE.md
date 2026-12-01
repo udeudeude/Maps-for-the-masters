@@ -2,26 +2,26 @@
 
 Updated: 2026-12-01
 
-**This is a DESIGN project, not an engineering project.** Honor [Decision 0003](decisions/0003-design-not-engineering.md). Only the actual drawing can justify progress. No exceptional map has yet been accepted.
+**DESIGN project, not an engineering project.** [Decision 0003](decisions/0003-design-not-engineering.md) governs all work. No exceptional map has been accepted. Technical verification does not establish artistic merit.
 
-## Latest: experiment 014, The Split Keel
+## Latest: experiment 015, The Spring Lip
 
-**[OPEN THE ACTUAL SVG ARTWORK](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/014-split-keel/map.svg)**
+**[OPEN THE ACTUAL SVG DRAWING](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/015-spring-lip/map.svg)**
 
-[Design record](experiments/014-split-keel/README.md) | [Separate Logos and Alexander critiques](experiments/014-split-keel/EVALUATION.md) | [013 before](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/013-clefthorn-spring/map.svg)
+[Design record](experiments/015-spring-lip/README.md) · [Logos and Alexander lenses](experiments/015-spring-lip/EVALUATION.md) · [Source verification](experiments/015-spring-lip/VERIFICATION.md)
 
-The latest study was designed in SVG as a fresh original plan, taking a drawing lesson from the Dyson Logos reference the user supplied: short, localized hatch gestures, not generic pattern fill. A fractured central keel divides the approach; a north-bank jaw compresses the path to a rock-backed spring room. The western vestibule, spring threshold, paved landing, watercourse, bridge, lower bank shelf and pool were revised through multiple visual drafts.
+**What changed:** Took the spring threshold alone and redesigned the adjacency of living rock, a built wall, an open stepped gate, a flagged bank terrace, and an unbroken spring channel. The former disconnected octagonal springhouse, separate court, cloud pool, and bridge token are gone. The spring's source is attached to the northern rock; the wall begins in the rock tooth and the landing's edge follows the water. Short local hatching was redrawn rather than generated as a background fill. This is a genuine, original, editable 78-path SVG, not an embedded image or a geometrical generator.
 
-**Verdict: REJECTED as finished cartography and architecture.** The keel creates a useful large-scale spatial fork and the hatching has better local grouping, but at enlarged view the spring, flagged landing and pool remain disconnected graphic tokens. The cave still reads as a long white corridor with icons placed along it. The boundary hatching remains repetitive. The western entry lacks a convincing constructed threshold, and the proposed bridge is not convincingly anchored in the bank. This is not a map to promote.
+**Verdict: REJECT as finished map.** The fragment now describes a stronger local relationship than 014, but still has schematic and repetitive penwork, an underdeveloped spring source, ambiguous stair marks, and an insufficiently differentiated dry forecourt. The assembly reads better, yet it is not excellent cartography or architecture. See the precise independent critiques and counterfactuals in EVALUATION.md. The new fragment is at a closer scale, so it does not prove the entire dungeon improved.
 
-**Verification:** Final actual SVG rendered locally using CairoSVG at overview and enlarged scales and visually inspected, with several draft renders. The 60-path file contains no embedded raster images; GitHub blob SHA `f2ab8ac93bd07f20ed3902caa49fa236b74074ac` matches the exact final locally rendered SVG. No external personal artistic review. The previous 013 drawing was read from GitHub along with its earlier visual critique; its exact hosted pixels were not newly rendered in this cycle.
+**Verification:** Exact committed SVG source fetched from GitHub, Git blob SHA `a3db0911d245aaa068ec7bd55212b161241be111`, rendered and visually inspected from materialized matching source snapshot; XML parses and no raster image nodes are present. No outside artist's approval claimed.
 
 ## Next DESIGN move
 
-**Stop drawing isolated little symbols.** Take only the eastern spring threshold. Remove the octagonal room, octagonal court, isolated cloud-basin and token bridge. Begin with a natural rock boundary that becomes constructed wall, the wall becomes doorway, and doorway becomes a shaped terrace receiving the water. Draw that continuity at close scale before deciding what surrounds it. The architecture should read as a single place without accompanying explanatory prose. Then test this small visual composition using separate Logos and Alexander judgments.
+Remain at the same fragment. **Redraw the actual entrance and spring source, not the surrounding cavern.** Make the construction believable in material and jointing, clarify the stepped opening, and give the source a spatial character beyond a line between rock and water. Correct the repetitious stone hatching through observation and local composition. Print-scale legibility and evocative specificity must improve together. Criticize through the two lenses again and reject any drawing that still reads as schematic equipment.
 
-Do not add hydraulic models, geometry engines, test suites, or anything that treats technical verification as the artistic outcome. Show the direct SVG artwork before any technical reporting.
+Always put the **direct viewable SVG link first** in reports. Never allow more software, simulation or test writing to masquerade as progress.
 
-## Previous work
+## Previous rejected work
 
-[013 The Clefthorn Spring](experiments/013-clefthorn-spring/), [012 The Undercut Spring](experiments/012-undercut-spring/), and [011 The Pier and Spring](experiments/011-pier-and-spring/) remain rejected studies. [PROJECT.md](PROJECT.md) and [evaluation/PROTOCOL.md](evaluation/PROTOCOL.md) define the remaining artistic and spatial standards.
+[014 The Split Keel](experiments/014-split-keel/), [013 The Clefthorn Spring](experiments/013-clefthorn-spring/), [012 The Undercut Spring](experiments/012-undercut-spring/), [011 The Pier and Spring](experiments/011-pier-and-spring/). [PROJECT.md](PROJECT.md) and [evaluation/PROTOCOL.md](evaluation/PROTOCOL.md) remain the general artistic criteria, subordinate to the design-not-engineering direction.
