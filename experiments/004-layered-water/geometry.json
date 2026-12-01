@@ -3,12 +3,12 @@
   "status": "technical prototype only",
   "water_surface": "impenetrable at grade",
   "bridge": "separate deck over water",
-  "deck_elevation_m": 19,
+  "deck_elevation_m": 19.0,
   "flow_stations_xyz": [
     [
       311,
       259,
-      18
+      18.0
     ],
     [
       331,
@@ -69,7 +69,7 @@
       "stage": 3,
       "dry_area": 33024.64,
       "submerged_deck_area": 379.77,
-      "wet_floor_area": 0,
+      "wet_floor_area": 0.0,
       "portal_count": 11,
       "independent_cycles": 1,
       "river_length_m": 87.87,
