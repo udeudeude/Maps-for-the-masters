@@ -2,41 +2,35 @@
 
 Updated: 2026-12-01
 
-**Status: experiment 007 has been committed and read-back verified. The flood-stage alternative is a conditional technical improvement, but NO map or engineered water installation has been promoted.**
+**Status: experiment 008 committed, rendered, tested and GitHub read-back verified. NO architectural map has been accepted.**
 
-## New experiment: 007-suction-station
+## Latest: 008-survey-gates
 
-Read PROJECT.md, this handoff, evaluation/PROTOCOL.md, experiment 006 README, generator, regression tests, evaluation, report and research on screw lift.
+- [Source and tests](experiments/008-survey-gates/) ; [section](experiments/008-survey-gates/section.svg) ; [report](experiments/008-survey-gates/geometry.json) ; [separate judges' evaluation](experiments/008-survey-gates/EVALUATION.md).
+- Wrote a new generator that reads the committed 007 measurements without inventing bathymetry or drainage geometry.
+- Modeled 17.50 m low water and the previously fixed 17.85 m inlet: its mouth is 0.35 m **above** low water, and a 0.10 m submergence requirement means the inlet must move 0.45 m downward to 17.40 m.
+- With an explicitly hypothetical further 0.10 m bottom clearance, bed elevation must not exceed 17.30 m; **bed depth is absent from the model**. Perennial feasibility is *unknown*, not accepted.
+- Modeled a *candidate* basin overflow invert at 20.30 m, but there is no identified surveyed outlet, invert profile, flood tailwater survey or route interference check. Gravity discharge is unproven.
+- 13 tests passed locally. SVG parsed and rendered, inspected, and improved to remove overlapping annotation. Local source, tests, section and report match GitHub Git blob SHAs exactly on read-back.
+- Independently checked **eight numeric and status invariants** between canonical experiment 007 JSON and committed experiment 008 JSON using the GitHub connector; all passed.
 
-Studied FAO sources on [suction head](https://www.fao.org/4/ah810e/AH810E04.htm), [hand pumps and prime](https://www.fao.org/4/s1250e/S1250E1e.htm) and [screw lifts](https://www.fao.org/4/ah810e/ah810e06.htm). A manually operated suction pump is a more promising **flood-stage** hypothesis: the suction head becomes *smaller* as source water rises.
+## Independent critiques
 
-[Experiment 007](experiments/007-suction-station/) reuses the **unaltered** experiment 005 geometry. The station head is independently derived from the entrance-reachable dry shelf and the actual source, yielding the same station and intake locations as 006. Worker, stand and receiving bowl are placed with respect to the source bearing and **all footprints fit inside the existing dry shelf without blocking the entrance-to-operator route**. Assumed clearances are not equipment standards.
+**Logos:** The enlarged explanatory section is legible but not dungeon cartography. No convincing map, exploration, stone/void hierarchy or architectural circulation. **Map rejected.**
 
-### Results
-- At 18.00 m normal source level, cylinder at 20.65 m needs **2.65 m suction lift**.
-- At 19.15 m flood source level, suction lift drops to **1.50 m**.
-- Proposed flood-safe discharge is at 20.75 m, giving **1.60 m freeboard**.
-- Modeled 0.70 m stand, 1.20 m operator circle and 1.00 m receiving bowl fit the unchanged dry ledge.
-- Critical falsifying condition: at 17.50 m low water, the 17.85 m intake is **0.35 m above water**, so pumping *fails despite acceptable suction lift*.
-- Twelve local geometry/negative tests passed. Both stage SVGs rendered. Five canonical artifact SHA-1 blobs matched local tested files on GitHub read-back.
-- Review: [evaluation](experiments/007-suction-station/EVALUATION.md), [verification](experiments/007-suction-station/VERIFICATION.md), [research](research/005-hand-pump-vs-screw.md).
+**Alexander:** The pump and diagram do not strengthen the surrounding cave. More importantly, this is a fictional site: the missing 'survey' is really a **missing architectural/geological decision**. We have let hypothetical machinery displace the act of designing a place. **Architecture rejected.**
 
-## Judges
+## Corrected project priority
 
-**Logos:** clear technical basis, but tiny overlapping circles, weak plan/section hierarchy, and no convincing stone or architecture. Map REJECTED.
+See [Decision 0002](decisions/0002-stop-machine-drift.md). **Do not continue with pump mechanics as the default next move.** Make competing sections and plans driven by bedrock, spring emergence, sediment, overflow and actual human occupation; develop center structure and route choices together. Compare a seasonal direct-access collector, a gravity low cistern and a flood-safe lifted-water solution before choosing machinery. The alternative that yields the strongest spatial whole wins, not the one with the longest engineering report.
 
-**Alexander:** source-dependent operator/basin placement is less arbitrary, but installation does not reshape existing shelf. Removing it leaves dungeon almost unchanged. Map REJECTED.
+## Verification limitation
 
-## Unresolved verification
+This run's local tests used a manually prepared fixture of the nine relevant experiment 007 JSON fields, not a complete repository checkout. Canonical GitHub files were read and key quantities cross-checked, but the full Python suite has **not** been executed from a canonical checkout here because container outbound DNS was unavailable. The SVG is a schematic true-aspect comparison of plan run versus vertical levels, **not** an actual surveyed pipe section or finished map.
 
-Local tests used a manually transcribed fixture of experiment 005 geometry, cross-checked against four coordinates from the canonical 006 report. GitHub stored exact tested experiment 007 sources and artifacts, but a full canonical repository checkout run remains unconfirmed. The earlier waterhouse Actions workflow's actual run status could not be established through the available GitHub connector; do not repeatedly trigger it. **Run canonical tests once, if workflow access becomes available**, comparing regenerated `stage-01.svg`, `stage-02.svg` and `geometry.json` with committed files.
+## Next experiment: 009
 
-## Next substantive design experiment: 008
-
-1. Resolve whether the 17.85 m fixed intake can be kept submerged at low source stage without assuming additional rock depth. If not, narrow the intended operating season; don't invent a deeper pool.
-2. Derive an actual graded basin overflow/discharge route from existing 005 elevation data, with a defined destination, head, and no obstruction to the high approach. Existing elevation data may be insufficient: *expose the need for a survey* rather than pretend.
-3. Place an operable handpump handle stroke, service/foot-valve access, and physical supports in a precise local enlarged plan and section. A person circle is not a complete machine.
-4. Give the station a meaningful threshold or circulation consequence shaped by these necessities, instead of adding decoration.
-5. Reapply separate Logos/Alexander critiques; compare against real excellent dungeon maps; promote only a demonstrated two-judge gain.
-
-The steady priority remains developing actual architectural quality, not accumulating technical proofs.
+1. Create three intentionally different small geological/occupation geometries using the same geometric conventions and constraints; avoid adding new machine parts.
+2. Make a coherent spring source, pool bottom, outfall and passage threshold emerge from each geometry. Prove levels and connectivity rather than inventing retrospective lore.
+3. Render at print size; critique independently under Logos and Alexander; use real reference maps where available.
+4. Retain rejected candidates and update this file with the verdict.
