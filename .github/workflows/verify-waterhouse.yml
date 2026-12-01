@@ -1,0 +1,37 @@
+name: Verify waterhouse geometry
+on:
+  push:
+    paths:
+      - 'experiments/005-collector-ledge/**'
+      - 'experiments/006-screw-waterhouse/**'
+      - '.github/workflows/verify-waterhouse.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install geometry and SVG rendering dependencies
+        run: python -m pip install shapely==2.1.2 cairosvg==2.8.2
+      - name: Test, regenerate, and require byte-identical artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd experiments/006-screw-waterhouse
+          python -m unittest -v test_geometry.py
+          python build.py
+          git diff --exit-code -- stage-03.svg geometry.json
+          python - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree
+          import cairosvg
+          for n in (1, 2, 3):
+              source = Path(f'stage-{n:02d}.svg')
+              ElementTree.parse(source)
+              image = cairosvg.svg2png(url=str(source))
+              assert len(image) > 500
+          print('Rendered all three stages; committed artifacts remain identical.')
+          PY
