@@ -9,7 +9,7 @@
 3. **Gravity and failure.** Seep at 22.35 m supplies basin at 21.25 m, which spills at 21.12 m into a buried overflow terminating at 20.45 m against a receiving stream modeled at 20.15 m. At an assumed 22.10-m river flood tailwater, the overflow reverses and overtops the basin's 21.70-m rim. The lower work platform at 21.80 m is inundated by 0.30 m; the upper threshold at 23.05 m is 0.95 m above *that one assumed water level*. Neither the flood field nor the connecting overflow hydraulics have been simulated.
 4. **Counterfactual.** Replacing the carved recess with original bedrock removes 7.54 square metres of basin footprint and 3.51 square metres of working platform. This establishes that the structure is physically dependent on its cut, **not** that the architecture is beautiful.
 
-Three editable vector stages show geology, intervention, and flood-tailwater section. `site.json` stores designed inputs; `build.py` generates 3 SVGs and `geometry.json`; `test_geometry.py` attempts 17 independent tests including adverse mutations.
+Three editable vector stages show geology, intervention, and flood-tailwater section. `site.json` stores designed inputs; `build.py` generates 3 SVGs and `geometry.json`; `test_geometry.py` attempts 18 independent tests including adverse mutations.
 
 ## Reproduction
 
