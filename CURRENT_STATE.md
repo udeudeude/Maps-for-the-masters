@@ -2,38 +2,36 @@
 
 Updated: 2026-12-01
 
-**Status: experiment 010 committed and locally verified; REJECTED as a map. No architectural map has been accepted.**
+**Status: experiment 011 committed; REJECTED as a finished map. No architectural map has been accepted.**
 
-## New evidence: 010-bank-set-springhouse
+## Experiment 011: The Pier and Spring
 
-- [Source, designed geology, tests and three editable SVG stages](experiments/010-bank-set-springhouse/)
-- [Separate Logos/Alexander critique](experiments/010-bank-set-springhouse/EVALUATION.md) ; [reproduction and caveats](experiments/010-bank-set-springhouse/VERIFICATION.md) ; [measurements](experiments/010-bank-set-springhouse/geometry.json).
-- Restructured 009-B's hypothesis into a locally drawn joint-influenced cavern with an original irregular natural rock outline. A damp fracture leads to an inferred seep at a bedding contact; human occupation cuts a bank-set collection chamber rather than placing a disc on the floor.
-- Explicit 1.85-m-threshold portal, tested route centerline through the actual opening, 1.57-m-wide stair, five 0.25-m risers, accessible normal-stage service platform, basin and buried gravity outfall.
-- **Counterfactual:** removing the bank cut restores 33.50 m² of rock and eliminates 7.54 m² of basin footprint and 3.51 m² of service floor. This is a measurable local dependency, not proof of a good architectural whole.
-- **Water:** designed outfall at 20.45 m exceeds assumed normal receiving river level 20.15 m by 0.30 m. An assumed flood tailwater at 22.10 m reverses the outlet and overtops the basin rim at 21.70 m, inundating the 21.80-m working floor by 0.30 m. Upper threshold 23.05 m stands 0.95 m above *that single modeled tailwater level*, not a modeled regional flood surface.
+- [Source, 15 tests, three vector stages and measurements](experiments/011-pier-and-spring/).
+- [Separate critical judgments](experiments/011-pier-and-spring/EVALUATION.md); [verification and limitations](experiments/011-pier-and-spring/VERIFICATION.md).
+- Replaced 010's 60 × 42 m corridor and 7.6 × 6.25 m oversized bank recess with one **15 × 12 m fragment** and a **3.0 × 2.6 m local springhouse**. The rock cut adds 6.42 m² of cave floor; 1.57 m² of collecting basin and 2.01 m² of service floor depend specifically on that excavation.
+- Natural wall-attached rock buttress preserved at 3.22 m². Exposed outlet rill crosses the shelf and requires a grade-separated small slab. Two edge approaches and the dry collector are connected in the planar model.
+- An invented north-south section at x=9.55 m shares explicit plan feature intervals and floor elevations rather than serving only as decorative projection. **It does not section the pier or prove roof stability.**
+- Spatial water stress test uses x-dependent stage planes rather than 010's lone downstream tailwater: a **moderate envelope inundates 43.64 m²** including the lower bench while the upper shelf remains 0.70 m above stage; a severe assumed stage submerges the upper shelf by 0.14 m. These are topographic bands, **not solved water dynamics**.
 
-## Verified work
+## Verified
 
-- **18 local tests passed**, including deliberate negative mutations of false geological contact, no damp-wall clue, masonry collision at the doorway, failed stair connection/rise, normal submerged floor, backwater and outfall failures, ineffective excavation, and stage-1 chronological integrity.
-- Generator emitted 3 vector-only SVGs and geometry.json. All were parsed, rendered with CairoSVG at 1450 pixels width, visually inspected and corrected. Stage 1 no longer shows future waterhouse construction; enlarged inset makes the later doorway, basin and stair legible.
-- The canonical files and generated SVG outputs are committed to GitHub. All 11 source, report and evaluation files were transferred as **exact local Git blob matches**; regenerated drawings and reports are deterministic locally.
-- [Repeatable verification workflow](.github/workflows/verify-springhouse.yml) committed; **its actual hosted run status has not been independently confirmed**. A full canonical repository checkout was not executed in the local container.
+- Local Python 3.13 / Shapely 2.1.2: **15 tests passed** with adversarially moved bridge, pier, basin, collector and malformed excavation.
+- Three generated SVGs parse and render with CairoSVG 2.8.2. Visually inspected: an initially isolated and oversized section ceiling was revised with a lower dome and stone hatch.
+- Source, tests, three SVGs, report and evaluations were committed. Read-back Git blob SHA matches local source for all ten archived 011 artifacts.
+- The hosted GitHub workflow status and a complete canonical checkout run remain independently **unconfirmed**.
 
-## Judges
+## Critical finding
 
-**Logos lens: REJECT.** The springhouse detail communicates actual use and flood behavior, but the overall cavern is a sawtoothed diagonal stream with one architectural notch. It lacks readable interlocking chambers, distinguishing geology, elevation relationships, route decisions and real cartographic craft.
+**Dyson Logos lens: REJECT.** The pier, rill and compact springhouse are recognizable but the river/bench interface is a ruler-straight line, the outer cave contour is mostly zigzag points, and the bridge is a diagrammatic rectangle. The drawing has not acquired exceptional contour discipline or an exploratory structure.
 
-**Alexander lens: REJECT.** The working room is finally dependent on its rock cut and seep. Nevertheless its rectangular footprint is too large relative to the historic 3.5 m by 2.5 m Monk's Conduit precedent, and the constructed center hardly strengthens the rest of the cave. No strong whole emerged.
+**Christopher Alexander lens: REJECT.** Local functional dependence is measurable, but the pier can move with little effect on the springhouse; the vault and bank's roof structure are assumed rather than generated. The sequence remains an engineered service diagram, not a mutually reinforcing composition of positive centers.
 
-See [Decision 0004](decisions/0004-a-cut-is-not-a-place.md). Preserve 009 and 010 as explicitly rejected research, not exemplars.
+## Next work: experiment 012
 
-## Next task: experiment 011
+1. Work at the **same fragment scale**, not a longer cave. Replace the ruler-straight wet boundary and generic sawtooth outline with a **specific stratigraphic terrace and erosional pocket**, supported by a falsifiable piecewise rock/sediment section.
+2. Add an **independent section through the attached pier** and its supported overhang; derive the roof and cross-sections from a shared terrain/rock geometry model, checking thickness and bearing assumptions.
+3. Model the steep outflow rill's erosion, scour and maintenance implications at the bridge. Test whether a gravity overflow through the springhouse threshold is superior to a separate slot.
+4. Force a better **counterfactual of centers**: moving the pier should change the spatial organization and vault/approach, not just subtract walking clearance.
+5. Compare directly with Dyson Logos's *Tiered Pools Cave* and *Grey Waters Cave* and Historic England's Monk's Conduit. Apply both judges before promotion.
 
-1. **Stop extending the cave.** Work on a single approximately 15-metre fragment around the damp-wall clue and spring. Refine it as a real three-dimensional geological and built center rather than a more detailed sawtooth tube.
-2. Model a locally specific bedding contact, an overhead load-bearing rock pier/ledge, sediment shelf and seep, with a physically connected cross-section, not the 010 schematic projection.
-3. Derive the minimum collection enclosure around the spring. Test counterfactuals moving the worker platform, pier, springbox and outlet; if none damages the place, reject.
-4. Do one proper flood-envelope study across the occupied cave fragment, not a lone downstream tailwater number, then test the route for continuous clearance in plan **and** section.
-5. Compare the form and human use directly with Monk's Conduit and Dyson Logos's *Tiered Pools Cave* and *Grey Waters Cave*. Reject anything unconvincing under either judge, even with clean tests.
-
-**Milestone M2 remains unmet.** A technically rigorous local hydrology study is not yet an exceptional dungeon map.
+The project remains between M1 and M2: technically reproducible SVGs exist, but no compelling small dungeon cluster has yet been produced.
