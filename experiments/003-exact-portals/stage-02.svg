@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 590" width="900" height="885">
+<rect width="600" height="590" fill="white"/>
+<text x="45" y="42" font-size="19" font-family="serif">THE SPRING AND THE FAULT</text>
+<text x="45" y="61" font-size="11" font-family="serif">STAGE 2 / ARCHITECTURAL CONTOURS</text>
+<path d="M 180,80 Q 200,150 181,212 T 194,350 Q 188,440 216,532" fill="none" stroke="black" stroke-width="1" stroke-dasharray="12 5 3 5"/>
+<path d="M 314.0,162.0 L 272.0,162.0 L 252.0,184.0 L 277.3,197.5 L 260.0,211.0 L 234.0,204.0 L 202.0,223.0 L 185.0,249.0 L 191.5,280.0 L 107.0,280.0 L 107.0,278.0 L 54.0,278.0 L 54.0,308.0 L 107.0,308.0 L 107.0,304.0 L 210.0,304.0 L 214.0,308.0 L 242.0,321.0 L 267.0,300.0 L 294.0,312.0 L 324.0,305.0 L 346.0,283.0 L 355.0,253.0 L 336.0,220.0 L 329.3,215.3 L 341.0,184.0 L 314.0,162.0 Z" fill="white" stroke="black" stroke-width="2.3" stroke-linejoin="round"/>
+<circle cx="305" cy="250" r="11" fill="white" stroke="black" stroke-width="1"/>
+<path d="M 304,250 Q 337,291 370,316 Q 403,355 424,391 Q 464,465 511,541" fill="none" stroke="black" stroke-width="1.2" stroke-dasharray="3 4"/>
+<path d="M 115,280 L 115,304 M 130,280 L 130,304 M 145,280 L 145,304" stroke="black" stroke-width="0.7"/>
+<text x="45" y="575" font-size="10" font-family="serif">Contour study; no hatching. Coordinates: 0.25 m per unit.</text>
+</svg>
