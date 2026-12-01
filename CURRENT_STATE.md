@@ -2,28 +2,26 @@
 
 Updated: 2026-12-01
 
-**This is a DESIGN project, not an engineering project.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. No finished map has been accepted. Drawings, not implementation or test results, establish progress.
+**DESIGN, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. No finished map has been accepted. Only visual drawings, not technical output, establish progress.
 
-## Latest: 021 | White Channels in a Stone Neck
+## Latest: 022 | At the Blind Door
 
-**[OPEN THE ACTUAL EDITABLE SVG ARTWORK](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/021-white-channels-stone-neck/map.svg)**
+**[OPEN THE ACTUAL EDITABLE SVG ARTWORK](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/022-at-the-blind-door/map.svg)**
 
-[Detailed design criticism](experiments/021-white-channels-stone-neck/EVALUATION.md)
+[Reference observation, redrawn by eye as SVG](experiments/022-at-the-blind-door/reference-study.svg) · [Design criticism](experiments/022-at-the-blind-door/EVALUATION.md)
 
-**VERDICT: Retain as a bounded hatching exercise; REJECT as finished cartography.**
+**VERDICT: RETAIN as exploratory drawing practice; REJECT as finished cartography.**
 
-020's ink surrounded a large rectangular corner like radiating grass. For 021, I inspected that exact committed drawing and compared its line language to an enlarged portion of the supplied Dyson Logos reference, especially the densely interlocked hatching in a narrow stone partition. The first new rock-corner studies merely made the same spiky error, sometimes replacing ink with large flame-like black wedges. Those were rejected.
+I visually inspected the actual drawing from 021 and examined the user's supplied Dyson Logos map, specifically a native 50 × 50 pixel hatching junction (x175–224, y366–415). I redrew that junction with editable paths. I then drew an original small room corner and blind doorway. The first ink masses looked like spearheads; a second drawing returned to individual pen cuts; a third removed most crossings that resembled barbed wire. These visual candidates were rendered and inspected.
 
-The retained study abandons the unbounded fringe and draws a compressed band of solid stone between two heavy architectural contours. Two directional families of pen cuts make a forked white channel. Secondary cuts narrow a large accidental white gulf, while a lower counter-grain travels nearly parallel to the stone edge. The revision is original editable SVG and was rendered and visually inspected. The committed file's Git blob SHA matches the inspected source.
-
-The bounded stone field and connected hatching are improvements in composition over 020, but the strokes are still too long, too uniform and too systematically spaced. The white intervals remain too broad. No drawing yet has the minute interlocking black and white density, material conviction, or individuality visible in the user's Logos reference. The strip is a linework study, not a new architecture.
+The original room corner establishes an architectural threshold better than the detached 021 strip. But the new hatching still reads as feathers, twigs and a fence; the top has poor density relationships; and the blind doorway is too inconsequential to form a center. The reference reconstruction fails most tellingly where its upper strokes make one black knot instead of shaping a forked white channel. Our central challenge remains **artistic judgment over black-and-white negative space at small scale**, not a lack of geometry or software.
 
 ## Next design action
 
-Draw **one 50 × 50-unit crop of the reference's hatched stone, by eye, as genuinely editable SVG**, treating every white fork and its black banks as shapes worth designing. Put the reconstructed study directly beside the reference at the *same physical scale*, inspect it, then invent an original related piece in a small fragment of the existing room. Avoid bigger architectural compositions or more visual effects until a single little patch is persuasive. Prioritize ink and negative space over words, code, or mechanically varied hatches.
+Draw only two or three adjacent **25-pixel black-and-white material patches**, beginning with their white centers, and connect them only where the white channels genuinely belong together. Compare each at **native scale** to the source before enlarging. Work particularly on the failed black knot and the lower west-wall fence. No new room, tool, engine, or validation apparatus.
 
-## Earlier design studies
+## Earlier work
 
-[020 Ink Gathers at the Corner](experiments/020-ink-gathers-at-corner/) · [019 Northwest Ink Corner](experiments/019-northwest-ink-corner/) · [018 Stone Around the Room](experiments/018-stone-around-room/) · [017 Worn Landing](experiments/017-worn-landing/) · [016 Under the Stone Hood](experiments/016-under-stone-hood/) · [015 Spring Lip](experiments/015-spring-lip/) · [014 Split Keel](experiments/014-split-keel/) · [013 Clefthorn Spring](experiments/013-clefthorn-spring/) · [012 Undercut Spring](experiments/012-undercut-spring/).
+[021 White Channels in a Stone Neck](experiments/021-white-channels-stone-neck/) · [020 Ink Gathers at the Corner](experiments/020-ink-gathers-at-corner/) · [019 Northwest Ink Corner](experiments/019-northwest-ink-corner/) · [018 Stone Around the Room](experiments/018-stone-around-room/)
 
-In progress reports, **link the directly viewable SVG first**. Judge drawing, not technical output.
+In all reports, link directly to viewable SVG artwork first. Judge drawing, not technical output.

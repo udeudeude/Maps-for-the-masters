@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="730" viewBox="95 70 425 340">
+<title>022 | At the Blind Door</title>
+<desc>Original, manually composed editable ink drawing of a room corner, a blocked doorway, and the bedded stone surrounding it. No bitmap, pattern fill or generated geometry.</desc>
+<rect width="550" height="470" fill="white"/>
+<g id="floor-rule" fill="none" stroke="#888" opacity=".34" stroke-width=".48" stroke-linecap="round"><path d="M280 181V246 M280 261V332 M280 345V405"/><path d="M330 181V241 M330 257V328 M330 344V402"/><path d="M380 182V240 M380 258V321 M380 339V403"/><path d="M430 180V245 M430 260V337 M430 350V404"/><path d="M480 181V246 M480 261V335 M480 350V403"/><path d="M244 220H313 M327 220H398 M411 220H503"/><path d="M245 270H311 M323 270H401 M415 270H500"/><path d="M245 320H306 M320 320H405 M419 320H502"/><path d="M244 370H323 M340 370H415 M432 370H499"/></g>
+<g id="corner-fold-first" fill="none" stroke="#0b0b0b" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round">
+<path d="M149 144 L162 149 L177 162 L198 169"/>
+<path d="M148 136 L165 144 L181 155 L205 162"/>
+<path d="M156 127 L172 137 L187 150 L207 156"/>
+<path d="M165 120 L179 132 L196 144 L211 149"/>
+<path d="M174 111 L183 127 L201 138 L215 142"/>
+<path d="M183 103 L190 119 L206 133 L218 136"/>
+<path d="M191 100 L198 116 L213 126"/>
+</g>
+<g id="corner-counterfold" fill="none" stroke="#0b0b0b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M228 104 L213 119 L203 137"/>
+<path d="M231 115 L219 131 L210 145"/>
+<path d="M236 124 L225 139 L218 156"/>
+<path d="M239 136 L228 150 L225 162"/>
+<path d="M244 146 L234 155 L231 169"/>
+<path d="M215 106 L203 119 L195 132"/>
+<path d="M206 100 L200 109 L194 117"/>
+</g>
+<g id="short-interlocks-at-corner" fill="none" stroke="#0b0b0b" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M147 152L162 159 M153 159L164 165 M174 164L183 169"/>
+<path d="M169 107L175 116 M161 117L168 124 M178 144L190 151"/>
+<path d="M198 109L204 116 M214 144L219 150 M220 157L226 163"/>
+<path d="M208 153L214 158 M190 162L199 166 M240 113L245 107"/>
+</g>
+<g id="east-bedding-first" fill="none" stroke="#0b0b0b" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round">
+<path d="M255 156 L272 141 L284 119"/>
+<path d="M260 163 L278 147 L290 128"/>
+<path d="M269 166 L284 155 L296 139"/>
+<path d="M276 169 L292 157 L305 144"/>
+<path d="M297 168 L314 156 L328 139"/>
+<path d="M303 169 L322 157 L338 145"/>
+<path d="M313 170 L332 159 L348 148"/>
+<path d="M323 169 L343 161 L353 151"/>
+<path d="M350 166 L365 148 L369 129"/>
+<path d="M360 168 L372 155 L380 139"/>
+<path d="M371 169 L386 155 L394 143"/>
+<path d="M386 168 L403 154 L418 142"/>
+<path d="M397 170 L412 160 L428 149"/>
+<path d="M430 169 L448 153 L459 134"/>
+<path d="M439 169 L455 157 L467 141"/>
+<path d="M449 169 L467 158 L479 151"/>
+<path d="M470 170 L485 160 L493 145"/>
+<path d="M481 169 L495 160 L502 151"/>
+</g>
+<g id="east-folds-in-the-gaps" fill="none" stroke="#0b0b0b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M276 111 L281 123 L289 131 M284 116 L292 130 L296 133"/>
+<path d="M313 107 L318 121 L324 128 M324 114 L327 127 L334 134"/>
+<path d="M354 109 L360 124 L364 134 M365 110 L371 123 L377 132"/>
+<path d="M397 111 L402 123 L409 133 M413 116 L420 128 L423 134"/>
+<path d="M446 107 L453 119 L459 126 M459 116 L464 125 L468 134"/>
+<path d="M296 154 L307 147 M332 151 L339 146 M379 161 L385 155"/>
+<path d="M403 166 L409 159 M457 162 L464 156 M481 159 L490 150"/>
+</g>
+<g id="little-cracks-in-north" fill="none" stroke="#0b0b0b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<path d="M252 142 L260 129 M274 156 L279 148 M290 167 L297 159"/>
+<path d="M315 149 L324 143 M335 163 L347 157 M354 130L359 118"/>
+<path d="M382 157 L390 149 M405 147 L414 139 M437 160 L446 154"/>
+<path d="M490 135 L496 125 M470 116 L477 104 M341 106 L347 94"/>
+</g>
+<g id="west-shoulder-fold" fill="none" stroke="#0b0b0b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M222 184 L206 173 L188 171 L174 162"/>
+<path d="M223 192 L205 182 L191 182 L174 171"/>
+<path d="M224 202 L203 191 L184 189 L164 179"/>
+<path d="M222 212 L204 201 L183 198 L169 192"/>
+<path d="M222 221 L201 212 L182 208 L167 201"/>
+<path d="M221 231 L204 222 L188 220 L166 210"/>
+<path d="M219 242 L200 229 L186 229 L174 224"/>
+<path d="M219 251 L203 240 L191 239 L181 234"/>
+</g>
+<g id="interleaved-west-whites" fill="none" stroke="#0b0b0b" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M151 182 L164 187 L170 194 M152 192 L161 196 L174 203"/>
+<path d="M154 202 L166 208 L171 212 M149 214 L160 218 L171 225"/>
+<path d="M153 227 L164 232 L175 239 M160 240 L169 246 L181 252"/>
+<path d="M170 174 L179 180 M170 187 L181 192 M176 203 L188 207"/>
+<path d="M183 218 L194 221 M189 234 L199 237 M190 248 L202 250"/>
+<path d="M198 202 L210 205 M199 212 L211 216 M199 227 L210 231"/>
+</g>
+<g id="stone-by-the-blind-lintel" fill="none" stroke="#0b0b0b" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M215 264 L203 256 L187 254"/>
+<path d="M214 271 L201 265 L185 264"/>
+<path d="M213 278 L202 274 L191 273"/>
+<path d="M210 285 L198 284 L190 281"/>
+<path d="M213 315 L198 311 L184 303"/>
+<path d="M218 321 L199 318 L184 310"/>
+<path d="M222 329 L201 326 L183 318"/>
+<path d="M222 337 L203 334 L186 326"/>
+</g>
+<g id="west-after-the-door" fill="none" stroke="#0b0b0b" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M221 349 L201 339 L185 334"/>
+<path d="M221 356 L200 347 L187 342"/>
+<path d="M221 364 L201 356 L180 350"/>
+<path d="M219 372 L202 362 L184 360"/>
+<path d="M220 382 L203 372 L181 370"/>
+<path d="M221 391 L200 383 L186 380"/>
+<path d="M220 404 L201 392 L184 391"/>
+<path d="M168 353 L183 342 L195 328"/>
+<path d="M160 368 L177 359 L192 342"/>
+<path d="M154 385 L173 372 L188 358"/>
+<path d="M164 398 L183 389 L194 376"/>
+</g>
+<g id="short-cuts-along-face" fill="none" stroke="#0b0b0b" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+<path d="M209 190 L223 196 M209 198 L222 205 M208 207 L223 214"/>
+<path d="M207 220 L222 227 M208 236 L221 242 M205 247 L217 253"/>
+<path d="M196 256 L208 261 M195 269 L210 274 M196 315 L212 320"/>
+<path d="M207 326 L222 332 M209 340 L222 346 M206 354 L221 361"/>
+<path d="M206 368 L221 375 M209 383 L221 390 M209 395 L222 402"/>
+</g>
+<g id="western-small-countercuts" fill="none" stroke="#0b0b0b" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+<path d="M148 178 L154 183 M163 171 L171 176 M192 179 L201 185"/>
+<path d="M162 223 L173 230 M184 244 L191 250 M163 266 L175 260"/>
+<path d="M163 291 L178 295 M172 320 L184 325 M159 336 L173 338"/>
+<path d="M159 376 L166 371 M172 389 L178 383 M195 397 L203 401"/>
+</g>
+<g id="small-ink-contacts" fill="#111">
+<path d="M218 165 L211 155 L212 147 L225 169Z"/>
+<path d="M222 194 L213 189 L207 186 L216 198Z"/>
+<path d="M221 227 L209 221 L206 215 L225 232Z"/>
+<path d="M212 260 L205 254 L209 250 L219 265Z"/>
+<path d="M221 336 L207 333 L213 328 L223 338Z"/>
+<path d="M223 384 L212 377 L216 374 L225 384Z"/>
+<path d="M324 168 L334 159 L336 166 L329 170Z"/>
+<path d="M388 169 L395 158 L401 160 L395 170Z"/>
+<path d="M458 169 L465 160 L466 168Z"/>
+</g>
+<g id="masonry-shadows" fill="none" stroke="#a4a4a4" opacity=".5" stroke-width="2.2">
+<path d="M234 175 L286 175 L347 175.3 L408 175.2 L474 175.1 L505 175"/>
+<path d="M235 177 L235 265 M235 307 L235 410"/></g>
+<g id="masonry-outline" fill="none" stroke="#111" stroke-linejoin="miter" stroke-linecap="square" stroke-width="5">
+<path d="M229 170 L281 170 L339 169.7 L404 170.2 L464 170.1 L506 170"/>
+<path d="M229 170 L229.4 222 L229 264"/>
+<path d="M229 307 L229.1 355 L229 410"/></g>
+<g id="blind-door" fill="none" stroke="#111" stroke-linecap="square" stroke-linejoin="round">
+<path d="M229 264 L222 264 L219 271 L219 299 L222 307 L229 307" stroke-width="3.8"/>
+<path d="M219 272 L207 273 L202 280 L202 291 L208 298 L219 298" stroke-width="3.1"/>
+<path d="M207 280 L216 280 M207 291 L216 291" stroke-width="1.8"/>
+<path d="M216 278 L216 294" stroke-width="1.4"/>
+<path d="M224 276 L225 293" stroke-width="1.1"/></g>
+<g id="wall-scars" fill="none" stroke="#111" stroke-linecap="round" stroke-width=".9">
+<path d="M241 186 Q244 189 243 196 M251 269 q-4 -2 -5 -6 M240 314 l3 6"/>
+<path d="M255 304 l5 2 M249 355 l-6 4 M236 382 l2 7 M285 182 l6 -1"/></g>
+<g id="outlying-flecks" fill="#111">
+<path d="M136 145 l3 -2 3 4 -3 3 -2 -2Z M144 251 l4 -3 2 3 -2 3Z"/>
+<path d="M153 311 l3 -3 3 4 -3 2Z M151 395 l3 -4 4 3 -4 4Z"/>
+<path d="M262 91 l3 -4 3 4 -4 4Z M414 98 l3 -4 3 4 -4 3Z"/>
+</g>
+</svg>

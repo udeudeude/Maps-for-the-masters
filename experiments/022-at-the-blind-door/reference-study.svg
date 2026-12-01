@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 50 50">
+<title>022 | Fifty original pixels studied by eye</title>
+<desc>Reconstructed by looking at x175-224, y366-415 of the user's Dyson Logos reference, at equal scale. Editable hand-authored paths, not traced pixels.</desc>
+<rect width="50" height="50" fill="white"/>
+<g id="observed-banks" fill="#111">
+<path d="M0 0 H50 V3 L45 3.6 L40 2.7 L31 3.2 L26 2.9 L21 3.4 L13 3 L7 3.2 L0 2.8Z"/>
+<path d="M0 44 L11 43.6 L18 44.8 L24 44 L31 44.3 L37 43.5 L43 44.5 L50 43 V50 H0Z"/>
+</g>
+<g id="observed-ink-cuts" fill="none" stroke="#101010" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1 6 Q5 24 11 34" stroke-width="3.3"/>
+<path d="M10 5 L12 17 Q13 22 16 25" stroke-width="3.4"/>
+<path d="M15 4 Q15 14 18 18" stroke-width="2.5"/>
+<path d="M26 4 Q22 14 19 20 L15 33" stroke-width="3.6"/>
+<path d="M33 4 Q27 12 24 20 L16 34" stroke-width="4.0"/>
+<path d="M42 4 Q34 14 27 23 L18 34" stroke-width="3.7"/>
+<path d="M48 5 L35 20 Q28 28 21 35" stroke-width="4.1"/>
+<path d="M50 14 Q40 24 31 31 L25 36" stroke-width="4.1"/>
+<path d="M50 23 Q42 31 31 39" stroke-width="3.8"/>
+<path d="M0 25 Q4 29 8 36" stroke-width="3.5"/>
+<path d="M0 36 Q5 39 9 44" stroke-width="3.2"/>
+<path d="M12 43 Q15 40 18 39 Q22 43 27 43" stroke-width="2.4"/>
+<path d="M19 43 L30 36 L48 26" stroke-width="4.3"/>
+<path d="M33 44 Q40 41 50 34" stroke-width="3.8"/>
+<path d="M42 44 Q46 42 50 40" stroke-width="3.0"/>
+</g>
+<g id="composed-white-fork" fill="white">
+<path d="M10.1 34.4 L14.4 32.2 L19.8 21.9 L26.5 12.1 L30.7 3.1 L36.2 3.1 L29.4 14 L22.8 25.2 L16.4 36.3 L10.2 38.2Z"/>
+<path d="M13 33.3 L8.4 29 L3 22 L0 22 L0 27 L5 33 L11 37Z"/>
+<path d="M11 36 L21.9 39 L30.8 40.1 L40 43.5 L31.3 44.4 L22 43.1 L11 39.7Z"/>
+</g>
+<g id="nib-spreads" fill="#101010">
+<path d="M11 34 L14 35 L17 32 L15 38 L12 39 Z"/>
+<path d="M22 36 L26 32 L29 32 L24 38 Z"/>
+</g>
+</svg>
