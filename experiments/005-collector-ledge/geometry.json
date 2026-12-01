@@ -1,0 +1,23 @@
+{
+  "experiment": "005-collector-ledge",
+  "status": "technical and spatial hypothesis, not approved art",
+  "datum": "hypothetical",
+  "units": "drawing unit = 0.25 metres",
+  "checks": {
+    "old_normal_reachable": true,
+    "old_flood_reachable": false,
+    "new_high_route_flood_reachable": true,
+    "minimum_dry_width_m": 1.5,
+    "old_water_overlap": 2.72,
+    "old_flood_overlap": 162.33,
+    "high_flood_overlap": 0.0,
+    "high_safe_shelf_area": 998.34,
+    "largest_terrain_grade": 0.0288,
+    "cave_area": 18939.5,
+    "river_length_m": 46.94,
+    "low_lip_elevation_m": 18.45,
+    "high_shelf_elevation_m": 20.2,
+    "normal_source_level_m": 18.0,
+    "flood_source_level_m": 19.15
+  }
+}
