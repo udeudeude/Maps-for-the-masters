@@ -18,11 +18,6 @@
  <clipPath id="spur-hatch"><path d="M453 191 Q475 215 482 249 L476 283 L493 313 L490 340 L518 366 L535 395 L554 411 L569 439 L596 461 L624 469 L650 449 L644 420 L620 398 L611 353 L590 319 L580 280 L558 256 L552 225 L529 200 L500 177 L469 197 Z"/></clipPath>
 </defs>
 <rect width="1240" height="880" fill="white"/>
-<g font-family="Georgia,serif" fill="#171717">
- <text x="47" y="57" font-size="31" letter-spacing="2.1">THE SPRING LIP</text>
- <text x="48" y="81" font-size="12" letter-spacing="2.6">A STUDY OF THE CUT BANK AND THE WATER THRESHOLD</text>
-</g>
-<path d="M45 99 H1195" stroke="#252525" stroke-width="1"/>
 <!-- The natural court. The dry floor is kept entirely white. -->
 <use href="#floor-space" class="outer"/>
 <!-- Radiating, locally chosen edge marks; none extend into the navigable white. -->
@@ -83,8 +78,8 @@
  <path d="M905 353 q6 5 8 12 m0 55 q-8 13-3 23 m16 96 q-9 15 2 28 m17 82 q-2 17 7 23"/>
  <path d="M902 472 q11 7 16 23 m-22 89 q16 8 23 22 m27 91 10 15 M960 485 q13 14 14 31 m-21 21 q11 12 7 25"/>
 </g>
-<!-- Spring source: a ragged line of water visible within a carved stone hood. -->
-<path class="rock" d="M822 261 Q841 240 858 242 L883 225 L893 236 L881 260 L876 289 Q880 310 864 322 L844 316 L822 331 L806 319 L815 296 Z"/>
+<!-- Spring source: an undercut projection still physically joins the northern living rock. -->
+<path class="rock" d="M818 202 Q833 222 829 243 L822 261 Q814 279 806 302 Q804 318 826 334 L844 316 L864 322 Q880 310 876 289 L881 260 L893 236 Q894 214 885 193 Z"/>
 <path class="cut" d="M815 296 l22-14 14 3 16-17 m-31 19 q8 13 6 28 m17-45 q-3 20 8 29"/>
 <g class="hatch"><path d="M814 281 l29-27 m-26 42 l35-37 m-22 49 l43-46 m-34 49 l29-35 m-37 40 l27-27 m-38 10 l12 16 m8-28 l17 23"/></g>
 <!-- A dry-stone wall begins exactly where the natural bank settles: irregular face courses. -->
@@ -131,10 +126,6 @@
 <!-- Tributary spring seep, high among the rock shelves; this opens into the main stream. -->
 <path d="M991 274 q-18 17-27 34 q-13 21-18 36" class="hair"/>
 <path d="M1000 286 q-14 14-17 29 m26-16 q-16 18-17 37" class="hair"/>
-<!-- The dry bank is cut back only where a narrow projecting stair reaches the court. -->
-<path d="M500 753 L505 708 Q507 688 531 687 L567 687 L585 708 L586 757" class="cut"/>
-<path d="M508 708 L532 713 L563 712 L580 707 M507 725 Q545 730 583 724 M504 742 Q543 746 585 739" class="hair"/>
-<path d="M528 689 l6 21 m23-21 3 21" class="joint"/>
 <!-- A few isolated flaked stones in dry court, and floor wear indicating traffic. -->
 <g class="hair"><path d="M235 426 q32-12 59-10 m-16 21 l45-7 M320 564 q33 7 64 2 m12 22 l32 4 M455 493 l37-8 m-10 37 45-3 m-12 71 q35 3 60-8 m-82 72 l30 4"/></g>
 <g class="pebbles"><path d="M379 507 l13-4 7 8-9 10-11-5z M405 536 l9-5 6 5-5 9-9-2z M1049 498 l11-7 10 6-4 13-13 2z M1081 525 l7-5 7 8-5 9-9-3z"/><circle cx="1025" cy="551" r="3"/><circle cx="1060" cy="480" r="2.2"/><circle cx="463" cy="638" r="2.6"/></g>
@@ -142,8 +133,4 @@
 <path d="M278 696 q-7-31 13-45 q14-8 28 1 q22 17 36 28" stroke="#171717" stroke-width="4.3" fill="none"/>
 <path d="M292 685 q-1-15 12-20 q17 6 24 22" class="hair"/>
 <g class="hatch"><path d="M267 700 l22-23 m-9 33 l25-32 m-10 31 l27-27 m-13 27 l21-18 m-39-2 l20 15"/></g>
-<!-- Illustration footer is deliberately restrained. -->
-<path d="M45 813 H1195" stroke="#222" stroke-width="1"/>
-<g font-family="Georgia,serif" fill="#171717" font-size="11"><text x="48" y="839" letter-spacing="1.2">INK STUDY · 015</text><text x="892" y="839" letter-spacing="1.1">THE CUT BANK · DETAIL, NOT TO SCALE</text></g>
-<path d="M1104 833 h80 m-80-5 v10 m40-10 v10 m40-10 v10" stroke="#181818" stroke-width="1.5"/>
 </svg>
