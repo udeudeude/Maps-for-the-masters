@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 780" width="960" height="780">
+<title>019 | The northwest corner: ink and stone</title>
+<desc>An enlarged, original hand-composed vector drawing study of one empty room corner. Architectural wall, white floor, and dark carved stone with differentiated angular hatching. All artwork is native SVG.</desc>
+<rect width="960" height="780" fill="#fff"/>
+
+<!-- LEFT STONE: left of the north-west corner, short but inward-turning cuts. -->
+<g id="stone-upper-left" fill="none" stroke="#111" stroke-linecap="square" stroke-linejoin="bevel">
+ <path d="M117 213 L157 194 L180 170 L212 157 L244 128" stroke-width="3.9"/>
+ <path d="M123 222 L163 202 L184 177 L218 164 L245 140" stroke-width="3.2"/>
+ <path d="M134 229 L169 211 L193 187 L221 174 L239 158" stroke-width="4.1"/>
+ <path d="M150 238 L179 224 L203 198 L227 187 L252 170" stroke-width="2.3"/>
+ <path d="M166 242 L190 231 L212 209 L239 195" stroke-width="3.7"/>
+ <path d="M188 151 L180 113 L198 81" stroke-width="4.5"/>
+ <path d="M197 160 L190 124 L206 96" stroke-width="2.7"/>
+ <path d="M206 158 L200 124 L218 91" stroke-width="3.8"/>
+ <path d="M219 159 L220 122 L245 98" stroke-width="2.1"/>
+ <path d="M248 184 L243 156 L255 126" stroke-width="5"/>
+ <path d="M256 193 L252 163 L265 139" stroke-width="3.1"/>
+ <path d="M264 205 L264 172 L276 155" stroke-width="3.9"/>
+ <path d="M106 241 L136 261 L164 267 L190 291" stroke-width="3.9"/>
+ <path d="M113 251 L141 270 L169 275 L188 293" stroke-width="2.6"/>
+ <path d="M106 261 L136 281 L162 290" stroke-width="3.8"/>
+ <path d="M126 291 L149 299 L161 313" stroke-width="3.0"/>
+ <path d="M136 188 L129 170 M112 198 L103 177 M161 151 L149 128" stroke-width="2.1"/>
+</g>
+<!-- interlocking dark splinters against the architectural contact -->
+<g id="stone-dark-seams" fill="#111">
+ <path d="M269 234 L261 223 L266 216 L276 230 L282 235Z"/>
+ <path d="M296 235 L294 223 L309 216 L305 233Z"/>
+ <path d="M340 235 L333 224 L341 220 L350 234Z"/>
+ <path d="M409 235 L413 221 L427 213 L420 234Z"/>
+ <path d="M482 235 L479 221 L488 218 L501 235Z"/>
+ <path d="M585 235 L585 220 L601 215 L601 235Z"/>
+ <path d="M696 235 L689 224 L700 215 L717 235Z"/>
+ <path d="M802 235 L798 225 L811 213 L824 235Z"/>
+ <path d="M278 269 L262 256 L255 251 L270 268 Z"/>
+ <path d="M277 337 L261 328 L251 321 L266 338 Z"/>
+ <path d="M278 431 L261 422 L249 411 L266 432 Z"/>
+ <path d="M278 546 L260 532 L252 524 L270 546 Z"/>
+ <path d="M278 658 L257 645 L251 635 L267 655 Z"/>
+</g>
+<!-- TOP STONE: no repeating motif; several locally distinct seams and shifts of grain. -->
+<g id="stone-north-west-crest" stroke="#101010" fill="none" stroke-linejoin="bevel" stroke-linecap="square">
+ <path d="M290 227 L304 184 L297 140 L320 110" stroke-width="4.3"/>
+ <path d="M298 227 L313 184 L308 148 L328 123" stroke-width="3.0"/>
+ <path d="M307 226 L322 191 L319 158 L342 135" stroke-width="3.9"/>
+ <path d="M324 224 L338 190 L338 169" stroke-width="2.4"/>
+ <path d="M352 227 L365 200 L349 174 L340 139" stroke-width="6.0"/>
+ <path d="M361 227 L375 199 L363 172 L351 148" stroke-width="3.0"/>
+ <path d="M370 226 L384 202 L375 175 L367 151" stroke-width="4.0"/>
+ <path d="M385 225 L398 200 L395 166 L411 133" stroke-width="2.4"/>
+ <path d="M422 224 L434 182 L469 156 L477 115" stroke-width="3.7"/>
+ <path d="M430 224 L444 189 L477 164 L487 132" stroke-width="2.8"/>
+ <path d="M438 225 L457 197 L489 176 L501 151" stroke-width="4.0"/>
+ <path d="M446 225 L470 203 L499 184" stroke-width="2.0"/>
+ <path d="M509 223 L490 182 L507 147 L501 122" stroke-width="4.3"/>
+ <path d="M519 225 L500 181 L516 153 L512 133" stroke-width="2.7"/>
+ <path d="M528 225 L512 188 L530 153 L529 120" stroke-width="3.9"/>
+ <path d="M542 225 L533 198 L551 178" stroke-width="2.2"/>
+ <path d="M559 222 L576 202 L574 176 L596 136" stroke-width="4.1"/>
+ <path d="M570 225 L586 199 L585 175 L608 147" stroke-width="3.1"/>
+ <path d="M582 224 L598 204 L599 182 L616 157" stroke-width="3.7"/>
+ <path d="M614 224 L635 195 L654 184 L664 148" stroke-width="4.3"/>
+ <path d="M623 224 L647 200 L669 188 L679 164" stroke-width="3.0"/>
+ <path d="M636 224 L660 204 L681 195 L690 174" stroke-width="3.8"/>
+ <path d="M651 223 L669 214 L692 211" stroke-width="1.9"/>
+ <path d="M724 228 L714 193 L731 169 L738 135" stroke-width="3.7"/>
+ <path d="M734 228 L723 198 L745 170 L752 148" stroke-width="3.0"/>
+ <path d="M744 229 L735 205 L755 181 L768 159" stroke-width="4.2"/>
+ <path d="M772 228 L786 200 L782 171 L802 136" stroke-width="3.7"/>
+ <path d="M782 228 L795 203 L791 174 L813 149" stroke-width="3.0"/>
+ <path d="M790 229 L807 213 L805 181 L824 166" stroke-width="3.9"/>
+ <path d="M831 226 L845 201 L867 194" stroke-width="3.4"/>
+ <path d="M302 125 L286 109 M330 112 L336 95 M358 139 L348 119 M408 145 L427 130 M463 130 L455 111" stroke-width="2.2"/>
+ <path d="M489 104 L492 86 M541 140 L553 117 M604 115 L613 98 M682 153 L705 140 M729 126 L716 110" stroke-width="2.3"/>
+ <path d="M768 132 L778 110 M829 150 L850 135 M856 184 L882 177 M870 206 L892 200" stroke-width="2.2"/>
+</g>
+<!-- These irregular cross-seams break the false fan of uniform hatches. They are composed as local joints, not tiled marks. -->
+<g id="cross-cut-stone" stroke="#111" stroke-linecap="square" stroke-linejoin="bevel" fill="none">
+<!-- strongest eye of the corner: a crooked fold of seams linking both faces -->
+<path d="M112 333 L148 327 L180 306 L206 280 L213 250 L233 226 L242 204 L246 177" stroke-width="3.9"/>
+<path d="M122 342 L157 336 L189 313 L216 286 L225 255 L243 237 L250 217 L256 187" stroke-width="2.4"/>
+<path d="M137 353 L167 343 L198 324 L226 292 L236 269 L253 248 L262 227" stroke-width="3.7"/>
+<path d="M151 361 L181 349 L207 334 L236 310 L249 285 L262 271" stroke-width="2.1"/>
+<path d="M106 319 L131 318 L157 301 L177 276" stroke-width="3.5"/>
+<path d="M148 267 L176 250 L196 218 L204 195" stroke-width="4.1"/>
+<path d="M156 277 L184 256 L207 222 L215 199" stroke-width="2.5"/>
+<path d="M170 286 L195 266 L219 234" stroke-width="3.7"/>
+<path d="M212 207 L230 188 L229 165 M190 240 L186 207 L171 182" stroke-width="3.6"/>
+<path d="M216 211 L242 188 L238 170 M198 244 L198 215 L185 190" stroke-width="2.1"/>
+<!-- sideways, jointed grain between the tall north-facing cuts -->
+<path d="M283 163 L308 150 L322 130 L346 120" stroke-width="4.3"/>
+<path d="M292 171 L316 161 L330 141 L351 133" stroke-width="2.3"/>
+<path d="M301 178 L328 172 L339 156 L364 144" stroke-width="3.5"/>
+<path d="M311 187 L343 182 L353 167" stroke-width="2.0"/>
+<path d="M353 217 L370 194 L394 188 L409 174 L425 150" stroke-width="3.7"/>
+<path d="M365 222 L381 204 L403 199 L419 183 L433 160" stroke-width="2.3"/>
+<path d="M377 224 L391 213 L412 211 L428 195" stroke-width="3.2"/>
+<path d="M386 149 L405 130 L423 124 M418 205 L440 179" stroke-width="2.6"/>
+<path d="M452 143 L471 135 L493 107 L514 100" stroke-width="4.2"/>
+<path d="M455 153 L480 143 L501 115 L527 108" stroke-width="2.7"/>
+<path d="M468 160 L491 154 L512 129 L538 118" stroke-width="3.6"/>
+<path d="M476 172 L503 166 L526 145" stroke-width="2.0"/>
+<path d="M515 216 L534 206 L550 183 L566 169 L587 139" stroke-width="3.9"/>
+<path d="M527 220 L545 215 L559 192 L577 178 L594 156" stroke-width="2.4"/>
+<path d="M539 222 L558 221 L571 203 L585 195" stroke-width="3.4"/>
+<path d="M558 154 L567 133 M616 134 L635 112" stroke-width="2.2"/>
+<path d="M616 173 L643 162 L666 143 L686 132" stroke-width="3.7"/>
+<path d="M625 181 L652 171 L672 154 L695 142" stroke-width="2.4"/>
+<path d="M639 192 L661 183 L689 164 L709 151" stroke-width="3.5"/>
+<path d="M651 202 L673 194 L699 177" stroke-width="2.1"/>
+<path d="M714 219 L741 207 L764 192 L777 170" stroke-width="4.3"/>
+<path d="M725 223 L754 218 L777 202 L790 188" stroke-width="2.3"/>
+<path d="M738 226 L763 225 L787 211" stroke-width="3.4"/>
+<path d="M760 142 L772 124 M814 176 L834 149" stroke-width="2.2"/>
+<!-- west face, patches folded over adjoining grain -->
+<path d="M145 315 L166 291 L197 286 L222 261" stroke-width="3.9"/>
+<path d="M155 326 L176 304 L202 300 L227 277" stroke-width="2.1"/>
+<path d="M105 381 L135 361 L160 361 L187 342" stroke-width="3.9"/>
+<path d="M114 393 L144 374 L169 372 L195 357" stroke-width="2.5"/>
+<path d="M131 403 L155 384 L181 384 L201 372" stroke-width="3.2"/>
+<path d="M172 426 L199 428 L222 444 L249 444" stroke-width="3.9"/>
+<path d="M179 435 L201 439 L219 455 L252 455" stroke-width="2.5"/>
+<path d="M190 449 L204 451 L225 466 L249 469" stroke-width="3.5"/>
+<path d="M160 501 L191 496 L214 510 L248 515" stroke-width="4.2"/>
+<path d="M167 512 L192 506 L220 521 L248 526" stroke-width="2.6"/>
+<path d="M179 525 L202 517 L225 532" stroke-width="3.4"/>
+<path d="M151 558 L182 543 L209 535 L238 540" stroke-width="3.9"/>
+<path d="M157 568 L192 556 L217 547 L249 551" stroke-width="2.3"/>
+<path d="M165 581 L195 569 L231 559" stroke-width="3.3"/>
+<path d="M131 612 L157 596 L175 593 M147 677 L179 655 L197 655" stroke-width="3.6"/>
+<path d="M141 620 L165 607 L180 601 M157 684 L185 666 L205 666" stroke-width="2.2"/>
+</g>
+
+<!-- Small dark troughs connect different hatch families but leave branching white channels. -->
+<g id="grain-transitions" fill="#111">
+ <path d="M340 195 L327 160 L323 132 L345 163 L353 187 Z"/>
+ <path d="M394 195 L397 167 L420 149 L408 174 L406 198 Z"/>
+ <path d="M554 198 L542 161 L558 139 L557 168 L567 186 Z"/>
+ <path d="M692 215 L683 173 L691 155 L702 196 L714 217 Z"/>
+ <path d="M758 187 L768 165 L786 153 L772 181 L767 201 Z"/>
+</g>
+<!-- Irregular side grain; some bundles bend along the stone, others terminate early. -->
+<g id="stone-west-face" stroke="#111" fill="none" stroke-linejoin="bevel" stroke-linecap="square">
+ <path d="M270 294 L230 283 L211 263 L182 254 L160 233" stroke-width="4.2"/>
+ <path d="M270 303 L236 293 L217 272 L189 265 L173 251" stroke-width="2.8"/>
+ <path d="M270 315 L245 302 L229 282 L206 276" stroke-width="3.6"/>
+ <path d="M269 326 L248 315 L235 299" stroke-width="2.2"/>
+ <path d="M267 362 L224 366 L197 387 L168 397" stroke-width="3.9"/>
+ <path d="M268 372 L232 375 L204 396 L175 408" stroke-width="3.1"/>
+ <path d="M268 381 L238 386 L211 408 L188 418" stroke-width="3.9"/>
+ <path d="M268 394 L243 399 L221 416" stroke-width="2.2"/>
+ <path d="M228 360 L218 329 L202 315" stroke-width="4.2"/>
+ <path d="M239 364 L231 334 L215 320" stroke-width="2.9"/>
+ <path d="M247 370 L242 342 L226 329" stroke-width="3.7"/>
+ <path d="M200 379 L186 352 M176 392 L149 383 M188 425 L168 446" stroke-width="2.4"/>
+ <path d="M268 472 L236 451 L206 450 L177 429" stroke-width="4.3"/>
+ <path d="M268 484 L238 461 L213 460 L192 445" stroke-width="2.9"/>
+ <path d="M268 494 L246 475 L227 474 L206 458" stroke-width="4.0"/>
+ <path d="M263 508 L247 494 L229 489" stroke-width="2.0"/>
+ <path d="M217 439 L205 412 M221 456 L235 426 M205 476 L177 472" stroke-width="2.4"/>
+ <path d="M271 571 L244 584 L224 605 L187 619" stroke-width="4.8"/>
+ <path d="M271 582 L252 594 L229 614 L193 631" stroke-width="3.0"/>
+ <path d="M270 592 L260 605 L235 623 L205 641" stroke-width="3.8"/>
+ <path d="M268 607 L251 622 L241 638" stroke-width="2.1"/>
+ <path d="M225 600 L205 568 L183 546" stroke-width="4.3"/>
+ <path d="M232 594 L215 565 L197 548" stroke-width="3.0"/>
+ <path d="M243 596 L229 566 L215 552" stroke-width="3.6"/>
+ <path d="M247 611 L238 576" stroke-width="2.2"/>
+ <path d="M189 580 L171 571 M164 617 L146 636 M209 664 L193 682 M257 682 L242 710" stroke-width="2.1"/>
+</g>
+<!-- A few inky flecks where stone fractures terminate. -->
+<g id="stone-scatter" fill="#111">
+ <path d="M130 156 l-3 -6 6 -3 4 7 -4 5 Z M158 118 l2 -8 6 3 -3 7 Z M351 96 l-1 -5 8 -4 4 6 -5 5Z M426 99 l4 -6 6 5 -3 5Z"/>
+ <path d="M567 109 l-3 -6 6 -5 5 8 -5 3Z M683 100 l4 -5 6 3 -2 8 -7 1Z M817 114 l4 -7 5 5 -2 5Z"/>
+ <path d="M137 336 l-5 -4 4 -6 5 3Z M161 478 l-2 -7 7 -2 1 6Z M123 548 l-4 -6 6 -3 3 6Z M170 694 l4 -6 5 2 -1 7Z"/>
+ <circle cx="109" cy="359" r="1.7"/><circle cx="171" cy="104" r="2.1"/><circle cx="387" cy="82" r="1.5"/><circle cx="699" cy="125" r="1.6"/><circle cx="904" cy="197" r="1.8"/><circle cx="132" cy="445" r="1.4"/><circle cx="152" cy="664" r="2.0"/>
+</g>
+
+<!-- Architectural boundary: the weight belongs to stone rather than a computer-perfect box. -->
+<path id="interior-floor" d="M279 239 L960 238 L960 780 L278 780 Z" fill="#fff"/>
+<g id="floor-grid" fill="none" stroke="#9d9d9d" opacity=".57" stroke-width=".85">
+ <path d="M370 245 L370 342 M370 356 L370 458 M369.5 470 L370 569 M370 582 L369.5 780"/>
+ <path d="M470 242 L469.5 315 M470 329 L470 470 M469.4 486 L470 673 M470 694 L470 780"/>
+ <path d="M570 245 L570 385 M570 402 L570 576 M570 598 L570 780"/>
+ <path d="M670 242 L670 321 M670 343 L670 477 M670 493 L670 614 M670 637 L670 780"/>
+ <path d="M770 240 L770 352 M770 367 L770 520 M770 538 L770 780"/>
+ <path d="M870 242 L870 410 M870 429 L870 557 M870 572 L870 780"/>
+ <path d="M287 335 L424 335 M443 335 L622 335 M637 335 L829 335 M841 335 L960 335"/>
+ <path d="M284 435 L405 434.7 M421 435 L555 435 M573 435 L775 435 M792 435 L960 435"/>
+ <path d="M283 535 L480 535.5 M501 535 L689 535 M706 535 L960 535"/>
+ <path d="M284 635 L376 635 M391 635 L579 635 M595 635 L814 635 M836 635 L960 635"/>
+ <path d="M284 735 L425 735 M440 735 L640 735 M660 735 L845 735 M864 735 L960 735"/>
+</g>
+<g id="inner-shadow" fill="none" stroke="#aaa" stroke-width="3.1" opacity=".7">
+ <path d="M289 776 L289 660 M289 649 L289.2 548 M289 536 L289 415 M289 403 L289 289 L289 250"/>
+ <path d="M291 249 L396 249 M407 249 L562 249 M575 249 L723 249 M739 249 L960 249"/>
+</g>
+<g id="wall-face" stroke="#111" stroke-width="8.2" fill="none" stroke-linecap="square" stroke-linejoin="miter">
+ <path d="M279 780 L278.6 671 L279 544 L278.3 413 L279.4 306 L279 236 L347 235.4 L438 235.6 L525 235.2 L619 235.9 L712 235.5 L805 235.8 L960 235.5"/>
+</g>
+<g id="wall-accent" stroke="#111" fill="none" stroke-linecap="round">
+ <path d="M278 240 l-5 -7 M280 236 l-3 -14 M279 344 l-3 8 M278 486 l-2 4 M282 618 l-3 11 M348 235 l4 -2 M611 236 l5 -2" stroke-width="1.6"/>
+ <path d="M284 240 l4 3 M279 239 l-2 13" stroke-width="2.8"/>
+</g>
+</svg>
