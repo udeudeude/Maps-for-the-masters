@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640">
+<title>Experiment 008, conditional intake and missing drainage evidence</title>
+<style>.ink{stroke:#141414;stroke-width:2;fill:none}.thin{stroke:#141414;stroke-width:1;fill:none}.ghost{stroke:#555;stroke-width:1.5;stroke-dasharray:6 5;fill:none}.water{stroke:#111;stroke-width:1.5;stroke-dasharray:2 5}.label{font:14px Georgia,serif;fill:#111}.small{font:12px Georgia,serif;fill:#111}.major{font:bold 21px Georgia,serif;fill:#111}.rule{stroke:#aaa;stroke-width:1}</style>
+<rect width="1120" height="640" fill="white"/>
+<text x="36.00" y="44.00" class="major">THE MISSING MEASUREMENT IS THE POOL FLOOR</text>
+<text x="36.00" y="66.00" class="small">008 / true metric aspect / hypothetical levels / no rock section invented</text>
+<line x1="770.00" y1="86.00" x2="770.00" y2="594.00" class="rule" />
+<text x="796.00" y="111.00" class="major">THE TWO SURVEY GATES</text>
+<text x="796.00" y="150.00" class="label">1 / INTAKE: POOL BOTTOM</text>
+<text x="796.00" y="179.00" class="small">Original minimum usable stage: 17.95 m</text>
+<text x="796.00" y="202.00" class="small">Proposed intake: 17.40 m</text>
+<text x="796.00" y="225.00" class="small">Requires pool bed at or below 17.30 m</text>
+<text x="796.00" y="251.00" class="small">Pool bed elevation: UNKNOWN</text>
+<line x1="796.00" y1="265.00" x2="1082.00" y2="265.00" class="rule" />
+<text x="796.00" y="296.00" class="label">2 / BASIN OVERFLOW</text>
+<text x="796.00" y="326.00" class="small">Proposed invert: 20.30 m</text>
+<text x="796.00" y="349.00" class="small">Outfall route: NOT SURVEYED</text>
+<text x="796.00" y="372.00" class="small">Drain grade: NOT VERIFIED</text>
+<text x="796.00" y="395.00" class="small">High-route clearance: NOT VERIFIED</text>
+<line x1="796.00" y1="415.00" x2="1082.00" y2="415.00" class="rule" />
+<text x="796.00" y="450.00" class="small">A lower inlet is NOT a design until</text>
+<text x="796.00" y="470.00" class="small">the source bottom is measured.</text>
+<text x="796.00" y="501.00" class="small">The basin is NOT a water system until</text>
+<text x="796.00" y="521.00" class="small">its receiving drainage is surveyed.</text>
+<text x="46.00" y="116.00" class="label">SECTION: SOURCE TO STATION</text>
+<text x="46.00" y="136.00" class="small">Horizontal dimension = 4.311 m plan run; not a surveyed pipe profile</text>
+<line x1="45.00" y1="186.60" x2="302.00" y2="186.60" class="ink" />
+<text x="45.00" y="219.00" class="small">DRY SHELF +20.20 m</text>
+<line x1="154.00" y1="186.60" x2="154.00" y2="144.30" class="ink" />
+<line x1="138.00" y1="144.30" x2="170.00" y2="144.30" class="ink" />
+<text x="214.00" y="163.00" class="small">PUMP CYLINDER +20.65 m</text>
+<line x1="532.23" y1="285.30" x2="735.00" y2="285.30" class="ghost" />
+<text x="620.00" y="275.30" class="small">FLOOD +19.15 m</text>
+<line x1="532.23" y1="393.40" x2="735.00" y2="393.40" class="ink" />
+<text x="620.00" y="383.40" class="small">NORMAL +18.00 m</text>
+<line x1="532.23" y1="440.40" x2="735.00" y2="440.40" class="water" />
+<text x="620.00" y="430.40" class="small">LOW +17.50 m</text>
+<line x1="154.00" y1="144.30" x2="559.23" y2="407.50" class="ghost" />
+<line x1="547.23" y1="407.50" x2="571.23" y2="407.50" class="ghost" />
+<text x="59.00" y="343.00" class="small">ORIGINAL INLET: DRY AT LOW</text>
+<line x1="154.00" y1="144.30" x2="559.23" y2="449.80" class="thin" />
+<line x1="547.23" y1="449.80" x2="571.23" y2="449.80" class="thin" />
+<text x="322.00" y="474.80" class="small">LOWER INLET: UNBUILT</text>
+<line x1="585.23" y1="449.80" x2="585.23" y2="407.50" class="thin" />
+<text x="596.23" y="479.80" class="small">0.45 m LOWER</text>
+<text x="375.00" y="565.00" class="small">POOL BED: NOT MEASURED. NO BED CONTOUR DRAWN.</text>
+<text x="48.00" y="601.00" class="small">NO CLAIM of year-round suction, working outfall, stable rock, valve access or complete architecture.</text>
+</svg>
