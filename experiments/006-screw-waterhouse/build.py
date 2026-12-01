@@ -120,7 +120,7 @@ def section_frag(data, x0=583, ybase=419, scale=36):
           f'<path d="M {x1-16:.1f},{y(normal):.1f} H {x1+48:.1f}" stroke-width="1.2"/>',
           f'<path d="M {x1-16:.1f},{y(flood):.1f} H {x1+48:.1f}" stroke-width="1" stroke-dasharray="4 4"/>',
           f'<path d="M {x1-7:.1f},{y(bottom)+3:.1f} v 11 h 14" stroke-width="1.2"/>',
-          '</g>',label(x0-44,y(floor)-8,'DRY ROCK LEDGE',8),
+          '</g>',label(x0-48,y(floor)-26,'DRY ROCK LEDGE',8),
           label(x0-44,y(floor)+28,f'{floor:.2f} m floor',7),
           label(x1+49,y(normal)+2,f'{normal:.2f} m normal',7),
           label(x1+49,y(flood)+2,f'{flood:.2f} m flood',7),
@@ -154,7 +154,7 @@ def svg(stage, data):
         add(LineString([landing,intake]),.7,'2 3','screw-flight-convention')
         s.append(f'<circle cx="{landing.x:.2f}" cy="{landing.y:.2f}" r="2.3" fill="white" stroke="black"/>')
         s.append(f'<circle cx="{intake.x:.2f}" cy="{intake.y:.2f}" r="2.3" fill="black"/>')
-        s.append(label(230,180,'DRY WORKSITE',8));s.append(label(327,231,'SCREW INTAKE',7))
+        s.append(label(188,176,'DRY WORKSITE',8));s.append(label(327,231,'SCREW INTAKE',7))
         s.append(label(562,158,'SECTION A-A / TRUE METRIC ASPECT',10))
         s.append(section_frag(data))
     else:
