@@ -103,13 +103,13 @@ def drawing(s=S,stage=3):
        '<defs><pattern id="stone" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M-2,10 L10,-2" stroke="#777" stroke-width=".55"/></pattern><clipPath id="plan"><rect x="35" y="125" width="744" height="520.8"/></clipPath></defs>',
        '<style>.title{font: bold 26px Georgia,serif}.small{font: 15px Georgia,serif}.tiny{font: 12px Georgia,serif}.edge{stroke:#161616;stroke-width:2;fill:none}.thin{stroke:#333;stroke-width:1;fill:none}</style>',
        '<text x="35" y="45" class="title">THE BANK-SET SPRINGHOUSE</text>',
-       f'<text x="35" y="73" class="small">Stage {stage} / bedrock contact, carved threshold, and backwater section</text>',
+       f'<text x="35" y="73" class="small">Stage {stage} / '+('untouched rock and damp-wall trace' if stage==1 else 'carved threshold and water-level section')+'</text>',
        '<g clip-path="url(#plan)">',
        f'<path d="{path(g["rock"] if stage>=2 else FRAME.difference(g["natural"]))}" fill="url(#stone)" fill-rule="evenodd"/>',
        f'<path d="{path(g["natural"] if stage==1 else g["cave"])}" class="edge"/>',
        f'<path d="{path(g["river"])}" stroke="#111" stroke-dasharray="4 3" stroke-width="1.7" fill="white"/>']
     # Rock contact is not a floor boundary; only the bedrock portion is drawn.
-    contact=LineString(s['lithological_contact']).intersection(g['rock'])
+    contact=LineString(s['lithological_contact']).intersection(FRAME.difference(g['natural']) if stage==1 else g['rock'])
     if not contact.is_empty:
         def linegeom(a):
             if a.geom_type=='LineString':return polyline(list(a.coords))
@@ -117,7 +117,7 @@ def drawing(s=S,stage=3):
             return ''
         p.append(f'<path d="{linegeom(contact)}" stroke="#555" stroke-width="1.1" stroke-dasharray="10 4 2 4" fill="none"/>')
     for trace in s['joint_traces']:
-        joint=LineString(trace).intersection(g['rock'])
+        joint=LineString(trace).intersection(FRAME.difference(g['natural']) if stage==1 else g['rock'])
         if not joint.is_empty:p.append(f'<path d="{linegeom(joint)}" stroke="#777" stroke-width="1" fill="none"/>')
     if stage==1:
         p.append(f'<path d="{polyline(s["seep_fracture"])}" stroke="#111" stroke-width="1.6" stroke-dasharray="2 3" fill="none"/>')
@@ -142,28 +142,37 @@ def drawing(s=S,stage=3):
             x,y=loc;p.append(f'<circle cx="{x0+x*u:.1f}" cy="{y0+y*u:.1f}" r="3" fill="black"/>')
     p.append('</g>')
     p.append('<path d="M804 111 V740" stroke="#888"/>')
-    p.append('<text x="834" y="455" class="small">SECTION / stair and basin (schematic projection)</text>')
-    # Cross section: stair and cistern on shared hypothetical datum; full spatial
-    # flood envelope not modeled. Normal/flood surfaces explicitly distinguished.
-    def sx(v):return 845+v*43
-    def sy(z):return 705-(z-19.5)*64
-    floor=[(0,23.05)]
-    for i in range(5):
-        a=(i+1)*.5
-        floor.extend([(a,23.05-i*.25),(a,23.05-(i+1)*.25)])
-    floor.extend([(3.0,21.8),(3.0,20.75),(6.6,20.75),(6.6,21.70),(7.4,21.70)])
-    p.append(f'<path d="'+ 'M'+' L'.join(f'{sx(d):.2f},{sy(z):.2f}' for d,z in floor)+'" fill="none" stroke="#111" stroke-width="3"/>')
-    p.append(f'<path d="M{sx(3.0):.1f},{sy(21.25):.1f} H{sx(6.6):.1f}" stroke="#111" stroke-width="2"/>')
-    if stage==3:
-        p.append(f'<path d="M{sx(2.65):.1f},{sy(22.10):.1f} H{sx(6.6):.1f}" stroke="#111" stroke-width="1.8" stroke-dasharray="6 4"/>')
-        p.append(f'<path d="M{sx(3.0):.1f},{sy(21.8):.1f} L{sx(3.0):.1f},{sy(22.1):.1f}" stroke="#111" stroke-width="4"/>')
-    # Normal/flood water and elevations explained without asserting a true flood field.
-    for i,(tag,z) in enumerate([('THRESHOLD',23.05),('FLOOD TAILWATER',22.10),('NORMAL BASIN',21.25),('OUTFALL',20.45)]):
-        p.append(f'<text x="849" y="{668+i*26}" class="tiny">{tag}: {z:.2f}</text>')
-    p.append('<text x="35" y="678" class="small">Plan / 60 × 42 m invented study. Hatched = stone. Dashed connector = buried overflow.</text>')
-    p.append('<text x="35" y="703" class="small">A bank-cut room protects a seep; backwater inundates the lower working tread.</text>')
-    p.append('<text x="35" y="736" class="tiny">NORMAL: basin 21.25, receiving river 20.15. FLOOD: receiving tailwater 22.10, service floor 21.80 (inundated).</text>')
-    p.append('<text x="35" y="762" class="tiny">A single flood tailwater elevation is NOT a hydraulic model or proof of regional dry-foot access.</text>')
+    if stage==1:
+        p.append('<text x="834" y="455" class="small">BEFORE EXCAVATION</text>')
+        p.append('<text x="834" y="488" class="tiny">Damp fracture reaches the cavern wall.</text>')
+        p.append('<text x="834" y="510" class="tiny">No collection room, stairs or exposed source.</text>')
+    else:
+        p.append('<text x="834" y="455" class="small">SECTION / stair and basin (schematic projection)</text>')
+        # Cross section: stair and cistern on shared hypothetical datum; full spatial
+        # flood envelope not modeled. Normal/flood surfaces explicitly distinguished.
+        def sx(v):return 845+v*43
+        def sy(z):return 705-(z-19.5)*64
+        floor=[(0,23.05)]
+        for i in range(5):
+            a=(i+1)*.5
+            floor.extend([(a,23.05-i*.25),(a,23.05-(i+1)*.25)])
+        floor.extend([(3.0,21.8),(3.0,20.75),(6.6,20.75),(6.6,21.70),(7.4,21.70)])
+        p.append(f'<path d="'+ 'M'+' L'.join(f'{sx(d):.2f},{sy(z):.2f}' for d,z in floor)+'" fill="none" stroke="#111" stroke-width="3"/>')
+        p.append(f'<path d="M{sx(3.0):.1f},{sy(21.25):.1f} H{sx(6.6):.1f}" stroke="#111" stroke-width="2"/>')
+        if stage==3:
+            p.append(f'<path d="M{sx(2.65):.1f},{sy(22.10):.1f} H{sx(6.6):.1f}" stroke="#111" stroke-width="1.8" stroke-dasharray="6 4"/>')
+            p.append(f'<path d="M{sx(3.0):.1f},{sy(21.8):.1f} L{sx(3.0):.1f},{sy(22.1):.1f}" stroke="#111" stroke-width="4"/>')
+        # Normal/flood water and elevations explained without asserting a true flood field.
+        for i,(tag,z) in enumerate([('THRESHOLD',23.05),('FLOOD TAILWATER',22.10),('NORMAL BASIN',21.25),('OUTFALL',20.45)]):
+            p.append(f'<text x="849" y="{668+i*26}" class="tiny">{tag}: {z:.2f}</text>')
+    if stage==1:
+        p.append('<text x="35" y="678" class="small">Stage 1: an inferred contact and short fracture at the south wall; no architectural cut yet.</text>')
+        p.append('<text x="35" y="716" class="tiny">Hatched = stone. The geometry is a designed geological hypothesis, not a measured survey.</text>')
+    else:
+        p.append('<text x="35" y="678" class="small">Plan / 60 × 42 m invented study. Hatched = stone. Dashed connector = buried overflow.</text>')
+        p.append('<text x="35" y="703" class="small">A bank-cut room protects a seep; backwater inundates the lower working tread.</text>')
+        p.append('<text x="35" y="736" class="tiny">NORMAL: basin 21.25, receiving river 20.15. FLOOD: receiving tailwater 22.10, service floor 21.80 (inundated).</text>')
+        p.append('<text x="35" y="762" class="tiny">A single flood tailwater elevation is NOT a hydraulic model or proof of regional dry-foot access.</text>')
     # A separate detail view preserves readability at a normal map scale.
     if stage>=2:
         p.append('<text x="834" y="165" class="small">DETAIL / springhouse and five-riser descent</text>')
