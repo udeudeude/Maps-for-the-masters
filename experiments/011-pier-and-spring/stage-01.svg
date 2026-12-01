@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1330" height="835" viewBox="0 0 1330 835">
+<title>011 / The pier and spring / stage 1</title>
+<defs><pattern id="ink" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M-3,13 L13,-3" stroke="#303030" stroke-width=".65"/></pattern><clipPath id="frame"><rect x="50" y="100" width="780" height="624"/></clipPath></defs>
+<rect width="1330" height="835" fill="white"/><text x="50" y="44" font-family="Georgia,serif" font-size="25" font-weight="bold">THE PIER AND SPRING</text>
+<text x="50" y="70" font-family="Georgia,serif" font-size="15">15-metre study / unworked rock</text>
+<g clip-path="url(#frame)">
+<path d="M830.00,100.00 L50.00,100.00 L50.00,331.40 L112.40,318.40 L174.80,328.80 L221.60,308.00 L278.80,313.20 L325.60,289.80 L328.31,289.80 L328.72,349.60 L319.36,383.40 L333.40,414.60 L359.40,430.20 L390.60,404.20 L403.60,365.20 L395.80,339.20 L397.52,318.62 L445.20,321.00 L502.40,289.80 L549.20,292.40 L606.40,302.80 L658.40,297.60 L736.40,321.00 L830.00,323.60 L830.00,100.00 Z  M50.00,724.00 L830.00,724.00 L830.00,643.40 L726.00,647.04 L648.00,625.20 L570.00,646.00 L497.20,648.60 L434.80,622.60 L351.60,656.40 L284.00,625.20 L206.00,656.40 L128.00,630.40 L50.00,648.60 L50.00,724.00 Z " fill="url(#ink)" fill-rule="evenodd"/>
+<path d="M325.60,289.80 L278.80,313.20 L221.60,308.00 L174.80,328.80 L112.40,318.40 L50.00,331.40 L50.00,648.60 L128.00,630.40 L206.00,656.40 L284.00,625.20 L351.60,656.40 L434.80,622.60 L497.20,648.60 L570.00,646.00 L648.00,625.20 L726.00,647.04 L830.00,643.40 L830.00,323.60 L736.40,321.00 L658.40,297.60 L606.40,302.80 L549.20,292.40 L502.40,289.80 L445.20,321.00 L397.52,318.62 L395.80,339.20 L403.60,365.20 L390.60,404.20 L359.40,430.20 L333.40,414.60 L319.36,383.40 L328.72,349.60 L328.31,289.80 L325.60,289.80 Z " fill="white" stroke="black" stroke-width="2"/>
+<path d="M50.00,648.60 L128.00,630.40 L206.00,656.40 L284.00,625.20 L351.60,656.40 L434.80,622.60 L497.20,648.60 L570.00,646.00 L648.00,625.20 L726.00,647.04 L830.00,643.40 L830.00,549.80 L50.00,549.80 L50.00,648.60 Z " fill="white" stroke="black" stroke-width="1.5"/>
+<path d="M460.80,175.40 L507.60,181.12 L532.56,187.36 L668.80,190.48 L715.60,209.20" stroke="black" stroke-width="1.5" stroke-dasharray="7 4" fill="none"/>
+</g>
+<path d="M847 89 V752" stroke="#777"/>
+<text x="866" y="333" font-family="Georgia,serif" font-size="17">UNWORKED BANK</text>
+<text x="866" y="362" font-family="serif" font-size="13">Retained pier; exposed bedding at damp wall.</text>
+<text x="866" y="386" font-family="serif" font-size="13">No house, basin, bridge or overflow channel yet.</text>
+<text x="50" y="769" font-family="Georgia,serif" font-size="14">Stone hatched; dry floor white; grey = moderate flood. Bridge is elevated above the rill.</text>
+<text x="50" y="790" font-family="serif" font-size="12">Original study geometry; local hydrology and section are explicitly modeled assumptions, not a survey.</text>
+</svg>
