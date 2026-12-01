@@ -2,26 +2,26 @@
 
 Updated: 2026-12-01
 
-**DESIGN project, not an engineering project.** [Decision 0003](decisions/0003-design-not-engineering.md) governs all work. No exceptional map has been accepted. Technical verification does not establish artistic merit.
+**This is an artistic DESIGN project, not an engineering project.** [Decision 0003](decisions/0003-design-not-engineering.md) is authoritative. **No exceptional completed map has been accepted.** Technical verification is subordinate to artistic judgment.
 
-## Latest: experiment 015, The Spring Lip
+## Latest drawing: 016 Under the Stone Hood
 
-**[OPEN THE ACTUAL SVG DRAWING](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/015-spring-lip/map.svg)**
+**[OPEN THE ACTUAL EDITABLE SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/016-under-stone-hood/map.svg)**
 
-[Design record](experiments/015-spring-lip/README.md) · [Logos and Alexander lenses](experiments/015-spring-lip/EVALUATION.md) · [Source verification](experiments/015-spring-lip/VERIFICATION.md)
+[Design study](experiments/016-under-stone-hood/README.md) · [Dyson Logos and Christopher Alexander critiques](experiments/016-under-stone-hood/EVALUATION.md) · [Evidence](experiments/016-under-stone-hood/VERIFICATION.md)
 
-**What changed:** Took the spring threshold alone and redesigned the adjacency of living rock, a built wall, an open stepped gate, a flagged bank terrace, and an unbroken spring channel. The former disconnected octagonal springhouse, separate court, cloud pool, and bridge token are gone. The spring's source is attached to the northern rock; the wall begins in the rock tooth and the landing's edge follows the water. Short local hatching was redrawn rather than generated as a background fill. This is a genuine, original, editable 78-path SVG, not an embedded image or a geometrical generator.
+The work **redrew** the source, two fitted masonry arms, three descending stair noses, localized stone cuts and hatching, an open river, and a partially paved working bank. The crop brings the spring, gate, and bank nearer the center of attention. This is genuine editable SVG with individually drawn contours, no generated bitmap or engine.
 
-**Verdict: REJECT as finished map.** The fragment now describes a stronger local relationship than 014, but still has schematic and repetitive penwork, an underdeveloped spring source, ambiguous stair marks, and an insufficiently differentiated dry forecourt. The assembly reads better, yet it is not excellent cartography or architecture. See the precise independent critiques and counterfactuals in EVALUATION.md. The new fragment is at a closer scale, so it does not prove the entire dungeon improved.
+**VERDICT: REJECT AS FINISHED MAP.** The dark spring arch still looks emblematic rather than geological, the upper hatching becomes mechanical lattice, the water is two conventional serpentine curves, the masonry resembles rails rather than settled stone, and the bank fails to offer a convincing sense of arrival and gathering. It is a design study, not exceptional mapcraft. The locally rendered 1200-pixel overview was visually inspected; the fetched GitHub blob SHA matched the rendered source (see evidence). No claim of endorsement by either named artist.
 
-**Verification:** Exact committed SVG source fetched from GitHub, Git blob SHA `a3db0911d245aaa068ec7bd55212b161241be111`, rendered and visually inspected from materialized matching source snapshot; XML parses and no raster image nodes are present. No outside artist's approval claimed.
+## Next DESIGN action
 
-## Next DESIGN move
+**Study a *very small* section of actual stone and the transition from a rock hood into fitted masonry.** Make the material legible through fractured planes, quiet areas, differentiated hatch direction and concentrated darks; eliminate the generic sawtooth/crosshatch textile. Work next on how the stair creates a memorable arrival at the working bank. Begin from a drawing, not code, engineering calculations or a new generator. If it still reads as a symbol of a place, rather than a place, reject it.
 
-Remain at the same fragment. **Redraw the actual entrance and spring source, not the surrounding cavern.** Make the construction believable in material and jointing, clarify the stepped opening, and give the source a spatial character beyond a line between rock and water. Correct the repetitious stone hatching through observation and local composition. Print-scale legibility and evocative specificity must improve together. Criticize through the two lenses again and reject any drawing that still reads as schematic equipment.
+## Previous rejected studies
 
-Always put the **direct viewable SVG link first** in reports. Never allow more software, simulation or test writing to masquerade as progress.
+[015 The Spring Lip](experiments/015-spring-lip/) · [014 The Split Keel](experiments/014-split-keel/) · [013 The Clefthorn Spring](experiments/013-clefthorn-spring/) · [012 The Undercut Spring](experiments/012-undercut-spring/).
 
-## Previous rejected work
+[PROJECT.md](PROJECT.md) and [evaluation/PROTOCOL.md](evaluation/PROTOCOL.md) give broader direction. The SVG drawing and its critical judgment take precedence over test counts, code, or explanatory documents.
 
-[014 The Split Keel](experiments/014-split-keel/), [013 The Clefthorn Spring](experiments/013-clefthorn-spring/), [012 The Undercut Spring](experiments/012-undercut-spring/), [011 The Pier and Spring](experiments/011-pier-and-spring/). [PROJECT.md](PROJECT.md) and [evaluation/PROTOCOL.md](evaluation/PROTOCOL.md) remain the general artistic criteria, subordinate to the design-not-engineering direction.
+In reporting, **put the direct viewable SVG link first**, not the repository folder.
