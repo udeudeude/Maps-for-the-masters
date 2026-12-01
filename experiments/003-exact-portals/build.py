@@ -1,7 +1,7 @@
 from pathlib import Path
-from shapely.geometry import Polygon, LineString, Point
+from shapely.geometry import Polygon
 from shapely.ops import unary_union
-import math, xml.etree.ElementTree as ET
+import xml.etree.ElementTree as ET
 
 OUT=Path(__file__).parent
 # All coordinates are in drawing units; 1 unit = 0.25 meters.
@@ -59,14 +59,14 @@ def test():
   if ra==rb:cycles+=1
   else:parent[ra]=rb
  assert cycles>=1, 'No alternative circulation loop'
- # Drainage is downhill, monotonically in the positive y direction.
+ # Check the schematic downhill screen-direction only; this is NOT an elevation proof.
  drain_y=[285,290,313,341,359,390,419,460,494,522,549]
  assert all(b>=a for a,b in zip(drain_y,drain_y[1:]))
  return cycles
 
 def svg(stage):
  active=stages[stage]; floor=unary_union([rooms[n] for n in active])
- # Buffered contours simulate excavation edge; no cross-hatching yet.
+ # White walkable regions; no stone hatching yet.
  v=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 590" width="900" height="885">',
  '<rect width="600" height="590" fill="white"/>',
  '<text x="45" y="42" font-size="19" font-family="serif">THE SPRING AND THE FAULT</text>',
@@ -74,8 +74,7 @@ def svg(stage):
  '<path d="M 180,80 Q 200,150 181,212 T 194,350 Q 188,440 216,532" fill="none" stroke="black" stroke-width="1" stroke-dasharray="12 5 3 5"/>',
  f'<path d="{path_of(floor)}" fill="white" stroke="black" stroke-width="2.3" stroke-linejoin="round"/>']
  # Geological fault is shown outside the excavation, never as a wall.
- spring=Point(305,250).buffer(11,resolution=30)
- v.append(f'<path d="{path_of(spring)}" fill="white" stroke="black" stroke-width="1"/>')
+ v.append('<circle cx="305" cy="250" r="11" fill="white" stroke="black" stroke-width="1"/>')
  v.append('<path d="M 304,250 Q 337,291 370,316 Q 403,355 424,391 Q 464,465 511,541" fill="none" stroke="black" stroke-width="1.2" stroke-dasharray="3 4"/>')
  if stage>=2:
   v.append('<path d="M 115,280 L 115,304 M 130,280 L 130,304 M 145,280 L 145,304" stroke="black" stroke-width="0.7"/>')
