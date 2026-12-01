@@ -1,25 +1,33 @@
 # Current state
 
-Updated: 2026-11-30
-Status: **No architectural map promoted.** Experiment 001 rejected.
+Updated: 2026-11-30 (first scheduled development cycle)
+Status: **Reproducible polygon experiment and regression tests committed. No map promoted.**
 
-## New work
-- Experiment 002 source committed at experiments/002-topology-prototype/build.mjs.
-- The script defines named navigable regions, explicit connections, overlap assertions, reachability and a graph-cycle assertion, then emits three stage SVGs.
-- A separate local Shapely prototype has been executed successfully: 10 explicit region links pass positive-area intersection checks, one graph cycle is detected, and three SVGs were generated and rendered. Its files are available in the conversation but **not committed to this repository**.
-- The local rendered third stage remains architecturally weak: a rectangular bypass, ambiguous hydrology, and an unconvincing bridge. It is not accepted.
+## Verified this cycle
 
-## Caveats
-- Experiment 002's JavaScript source is committed but has not yet been executed from the GitHub copy. Its rectangles are bounding proxies, not polygonal floor geometry. Its overlap test is necessary but insufficient for actual traversability.
-- The local Shapely source and rendered SVGs must be imported and independently verified before they become canonical.
-- Neither method proves wall thickness, hydrology, or excellent architecture.
+1. Executed the earlier committed JavaScript generator from experiment 002 locally. It passed its ten intended bounding-box overlaps, ten graph nodes and one cycle; its SVG outputs parsed. This validates the script's limited claims, not architectural realism.
+2. Imported the previously local Shapely prototype into [experiment 003](experiments/003-exact-portals/), with polygon geometry and three vector stage outputs.
+3. Discovered and repaired two genuine errors: a too-narrow old entrance and an undocumented bridge-to-lower-path shortcut.
+4. Added five regression tests, including negative tests for both original defects. **5/5 passed.**
+5. Generated, parsed and rendered all three stage SVGs; fetched GitHub files back and confirmed their blob hashes exactly match tested local source and outputs. Details in [VERIFICATION](experiments/003-exact-portals/VERIFICATION.md).
 
-## Next work
-1. Execute the committed Node prototype and preserve actual outputs.
-2. Import the locally verified Shapely prototype as the geometry engine.
-3. Upgrade topology from bounding boxes to exact polygon intersections and portal clearances.
-4. Replace imposed bypass geometry through constraints from real underground architecture.
-5. Compare against reference maps and reject unless both judges identify meaningful gains.
+## Quality judgment
+
+The geometry-verification method improved. The dungeon **did not** pass Logos and Alexander's standards. The dry bypass still looks imposed, the architectural chronology is unearned, and the drawing remains a sparse schematic. [Separate critiques](experiments/003-exact-portals/EVALUATION.md).
+
+## Most serious remaining modeling defect
+
+Water is not physically subtracted from the walkable region. Stage 3 contains **353.77 square drawing units** shared by water and nominal floor. The dotted water line is authored separately from the water polygon; 83 of 303 sampled Bézier points lie outside that polygon. A bridge crosses water geometrically, but the model has no elevation/deck distinction. Screen-direction is not an elevation proof.
+
+## Next task (experiment 004)
+
+Design a physically consistent **layered hydrology + crossings model** before drawing more architecture:
+
+1. Distinguish water surface, impassable stone, walkable floor and bridge deck, including vertical clearance and crossings.
+2. Derive the water's drawn trace from its actual geometry. Test visual/physical agreement.
+3. Calculate connectivity from the *obstacle-subtracted walkable space*, not just room-overlap assertions; reject routes that cross water without explicit bridges.
+4. Render and examine at overview and detail scales. Critique both judges independently. Preserve failures.
 
 ## Automation
-Hourly automation not yet active; scheduled GitHub write access remains untested.
+
+The first scheduled GitHub write succeeded: source, tests, SVGs, evidence and critique were committed and read back. Continue substantive increments, keeping the project state current. Do not automatically promote future versions or equate passing tests with a good map.
