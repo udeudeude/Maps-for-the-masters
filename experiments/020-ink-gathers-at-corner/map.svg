@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="770" viewBox="100 117 525 500">
+<title>020 | Ink gathers at the corner</title>
+<desc>Original editable pen-and-ink study of the northwest corner of one unfurnished room. All stone hatching is deliberately placed as separate vector strokes, pointed wedges and interruptions of white space.</desc>
+<rect width="900" height="760" fill="white"/>
+<defs><clipPath id="outside-stone"><path d="M0 0 H900 V274 H293 V760 H0 Z"/></clipPath></defs>
+
+<!-- The black belongs to the stone; the irregular, branching whites are the drawn substance. -->
+<g id="stone-ink" fill="none" stroke="#111" stroke-linecap="square" stroke-linejoin="bevel">
+<!-- A crooked compression travelling round the corner, rather than a radiating crown. -->
+<g id="corner-bundle-a">
+ <path d="M289 261 L268 241 L259 215 L244 197" stroke-width="4.4"/>
+ <path d="M284 267 L260 247 L250 225 L235 207" stroke-width="2.7"/>
+ <path d="M277 271 L252 255 L238 233 L221 216" stroke-width="3.7"/>
+ <path d="M267 270 L246 263 L227 243 L210 231" stroke-width="2"/>
+ <path d="M260 274 L239 270 L220 255 L199 246" stroke-width="3.3"/>
+ <path d="M250 280 L225 277 L205 265 L191 264" stroke-width="2.5"/>
+ <path d="M245 286 L224 285 L210 282" stroke-width="4"/>
+</g>
+<g id="corner-bundle-b">
+ <path d="M245 195 L228 179 L213 158" stroke-width="2.4"/>
+ <path d="M255 205 L240 180 L232 160" stroke-width="3.4"/>
+ <path d="M264 214 L262 186 L253 162" stroke-width="2"/>
+ <path d="M273 231 L275 204 L283 180" stroke-width="3.6"/>
+ <path d="M285 243 L289 219 L300 207" stroke-width="2.5"/>
+ <path d="M219 225 L203 206 L189 200" stroke-width="2.7"/>
+ <path d="M229 238 L208 222 L195 218" stroke-width="2"/>
+</g>
+<!-- A small reverse fold inserts a white zig-zag between the diagonal blades. -->
+<g id="cross-fault">
+ <path d="M193 184 L201 206 L197 229 L211 243" stroke-width="3.4"/>
+ <path d="M182 194 L191 216 L188 234" stroke-width="2"/>
+ <path d="M177 224 L184 242 L202 251" stroke-width="3.2"/>
+ <path d="M165 240 L181 249 L198 253" stroke-width="2.3"/>
+ <path d="M164 256 L187 260 L199 264" stroke-width="3.4"/>
+ <path d="M185 172 L180 152 M207 178 L216 159" stroke-width="2.4"/>
+</g>
+<!-- Near the north wall, the grain turns through three different sets of compact folds. -->
+<g id="north-first-nest">
+ <path d="M298 270 L304 247 L301 220 L313 191" stroke-width="3.8"/>
+ <path d="M306 271 L314 250 L311 229 L320 207" stroke-width="2.3"/>
+ <path d="M313 271 L324 255 L321 237 L329 222" stroke-width="3.1"/>
+ <path d="M326 272 L338 250 L345 239" stroke-width="2.6"/>
+ <path d="M342 271 L354 251 L365 235" stroke-width="3.9"/>
+ <path d="M354 269 L369 256 L381 248" stroke-width="2.1"/>
+ <path d="M312 194 L323 172 M304 211 L296 184 M337 218 L345 204" stroke-width="2.3"/>
+</g>
+<g id="north-opposing-grain">
+ <path d="M337 178 L351 196 L350 218" stroke-width="3.9"/>
+ <path d="M348 172 L361 191 L362 210" stroke-width="2.2"/>
+ <path d="M361 166 L373 184 L374 202" stroke-width="3.3"/>
+ <path d="M378 208 L392 222 L386 244" stroke-width="2.3"/>
+ <path d="M390 194 L403 216 L397 244" stroke-width="3.6"/>
+ <path d="M402 185 L413 212 L407 237" stroke-width="2.2"/>
+ <path d="M363 224 L385 211 L402 186" stroke-width="2.8"/>
+ <path d="M363 235 L390 223 L412 200" stroke-width="2"/>
+ <path d="M376 245 L397 237 L411 221" stroke-width="3.1"/>
+</g>
+<g id="north-third-nest">
+ <path d="M422 271 L432 245 L450 230" stroke-width="4.0"/>
+ <path d="M429 271 L443 256 L459 245" stroke-width="2.1"/>
+ <path d="M442 273 L458 263 L468 255" stroke-width="3"/>
+ <path d="M449 223 L457 203 L474 191" stroke-width="3.3"/>
+ <path d="M459 229 L469 211 L484 201" stroke-width="2.3"/>
+ <path d="M470 241 L481 224 L496 214" stroke-width="3.9"/>
+ <path d="M480 250 L492 234 L505 225" stroke-width="2.0"/>
+ <path d="M490 263 L503 247 L515 245" stroke-width="3.0"/>
+ <path d="M463 188 L466 173 M479 190 L490 177" stroke-width="2.1"/>
+</g>
+<g id="north-fourth-grain">
+ <path d="M525 271 L534 250 L532 232 L539 209" stroke-width="3.6"/>
+ <path d="M533 272 L545 254 L542 237 L554 218" stroke-width="2.4"/>
+ <path d="M544 274 L553 265 L558 246 L567 234" stroke-width="3.2"/>
+ <path d="M559 271 L576 250 L597 241" stroke-width="2"/>
+ <path d="M569 271 L587 254 L607 247" stroke-width="3.7"/>
+ <path d="M584 271 L601 262 L614 261" stroke-width="2.3"/>
+ <path d="M542 206 L548 192 M576 236 L570 219 M588 225 L600 207" stroke-width="2.3"/>
+</g>
+<!-- The stone diminishes away from the close corner: not a repeating fence. -->
+<g id="north-dispersal">
+ <path d="M627 268 L632 244 L646 228" stroke-width="3.7"/>
+ <path d="M635 270 L644 248 L655 237" stroke-width="2"/>
+ <path d="M650 270 L663 257 L678 251" stroke-width="3.1"/>
+ <path d="M666 270 L680 262 L687 252" stroke-width="2.3"/>
+ <path d="M676 242 L672 224 M690 236 L700 216" stroke-width="2.5"/>
+ <path d="M724 272 L728 254 L742 244" stroke-width="3.5"/>
+ <path d="M735 271 L744 260 L752 252" stroke-width="2.0"/>
+ <path d="M769 271 L781 258 M790 272 L803 262" stroke-width="3.0"/>
+</g>
+<!-- West: each local arrangement leans into the next, rather than decorating the edge. -->
+<g id="west-shoulder">
+ <path d="M285 298 L260 295 L241 288 L223 275" stroke-width="4.1"/>
+ <path d="M282 305 L257 304 L240 297 L225 287" stroke-width="2.4"/>
+ <path d="M283 313 L265 313 L248 308 L233 299" stroke-width="3.4"/>
+ <path d="M281 325 L259 324 L247 318" stroke-width="2"/>
+ <path d="M216 281 L199 294 L177 300" stroke-width="3.8"/>
+ <path d="M226 291 L207 304 L188 310" stroke-width="2.2"/>
+ <path d="M239 301 L221 314 L203 319" stroke-width="3.2"/>
+ <path d="M251 313 L232 324 L218 333" stroke-width="2"/>
+ <path d="M183 289 L172 273 M209 279 L204 268" stroke-width="2.4"/>
+</g>
+<g id="west-changed-grain">
+ <path d="M289 341 L268 345 L243 353 L232 367" stroke-width="4.2"/>
+ <path d="M286 352 L268 356 L250 365 L239 378" stroke-width="2.5"/>
+ <path d="M286 362 L274 368 L258 375 L246 388" stroke-width="3.5"/>
+ <path d="M287 379 L275 387 L263 397" stroke-width="2"/>
+ <path d="M219 344 L205 365 L188 375" stroke-width="3.4"/>
+ <path d="M227 351 L211 372 L199 383" stroke-width="2.2"/>
+ <path d="M239 358 L227 377 L213 391" stroke-width="3"/>
+ <path d="M233 331 L215 329 L199 319" stroke-width="2.4"/>
+ <path d="M184 351 L171 351 L157 365" stroke-width="2.1"/>
+</g>
+<g id="west-nested-chevron">
+ <path d="M287 420 L267 405 L249 404 L231 391" stroke-width="3.9"/>
+ <path d="M284 430 L264 416 L245 416 L227 402" stroke-width="2.3"/>
+ <path d="M286 442 L273 435 L254 430 L237 419" stroke-width="3.3"/>
+ <path d="M285 450 L270 448 L254 443" stroke-width="2"/>
+ <path d="M222 411 L209 424 L190 432" stroke-width="3.5"/>
+ <path d="M231 418 L218 433 L199 441" stroke-width="2.2"/>
+ <path d="M242 428 L231 444 L214 451" stroke-width="3.0"/>
+ <path d="M216 397 L198 387 M200 420 L183 411" stroke-width="2.1"/>
+</g>
+<g id="west-lower-fragments">
+ <path d="M289 475 L274 483 L250 490 L231 505" stroke-width="4.1"/>
+ <path d="M288 484 L272 494 L257 500 L241 516" stroke-width="2.5"/>
+ <path d="M284 497 L274 505 L261 516" stroke-width="3.3"/>
+ <path d="M286 523 L265 517 L246 506" stroke-width="2.3"/>
+ <path d="M288 536 L266 531 L254 525" stroke-width="3.8"/>
+ <path d="M287 546 L276 545 L257 539" stroke-width="2.0"/>
+ <path d="M238 468 L218 472 L204 485" stroke-width="3.0"/>
+ <path d="M242 480 L229 484 L211 498" stroke-width="2.2"/>
+ <path d="M283 574 L267 590 L249 606" stroke-width="3.5"/>
+ <path d="M285 584 L276 604 L259 615" stroke-width="2.2"/>
+ <path d="M263 567 L252 553 M230 540 L210 540" stroke-width="2.1"/>
+</g>
+</g>
+<!-- Narrow solid troughs of black at select contacts; they give the rock its weight. -->
+<g id="black-contact-wedges" fill="#111">
+ <path d="M291 266 L282 255 L273 246 L284 248 L295 270Z"/>
+ <path d="M290 297 L278 289 L265 287 L277 300Z"/>
+ <path d="M293 359 L280 356 L265 367 L278 363Z"/>
+ <path d="M292 421 L279 412 L270 415 L283 429Z"/>
+ <path d="M293 493 L279 493 L270 506 L290 498Z"/>
+ <path d="M301 275 L298 253 L301 233 L309 255 L311 274Z"/>
+ <path d="M349 273 L357 251 L366 247 L358 275Z"/>
+ <path d="M411 274 L423 251 L427 255 L422 275Z"/>
+ <path d="M506 273 L523 248 L519 269Z"/>
+ <path d="M588 272 L605 260 L602 276Z"/>
+ <path d="M675 273 L684 259 L682 276Z"/>
+</g>
+<g id="loose-splinters-and-flecks" stroke="#111" stroke-linecap="round" fill="none">
+ <path d="M146 240 L128 236 M147 255 L132 259 M166 192 L158 177" stroke-width="2.1"/>
+ <path d="M178 312 L154 323 M181 342 L166 352 M174 395 L153 408" stroke-width="2.3"/>
+ <path d="M186 466 L168 484 M201 523 L189 543 M219 567 L207 581" stroke-width="2.1"/>
+ <path d="M287 158 L296 145 M380 165 L386 153 M514 204 L529 192" stroke-width="2.2"/>
+ <path d="M614 234 L624 220 M716 244 L732 228 M788 249 L801 242" stroke-width="2.0"/>
+</g>
+<g id="isolated-ink-grit" fill="#111">
+ <path d="M129 205 l-3 -4 4 -4 4 5 -3 3Z M150 161 l-2 -5 5 -4 3 5Z M207 154 l1 -6 6 -2 2 6Z"/>
+ <path d="M321 143 l-1 -6 5 -3 4 6Z M437 161 l4 -4 5 2 0 5 -5 2Z M567 204 l-2 -6 6 -3 4 6Z"/>
+ <path d="M644 200 l2 -6 5 3 -1 6Z M759 221 l4 -5 6 4 -2 7Z M164 375 l-2 -4 5 -4 4 5Z"/>
+ <path d="M169 458 l-4 -5 4 -4 4 4Z M214 625 l-4 -4 5 -6 5 4 -3 7Z"/>
+ <circle cx="112" cy="286" r="1.8"/><circle cx="185" cy="572" r="1.7"/>
+ <circle cx="382" cy="139" r="1.4"/><circle cx="601" cy="201" r="1.8"/>
+</g>
+
+<!-- A few close nib cuts replace the large empty channels that made the fold look diagrammatic. -->
+<g id="interstitial-nib-lines" fill="none" stroke="#111" stroke-linejoin="bevel" stroke-linecap="square">
+<path d="M215 181 L227 203 L238 214 M207 190 L216 209" stroke-width="2"/>
+<path d="M250 157 L258 174 M267 164 L268 181" stroke-width="1.8"/>
+<path d="M299 191 L303 175 M308 203 L316 184" stroke-width="2.1"/>
+<path d="M346 231 L351 210 M352 235 L361 215" stroke-width="1.8"/>
+<path d="M389 262 L402 253 M397 268 L414 256" stroke-width="2.4"/>
+<path d="M419 194 L424 177 L435 166 M425 203 L434 180" stroke-width="1.8"/>
+<path d="M488 198 L500 189 M501 207 L514 202" stroke-width="2.2"/>
+<path d="M193 275 L181 283 M206 288 L190 295" stroke-width="2.4"/>
+<path d="M236 339 L230 351 M241 348 L232 366" stroke-width="1.9"/>
+<path d="M200 351 L188 360 M203 365 L193 380" stroke-width="2.2"/>
+<path d="M220 461 L207 468 M233 463 L218 473" stroke-width="2.1"/>
+<path d="M230 530 L219 536 M243 543 L226 550" stroke-width="2"/>
+</g>
+<g id="dense-taper-contacts" fill="#111">
+ <path d="M236 269 L221 261 L213 252 L226 259Z"/>
+ <path d="M253 237 L242 222 L240 212 L251 230Z"/>
+ <path d="M332 254 L338 240 L346 233 L340 252Z"/>
+ <path d="M373 239 L384 225 L391 218 L384 233Z"/>
+ <path d="M455 258 L466 247 L469 241 L462 258Z"/>
+ <path d="M253 380 L239 391 L234 397 L250 387Z"/>
+ <path d="M263 431 L245 421 L239 415 L256 425Z"/>
+</g>
+
+<!-- Floor: nearly silent interior, a few irregular pale indications of scale. -->
+<g id="floor-grid" stroke="#a8a8a8" fill="none" stroke-width="0.85" opacity=".52">
+ <path d="M403 291 L403 377 M403 391 L403 504 M403 519 L403 760"/>
+ <path d="M513 291 L513 415 M513 431 L513 572 M513 590 L513 760"/>
+ <path d="M623 288 L623 348 M623 370 L623 543 M623 566 L623 760"/>
+ <path d="M733 290 L733 434 M733 452 L733 649 M733 663 L733 760"/>
+ <path d="M302 384 L385 384 M399 384 L542 384 M559 384 L720 384 M740 384 L900 384"/>
+ <path d="M304 494 L460 494 M476 494 L610 494 M626 494 L789 494 M808 494 L900 494"/>
+ <path d="M303 604 L392 604 M410 604 L587 604 M602 604 L772 604 M792 604 L900 604"/>
+ <path d="M305 714 L500 714 M519 714 L661 714 M677 714 L900 714"/>
+</g>
+
+<!-- Main vertical and horizontal room-wall contours, intentionally not a perfectly straight CAD corner. -->
+<g id="masonry-shadow" stroke="#b7b7b7" stroke-width="3.8" fill="none" opacity=".8">
+ <path d="M305 758 L305 596 M305 585 L305 449 M305 435 L305 291 L305 286 L429 286 M441 286 L634 286 M650 286 L899 286"/>
+</g>
+<path id="room-wall" d="M292 760 L291.5 657 L293 541 L292.3 438 L293 341 L292 274 L380 274.5 L463 274 L553 274.4 L650 273.6 L743 274.2 L900 274" fill="none" stroke="#0c0c0c" stroke-width="7.6" stroke-linecap="butt" stroke-linejoin="miter"/>
+<g id="wall-ink-flaws" fill="#101010">
+ <path d="M285 277 l-8 -3 1 -6 13 5Z M291 333 l-3 13 5 -6Z M292 424 l-4 7 5 12Z M294 577 l-3 15 3 5Z"/>
+ <path d="M360 274 l8 -4 12 4Z M558 274 l7 -3 6 3Z M753 273 l10 -3 -4 5Z"/>
+</g>
+</svg>
