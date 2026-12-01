@@ -1,0 +1,19 @@
+{
+  "accepted_map": false,
+  "area_of_bank_cut_m2": 6.42,
+  "basin_counterfactual_loss_m2": 1.57,
+  "errors": [],
+  "limitations": [
+    "Geology and roof heights invented",
+    "Water stages are imposed as longitudinal profiles, not solved hydrodynamically",
+    "Flood extent is two discrete elevation bands, not interpolated full terrain",
+    "Section ceiling is a designed cross-section without geotechnical load test",
+    "No claim to a finished dungeon map"
+  ],
+  "moderate_freeboard_on_shelf_m": 0.7,
+  "moderate_inundation_m2": 43.64,
+  "normal_route_connected": true,
+  "pier_stone_area_m2": 3.22,
+  "service_counterfactual_loss_m2": 2.01,
+  "severe_upper_shelf_inundation_depth_m": 0.14
+}
