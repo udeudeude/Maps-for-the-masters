@@ -1,0 +1,78 @@
+{
+  "a-bedding-terrace": {
+    "bridge_length_m": null,
+    "collector_floor_below_source_flood_stage": true,
+    "entry_floor_above_source_flood_stage_only": true,
+    "hard_gate_errors": [],
+    "head_source_to_outfall_m": 1.7,
+    "intended_routes": [
+      "shelf",
+      "collector"
+    ],
+    "natural_void_area_m2": 890.6,
+    "promote": false,
+    "solid_area_m2": 1389.4,
+    "source_to_collection_m": 3.61,
+    "unverified": [
+      "portal steps and ramps",
+      "full flood extent and tailwater",
+      "rock stability",
+      "usable clearances",
+      "water quality"
+    ],
+    "water_area_m2": 152.31
+  },
+  "b-fracture-cistern": {
+    "bridge_length_m": null,
+    "collector_floor_below_source_flood_stage": true,
+    "entry_floor_above_source_flood_stage_only": true,
+    "hard_gate_errors": [],
+    "head_source_to_outfall_m": 2.8,
+    "intended_routes": [
+      "approach",
+      "well-edge"
+    ],
+    "natural_void_area_m2": 829.86,
+    "promote": false,
+    "solid_area_m2": 1450.14,
+    "source_to_collection_m": 14.87,
+    "unverified": [
+      "portal steps and ramps",
+      "full flood extent and tailwater",
+      "rock stability",
+      "usable clearances",
+      "water quality"
+    ],
+    "water_area_m2": 191.88
+  },
+  "c-incised-gorge": {
+    "bridge_length_m": 20.0,
+    "collector_floor_below_source_flood_stage": true,
+    "entry_floor_above_source_flood_stage_only": true,
+    "hard_gate_errors": [],
+    "head_source_to_outfall_m": 1.9,
+    "intended_routes": [
+      "north",
+      "south",
+      "collector",
+      "bridge"
+    ],
+    "natural_void_area_m2": 1432.42,
+    "promote": false,
+    "solid_area_m2": 847.58,
+    "source_to_collection_m": 4.24,
+    "unverified": [
+      "portal steps and ramps",
+      "full flood extent and tailwater",
+      "rock stability",
+      "usable clearances",
+      "water quality"
+    ],
+    "water_area_m2": 157.52
+  },
+  "comparison": {
+    "a-bedding-terrace_vs_b-fracture-cistern": 0.395,
+    "a-bedding-terrace_vs_c-incised-gorge": 0.422,
+    "b-fracture-cistern_vs_c-incised-gorge": 0.51
+  }
+}
