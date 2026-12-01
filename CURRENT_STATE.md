@@ -1,42 +1,42 @@
 # Current state
 
 Updated: 2026-12-01
-**Status: experiment 006 produced a coherent geometric water-lift relation, but the architectural/cartographic map remains rejected. No map promoted.**
 
-## This development increment
+**Status: experiment 007 has been committed and read-back verified. The flood-stage alternative is a conditional technical improvement, but NO map or engineered water installation has been promoted.**
 
-1. Read PROJECT.md, evaluation/PROTOCOL.md, the existing handoff, experiment 005 README, generator, tests, verification and separate judges' review.
-2. Researched traditional screw pumps in the [Food and Agriculture Organization water-lifting manual](https://www.fao.org/4/ah810e/ah810e06.htm). Recorded the implications for angles, operator staffing, water-level changes and support in [research/004-screw-lift-and-stage-variation.md](research/004-screw-lift-and-stage-variation.md).
-3. Built [experiment 006](experiments/006-screw-waterhouse/), importing rather than editing experiment 005's cave and navigable surfaces. Its algorithm derives an accessible dry landing from the erosion-tested shelf and derives an inlet inside the existing spring pool. It models an inclined screw that lifts water without pretending the machine is walkable ground.
-4. Added a vertical section using equal horizontal and elevation scales and stage-by-stage SVG generation. The third-stage SVG is committed.
-5. **Thirteen regression tests passed locally**, including damaged route, vanished floor, dry intake, steep screw, flood-submerged outlet, and moving source pool.
-6. Generated and parsed all three stages, rendered them locally with CairoSVG for visual inspection.
-7. Verified GitHub read-back blob hashes exactly match the locally tested files: [verification and limits](experiments/006-screw-waterhouse/VERIFICATION.md). A new GitHub Actions workflow is committed to test canonical-source checkout and compare regenerated SVG and JSON bytes. **Its actual run result has not yet been confirmed.**
+## New experiment: 007-suction-station
 
-## Geometric findings
+Read PROJECT.md, this handoff, evaluation/PROTOCOL.md, experiment 006 README, generator, regression tests, evaluation, report and research on screw lift.
 
-- Available entrance-connected worksite at 1.5 m minimum dry route width.
-- Machine endpoints derive from the spring and ledge; no appended hallway or arbitrary water pickup point.
-- 4.311 m horizontal run; 2.400 m lift; 4.934 m screw axis; 29.106-degree incline.
-- Intake 17.85 m, normal water 18.00 m, high water 19.15 m, discharge 20.25 m.
-- 1.10 m discharge freeboard above the modeled flood, but source-stage variation increases intake submergence to 1.30 m.
+Studied FAO sources on [suction head](https://www.fao.org/4/ah810e/AH810E04.htm), [hand pumps and prime](https://www.fao.org/4/s1250e/S1250E1e.htm) and [screw lifts](https://www.fao.org/4/ah810e/ah810e06.htm). A manually operated suction pump is a more promising **flood-stage** hypothesis: the suction head becomes *smaller* as source water rises.
 
-## The key rejection
+[Experiment 007](experiments/007-suction-station/) reuses the **unaltered** experiment 005 geometry. The station head is independently derived from the entrance-reachable dry shelf and the actual source, yielding the same station and intake locations as 006. Worker, stand and receiving bowl are placed with respect to the source bearing and **all footprints fit inside the existing dry shelf without blocking the entrance-to-operator route**. Assumed clearances are not equipment standards.
 
-The drawing and section fix 005's nonfunctional *distance-to-water* problem at a schematic geometric level. They **do not establish a working flood-stage pump**. FAO warns that screw pumps accommodate source-water changes poorly, and says a traditional screw lifting more than 0.6 m requires two operators. A 1.5 m-wide accessible approach is not proof of a feasible two-person machine installation. Bearings, casing, maintenance, support stone, discharge trough, storage/overflow, and stratigraphic design remain unspecified. The map's linework is still a cramped technical diagram, not convincing cartography.
+### Results
+- At 18.00 m normal source level, cylinder at 20.65 m needs **2.65 m suction lift**.
+- At 19.15 m flood source level, suction lift drops to **1.50 m**.
+- Proposed flood-safe discharge is at 20.75 m, giving **1.60 m freeboard**.
+- Modeled 0.70 m stand, 1.20 m operator circle and 1.00 m receiving bowl fit the unchanged dry ledge.
+- Critical falsifying condition: at 17.50 m low water, the 17.85 m intake is **0.35 m above water**, so pumping *fails despite acceptable suction lift*.
+- Twelve local geometry/negative tests passed. Both stage SVGs rendered. Five canonical artifact SHA-1 blobs matched local tested files on GitHub read-back.
+- Review: [evaluation](experiments/007-suction-station/EVALUATION.md), [verification](experiments/007-suction-station/VERIFICATION.md), [research](research/005-hand-pump-vs-screw.md).
 
-Separate reviews: [Logos and Alexander critique of 006](experiments/006-screw-waterhouse/EVALUATION.md).
+## Judges
 
-## Next work: experiment 007
+**Logos:** clear technical basis, but tiny overlapping circles, weak plan/section hierarchy, and no convincing stone or architecture. Map REJECTED.
 
-**Test what would make the place physically and architecturally real.**
+**Alexander:** source-dependent operator/basin placement is less arbitrary, but installation does not reshape existing shelf. Removing it leaves dungeon almost unchanged. Map REJECTED.
 
-1. Verify the GitHub Actions run against the actual repository source, or report its specific status. Do not repeatedly trigger known-broken checks.
-2. Model a two-person operating bay at the dry outlet, with actual clearance envelopes for workers, crank and repairs; let the excavation respond to that footprint rather than drawing another arbitrary room.
-3. Evaluate fixed screw versus a hand-operated suction pump or adjustable intake under the stipulated 1.15 m water-stage variation. Establish whether the screw is the wrong mechanism for flood resilience.
-4. Add receiving basin, overflow and physical rock bearing supports before doing ink embellishment.
-5. Perform separate Logos/Alexander criticism; reject weak alternatives despite passing tests.
+## Unresolved verification
 
-## Standards remain unchanged
+Local tests used a manually transcribed fixture of experiment 005 geometry, cross-checked against four coordinates from the canonical 006 report. GitHub stored exact tested experiment 007 sources and artifacts, but a full canonical repository checkout run remains unconfirmed. The earlier waterhouse Actions workflow's actual run status could not be established through the available GitHub connector; do not repeatedly trigger it. **Run canonical tests once, if workflow access becomes available**, comparing regenerated `stage-01.svg`, `stage-02.svg` and `geometry.json` with committed files.
 
-Every accepted improvement must be structural or cartographic rather than merely more code, hatching or explanation. SVG is mandatory, and the judges' standards are independent. Experiments may be rejected while their technical subresults are retained.
+## Next substantive design experiment: 008
+
+1. Resolve whether the 17.85 m fixed intake can be kept submerged at low source stage without assuming additional rock depth. If not, narrow the intended operating season; don't invent a deeper pool.
+2. Derive an actual graded basin overflow/discharge route from existing 005 elevation data, with a defined destination, head, and no obstruction to the high approach. Existing elevation data may be insufficient: *expose the need for a survey* rather than pretend.
+3. Place an operable handpump handle stroke, service/foot-valve access, and physical supports in a precise local enlarged plan and section. A person circle is not a complete machine.
+4. Give the station a meaningful threshold or circulation consequence shaped by these necessities, instead of adding decoration.
+5. Reapply separate Logos/Alexander critiques; compare against real excellent dungeon maps; promote only a demonstrated two-judge gain.
+
+The steady priority remains developing actual architectural quality, not accumulating technical proofs.
