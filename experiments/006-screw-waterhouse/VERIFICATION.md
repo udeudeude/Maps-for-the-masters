@@ -8,9 +8,9 @@ Read-back from GitHub returned these **exact local blob hashes** for source, tes
 
 | File | SHA-1 Git blob |
 |---|---|
-| build.py | `ea681e0d38e9ae2ea7bd9d3993da267b6c66bcf4` |
+| build.py | `cc34418c785920ed76e1acff061dd3f652c1fd6a` |
 | test_geometry.py | `80b98a78064350f75ee50dbfae576e14f979e6b7` |
-| stage-03.svg | `d2e7dd490cce418bd3323726c8fa97641110ceb0` |
+| stage-03.svg | `accee8cc5aba8cdc981612f618a5b50e78a21bc9` |
 | geometry.json | `7c40f5cdb7c57456a4117a489e5c41cf771f02e5` |
 
 **Important verification scope:** Local tests used a manually transcribed copy of the predecessor's geometric definitions (matching the predecessor values read from GitHub), rather than the full predecessor file fetched as bytes. The committed workflow is intended to repeat the execution against the canonical GitHub checkout. Do not claim canonical end-to-end continuous integration has passed until that workflow succeeds.
