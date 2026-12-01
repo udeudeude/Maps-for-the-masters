@@ -20,7 +20,7 @@ assert spec is not None and spec.loader is not None
 base = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(base)
 
-# A modest wooden screw pump, partially submerged, with a dry windlass station.
+# A modest wooden screw pump, partially submerged, with a dry crank station.
 # Use a 0.75-unit reserve beyond the 3-unit pedestrian clearance erosion so a
 # machine bearing can occupy the edge of a 1.5-m-wide accessible landing.
 WORKER_RESERVE_UNITS = 0.75
