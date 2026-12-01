@@ -4,28 +4,28 @@ Updated: 2026-12-01
 
 **This is an artistic DESIGN project, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. **No finished map has been accepted.** Reproducibility is subordinate to visible quality.
 
-## Latest: 017 The Worn Landing
+## Latest: 018 The Stone Around the Room
 
-**[OPEN THE ACTUAL EDITABLE SVG ARTWORK](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/017-worn-landing/map.svg)**
+**[OPEN THE ACTUAL EDITABLE SVG ARTWORK](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/018-stone-around-room/map.svg)**
 
-[Design description](experiments/017-worn-landing/README.md) · [Dyson Logos and Christopher Alexander critiques](experiments/017-worn-landing/EVALUATION.md) · [Exact-source render evidence](experiments/017-worn-landing/VERIFICATION.md)
+[Design description](experiments/018-stone-around-room/README.md) · [Distinct Dyson Logos / Christopher Alexander critical readings](experiments/018-stone-around-room/EVALUATION.md)
 
-**VERDICT: REJECT as finished work.** The redrawn composition now suggests a compressed western approach, three treads, a flagstone landing, a stone lip and a source under rock. Distinct hatch patches were attempted rather than extending the mechanical generator. The exact SVG source was committed, fetched back and matched to the local source used to render and visually inspect the drawing (blob SHA `9170f17219739510db9de1525ab716a41d9771d5`).
+**VERDICT: REJECT as finished work; retain as a useful craft study.**
 
-**What actually improved:** the approach-to-landing sequence is more spatially deliberate than the empty 016 forecourt; stone/white void reads clearly.
+As called for by 017's critique, we set aside the spring and all the architectural accoutrements to draw **one empty rectangular room**. Its four wall faces are unequivocal; the stone belongs outside, the floor inside. The visual hierarchy and interior negative space are substantially clearer than the irregular cave fragment in 017. Several visually inspected drawing revisions refined hatching arrangements, line weight, scale and dark contact with the architectural wall. The SVG has only native editable vector objects and no embedded raster. After GitHub commit, the local SVG used for the rendering and the fetched GitHub SVG were compared by the ordered list of their 337 path geometries; those matched.
 
-**What remains poor:** the zigzag contour and enlarged X-shaped hatch patches look constructed rather than observed. The three steps remain line symbols. The flagstones are arbitrary polygon chips; water borders are conventionally wavy; the source hood remains an emblem rather than geology. The drawing cannot stand beside the supplied Dyson Logos reference on craft. Its center is not yet living structure in Christopher Alexander's sense.
+**Remaining decisive failure:** the hatch vocabulary still reads as folded ribbons, lightning and patterned strokes more than compelling stone. Repetition remains visible. The room has an assured graphic center but no architectural sequence yet; that is appropriate for this isolated drawing exercise.
 
-## Next design action: take one step backward in scale
+## Next design action
 
-Draw **one plain, empty rectangular room**, concentrating on the relationship between the **inside wall contour**, the **outside wall contour**, the varying darkness between them, and the marks that identify stone. Study the actual supplied Dyson Logos reference, not previous rejected output as a substitute. Render, look, critique and redraw the lines repeatedly. No stairs, spring, hydraulics, generators, invented lore, new tests or new rooms. Only after the wall itself is convincing should we make a more elaborate architectural fragment.
+**Redraw just the northwest corner and a short length of upper stone, line by line.** Magnify the user's supplied Dyson Logos reference and look closely at how the heavy wall turns the corner, how hatches meet the wall, how a few white channels survive between black cuts, and how lines vary in thickness and density. Don't duplicate a repeated motif. Render and criticize this micro-study until the wall genuinely convinces. Then propagate the drawing discoveries to the room.
 
-The project is not a contest to accumulate the greatest number of elaborate SVG studies. A genuinely persuasive wall-and-floor drawing would be a more valuable accomplishment than another nominally advanced but mediocre map.
+Do not add architectural complexity, generators, simulations, mechanical studies, or more tests. Visual artistic quality is the goal, not technical compliance.
 
-## Rejected studies
+## Rejected historical studies
 
-[016 Under the Stone Hood](experiments/016-under-stone-hood/) · [015 The Spring Lip](experiments/015-spring-lip/) · [014 The Split Keel](experiments/014-split-keel/) · [013 The Clefthorn Spring](experiments/013-clefthorn-spring/) · [012 The Undercut Spring](experiments/012-undercut-spring/).
+[017 The Worn Landing](experiments/017-worn-landing/) · [016 Under the Stone Hood](experiments/016-under-stone-hood/) · [015 The Spring Lip](experiments/015-spring-lip/) · [014 The Split Keel](experiments/014-split-keel/) · [013 The Clefthorn Spring](experiments/013-clefthorn-spring/) · [012 The Undercut Spring](experiments/012-undercut-spring/).
 
-Read [PROJECT.md](PROJECT.md) and [evaluation/PROTOCOL.md](evaluation/PROTOCOL.md) for the larger mission, subordinated to [Decision 0003](decisions/0003-design-not-engineering.md).
+Read [PROJECT.md](PROJECT.md) and [evaluation/PROTOCOL.md](evaluation/PROTOCOL.md) only as larger background, subordinate to [Decision 0003](decisions/0003-design-not-engineering.md).
 
-In reports **link first to the directly viewable SVG**, then to criticism and commits.
+In reports link **first to directly viewable SVG artwork**, then to criticism and commits.
