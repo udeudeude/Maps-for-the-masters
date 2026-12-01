@@ -2,30 +2,28 @@
 
 Updated: 2026-12-01
 
-**This is an artistic DESIGN project, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. **No finished map has been accepted.** Reproducibility is subordinate to visible quality.
+**This is an artistic DESIGN project, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. No finished map has been accepted. Judge visible ink and spatial character, not software tests or path counts.
 
-## Latest: 018 The Stone Around the Room
+## Latest: 019 | The northwest corner: ink and stone
 
-**[OPEN THE ACTUAL EDITABLE SVG ARTWORK](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/018-stone-around-room/map.svg)**
+**[OPEN THE ACTUAL EDITABLE SVG ARTWORK](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/019-northwest-ink-corner/map.svg)**
 
-[Design description](experiments/018-stone-around-room/README.md) · [Distinct Dyson Logos / Christopher Alexander critical readings](experiments/018-stone-around-room/EVALUATION.md)
+[Design history](experiments/019-northwest-ink-corner/README.md) · [Critical reading through Logos and Alexander](experiments/019-northwest-ink-corner/EVALUATION.md)
 
-**VERDICT: REJECT as finished work; retain as a useful craft study.**
+**VERDICT: REJECT as finished work; keep as an improved local study.**
 
-As called for by 017's critique, we set aside the spring and all the architectural accoutrements to draw **one empty rectangular room**. Its four wall faces are unequivocal; the stone belongs outside, the floor inside. The visual hierarchy and interior negative space are substantially clearer than the irregular cave fragment in 017. Several visually inspected drawing revisions refined hatching arrangements, line weight, scale and dark contact with the architectural wall. The SVG has only native editable vector objects and no embedded raster. After GitHub commit, the local SVG used for the rendering and the fetched GitHub SVG were compared by the ordered list of their 337 path geometries; those matched.
+019 follows the specific instruction from 018 to stop expanding architecture and draw the northwest corner. The actual 018 rendering and the supplied Dyson Logos reference were inspected at both overview and enlarged-corner scale. The drawing then went through **three rendered and visually inspected design revisions**. Against 018's radiating, isolated zigzags, 019 develops a more continuous angular grain through a corner, stronger black contact and surviving narrow white intervals. The wall stays decisive; the room floor remains empty.
 
-**Remaining decisive failure:** the hatch vocabulary still reads as folded ribbons, lightning and patterned strokes more than compelling stone. Repetition remains visible. The room has an assured graphic center but no architectural sequence yet; that is appropriate for this isolated drawing exercise.
+The apparent progress is real but limited. The long, carefully joined strokes still sometimes resemble electrical circuits, and the upper hatches repeat as upright motifs. A west-face band remains sparse and disconnected. The wall is clearer than the surrounding stone is convincing. This is *drawing practice*, not a finished dungeon map.
+
+The exact SVG committed to GitHub was read back and compared character-for-character with the content used to create it. The local file was rendered three times during revision, and the final SVG has only native vector content, no embedded raster.
 
 ## Next design action
 
-**Redraw just the northwest corner and a short length of upper stone, line by line.** Magnify the user's supplied Dyson Logos reference and look closely at how the heavy wall turns the corner, how hatches meet the wall, how a few white channels survive between black cuts, and how lines vary in thickness and density. Don't duplicate a repeated motif. Render and criticize this micro-study until the wall genuinely convinces. Then propagate the drawing discoveries to the room.
+**Concentrate on a roughly 100 × 100 pixel micro-study at the northwest corner.** Build shorter, more irregular interlocking hatches, densely grouped black wedges and intentionally preserved negative-space channels. Remove the long rectilinear cross-cut tendency that gives a circuit-board character. Inspect enlarged and normal-size rendered views. Transfer what works only after the small study itself is convincing. No new room, door, watercourse, generator, simulation, or test suite.
 
-Do not add architectural complexity, generators, simulations, mechanical studies, or more tests. Visual artistic quality is the goal, not technical compliance.
+## Historical drawing studies
 
-## Rejected historical studies
-
-[017 The Worn Landing](experiments/017-worn-landing/) · [016 Under the Stone Hood](experiments/016-under-stone-hood/) · [015 The Spring Lip](experiments/015-spring-lip/) · [014 The Split Keel](experiments/014-split-keel/) · [013 The Clefthorn Spring](experiments/013-clefthorn-spring/) · [012 The Undercut Spring](experiments/012-undercut-spring/).
-
-Read [PROJECT.md](PROJECT.md) and [evaluation/PROTOCOL.md](evaluation/PROTOCOL.md) only as larger background, subordinate to [Decision 0003](decisions/0003-design-not-engineering.md).
+[018 The Stone Around the Room](experiments/018-stone-around-room/) · [017 The Worn Landing](experiments/017-worn-landing/) · [016 Under the Stone Hood](experiments/016-under-stone-hood/) · [015 The Spring Lip](experiments/015-spring-lip/) · [014 The Split Keel](experiments/014-split-keel/) · [013 The Clefthorn Spring](experiments/013-clefthorn-spring/) · [012 The Undercut Spring](experiments/012-undercut-spring/).
 
 In reports link **first to directly viewable SVG artwork**, then to criticism and commits.
