@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="885" viewBox="390 150 740 675">
+<title>The Spring Lip: threshold detail, experiment 015</title>
+<desc>Original editable pen-and-ink dungeon plan, drawn as independent vector paths. A bank of living stone turns into worked masonry, a doorway and a crescent terrace touching the spring's watercourse.</desc>
+<defs>
+ <style><![CDATA[
+ .outer{fill:#fff;stroke:#181818;stroke-width:4.8;stroke-linejoin:round;stroke-linecap:round}
+ .rock{fill:#fff;stroke:#161616;stroke-width:4.1;stroke-linecap:round;stroke-linejoin:round}
+ .wall{fill:none;stroke:#111;stroke-width:8;stroke-linejoin:round;stroke-linecap:square}
+ .joint{fill:none;stroke:#191919;stroke-width:1.7;stroke-linecap:round}
+ .hatch{fill:none;stroke:#171717;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+ .hair{fill:none;stroke:#333;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round}
+ .cut{fill:none;stroke:#161616;stroke-width:3.1;stroke-linecap:round;stroke-linejoin:round}
+ .water{fill:#fff;stroke:#191919;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+ .pebbles{fill:#fff;stroke:#222;stroke-width:1.5}
+ ]]></style>
+ <path id="floor-space" d="M-24 328 L40 332 L80 321 L101 330 L134 298 L167 304 L192 283 L220 290 L251 271 L290 263 L314 239 L347 242 L368 216 L403 213 L434 190 L469 197 L500 177 L529 200 L552 225 L555 252 L582 277 L586 312 L612 342 L618 379 L646 389 L670 375 L684 339 L704 320 L717 277 L742 256 L762 221 L794 220 L820 202 L852 213 L885 193 L916 213 L945 203 L986 229 L1014 233 L1050 266 L1089 275 L1116 301 L1154 312 L1176 339 L1263 345 L1263 654 L1187 658 L1155 674 L1129 670 L1104 698 L1081 708 L1058 742 L1018 749 L998 776 L967 782 L935 766 L911 778 L878 763 L843 781 L808 759 L773 774 L737 757 L713 776 L675 764 L642 773 L607 755 L571 769 L535 752 L500 754 L469 731 L425 742 L399 719 L358 722 L325 697 L291 703 L264 677 L229 682 L197 650 L164 654 L129 626 L100 631 L64 603 L-24 601 Z"/>
+ <clipPath id="rock-outside"><path clip-rule="evenodd" d="M-40 115 H1280 V822 H-40 Z M-24 328 L40 332 L80 321 L101 330 L134 298 L167 304 L192 283 L220 290 L251 271 L290 263 L314 239 L347 242 L368 216 L403 213 L434 190 L469 197 L500 177 L529 200 L552 225 L555 252 L582 277 L586 312 L612 342 L618 379 L646 389 L670 375 L684 339 L704 320 L717 277 L742 256 L762 221 L794 220 L820 202 L852 213 L885 193 L916 213 L945 203 L986 229 L1014 233 L1050 266 L1089 275 L1116 301 L1154 312 L1176 339 L1263 345 L1263 654 L1187 658 L1155 674 L1129 670 L1104 698 L1081 708 L1058 742 L1018 749 L998 776 L967 782 L935 766 L911 778 L878 763 L843 781 L808 759 L773 774 L737 757 L713 776 L675 764 L642 773 L607 755 L571 769 L535 752 L500 754 L469 731 L425 742 L399 719 L358 722 L325 697 L291 703 L264 677 L229 682 L197 650 L164 654 L129 626 L100 631 L64 603 L-24 601 Z"/></clipPath>
+ <clipPath id="spur-hatch"><path d="M453 191 Q475 215 482 249 L476 283 L493 313 L490 340 L518 366 L535 395 L554 411 L569 439 L596 461 L624 469 L650 449 L644 420 L620 398 L611 353 L590 319 L580 280 L558 256 L552 225 L529 200 L500 177 L469 197 Z"/></clipPath>
+</defs>
+<rect width="1240" height="880" fill="white"/>
+<g font-family="Georgia,serif" fill="#171717">
+ <text x="47" y="57" font-size="31" letter-spacing="2.1">THE SPRING LIP</text>
+ <text x="48" y="81" font-size="12" letter-spacing="2.6">A STUDY OF THE CUT BANK AND THE WATER THRESHOLD</text>
+</g>
+<path d="M45 99 H1195" stroke="#252525" stroke-width="1"/>
+<!-- The natural court. The dry floor is kept entirely white. -->
+<use href="#floor-space" class="outer"/>
+<!-- Radiating, locally chosen edge marks; none extend into the navigable white. -->
+<g clip-path="url(#rock-outside)" class="hatch">
+<!-- Asymmetrical short pen-flicks, concentrated where the fissure meets the northern bank. -->
+<path d="M375 197 l15 19 m-11-25 l20 23 m-12-30 l22 26 m-8-35 l19 24 m-8-28 l23 19 m-8-30 l22 21 m-16-22 l24 19 m-40 8 l27-26 m-22 32 l25-22 m-13 30 l26-20 m-13 29 l24-19"/>
+<path d="M448 152 l18 26 m-12-36 l21 31 m-11-35 l20 27 m-11-31 l17 24 m-12-34 l26 33 m-7-36 l24 30 m-11-32 l21 33 m-54 6 l29-31 m-24 37 l29-34 m-22 44 l32-39 m-16 37 l27-31 m-16 35 l26-28"/>
+<path d="M514 146 l14 23 m-10-31 l21 27 m-10-32 l17 25 m-7-28 l21 29 m-8-36 l21 29 m-13-27 l17 25 m-42 18 l23-33 m-18 35 l25-34 m-15 38 l28-35"/>
+<path d="M726 193 l20 29 m-13-36 l22 27 m-11-33 l24 31 m-10-32 l26 28 m-13-35 l24 26 m-11-32 l22 26 m-39 21 l29-33 m-21 38 l30-34 m-12 39 l29-34"/>
+<path d="M786 162 l17 25 m-11-35 l22 30 m-10-34 l24 30 m-9-35 l27 28 m-13-32 l24 27 m-12-30 l25 27 m-43 24 l30-34 m-20 40 l32-37 m-11 39 l29-32"/>
+<path d="M874 156 l18 30 m-13-34 l22 29 m-12-31 l22 30 m-10-35 l23 33 m-11-34 l25 31 m-11-29 l25 28 m-12-31 l23 30 m-72 14 l28-30 m-23 35 l30-34 m-18 38 l29-34 m-14 39 l30-35 m-17 39 l28-32"/>
+<path d="M960 177 l23 28 m-15-35 l24 30 m-11-35 l24 31 m-8-35 l25 31 m-9-31 l23 31 m-12-28 l26 31 m-55 16 l29-32 m-18 35 l29-31 m-16 36 l32-33 m-15 37 l29-30"/>
+<path d="M1034 209 l26 30 m-18-37 l28 34 m-13-35 l29 30 m-12-35 l26 29 m-14-30 l28 29 m-17-34 l27 31 m-63 23 l31-33 m-20 38 l32-34 m-15 38 l31-31 m-13 39 l32-30"/>
+<path d="M1097 246 l20 24 m-15-34 l24 29 m-11-33 l26 28 m-7-31 l27 29 m-39 19 l25-29 m-17 34 l27-30 m-14 38 l31-30"/>
+<!-- The bottom bank: short directional strata that bend with the excavated contour. -->
+<path d="M376 738 l22 24 m-11-30 l24 26 m-9-32 l24 26 m-13-31 l25 24 m-10-33 l27 30 m-18-33 l30 30 m-50 6 l28-23 m-23 30 l29-26 m-19 37 l31-27"/>
+<path d="M463 758 l18 27 m-11-34 l21 28 m-10-34 l24 28 m-9-35 l26 30 m-11-34 l27 30 m-9-31 l25 28 m-50 18 l27-32 m-18 37 l30-33 m-14 37 l28-31 m-14 39 l29-33"/>
+<path d="M558 784 l18 25 m-11-31 l22 28 m-11-30 l23 28 m-9-35 l24 27 m-11-33 l26 30 m-11-35 l25 32 m-50 17 l28-34 m-18 38 l29-33 m-13 38 l32-32 m-14 38 l31-32"/>
+<path d="M656 799 l20 23 m-12-30 l24 27 m-13-32 l26 28 m-12-33 l29 28 m-13-33 l28 30 m-10-30 l27 27 m-58 15 l27-32 m-18 39 l30-35 m-13 40 l30-35 m-14 39 l31-34"/>
+<path d="M756 800 l18 24 m-12-32 l23 27 m-11-33 l27 27 m-11-32 l28 27 m-12-35 l29 28 m-14-31 l29 25 m-65 23 l27-32 m-16 40 l31-34 m-11 38 l29-32 m-13 38 l29-32"/>
+<path d="M855 812 l17 24 m-10-30 l22 28 m-10-33 l26 30 m-11-33 l27 30 m-11-31 l27 27 m-12-33 l26 29 m-51 13 l27-32 m-18 41 l32-36 m-16 40 l30-34 m-12 39 l31-34"/>
+<path d="M945 811 l20 29 m-12-35 l22 28 m-10-33 l24 30 m-13-32 l27 29 m-12-32 l27 27 m-10-33 l26 28 m-53 19 l29-36 m-17 38 l30-34 m-13 38 l30-33"/>
+<path d="M1036 769 l24 28 m-16-34 l27 28 m-13-36 l30 29 m-13-34 l30 27 m-13-33 l32 29 m-70 25 l29-36 m-18 39 l30-38 m-14 38 l28-33"/>
+<path d="M1102 716 l22 28 m-15-35 l27 28 m-13-33 l29 26 m-11-30 l28 25 m-43 24 l28-38 m-17 40 l30-35 m-14 42 l29-33"/>
+</g>
+<!-- Sparse secondary geology, ledges parallel to local broken contour, not an ambient pattern. -->
+<g class="hair">
+ <path d="M151 311 q42-25 70-23 m85-29 q28-17 49-17 m55-22 q25-13 44-19 m300 32 q19-15 38-20 m62-8 l25-9 m126 48 q18 0 34 13 m82 45 q18 4 28 20"/>
+ <path d="M119 613 q27 28 50 37 m45 28 l22 10 m117 23 q21 8 30 15 m136 27 l18 10 m215 8 l18 11 m162-12 l24-12 m135-58 l25-18"/>
+ <path d="M59 380 l17 11 m31-35 l14 7 m96-25 l16 9 m255-120 l15 6 m298 41 l11 7 m340 107 l13 10 M72 573 l19-12 m132 67 l23-9 m79 79 l13-11 m432 42 l12-11"/>
+</g>
+<!-- A single projecting bank is the heart of the drawing. It is not a freestanding diagrammatic island. -->
+<path class="rock" d="M453 191 Q475 215 482 249 L476 283 L493 313 L490 340 L518 366 L535 395 L554 411 L569 439 L596 461 L624 469 L650 449 L644 420 L620 398 L611 353 L590 319 L580 280 L558 256 L552 225 L529 200 L500 177 L469 197 Z"/>
+<g clip-path="url(#spur-hatch)" class="hatch">
+<!-- Stone tooth: compressed vertical bedding, denser toward the working edge and open at its heart. -->
+<path d="M464 210 l15 24 m-9-28 l18 23 m-12-29 l19 25 m-17-6 l21-21 m-18 41 l25-26 m-14 31 l23-25"/>
+<path d="M472 251 l19 23 m-14-28 l21 24 m-16-29 l22 25 m-15-28 l24 24 m-31 8 l22-29 m-15 35 l27-30 m-13 37 l26-31"/>
+<path d="M487 294 l18 24 m-13-29 l22 23 m-15-28 l25 27 m-13-31 l24 24 m-38 15 l26-28 m-16 33 l29-29 m-16 37 l28-27"/>
+<path d="M503 331 l21 23 m-15-29 l23 25 m-12-31 l24 23 m-14-30 l24 26 m-35 17 l27-30 m-19 38 l29-33 m-14 39 l27-31"/>
+<path d="M530 365 l19 23 m-13-27 l24 23 m-12-32 l26 25 m-11-32 l27 24 m-40 20 l26-29 m-17 35 l30-32 m-14 38 l30-32"/>
+<path d="M558 404 l18 22 m-12-27 l24 22 m-12-30 l26 24 m-12-31 l25 23 m-34 19 l26-27 m-17 34 l27-29 m-13 36 l28-32"/>
+<path d="M587 435 l17 18 m-11-24 l22 20 m-9-25 l21 19 m-23 12 l22-25 m-11 27 l20-21"/>
+</g>
+<g class="cut">
+ <path d="M468 210 q-9 25 4 41 m14 25 l-7 29 13 17 m9 28 l21 20 m20 26 l16 13 m31 29 q16 15 22 16"/>
+ <path d="M566 291 q17 9 17 28 m5 33 10 24 m-46 25 24 17 m-32-77 14 17"/>
+</g>
+<!-- Contrasting bare floor: a few small natural crumbs at the base of the spur. -->
+<g class="pebbles"><path d="M653 489 l13 4 3 10-11 6-13-5z M681 507 l8 4-1 8-9 1-5-8z M634 518 l5-6 10 3-1 8-9 3z"/><path d="M444 598 l10-5 7 6-6 9-10-1z M416 625 l5-4 4 4-3 5-6-2z"/></g>
+<!-- The undercut spring enters THROUGH the northern bank, not from a cloud icon in a box. -->
+<path d="M910 200 Q919 218 911 235 Q895 252 907 270 Q916 285 899 302" fill="none" stroke="white" stroke-width="13"/>
+<path class="cut" d="M890 205 q20 24 7 39 q-14 18 0 37 q7 11-4 21 M934 209 q-10 22-6 35 q13 20-1 39 q-8 11-3 22"/>
+<g class="hair"><path d="M875 221 q10 18 5 30 m63-17 q-8 19-3 35 m-40-43 q10 11 2 19"/></g>
+<!-- Water runs through and beyond the spring court; it is an open connected reach. -->
+<path class="water" d="M901 290 Q884 320 893 346 Q912 374 894 403 Q870 431 877 454 Q888 472 872 492 Q857 514 865 533 Q870 554 884 573 Q901 601 892 618 Q919 647 913 678 Q908 715 934 745 L952 797 M934 289 Q930 319 952 344 Q976 374 961 403 Q946 430 971 453 Q998 476 1002 510 Q1005 543 989 567 Q971 591 987 614 Q1000 640 985 668 Q976 706 1007 743 L1036 793"/>
+<g class="hair">
+ <path d="M909 313 q-8 16-2 27 m14 19 q9 19 0 36 m-25 41 q-8 21 2 34 m25 14 q18 23 1 45 m-25 29 q-7 21 9 33 m30 27 q16 18 14 39 m-26 24 q-6 28 8 46"/>
+ <path d="M905 353 q6 5 8 12 m0 55 q-8 13-3 23 m16 96 q-9 15 2 28 m17 82 q-2 17 7 23"/>
+ <path d="M902 472 q11 7 16 23 m-22 89 q16 8 23 22 m27 91 10 15 M960 485 q13 14 14 31 m-21 21 q11 12 7 25"/>
+</g>
+<!-- Spring source: a ragged line of water visible within a carved stone hood. -->
+<path class="rock" d="M822 261 Q841 240 858 242 L883 225 L893 236 L881 260 L876 289 Q880 310 864 322 L844 316 L822 331 L806 319 L815 296 Z"/>
+<path class="cut" d="M815 296 l22-14 14 3 16-17 m-31 19 q8 13 6 28 m17-45 q-3 20 8 29"/>
+<g class="hatch"><path d="M814 281 l29-27 m-26 42 l35-37 m-22 49 l43-46 m-34 49 l29-35 m-37 40 l27-27 m-38 10 l12 16 m8-28 l17 23"/></g>
+<!-- A dry-stone wall begins exactly where the natural bank settles: irregular face courses. -->
+<path d="M648 447 Q673 429 692 414 L725 403 L754 389 L779 367 L806 341 L826 334" class="wall"/>
+<path d="M646 456 Q671 440 695 425 L731 413 L760 399 L787 377 L809 353 L828 346" stroke="#fff" stroke-width="2.2" fill="none"/>
+<g class="joint">
+ <path d="M667 435 l10 15 m15-32 9 16 m17-24 6 18 m17-29 8 18 m16-29 12 13 m16-29 12 15 m14-32 12 13"/>
+ <path d="M657 449 l-9 7 m36-25 7 7 m25-23 9 13 m28-31 12 15 m30-35 10 10"/>
+</g>
+<!-- Lower end of the wall changes direction and becomes the side of a narrow gate. -->
+<path class="wall" d="M648 447 L668 472 L670 495"/>
+<path class="wall" d="M720 521 L739 499 L753 481"/>
+<!-- Threshold is a real opening between wall ends, neither a floating icon nor a closed cell. -->
+<g class="cut"><path d="M656 479 l27 2 m-27 13 26 2 m-17-31 14 1 M722 508 l22 9 m-13-22 17 10"/></g>
+<path class="hair" d="M685 503 q18-4 34 4 m-37 8 q22-4 34 7"/>
+<!-- A shallow set of two fan-shaped steps takes up the actual trapezoidal entrance space. -->
+<g class="cut"><path d="M681 506 Q701 510 718 518 M675 524 Q702 531 735 544 M667 544 Q702 551 742 564"/></g>
+<g class="hair"><path d="M689 511 l1 10 m20-6 l0 10 m-26 13 l1 9 m28-4 l0 8"/></g>
+<!-- A curved retaining edge grows from the second wall cheek to become the water-facing terrace. -->
+<path class="wall" d="M754 481 Q779 444 812 421 Q832 403 848 407"/>
+<path class="wall" d="M848 407 Q866 415 871 436"/>
+<path class="cut" d="M871 436 Q864 458 868 477 Q874 498 857 521 Q837 553 806 572 Q773 594 755 624 Q732 663 714 717 Q702 750 687 767"/>
+<!-- The interior stonework is subordinate to the landing contour: flags follow its curvature, opening onto the wider forecourt. -->
+<g class="hair">
+ <path d="M761 477 Q804 463 850 456 M729 523 Q777 503 861 486 M698 564 Q780 540 841 528 M710 602 Q761 580 804 571 M705 648 Q730 632 755 624"/>
+ <path d="M766 473 l6 33 m37-41 l6 30 m32-39 l5 29 M752 515 l7 32 m35-48 l7 37 m32-41 l7 34 M733 554 l6 35 m37-48 l6 40 m29-48 l10 35 M736 598 l7 39 m14-63 l8 40 M711 651 l19 8"/>
+ <path d="M749 513 q12-3 18-1 M808 561 l16-11 m-33-65 9-3 m-49 127 7-9"/>
+</g>
+<!-- Low curb, worn away where the water meets the terrace. Water's edge is a shared boundary. -->
+<path d="M871 436 Q878 456 874 480 Q872 503 857 521 Q846 547 817 563 Q775 588 758 623" fill="none" stroke="#161616" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M878 455 q8 12 7 23 m-17 51 q-5 13-16 23 m-30 32 q-17 9-26 27 m-17 35 l-14 35" class="hair"/>
+<!-- Bank seating cut into the underside of the natural spur, no free-floating fixture. -->
+<path class="cut" d="M615 463 Q631 478 642 487 M597 467 q11 22 30 32 M602 488 q14 11 26 12"/>
+<g class="joint"><path d="M612 472 l13 6 m-13 12 11 4"/></g>
+<!-- Water belongs to a rocky trench: bed and exposed banks accent its bends. -->
+<g class="cut"><path d="M956 338 q14-10 27-4 m-18 68 q15-6 24 1 m-8 105 q12-1 21 9 m-36 83 q14-1 22 16 m-45 98 q13-5 23 4"/></g>
+<g class="hair">
+ <path d="M979 345 l7 13 m-7 45 l11 11 m-15 91 l14 9 m-10 76 l19 14 m-3 73 l13 19"/>
+ <path d="M995 371 l5 7 m-3 74 l7 9 m-13 86 l10 7 m-6 90 l10 13"/>
+</g>
+<!-- A few water-worn bed stones, concentrated against the opposite bank of the deeper pool. -->
+<g class="hair"><path d="M973 541 q7-9 12-7 m-18 16 q9-3 14 2 m-21 8 q10-1 17 5 M985 477 l6 7 m-7 8 6 4"/></g>
+<g class="pebbles"><path d="M966 573 l6-3 4 6-7 4z M978 580 l4-3 6 5-4 4z"/><circle cx="988" cy="572" r="2.2"/></g>
+<!-- Tributary spring seep, high among the rock shelves; this opens into the main stream. -->
+<path d="M991 274 q-18 17-27 34 q-13 21-18 36" class="hair"/>
+<path d="M1000 286 q-14 14-17 29 m26-16 q-16 18-17 37" class="hair"/>
+<!-- The dry bank is cut back only where a narrow projecting stair reaches the court. -->
+<path d="M500 753 L505 708 Q507 688 531 687 L567 687 L585 708 L586 757" class="cut"/>
+<path d="M508 708 L532 713 L563 712 L580 707 M507 725 Q545 730 583 724 M504 742 Q543 746 585 739" class="hair"/>
+<path d="M528 689 l6 21 m23-21 3 21" class="joint"/>
+<!-- A few isolated flaked stones in dry court, and floor wear indicating traffic. -->
+<g class="hair"><path d="M235 426 q32-12 59-10 m-16 21 l45-7 M320 564 q33 7 64 2 m12 22 l32 4 M455 493 l37-8 m-10 37 45-3 m-12 71 q35 3 60-8 m-82 72 l30 4"/></g>
+<g class="pebbles"><path d="M379 507 l13-4 7 8-9 10-11-5z M405 536 l9-5 6 5-5 9-9-2z M1049 498 l11-7 10 6-4 13-13 2z M1081 525 l7-5 7 8-5 9-9-3z"/><circle cx="1025" cy="551" r="3"/><circle cx="1060" cy="480" r="2.2"/><circle cx="463" cy="638" r="2.6"/></g>
+<!-- A minor blind undercut on the southern rock: a darker local pocket, not an octagon. -->
+<path d="M278 696 q-7-31 13-45 q14-8 28 1 q22 17 36 28" stroke="#171717" stroke-width="4.3" fill="none"/>
+<path d="M292 685 q-1-15 12-20 q17 6 24 22" class="hair"/>
+<g class="hatch"><path d="M267 700 l22-23 m-9 33 l25-32 m-10 31 l27-27 m-13 27 l21-18 m-39-2 l20 15"/></g>
+<!-- Illustration footer is deliberately restrained. -->
+<path d="M45 813 H1195" stroke="#222" stroke-width="1"/>
+<g font-family="Georgia,serif" fill="#171717" font-size="11"><text x="48" y="839" letter-spacing="1.2">INK STUDY · 015</text><text x="892" y="839" letter-spacing="1.1">THE CUT BANK · DETAIL, NOT TO SCALE</text></g>
+<path d="M1104 833 h80 m-80-5 v10 m40-10 v10 m40-10 v10" stroke="#181818" stroke-width="1.5"/>
+</svg>
