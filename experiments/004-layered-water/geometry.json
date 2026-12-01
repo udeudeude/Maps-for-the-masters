@@ -1,0 +1,79 @@
+{
+  "experiment": "004-layered-water",
+  "status": "technical prototype only",
+  "water_surface": "impenetrable at grade",
+  "bridge": "separate deck over water",
+  "deck_elevation_m": 19,
+  "flow_stations_xyz": [
+    [
+      311,
+      259,
+      18
+    ],
+    [
+      331,
+      281,
+      17.8
+    ],
+    [
+      352,
+      298,
+      17.6
+    ],
+    [
+      371,
+      324,
+      17.38
+    ],
+    [
+      393,
+      354,
+      17.15
+    ],
+    [
+      414,
+      384,
+      16.94
+    ],
+    [
+      436,
+      416,
+      16.7
+    ],
+    [
+      455,
+      458,
+      16.44
+    ],
+    [
+      484,
+      503,
+      16.16
+    ],
+    [
+      513,
+      544,
+      15.88
+    ]
+  ],
+  "checks": [
+    {
+      "stage": 1,
+      "dry_area": 14099.88
+    },
+    {
+      "stage": 2,
+      "dry_area": 20604.86
+    },
+    {
+      "stage": 3,
+      "dry_area": 33024.64,
+      "submerged_deck_area": 379.77,
+      "wet_floor_area": 0,
+      "portal_count": 11,
+      "independent_cycles": 1,
+      "river_length_m": 87.87,
+      "water_area": 6001.78
+    }
+  ]
+}
