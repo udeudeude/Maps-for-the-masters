@@ -2,35 +2,42 @@
 
 Updated: 2026-12-01
 
-**Status: experiment 008 committed, rendered, tested and GitHub read-back verified. NO architectural map has been accepted.**
+**Status: experiment 009 committed, SVGs generated and verified; all three proposals REJECTED as maps. No architectural map has been accepted.**
 
-## Latest: 008-survey-gates
+## New evidence: 009-geology-competition
 
-- [Source and tests](experiments/008-survey-gates/) ; [section](experiments/008-survey-gates/section.svg) ; [report](experiments/008-survey-gates/geometry.json) ; [separate judges' evaluation](experiments/008-survey-gates/EVALUATION.md).
-- Wrote a new generator that reads the committed 007 measurements without inventing bathymetry or drainage geometry.
-- Modeled 17.50 m low water and the previously fixed 17.85 m inlet: its mouth is 0.35 m **above** low water, and a 0.10 m submergence requirement means the inlet must move 0.45 m downward to 17.40 m.
-- With an explicitly hypothetical further 0.10 m bottom clearance, bed elevation must not exceed 17.30 m; **bed depth is absent from the model**. Perennial feasibility is *unknown*, not accepted.
-- Modeled a *candidate* basin overflow invert at 20.30 m, but there is no identified surveyed outlet, invert profile, flood tailwater survey or route interference check. Gravity discharge is unproven.
-- 13 tests passed locally. SVG parsed and rendered, inspected, and improved to remove overlapping annotation. Local source, tests, section and report match GitHub Git blob SHAs exactly on read-back.
-- Independently checked **eight numeric and status invariants** between canonical experiment 007 JSON and committed experiment 008 JSON using the GitHub connector; all passed.
+- [Candidate source, tests and three SVGs](experiments/009-geology-competition/) ; [geometric report](experiments/009-geology-competition/geometry.json) ; [separate Logos/Alexander evaluation](experiments/009-geology-competition/EVALUATION.md) ; [verification](experiments/009-geology-competition/VERIFICATION.md) ; [source study](research/009-precedents.md).
+- A: a bedding-aligned dry terrace with seasonal access to an exposed spring.
+- B: an elevated fracture seep feeding a lower collecting pocket by gravity.
+- C: an incised stream between two high ledges joined by a proposed 20-metre bridge.
+- The schemes have meaningfully different plan footprints (pairwise union-area difference 0.395, 0.422, 0.510). This does **not** confer artistic quality.
+- Water surfaces and beds descend monotonically under designed source levels; B has **0.15 m normal-stage head** between overflow and receiving stream. That small head does not prove flood resistance or workable conveyance.
+- Rock hatching is generated from solid area only; footpaths, water, and bridge are explicit polygons. Outflow is opened at diagram boundary instead of ending inside an enclosed tube.
 
-## Independent critiques
+## Verified work
 
-**Logos:** The enlarged explanatory section is legible but not dungeon cartography. No convincing map, exploration, stone/void hierarchy or architectural circulation. **Map rejected.**
+- **13 local regression tests passed**, including negative mutations of backwater, flood-related stage ordering, a detached bridge, and disconnected access.
+- Three editable SVGs were generated, rendered at 1300 pixels wide and inspected; an outlet/side-key defect was corrected and rerendered.
+- Canonical `sites.json`, `build.py`, `test_geometry.py`, `geometry.json` and **all three SVG files match tested local Git blob SHA-1s** on GitHub read-back.
+- The GitHub Actions publishing workflow committed exact generated SVGs in [commit c26ae3f](https://github.com/udeudeude/Maps-for-the-masters/commit/c26ae3f1a29409956fc087b4a461d10302e20ac5); subsequent workflow configuration was updated to pin Shapely 2.1.2. A later post-pin run's logs have not been separately inspected.
+- A complete canonical repository checkout, including preceding experiments, has **not** been executed locally.
 
-**Alexander:** The pump and diagram do not strengthen the surrounding cave. More importantly, this is a fictional site: the missing 'survey' is really a **missing architectural/geological decision**. We have let hypothetical machinery displace the act of designing a place. **Architecture rejected.**
+## The critical finding
 
-## Corrected project priority
+**All three candidates are visibly inadequate** despite passing these limited tests. Their cave forms are essentially buffered centerlines with rounded caps, not detailed geological/architectural growth. Nothing is ready for promotion. The numerical results should be treated as vetoes on bad geometry, not evidence of excellence.
 
-See [Decision 0002](decisions/0002-stop-machine-drift.md). **Do not continue with pump mechanics as the default next move.** Make competing sections and plans driven by bedrock, spring emergence, sediment, overflow and actual human occupation; develop center structure and route choices together. Compare a seasonal direct-access collector, a gravity low cistern and a flood-safe lifted-water solution before choosing machinery. The alternative that yields the strongest spatial whole wins, not the one with the longest engineering report.
+**Logos lens:** rock-versus-floor convention and white-space legibility improved, but meaningful contour, landmarks, human construction, elevations and exploratory choices remain impoverished. All rejected.
 
-## Verification limitation
+**Alexander lens:** B has the best *hypothesis* for reinforcing places (spring -> protected pool -> inhabited threshold), but it is still a disc inserted into a tubular passage; A has weak parallel centers, and C's bridge lacks a convincing support/landing structure. All rejected.
 
-This run's local tests used a manually prepared fixture of the nine relevant experiment 007 JSON fields, not a complete repository checkout. Canonical GitHub files were read and key quantities cross-checked, but the full Python suite has **not** been executed from a canonical checkout here because container outbound DNS was unavailable. The SVG is a schematic true-aspect comparison of plan run versus vertical levels, **not** an actual surveyed pipe section or finished map.
+See [Decision 0003](decisions/0003-geology-is-not-a-buffer.md).
 
-## Next experiment: 009
+## Next task: experiment 010
 
-1. Create three intentionally different small geological/occupation geometries using the same geometric conventions and constraints; avoid adding new machine parts.
-2. Make a coherent spring source, pool bottom, outfall and passage threshold emerge from each geometry. Prove levels and connectivity rather than inventing retrospective lore.
-3. Render at print size; critique independently under Logos and Alexander; use real reference maps where available.
-4. Retain rejected candidates and update this file with the verdict.
+1. Do **not** add pumps or more buffered rooms. Develop a geological contact and locally variable rock cavity first, with a genuine vertical section.
+2. Provisionally test B: build a **compact bank-set springhouse** (historical precedent: Monk's Conduit) around the collection point. The placement of the inlet, overflow, protected basin, service steps and drainage must shape the enclosure and surrounding cave.
+3. Prove direct dry-foot clearance, stair/ramp vertical transitions and normal/flood backwater behaviour with actual level sections; no claims from plan overlaps alone.
+4. Remove the cistern in a counterfactual. If the rest of the place remains equally coherent, **reject B**.
+5. Render and compare against Dyson Logos's *Tiered Pools Cave* and *Grey Waters Cave*. Keep separate harsh critical reviews; never mistake passing tests for success.
+
+The per-candidate SVGs are preserved as rejected research evidence, not exemplars.
