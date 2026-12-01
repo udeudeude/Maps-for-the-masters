@@ -1,30 +1,25 @@
 # Current state
 
 Updated: 2026-11-30
-Status: repository scaffold established; no map accepted as a quality benchmark.
+Status: repository scaffold and first three-stage vector experiment committed. **Experiment 001 rejected as a quality advance.**
 
-## Known history
-Earlier SVG experiments, The Hollow Abbey of the Three Springs, Three Springs rebuilt, and The Spring and the Fault, were judged architecturally and cartographically weak in conversation. Their source artifacts have not yet been imported into this repository. Do not claim they are preserved here.
+## Work completed
+- Project charter, evaluation protocol, decision log and research register.
+- Experiment 001: three editable stage SVGs and an initial generator draft.
+- Independent Logos/Alexander critique recorded in experiments/001-spring-fault/EVALUATION.md.
 
-## Central unresolved problem
-The implementation tends to place rooms and connect them, then invent a growth story afterward. Reverse that causality. Make architectural constraints and successive transformations produce the geometry.
+## Important defect
+The build.mjs generator does not reproduce the committed SVGs exactly. There are no validated region/portal topology tests, hydrology elevations or rendered inspections. Do not represent the drawing pipeline as verified.
 
-## Next development task
-Create experiment 001: a *sparse* architectural plan of one spring emerging along a fault, with a natural drainage route, an early water-collection enclosure, and a later alternative access caused by flooding. Show distinct stages as separate SVG files. No decorative cross-hatching until the geometry is convincing.
+## What failed
+The geological origin is visible, but the water house and later bypass remain imposed geometry. Connection logic and alternative routes are not proven. No evidence yet that Alexanderian transformations produced better architecture.
 
-## Falsifiable hypothesis
-A transformation-based design will create stronger relationships among water, access, and ritual space than independent room placement. Reject if the geometry does not make the history and circulation legible without prose.
+## Next task
+1. Repair generator/output reproducibility and verify SVG rendering.
+2. Replace open contour sketches with explicit walkable region polygons, portals and solid stone.
+3. Add graph/topology tests and elevation constraints.
+4. Revise the architecture until a real alternative route and coherent water management are demonstrable.
+5. Apply both judges; promote only if both see a concrete improvement.
 
-## Required checks
-- Every opening actually intersects its connected navigable regions.
-- Water flows consistently with stated elevations.
-- A traversable loop exists only if the intended alternative route genuinely connects.
-- No hatching in walkable space.
-- Remove/move features and ask whether the whole weakens.
-- Compare to accomplished reference maps before promoting.
-
-## Last verified work
-Project charter, evaluation protocol, experiment template, and repository instructions committed. No hourly automation has yet been scheduled. Do not imply autonomous repository writes are working until tested in a scheduled run.
-
-## Next handoff
-Implement experiment 001 and save source, stage SVGs, render previews, automated checks, and independent Logos/Alexander evaluations. Record accepted/rejected status.
+## Scheduling
+Hourly automation has not been activated. Repository writing has been verified interactively, but not from a scheduled task.
