@@ -120,7 +120,7 @@ def section_frag(data, x0=583, ybase=419, scale=36):
           f'<path d="M {x1-16:.1f},{y(normal):.1f} H {x1+48:.1f}" stroke-width="1.2"/>',
           f'<path d="M {x1-16:.1f},{y(flood):.1f} H {x1+48:.1f}" stroke-width="1" stroke-dasharray="4 4"/>',
           f'<path d="M {x1-7:.1f},{y(bottom)+3:.1f} v 11 h 14" stroke-width="1.2"/>',
-          '</g>',label(x0-48,y(floor)-26,'DRY ROCK LEDGE',8),
+          '</g>',label(x0-48,y(floor)-44,'DRY ROCK LEDGE',8),
           label(x0-44,y(floor)+28,f'{floor:.2f} m floor',7),
           label(x1+49,y(normal)+2,f'{normal:.2f} m normal',7),
           label(x1+49,y(flood)+2,f'{flood:.2f} m flood',7),
