@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="940" viewBox="0 0 1380 940">
+<title>The Undercut Spring: an original dungeon cartographic design study</title>
+<desc>Black-and-white editable vector plan. A stone pier separates the dry ledge and shingle approaches; a recessed spring room opens toward the rill, pool, and small footbridge.</desc>
+<defs>
+<pattern id="rock" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M-3 13 L13 -3 M5 16 L16 5" fill="none" stroke="#242424" stroke-width=".66"/></pattern>
+<pattern id="rock-thin" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M-4 15 L15 -4" fill="none" stroke="#222" stroke-width=".43"/></pattern>
+<pattern id="water" width="38" height="30" patternUnits="userSpaceOnUse"><path d="M4 10 q9 -3 18 0 M13 23 q10 -2 17 0" fill="none" stroke="#333" stroke-width=".65" stroke-linecap="round"/></pattern>
+<clipPath id="picture"><rect x="70" y="145" width="1240" height="670"/></clipPath>
+</defs>
+<style>
+.cut{fill:none;stroke:#101010;stroke-width:4.3;stroke-linejoin:round;stroke-linecap:round}
+.fine{fill:none;stroke:#202020;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
+.faint{fill:none;stroke:#444;stroke-width:.9;stroke-linejoin:round;stroke-linecap:round}
+.small{font:14px Georgia,serif;fill:#222;letter-spacing:1.4px}
+</style>
+<rect width="1380" height="940" fill="white"/>
+<g clip-path="url(#picture)">
+<path d="M70 145 H1310 V815 H70 Z M64 410 C102 394 135 408 164 392 C203 375 205 344 249 348 C279 341 304 315 344 323 Q382 311 409 325 C446 302 466 277 508 286 Q546 269 578 287 Q615 280 641 296 C672 302 694 278 732 297 C768 301 790 276 817 269 Q851 254 878 267 L878 215 Q879 201 890 191 L929 174 Q944 165 964 170 L1000 179 Q1033 174 1055 191 L1082 214 L1094 258 Q1101 276 1125 295 C1156 311 1184 320 1216 346 C1250 376 1276 412 1316 430 L1316 574 C1281 584 1257 595 1224 586 Q1195 582 1170 604 C1135 618 1121 657 1084 671 Q1037 698 994 681 C963 677 942 704 900 704 Q845 721 800 702 Q760 715 716 691 Q670 710 622 698 C584 689 555 710 508 697 C473 698 443 676 413 670 C382 660 352 678 313 655 Q282 640 251 649 C213 642 185 614 159 610 C123 592 109 567 64 562 Z" fill="url(#rock-thin)" fill-rule="evenodd"/>
+<path id="cave" d="M64 410 C102 394 135 408 164 392 C203 375 205 344 249 348 C279 341 304 315 344 323 Q382 311 409 325 C446 302 466 277 508 286 Q546 269 578 287 Q615 280 641 296 C672 302 694 278 732 297 C768 301 790 276 817 269 Q851 254 878 267 L878 215 Q879 201 890 191 L929 174 Q944 165 964 170 L1000 179 Q1033 174 1055 191 L1082 214 L1094 258 Q1101 276 1125 295 C1156 311 1184 320 1216 346 C1250 376 1276 412 1316 430 L1316 574 C1281 584 1257 595 1224 586 Q1195 582 1170 604 C1135 618 1121 657 1084 671 Q1037 698 994 681 C963 677 942 704 900 704 Q845 721 800 702 Q760 715 716 691 Q670 710 622 698 C584 689 555 710 508 697 C473 698 443 676 413 670 C382 660 352 678 313 655 Q282 640 251 649 C213 642 185 614 159 610 C123 592 109 567 64 562 Z" fill="white" stroke="#111" stroke-width="3.2" stroke-linejoin="round"/>
+<path d="M459 423 Q478 406 489 383 C502 366 521 357 541 351 Q560 350 579 363 Q604 350 627 365 L643 387 Q655 408 677 418 Q699 428 700 454 L692 480 Q677 497 654 497 Q639 515 615 522 C591 520 575 537 555 521 Q527 525 510 511 C492 509 485 495 483 475 Q469 466 459 445 Z" fill="url(#rock)" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>
+<g class="faint">
+<path d="M177 375 Q206 367 219 337 M247 333 Q272 325 286 303 M391 312 Q416 294 447 292 M479 267 Q521 251 551 265"/>
+<path d="M661 278 Q688 258 715 275 M764 279 Q799 247 822 248 M1130 278 Q1165 287 1190 316 M1231 331 Q1263 363 1275 392"/>
+<path d="M1165 621 C1135 651 1138 668 1105 685 M995 699 Q970 708 938 724 M858 729 Q805 746 779 726 M631 719 Q602 731 579 724"/>
+<path d="M405 690 Q376 705 337 683 M196 626 Q177 618 156 632 M483 400 Q501 377 519 374 M540 336 Q557 327 579 343 M647 374 L668 389"/>
+<path d="M470 458 Q480 482 505 494 M570 534 Q594 542 621 535 M485 428 Q499 417 513 418 M531 385 Q551 376 563 390 M622 393 Q636 412 641 432 M620 476 l-13 24 M535 485 Q554 503 579 492"/>
+</g>
+<path d="M79 550 Q122 559 159 569 Q205 575 232 593 Q267 599 308 600 Q342 609 385 602 Q434 626 477 623 C519 622 562 644 605 629 Q658 633 705 620 Q747 629 794 615 C834 630 866 630 901 618" class="fine" stroke-dasharray="20 5 4 5"/>
+<path d="M141 578 q26 3 39 11 M249 614 q22 5 37 3 M352 623 q23 4 47 6 M485 649 q20 4 40 2 M674 650 q33 5 51 -1" class="faint"/>
+<path d="M300 387 Q336 359 379 374 Q414 366 449 348 Q482 328 518 328 Q553 307 583 332 Q631 317 663 348 Q715 342 755 325 Q809 314 858 324 Q890 319 920 329" class="fine"/>
+<path d="M330 397 Q386 393 420 378 M690 362 Q742 354 770 348 M814 341 Q859 341 882 350" class="faint"/>
+<path d="M222 481 Q262 463 295 466 Q330 459 357 477" class="faint"/>
+<path d="M232 484 Q268 462 307 474 Q333 480 359 494" class="fine"/>
+<path d="M225 508 Q251 487 290 494 Q331 491 351 519" fill="none" stroke="#111" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M225 508 l-9 3 4 8 M351 519 l7 7 -4 8" class="fine"/>
+<path d="M237 515 Q255 506 271 511 M287 504 Q312 510 321 516" class="faint"/>
+<g class="fine">
+<path d="M225 508 l11 -7 9 10 -10 6 Z M245 498 l15 -4 5 14 -16 2 Z M268 493 l16 0 2 16 -19 -1 Z"/>
+<path d="M289 495 l16 3 -3 15 -17 -4 Z M310 500 l16 7 -7 13 -16 -8 Z M330 510 l16 9 -10 11 -14 -11 Z"/>
+</g>
+<path d="M368 525 L402 542 L392 563 L360 547 Z" fill="white" stroke="#111" stroke-width="2"/>
+<path d="M364 533 L397 551 M361 541 L393 559" class="fine"/>
+<path d="M346 323 Q356 333 373 339 L388 360 Q398 386 391 402 L375 413 Q359 404 350 389 Q350 370 340 357 Z" fill="url(#rock)" stroke="#111" stroke-width="3"/>
+<path d="M353 348 l15 12 M355 365 l19 18 M359 387 l13 9" class="fine"/>
+<path d="M724 694 Q744 661 764 649 Q785 616 804 624 Q824 637 819 656 L795 693 Q782 706 766 706 Z" fill="url(#rock)" stroke="#111" stroke-width="3"/>
+<path d="M758 671 l19 17 M772 651 l19 21" class="fine"/>
+<path d="M958 507 C988 495 1014 468 1047 475 Q1080 471 1101 492 C1128 503 1166 506 1181 536 C1194 561 1172 592 1148 600 Q1121 612 1090 632 C1058 644 1030 619 1005 623 Q973 628 950 609 C921 585 933 530 958 507 Z" fill="url(#water)" stroke="#111" stroke-width="2.1"/>
+<path d="M961 535 C1006 519 1042 493 1076 499 Q1112 504 1130 537 M975 585 Q1013 597 1031 591 M1090 611 Q1120 593 1145 582" class="fine"/>
+<path d="M1060 308 Q1080 327 1070 345 C1049 367 1066 377 1041 396 Q1015 418 1032 437 Q1045 459 1021 482 L1044 481 Q1062 465 1054 444 C1034 414 1064 406 1082 384 Q1108 357 1089 333 L1080 302" fill="white" stroke="#161616" stroke-width="2.4"/>
+<path d="M1070 352 q-5 11 -9 13 M1066 391 l-8 10 M1045 446 l-2 12" class="faint"/>
+<path d="M1009 400 L1087 428 L1079 450 L1001 420 Z" fill="white" stroke="#111" stroke-width="2.6"/>
+<path d="M1012 401 L1087 427 M1001 420 L1078 449" class="cut"/>
+<path d="M1025 406 L1017 425 M1046 413 L1038 432 M1067 422 L1059 440 M1001 400 l-8 15 m100 12 l-4 17" class="fine"/>
+<path d="M887 215 Q912 194 940 188 L1009 195 Q1032 189 1057 206 L1076 251 L1081 292" fill="none" stroke="#111" stroke-width="4.7"/>
+<path d="M900 217 L904 276 L926 302 L977 302 M1011 302 L1066 302 L1069 269 L1056 223 L1029 210 L1006 213 L949 204 L915 220 Z" fill="white" stroke="#111" stroke-width="3.6" stroke-linejoin="round"/>
+<path d="M921 304 L977 304 M1011 304 L1064 304" class="cut"/>
+<path d="M926 302 L922 279 L906 261" class="fine"/>
+<path d="M934 241 Q938 228 953 229 Q964 220 977 228 Q993 219 1005 234 Q1018 247 1007 262 Q995 275 978 270 Q959 280 941 265 Z" fill="white" stroke="#111" stroke-width="2.3"/>
+<path d="M947 253 q10 -5 20 0 M976 244 q11 -4 21 2 M965 262 q13 3 22 -2 M922 281 Q951 288 967 281 M1016 284 L1047 282 L1053 266" class="fine"/>
+<path d="M1035 291 l12 -4 4 -14 M1024 291 l8 -4" class="faint"/>
+<path d="M976 304 L976 329 L1010 329 L1011 303" fill="white" stroke="#111" stroke-width="2.2"/>
+<path d="M976 313 L1010 313 M975 321 L1011 321 M969 329 Q955 341 940 343 M1017 329 Q1034 340 1038 350" class="fine"/>
+<g class="fine">
+<path d="M905 375 l23 -10 16 7 -4 18 -27 8 Z M946 395 l29 -8 15 16 -12 16 -25 -2 Z M930 432 l22 -8 16 14 -7 20 -24 -5 Z"/>
+<path d="M893 421 l20 -6 13 10 -7 18 -21 3 Z M959 453 l23 -6 14 14 -10 21 -23 -7 Z"/>
+</g>
+<path d="M998 399 l-13 -6 -7 15 14 11 M1087 427 l12 3 -4 25 -13 -6" class="fine"/>
+<path d="M755 545 Q789 533 814 528 Q845 511 867 509 M748 577 Q792 571 816 569" class="faint"/>
+<g class="fine">
+<path d="M225 567 l6 -5 9 4 -4 7 Z M249 575 l5 -4 6 4 -2 6 Z M269 584 l7 -5 5 6 Z"/>
+<path d="M370 588 l8 -6 9 5 -2 8 Z M389 594 l5 -4 6 5 -4 6 Z"/>
+<path d="M712 640 l8 -4 7 5 -3 8 Z M734 643 l6 -4 9 6 -4 7 Z M755 653 l4 -6 10 3 Z"/>
+<path d="M850 621 l11 -5 8 6 -6 9 Z M877 626 l8 -6 5 4 -2 8 Z M898 641 l5 -3 7 4 Z"/>
+<path d="M1218 556 l7 -5 10 5 -5 6 Z M1247 551 l7 -5 6 6 Z"/>
+</g>
+</g>
+<path d="M70 145 H1310 M70 815 H1310" stroke="#111" stroke-width="1.1"/>
+<text x="70" y="76" font-family="Georgia,serif" font-size="31" letter-spacing="1.8">THE UNDERCUT SPRING</text>
+<text x="70" y="111" class="small">A ROOM REVEALED BY TWO APPROACHES  /  ORIGINAL CARTOGRAPHIC STUDY</text>
+<text x="73" y="863" font-family="Georgia,serif" font-size="15">A natural stone pier divides the dry traverse from the descending shingle way.</text>
+<g stroke="#111" fill="none" stroke-width="1.9" transform="translate(1080 854)"><path d="M0 0 H160 M0 -6 V6 M80 -6 V6 M160 -6 V6"/></g>
+<text x="1160" y="884" class="small" text-anchor="middle">INK ON STONE   /   15 m STUDY</text>
+</svg>
