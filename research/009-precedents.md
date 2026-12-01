@@ -1,0 +1,12 @@
+# Research for 009: source notes, 2026-12-01
+
+These are **external precedents and constraints**, not drawings to reproduce.
+
+1. **U.S. Geological Survey**, Orndorff, Weary & Harrison, *The role of sandstone in the development of an Ozark karst system* (2006): https://www.usgs.gov/publications/role-sandstone-development-ozark-karst-system-south-central-missouri . Cave passages can be controlled more strongly by bedding and permeability changes than by visible vertical joints. **Our inference:** a spring plan needs lithological contacts, not merely a wiggling 'fault' line.
+2. **U.S. National Park Service**, *Solution Caves*: https://www.nps.gov/subjects/caves/solution-caves.htm . Acidified groundwater enlarges fractures and bedding weaknesses; cave streams tend to re-emerge as springs. **Our inference:** an off-page opening alone cannot establish a coherent receiving landscape.
+3. **Historic England**, *Monk's Conduit well house, Edington*, list entry 1017297: https://historicengland.org.uk/listing/the-list/list-entry/1017297 . This late-medieval springline well house is approximately 3.5 m by 2.5 m, set into a bank, protecting a water tank and conveyance. **Our inference:** making the collecting place protective, compact and bank-set could force better architectural geometry than a large exposed circular basin.
+4. **Dyson Logos**, *Tiered Pools Cave* (2022-12-19): https://dysonlogos.blog/2022/12/19/tiered-pools-cave/ . A single chamber and a small number of adjacent spaces are differentiated by changing water levels and connections. **Critical comparison:** 009 shows water lines but no convincing stepped chamber.
+5. **Dyson Logos**, *Grey Waters Cave* (2024-02-16): https://dysonlogos.blog/2024/02/16/grey-waters-cave/ . Cave, hillside construction and a high overlook interact spatially. **Critical comparison:** our 'high ledge' is an imposed parallel tube, not an actual occupied overlook.
+6. **Alexander interpretation:** Jiang et al., *Christopher Alexander's Theory of Wholeness as a Tetrad of Creative Activity* (2019): https://www.mdpi.com/2413-8851/3/2/46 . Strong centers and incremental transformation are interdependent. **Critical comparison:** the structure we need is a changed *whole*, not a mechanically increased number of rooms.
+
+Observed source statements and our architectural inferences are distinguished above. No text, map geometry or decorative style has been copied from these references.
