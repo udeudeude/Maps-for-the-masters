@@ -1,0 +1,43 @@
+name: Verify bank-set springhouse
+
+on:
+  push:
+    paths:
+      - 'experiments/010-bank-set-springhouse/**'
+      - '.github/workflows/verify-springhouse.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  geometry-and-render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned geometry and renderer
+        run: python -m pip install -r experiments/010-bank-set-springhouse/requirements.txt
+      - name: Run adversarial geometry tests
+        working-directory: experiments/010-bank-set-springhouse
+        run: python -m unittest -v test_geometry.py
+      - name: Regenerate and verify repository is unchanged
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd experiments/010-bank-set-springhouse
+          python build.py
+          git diff --exit-code -- geometry.json stage-01.svg stage-02.svg stage-03.svg
+          python - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree
+          import cairosvg
+          for index in (1,2,3):
+              path=Path(f'stage-{index:02}.svg')
+              ElementTree.parse(path)
+              data=cairosvg.svg2png(url=str(path),output_width=1450)
+              assert len(data)>1000, path
+          print('Three source SVGs rendered successfully.')
+          PY
