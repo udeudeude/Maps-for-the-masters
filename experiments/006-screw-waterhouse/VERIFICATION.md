@@ -8,7 +8,7 @@ Read-back from GitHub returned these **exact local blob hashes** for source, tes
 
 | File | SHA-1 Git blob |
 |---|---|
-| build.py | `4af50f8748d8474a55156f688f8ebaeeef675d4c` |
+| build.py | `ea681e0d38e9ae2ea7bd9d3993da267b6c66bcf4` |
 | test_geometry.py | `80b98a78064350f75ee50dbfae576e14f979e6b7` |
 | stage-03.svg | `d2e7dd490cce418bd3323726c8fa97641110ceb0` |
 | geometry.json | `7c40f5cdb7c57456a4117a489e5c41cf771f02e5` |
