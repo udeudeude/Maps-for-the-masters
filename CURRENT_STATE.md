@@ -2,24 +2,22 @@
 
 Updated: 2026-12-02
 
-**Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. The only meaningful milestones are changes visible in the drawing.
+**Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. Visible drawing and criticism are the milestones.
 
-## Latest drawing: 033 | The Chamber Under the Shoulder
+## Latest drawing: 034 | The Room Beyond the Narrow Turn
 
-**[OPEN THE ACTUAL EDITABLE SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/033-the-chamber-under-the-shoulder/map.svg)**
+**[OPEN THE ACTUAL EDITABLE SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/034-room-beyond-the-narrow-turn/map.svg)**
 
-[Design criticism](experiments/033-the-chamber-under-the-shoulder/EVALUATION.md) · [032 predecessor](experiments/032-the-chamber-behind-the-turn/map.svg) · [028 two-route baseline](experiments/028-the-passage-above-the-court/map.svg)
+[Design criticism](experiments/034-room-beyond-the-narrow-turn/EVALUATION.md) · [033 predecessor](experiments/033-the-chamber-under-the-shoulder/map.svg) · [028 two-route baseline](experiments/028-the-passage-above-the-court/map.svg)
 
-**Verdict: consequential architectural experiment retained; rejected as accomplished pen-and-ink map.** Starting from a *full render* of 032, I redrew both west routes, the chamber, and the whole court/apse structure. The hidden hollow is larger, its opening constricted by opposing rock lips. The southern route sits farther below it, separated by a visible band of solid stone. The built court is compressed and reorganized with an off-axis inner threshold, upper aisle and eastward screen. The upper stair still serves a different approach from the lower doorway. Contours, ink, masonry and steps remain genuine editable SVG.
+**Verdict: a substantial architectural alternative worth retaining; not accomplished ink cartography.** I inspected 033 visually and drew four changes to a complete new composition. In the retained drawing, the cavern turns down from the upper route between a western wall and a continuous eastern rock shoulder, not two free-floating lips. The northern roof folds, the two western approaches remain separated, and the lower way pinches at its own gate. The upper gallery gains a recessed northern bay and doorway; the southern sequence gains a resting recess and a screened approach toward the apse. The drawing is genuine, editable SVG. Its checked final render and GitHub blob match exactly (apart from an irrelevant terminal newline in the local source file).
 
-This is not a wholesale artistic success. The projected rock lips look like dangling strokes instead of one continuous geological shoulder. The left cove hatching turns into a mesh, and the northern roof retains a row of spikes. The compressed court has a more interesting spatial sequence but remains geometrically stiff. Compared with Dyson Logos's [The Caves of Carnage](https://dysonlogos.blog/2023/06/22/the-caves-of-carnage/), stone is still too often indicated by disconnected lines rather than compelling, coherent black-ink mass. Christopher Alexander's perspective rewards the separate approach, threshold and nested centers, but the chamber's edge and the hall's social center are unresolved.
+The rejected third draft added a hanging southern pocket, making the chamber comically pouch-shaped. The retained fourth draft removes that experiment. It still has serious deficiencies: the cave is a bulbous appendage rather than deeply inhabitable shelter; its surrounding pen cuts are too radial; the built rooms remain diagrammatically square. Dyson Logos's [*The Caves of Carnage*](https://dysonlogos.blog/2023/06/22/the-caves-of-carnage/) shows the greater irregularity, darkness and rock continuity this drawing lacks. Christopher Alexander's lens recognizes more related centers and sequences but also exposes the difference between a drawn seat and a convincing place to dwell. Neither is claimed to have judged the artwork.
 
-The locally inspected sequence included the full 032 rendering, 033 composition drafts, a close crop of the mouth, a contour-only version, and several alternate shoulder and court treatments. The floating enclosed tongues and snapping-jaw contour were rejected. This accepted study is about architectural discovery, not a claim of finished cartographic craft.
+## Next artistic move
 
-## Next design move
+1. Draw the chamber's negative-space silhouette from nothing at normal final scale, beginning with shelter and a turn; **do not build another enclosed oval**. Only add rock hatching when the white room reads.
+2. Distinguish geological edges through a few decisive transitions, with ink in contact shadows rather than evenly radiating marks. Keep the fully separate southern approach and its architectural turn.
+3. Re-examine the court without either seat. Shape a place to linger through proportions, edges, sight lines and thresholds; objects alone cannot supply a center.
 
-1. At real map scale, redraw only the upper passage and room's mouth as **continuous, enveloping rock**. No hatch at first. The white turn itself must make shelter and the entrance make sense.
-2. Rebuild its adjacent ink in a few intentionally different close-cut clusters that follow stone masses, not a grille or sunburst. Judge against excellent hand-inked maps at the same display scale.
-3. Reconsider what the new inner court is *for*, by shaping a place worth lingering in rather than adding arbitrary objects to blank floors.
-
-Do not pursue machinery, hydraulic models, optimization systems, new geometry engines or test suites. Dyson Logos and Christopher Alexander are distinct critical lenses, not actual reviewers.
+Do not pursue machinery, hydraulic models, geometry engines, optimization or test suites. Compare drawings at actual display scale. Retain failures only when they reveal a specific next move.
