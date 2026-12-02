@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1590" height="1035" viewBox="0 0 1060 690">
+<title>047 | The Blind Listening Chamber | Engraving Study</title>
+<desc>Original editable pen-and-ink map drawing: upper and lower galleries, an offset descent, a sheltered grotto, a stone bench, and a rock-engaged sanctuary west wall.</desc>
+<rect width="1060" height="690" fill="#fff"/>
+<g fill="none" stroke="#201f1c" stroke-linecap="round" stroke-linejoin="round">
+<!-- principal gallery, a shallower natural roof rather than a level bar -->
+<path stroke-width="2.25" d="M32 172 L65 168 89 172 Q105 164 126 167 L148 163 174 167 202 161 226 165 248 160 271 164 296 158 322 164 346 161 367 165 Q387 162 403 163 L426 166 453 169 Q469 168 484 173 L514 175 541 172 570 175 598 174 Q623 176 644 177 L676 178 Q705 178 729 184 L752 190 781 194 805 202"/>
+<!-- gallery lower wall broken to create a descending entrance -->
+<path stroke-width="2.55" d="M32 291 L59 290 87 294 119 289 146 293 177 289 200 290 225 286 246 288 277 284 303 289 326 284 354 287 379 283 408 288 438 290"/>
+<path stroke-width="2.35" d="M481 290 L509 290 535 293 562 291 592 294 619 293 653 297 678 293 706 299 734 300 761 305 785 310 805 316"/>
+<!-- small offset entry: its left face eventually becomes the cove floor -->
+<path stroke-width="3.1" d="M438 290 Q430 305 435 328 L460 342 Q469 350 467 366 L469 390 Q473 408 492 413 L523 422"/>
+<!-- counter-shoulder protecting the small room, then irregular roof -->
+<path stroke-width="2.85" d="M481 290 Q479 309 495 318 L510 335 Q524 345 524 361 L519 386 Q515 401 523 405"/>
+<!-- an inward chamber enclosed on its east; the entrance is an indirect blind turn -->
+<path stroke-width="2.8" d="M523 405 Q535 395 540 380 L551 370 Q562 363 583 360 L607 358 Q622 353 639 357 L664 357 Q674 354 691 361 L707 371 Q722 379 732 393 L743 408 Q747 425 745 443"/>
+<path stroke-width="2.95" d="M523 422 Q538 442 545 451 Q559 467 579 471 L597 476 Q623 479 647 481 Q666 477 683 480 L708 474 Q732 464 745 443"/>
+<!-- lower gallery is distinct, with a heavy stone stratum in between -->
+<path stroke-width="2.4" d="M32 548 L57 549 82 545 106 550 130 547 154 550 181 544 207 548 236 547 266 543 293 548 321 543 348 546 Q374 544 402 542 L425 543 454 540 Q483 536 505 526 L527 522 Q554 514 577 518 L607 523 Q636 523 656 517 L679 512 Q710 511 730 497 L751 487 Q775 481 798 487 L812 490"/>
+<path stroke-width="2.3" d="M32 626 L62 622 90 624 119 622 146 625 175 621 203 622 231 618 260 621 288 618 318 624 348 618 378 624 407 620 436 622 466 617 495 621 524 616 558 622 583 619 609 623 640 619 667 624 699 619 727 623 754 617 782 622 812 616"/>
+<!-- the sanctuary borrows its western threshold from the oblique rock -->
+<path stroke-width="5.3" stroke-linecap="square" stroke-linejoin="bevel" d="M805 202 L825 218 825 246 M825 294 L811 310 811 383 L818 397 M818 448 L806 462 806 489 817 502 817 554 M817 593 L832 603 L1018 603 L1018 219 L825 218"/>
+<!-- threshold stone returns, recessed rather than floating door symbols -->
+<path stroke-width="2.5" d="M805 316 L827 327 M818 397 L837 399 M818 448 L837 450 M817 554 L835 552 M817 593 L836 592"/>
+<path stroke-width="1.7" d="M812 251 L832 251 M811 289 L832 289 M824 399 L831 404 M825 447 L834 443 M822 555 L834 555 M822 591 L834 591"/>
+<!-- rooms and court, not an entire competing invention -->
+<path stroke-width="3.5" d="M825 354 L916 354 M922 219 L922 290 M922 322 L922 354 M918 354 L918 430 M918 467 L918 518 M818 518 L915 518 M947 518 L1018 518 M924 518 L924 603"/>
+<path stroke-width="2" d="M884 402 l12 -7 12 6 -1 13 -14 6 -11 -9 Z M890 405 l8 -4 5 3 0 7 -9 3 -5 -5 Z M961 561 l13 -7 13 7 -1 13 -13 6 -12 -10 Z"/>
+<!-- small inward-facing seat cut into protected roof, not freestanding furniture -->
+<path stroke-width="2.3" d="M615 357 Q622 369 634 371 L650 368 Q659 368 665 359"/>
+<path stroke-width="1.1" d="M619 362 Q636 377 652 371 M624 367 l-4 8 M638 370 l-2 8 M654 369 l1 7"/>
+<!-- imperfect floor, discrete objects avoid centering a symbol -->
+<path stroke-width="1.2" d="M601 433 l8 -3 4 4 -3 7 -9 1 -3 -5 Z M606 432 l-3 8 M699 448 l7 -3 6 4 -4 8 -8 -2 Z M716 409 q5 -4 8 -2"/>
+<!-- sutures in rock shoulder: describe direction of pressure -->
+<path stroke-width="1.05" d="M492 316 q6 10 17 10 l11 5 M461 344 q-3 15 9 27 M535 383 q4 -10 13 -15 M719 382 q8 9 12 14 M575 463 q12 5 28 4 M679 485 q14 -5 26 -14 M751 488 q14 -9 24 -7"/>
+</g>
+<!-- left return | oblique pressure --><g fill="none" stroke="#282722" stroke-width="1.6" stroke-linecap="round">
+<path d="M427 318 l-18 4"/>
+<path d="M428 328 l-25 5"/>
+<path d="M433 344 l-21 9"/>
+<path d="M438 352 l-24 8"/>
+<path d="M450 354 l-21 17"/>
+<path d="M460 363 l-23 13"/>
+<path d="M463 376 l-24 18"/>
+<path d="M469 391 l-17 16"/>
+<path d="M482 408 l-20 20"/>
+<path d="M493 418 l-17 22"/>
+<path d="M506 419 l-13 27"/>
+<path d="M519 426 l-14 21"/>
+<path d="M532 438 l-17 26"/>
+<path d="M546 456 l-14 22"/>
+<path d="M557 466 l-15 25"/>
+<path d="M575 471 l-9 19"/>
+<path d="M444 333 l-15 -5"/>
+<path d="M466 350 l-13 -7"/>
+<path d="M477 369 l-16 -6"/>
+<path d="M490 393 l-18 -7"/>
+<path d="M520 415 l-15 -8"/>
+<path d="M540 439 l-18 -9"/>
+<path d="M563 464 l-19 -7"/>
+<path d="M579 475 l-17 -6"/>
+</g>
+<!-- right shoulder | entrance hides behind stone --><g fill="none" stroke="#282722" stroke-width="1.45" stroke-linecap="round">
+<path d="M491 301 l16 -9"/>
+<path d="M499 312 l18 -10"/>
+<path d="M509 323 l21 -11"/>
+<path d="M519 334 l23 -14"/>
+<path d="M528 343 l16 -12"/>
+<path d="M527 357 l20 -10"/>
+<path d="M526 369 l21 -8"/>
+<path d="M521 383 l18 -9"/>
+<path d="M520 398 l15 -14"/>
+<path d="M531 405 l16 -13"/>
+<path d="M487 306 l13 -1"/>
+<path d="M503 329 l15 -1"/>
+<path d="M516 347 l21 0"/>
+<path d="M531 375 l17 -5"/>
+<path d="M529 394 l14 -3"/>
+</g>
+<!-- upper chamber stratum | stone above roof --><g fill="none" stroke="#282722" stroke-width="1.5" stroke-linecap="round">
+<path d="M551 365 l-13 -18"/>
+<path d="M558 359 l-15 -19"/>
+<path d="M571 355 l-11 -22"/>
+<path d="M581 355 l-13 -16"/>
+<path d="M592 352 l-12 -21"/>
+<path d="M600 354 l-11 -16"/>
+<path d="M611 352 l-9 -22"/>
+<path d="M620 349 l-13 -17"/>
+<path d="M629 353 l-11 -22"/>
+<path d="M638 352 l-8 -17"/>
+<path d="M647 351 l-13 -20"/>
+<path d="M657 356 l-12 -18"/>
+<path d="M667 354 l-13 -17"/>
+<path d="M677 355 l-9 -21"/>
+<path d="M688 358 l-12 -15"/>
+<path d="M696 360 l-10 -18"/>
+<path d="M704 366 l-12 -20"/>
+<path d="M713 372 l-14 -17"/>
+<path d="M724 381 l-9 -19"/>
+<path d="M731 394 l-11 -17"/>
+<path d="M743 406 l-12 -19"/>
+<path d="M562 340 l17 5"/>
+<path d="M583 336 l15 6"/>
+<path d="M606 334 l14 7"/>
+<path d="M646 337 l16 6"/>
+<path d="M682 341 l16 8"/>
+<path d="M718 372 l16 7"/>
+<path d="M546 345 l-12 -4"/>
+</g>
+<!-- under chamber | unbroken bed, crossing strata --><g fill="none" stroke="#282722" stroke-width="1.35" stroke-linecap="round">
+<path d="M554 471 l-12 22"/>
+<path d="M566 475 l-11 24"/>
+<path d="M579 479 l-12 25"/>
+<path d="M588 480 l-10 21"/>
+<path d="M601 485 l-14 24"/>
+<path d="M614 486 l-12 19"/>
+<path d="M628 488 l-11 20"/>
+<path d="M639 488 l-11 24"/>
+<path d="M652 489 l-11 20"/>
+<path d="M665 488 l-8 23"/>
+<path d="M675 483 l-9 22"/>
+<path d="M689 480 l-10 25"/>
+<path d="M701 475 l-9 26"/>
+<path d="M717 471 l-12 22"/>
+<path d="M729 462 l-10 26"/>
+<path d="M741 452 l-8 22"/>
+<path d="M753 444 l-8 27"/>
+<path d="M567 496 l16 5"/>
+<path d="M594 503 l20 6"/>
+<path d="M629 505 l17 7"/>
+<path d="M666 505 l17 4"/>
+<path d="M710 493 l17 7"/>
+<path d="M734 471 l17 6"/>
+</g>
+<!-- between gallery and refuge | bedding fold --><g fill="none" stroke="#282722" stroke-width="1.0" stroke-linecap="round">
+<path d="M531 521 l-17 -19"/>
+<path d="M541 519 l-11 -14"/>
+<path d="M558 515 l-14 -18"/>
+<path d="M575 519 l-15 -17"/>
+<path d="M588 519 l-12 -17"/>
+<path d="M604 524 l-16 -19"/>
+<path d="M621 525 l-11 -15"/>
+<path d="M642 520 l-13 -13"/>
+<path d="M657 518 l-8 -12"/>
+<path d="M671 513 l-7 -13"/>
+<path d="M685 516 l-10 -17"/>
+<path d="M698 511 l-12 -11"/>
+<path d="M716 508 l-14 -13"/>
+<path d="M739 498 l-15 -13"/>
+<path d="M762 486 l-9 -14"/>
+<path d="M528 508 l-10 4"/>
+<path d="M550 509 l-6 5"/>
+<path d="M612 512 l-10 3"/>
+<path d="M645 512 l-8 6"/>
+<path d="M698 496 l-12 8"/>
+</g>
+
+<g fill="none" stroke="#55534c" stroke-width="1.15" stroke-linecap="round">
+<path d="M117 341 Q166 328 208 344 Q241 352 264 339 M274 347 Q310 358 343 344"/>
+<path d="M304 414 Q347 397 386 418 l27 18"/>
+<path d="M527 313 Q570 301 599 313 L618 308 Q647 303 672 321"/>
+<path d="M554 500 Q591 489 622 501 Q658 493 691 500"/>
+<path d="M687 331 Q717 329 754 359"/>
+<path d="M365 507 Q416 494 454 501"/>
+</g>
+
+<!-- manually cut pressure knots on the inward shoulder -->
+<g stroke="#292823" fill="none" stroke-linecap="round" stroke-width="1.45">
+<path d="M484 327 l17 -8"/><path d="M492 337 l15 -10"/><path d="M496 346 l19 -13"/><path d="M506 350 l14 -10"/><path d="M514 358 l17 -12"/>
+<path d="M513 371 l15 -13"/><path d="M506 388 l14 -10"/><path d="M505 396 l11 -12"/><path d="M503 402 l13 -6"/>
+<path d="M496 338 l12 7"/><path d="M503 347 l14 8"/><path d="M508 359 l14 7"/><path d="M513 377 l8 8"/>
+<path d="M441 332 l-17 5"/><path d="M449 343 l-19 10"/><path d="M453 357 l-18 14"/><path d="M456 369 l-16 15"/>
+<path d="M468 384 l-18 20"/><path d="M470 396 l-17 24"/><path d="M484 408 l-15 22"/>
+<path d="M426 354 l14 6"/><path d="M434 369 l15 6"/><path d="M449 393 l13 4"/><path d="M458 410 l16 7"/>
+</g>
+<!-- upper rock laminated in short families; reserve two uninked fault seams -->
+<g stroke="#292823" fill="none" stroke-linecap="round" stroke-width="1.55">
+<path d="M552 344 l12 -10"/><path d="M566 343 l11 -13"/><path d="M578 346 l12 -10"/><path d="M592 346 l11 -9"/><path d="M604 347 l12 -12"/>
+<path d="M561 331 l13 9"/><path d="M574 329 l16 10"/><path d="M588 329 l13 12"/><path d="M601 328 l12 10"/>
+<path d="M624 348 l14 -11"/><path d="M638 349 l12 -14"/><path d="M651 349 l12 -10"/><path d="M666 353 l12 -13"/><path d="M678 352 l15 -8"/>
+<path d="M626 332 l17 10"/><path d="M641 330 l16 11"/><path d="M660 329 l14 13"/><path d="M676 333 l13 13"/>
+<path d="M707 355 l-13 -16"/><path d="M719 361 l-15 -14"/><path d="M725 371 l-13 -11"/><path d="M737 382 l-13 -12"/>
+</g>
+<!-- the floor edge is a short, layered broken slab, with a pale central seam -->
+<g stroke="#292823" fill="none" stroke-linecap="round" stroke-width="1.5">
+<path d="M562 480 l13 8"/><path d="M576 484 l14 11"/><path d="M589 484 l17 12"/><path d="M603 488 l15 11"/><path d="M617 488 l12 9"/><path d="M635 489 l10 11"/>
+<path d="M565 495 l14 -7"/><path d="M578 506 l18 -8"/><path d="M596 509 l15 -10"/><path d="M612 510 l14 -7"/><path d="M631 513 l17 -10"/>
+<path d="M679 493 l15 -11"/><path d="M693 491 l18 -12"/><path d="M709 487 l14 -15"/><path d="M722 485 l15 -15"/><path d="M731 480 l16 -12"/>
+<path d="M687 505 l17 -9"/><path d="M702 510 l16 -13"/><path d="M718 504 l18 -16"/>
+</g>
+<g stroke="#625f55" fill="none" stroke-linecap="round" stroke-width=".95">
+<path d="M539 328 Q575 309 609 316"/><path d="M614 314 Q641 305 662 318"/>
+<path d="M555 498 Q575 493 595 505"/><path d="M610 508 Q623 502 643 507"/>
+<path d="M680 506 Q704 499 723 486"/>
+</g>
+
+<g fill="none" stroke="#2b2925" stroke-width="1.2" stroke-linecap="round">
+<path d="M751 413 l16 -10"/><path d="M754 422 l18 -9"/><path d="M750 436 l24 -10"/><path d="M753 451 l21 -10"/>
+<path d="M763 408 l13 8"/><path d="M755 427 l19 8"/><path d="M763 443 l12 7"/>
+<path d="M779 363 l16 -4"/><path d="M777 376 l15 -4"/><path d="M781 389 l12 -6"/>
+</g>
+</svg>
