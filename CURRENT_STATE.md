@@ -2,6 +2,24 @@
 
 Updated: 2026-12-02
 
+**Design, not engineering.** Decision 0003 governs. The seven-day pilot judges visible artistic development, not output volume.
+
+## Latest focused study: 046 | The Chamber Beyond the Counterturn
+
+**[OPEN DIRECT EDITABLE 046 SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/046-the-chamber-beyond-the-counterturn/map.svg)**
+
+[046 ink criticism](experiments/046-the-chamber-beyond-the-counterturn/EVALUATION.md) · [046 contour-first proof](experiments/046-the-chamber-beyond-the-counterturn/outline.svg) · [045 previous fragment](experiments/045-the-ledge-beyond-the-turn/map.svg) · [041 strongest complete-map comparator](experiments/041-the-wall-borrowed-from-the-hill/map.svg) · [042 earlier alternative](experiments/042-the-quiet-in-the-fold/map.svg)
+
+**This session:** Inspected the actual 045 rendering, 041 and 042 complete-map rendered proofs, and original Dyson Logos cave and dungeon drawings. Drew and inspected a first contour and inked version; rejected it because its room still hung from the main gallery. Redrew the complete cove/rock/sanctuary-wall fragment as a counterturn, with the small chamber becoming an indirect through-route to the lower sanctuary gate. Rendered and inspected the uninked second contour, then two ink impressions. The retained ink study is original editable vector artwork. The final published source matches the locally rendered artwork byte-for-byte after the final newline.
+
+**Visible discovery:** Changing a dangling offshoot to an indirect route creates a clearer architectural relationship between public gallery, turning entry, sanctuary threshold, and resting ledge. But it does **not** automatically produce a sheltered positive room. The widened passage still reads as a corridor, and the dark hatch knots remain visually detached from the stone.
+
+**Verdict:** Retain 046 for analysis only; **reject promotion**. 041 remains the stronger whole-map comparator. Adding marks has not solved the picture. These explicit rejections are part of the pilot, not evidence that the standard is being met.
+
+**Next:** Compose a small convex sheltered white room *before* designing its route; put a convincing seat into its protected face, and offset the entry behind a broad stone shoulder. Do not ink until the uninked miniature reads as a place. Then compose one continuously integrated geological hatch field, not several mechanically repetitive neighborhoods, and test it at whole-map reduction against 041.
+
+---
+
 **Design, not engineering.** Decision 0003 governs. Judge drawings visually, not by path or commit counts.
 
 ## Latest focused study: 045 | The Ledge Beyond the Turn
