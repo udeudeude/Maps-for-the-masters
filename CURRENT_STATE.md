@@ -2,28 +2,28 @@
 
 Updated: 2026-12-02
 
-**Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. Visible drawings, not technical activity, establish progress. No experiment has been accepted as finished cartography.
+**Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. Visible drawings establish progress; no experiment has been accepted as finished cartography.
 
-## Latest: 028 | The Passage Above the Court
+## Latest drawing study: 029 | The Broken Rock Beds
 
-**[OPEN THE ACTUAL EDITABLE SVG ARTWORK](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/028-the-passage-above-the-court/map.svg)**
+**[OPEN THE ACTUAL EDITABLE SVG ARTWORK](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/029-the-broken-rock-beds/map.svg)**
 
-[Specific design criticism](experiments/028-the-passage-above-the-court/EVALUATION.md)
+[Design criticism](experiments/029-the-broken-rock-beds/EVALUATION.md) · [Retained architectural reference, 028](experiments/028-the-passage-above-the-court/map.svg)
 
-**VERDICT: RETAIN AS ARCHITECTURAL PROGRESS; REJECT AS FINISHED CARTOGRAPHY.**
+**VERDICT: 029 REJECTED AS A CARTOGRAPHIC IMPROVEMENT. RETAIN 028 AS THE ARCHITECTURAL BASELINE.**
 
-Comparing the actual rendered 027 drawing with the revised drawing exposed a deeper failure than imperfect hatching: the supposed concealed northern approach crossed the solid north wall and extended a cave boundary into the court. The separate route did not truly arrive anywhere. In 028 it rises into a thin rock passage *outside* the north wall and reaches the northern stair. The long main approach now enters a narrow western vestibule through the old western opening; a new, **off-axis second threshold** leads into the larger inner court. The concealed route bypasses that threshold. The two routes finally have different architectural consequences. The ill-defined, cartoonlike freestanding cave sill was deleted. The wedge's pen cuts are more open.
+I rendered and visually compared the actual 028 map with multiple hand-redrawn studies of its cove and upper passage. Version 029 changes both natural contours, the stone edge and pen-cut clusters, and the throat leading to the northern stair, all as editable SVG paths. The strongest retained variant uses a faceted margin and patches of interlocking cuts. However, the crosshatching now reads as a zipper or fence along the roof. Smoother round variants created a cartoon mushroom-cap silhouette; a solid-ink ridge became an eyebrow. Those were worse and were not committed. 029 has neither solved stone material nor created a stronger natural spatial center. It is an observed failure, not technical progress dressed as design.
 
-**Still inadequate:** The high passage looks too much like two nearly parallel rails; the upper cavern contour is angular and unconvincing as geological form. North and south wall hatching remains typographic / procedural instead of attentive ink. The vestibuled sequence is more interesting but spare, while the eastern apse has an unearned central fixture. The composition is significantly stronger than 027, not masterful cartography.
+**Still worth keeping from 028:** The lower route reaches the west vestibule before turning through the off-axis inner doorway. The upper route enters by the northern stair, bypassing that threshold. The quiet court and eastern apse remain legible. These are architectural gains, regardless of the failed ink studies.
 
 ## Next drawing move
 
-1. **Preserve** the two different arrival sequences, the west vestibule, the southern offset inner gate, and the still inner court.
-2. At map scale, **redraw the upper stone passage and the transition out of the cavern** so the white corridor feels incised through real irregular bedrock rather than ruled across a diagram.
-3. Judge both the local incision and the full composition visually before deciding anything else. Do not add technical systems, new rooms, furniture, symbols, or simulated complexity.
+1. Redraw the entire upper route **from blank white-space shapes**, not by repeatedly correcting the inherited roof path. Compose a lower branch, a genuinely held cove, a narrowing departure, and the stair landing as related negative spaces. Decide whether each place is distinct without hatching.
+2. Make the outside rock **coherent masses** rather than adding decorative spikes. Only introduce local pen cuts after the contours hold at both map scale and a close crop.
+3. Compare against 028, 029, and excellent hand-drawn cartography. Reject anything that still resembles rails, a zipper, a mushroom, or a fenced strip.
 
 ## Previous drawings
 
-[027 The Sill in the Shelter](experiments/027-the-sill-in-the-shelter/map.svg) · [026 The Stone Between Two Ways](experiments/026-stone-between-two-ways/map.svg) · [025 The Fold Behind the Wall](experiments/025-the-fold-behind-the-wall/map.svg) · [024 The Inkbed Rehearsal](experiments/024-the-inkbed-rehearsal/map.svg)
+[028 The Passage Above the Court](experiments/028-the-passage-above-the-court/map.svg) · [027 The Sill in the Shelter](experiments/027-the-sill-in-the-shelter/map.svg) · [026 The Stone Between Two Ways](experiments/026-stone-between-two-ways/map.svg) · [025 The Fold Behind the Wall](experiments/025-the-fold-behind-the-wall/map.svg)
 
-Every report begins with the direct SVG link. Dyson Logos and Christopher Alexander are distinct critical lenses, not personal reviewers.
+Every report begins with the direct SVG link. Dyson Logos and Christopher Alexander serve as distinct critical lenses, not personal reviewers.
