@@ -2,7 +2,21 @@
 
 Updated: 2026-12-02
 
-**Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. Visible quality, not quantities, determines promotion.
+**Design, not engineering.** Decision 0003 governs. Judge drawings visually, not by path or commit counts.
+
+## Latest focused study: 045 | The Ledge Beyond the Turn
+
+**[OPEN THE DIRECT EDITABLE 045 SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/045-the-ledge-beyond-the-turn/map.svg)**
+
+[045 adversarial design evaluation](experiments/045-the-ledge-beyond-the-turn/EVALUATION.md) · [044 previous study](experiments/044-the-refuge-between-strata/map.svg) · [041 best whole-map comparator](experiments/041-the-wall-borrowed-from-the-hill/map.svg) · [042 alternative](experiments/042-the-quiet-in-the-fold/map.svg)
+
+045 tests a substantially smaller cove, an indirect descending entry, a wall-engaged masonry return, a rock-adjacent ledge and multiple selectively cross-cut ink fields. Three uninked and three inked candidates were locally rendered and visually inspected; several were rejected. The exact final committed SVG was rendered. For comparison, 044's actual main SVG contour paths were visually reconstructed and inspected, but the complete previous 044 ink was **not** available as a local raster proof; do not claim otherwise.
+
+**Verdict: reject promotion.** The cove still resembles a pendant pocket, the upper shoulder an elongated peninsula, the ledge is not convincing as a resting edge, and the pen cuts remain too detached and repetitive. The junction cannot displace 041 as the whole-map comparator. Its useful discovery is the scale reduction and sharper turn, but no decisive design breakthrough.
+
+**Next:** Start with a small asymmetric protected floor and *two independent, deep stone faces* rather than a deformable continuous bank. Relocate the gate to the side, so approach and entry turn back toward the small room. Prove enclosure in an uninked, small-size view before spending any ink. Draw one intensely composed local hatching patch at proper print scale rather than spreading regular cuts everywhere.
+
+---
 
 ## Latest focused study: 044 | The Refuge Between Strata
 
