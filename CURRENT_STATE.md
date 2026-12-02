@@ -4,7 +4,31 @@ Updated: 2026-12-02
 
 **Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. The criterion is the quality of the visible drawing, not path counts.
 
-## Latest whole-map design study: 040 | The Fold Beneath the Bell
+## Latest whole-map drawing study: 041 | The Wall Borrowed from the Hill
+
+**[OPEN THE EXACT EDITABLE 041 SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/041-the-wall-borrowed-from-the-hill/map.svg)**
+
+[041 criticism](experiments/041-the-wall-borrowed-from-the-hill/EVALUATION.md) · [040 previous whole-map study](experiments/040-the-fold-beneath-the-bell/map.svg) · [039 cove experiment](experiments/039-cove-after-the-turn/map.svg)
+
+041 redraws the **entire architecture/rock junction** and the neighboring map rather than grafting a decorative patch onto 040. Two approaches connect by a clearly white crooked fissure; the upper stone chamber opens to a deeply recessed gate; the sanctuary's western wall changes direction around a rock-backed seat and meets a second lower gate. Northern chambers step away from one another, the central court has an off-axis well, and the southern service gallery contains a hidden stair.
+
+The complete drawing was rendered and visually inspected at map scale in three local revisions. A zoomed crop of the western masonry/rock contact was inspected. The final GitHub SVG was read back and found identical to the rendered source. Thousands of individually editable ink cuts produce stronger positive stone mass than 040, but **more marks are not proof of finer draftsmanship**.
+
+**Dyson Logos lens:** The figure-ground is clearer and the building/cave connection richer. The hatching still forms monotonous diagonal neighborhoods, the roof is too smooth, and the long south bank remains a strip instead of a particular geological form. Against [his actual cave cartography](https://dysonlogos.blog/2023/09/25/index-card-dungeon-caves-1/), the ink remains under-composed.
+
+**Christopher Alexander lens:** Arrivals, gate recesses, court, subordinate rooms and apse begin to form nested centers. Yet the cave chamber is still too much an open bowl and the little pond is a symbol rather than an enclosed place. The long southern approach lacks a compelling event. Neither critic personally reviewed the drawing.
+
+**Verdict:** 041 is a substantial, useful whole-map redesign. Retain it as a comparison study; **do not declare it finished or superior in every respect to 040**. The stone mass is stronger, but the accumulated hatch is still too patterned and the room of refuge unconvincing.
+
+### Next design move
+
+1. Recompose an actual side-cove by moving the chamber's rock contours so that a narrow turn opens into a *held* small place. Do not draw an oval or a symbol and call it refuge.
+2. Engrave a limited stone field with genuinely hand-composed short cuts, intersecting dark knots, long fractures and negative white seams. Reject grass, combs and homogeneous texture.
+3. Render the exact complete revised SVG and compare it at practical map scale, including with 040/041 and Dyson Logos's originals. Judge visible design, not code or path counts.
+
+---
+
+## Previous whole-map design study: 040 | The Fold Beneath the Bell
 
 **[OPEN THE EDITABLE 040 SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/040-the-fold-beneath-the-bell/map.svg)**
 
