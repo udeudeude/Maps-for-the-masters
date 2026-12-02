@@ -2,26 +2,26 @@
 
 Updated: 2026-12-01
 
-**DESIGN, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. No finished map has been accepted. Only visual drawings, not technical output, establish progress.
+**This is a DESIGN project, not an engineering project.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. No finished map has been accepted. Drawings, scrutinized at actual viewing scale, are the evidence.
 
-## Latest: 022 | At the Blind Door
+## Latest: 023 | Three White Junctions
 
-**[OPEN THE ACTUAL EDITABLE SVG ARTWORK](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/022-at-the-blind-door/map.svg)**
+**[OPEN THE ACTUAL EDITABLE SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/023-three-white-junctions/map.svg)**
 
-[Reference observation, redrawn by eye as SVG](experiments/022-at-the-blind-door/reference-study.svg) · [Design criticism](experiments/022-at-the-blind-door/EVALUATION.md)
+[Specific design criticism](experiments/023-three-white-junctions/EVALUATION.md)
 
-**VERDICT: RETAIN as exploratory drawing practice; REJECT as finished cartography.**
+**VERDICT: retain as exploratory ink/material study; reject as finished cartography.**
 
-I visually inspected the actual drawing from 021 and examined the user's supplied Dyson Logos map, specifically a native 50 × 50 pixel hatching junction (x175–224, y366–415). I redrew that junction with editable paths. I then drew an original small room corner and blind doorway. The first ink masses looked like spearheads; a second drawing returned to individual pen cuts; a third removed most crossings that resembled barbed wire. These visual candidates were rendered and inspected.
+I opened and visually inspected 022's actual vector artwork and compared it with the user's reference map, including its x175–224, y366–415 hatching fragment. The 022 northwest corner looks like crossed branches; the west side looks like a fence. Rather than add another room or a new mechanism, I drew three adjacent approximately 25-unit material patches in original editable SVG, directly composing *white channels* inside dark stone. The patches are not three repeated tiles; they pass through a descending fork, a diagonal middle release, and a near-vertical eastern crevice.
 
-The original room corner establishes an architectural threshold better than the detached 021 strip. But the new hatching still reads as feathers, twigs and a fence; the top has poor density relationships; and the blind doorway is too inconsequential to form a center. The reference reconstruction fails most tellingly where its upper strokes make one black knot instead of shaping a forked white channel. Our central challenge remains **artistic judgment over black-and-white negative space at small scale**, not a lack of geometry or software.
+Two drawn revisions were rendered and inspected both enlarged and at native scale. The revised piece holds a more intentional black/white rhythm and resolves some of 022's accidental black knots. At the same time it exposes another serious weakness: broad featureless black surfaces and nearly geometric white cuts make the study resemble stained glass or linocut rather than fine cartographic penwork. The difference from the reference remains substantial. Its material centers are visually related, but it has **no architectural threshold or destination**.
 
 ## Next design action
 
-Draw only two or three adjacent **25-pixel black-and-white material patches**, beginning with their white centers, and connect them only where the white channels genuinely belong together. Compare each at **native scale** to the source before enlarging. Work particularly on the failed black knot and the lower west-wall fence. No new room, tool, engine, or validation apparatus.
+Revisit the northwest room corner of 022. Recompose only one 25-unit patch around its wall, this time using *black* individually tapered pen cuts to preserve the white fork found in 023. Do **not** paste in the entire material strip or multiply new features. Inspect the resulting complete room at map scale. If the ink looks like decoration, reject and redraw. Only then determine whether the blind doorway needs a new architectural identity.
 
-## Earlier work
+## Prior drawings
 
-[021 White Channels in a Stone Neck](experiments/021-white-channels-stone-neck/) · [020 Ink Gathers at the Corner](experiments/020-ink-gathers-at-corner/) · [019 Northwest Ink Corner](experiments/019-northwest-ink-corner/) · [018 Stone Around the Room](experiments/018-stone-around-room/)
+[022 At the Blind Door](experiments/022-at-the-blind-door/map.svg) · [021 White Channels in a Stone Neck](experiments/021-white-channels-stone-neck/map.svg) · [020 Ink Gathers at the Corner](experiments/020-ink-gathers-at-corner/map.svg) · [019 Northwest Ink Corner](experiments/019-northwest-ink-corner/map.svg) · [018 Stone Around the Room](experiments/018-stone-around-room/map.svg)
 
-In all reports, link directly to viewable SVG artwork first. Judge drawing, not technical output.
+In every report, link directly to the actual SVG first. Progress is judged by visible artistic and architectural quality, not technical metrics.
