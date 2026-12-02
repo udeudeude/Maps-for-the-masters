@@ -4,7 +4,7 @@
 <rect x="0" y="0" width="1000" height="640" fill="white"/>
 <!-- ONE ROOF, NOT A ROW OF OUTLINED SPIKES. Heavy accents fall where stone changes direction. -->
 <g id="upper-outer-cliff" stroke="#171717" fill="none" stroke-linecap="round" stroke-linejoin="round">
- <path stroke-width="2.7" d="M35 167 Q53 164 68 157 L87 161 104 151 124 155 140 149 Q152 155 166 151 L182 157 197 151 210 153 224 143 240 148 Q254 142 267 148 L285 152 298 155 317 157 334 169 348 165 367 174 386 178 402 186 423 184 439 176 453 165 472 159 487 150 508 145 528 142 541 141 558 138 577 141 589 138 606 140"/>
+ <path stroke-width="2.7" d="M35 167 Q53 164 68 157 L87 161 104 151 124 155 140 149 Q152 155 166 151 L182 157 197 151 210 153 224 143 240 148 Q254 142 267 148 L285 152 298 155 317 157 334 169 348 165 367 174 386 178 402 186 423 184 439 176 453 165 472 159 487 150 508 145 528 151 548 160"/>
  <path stroke-width=".7" stroke="#888" d="M94 157 l14 0 M183 161 l10 -2 M332 150 l8 -3 M458 146 l9 -3"/>
 </g>
 <!-- SOUTH BANK OF UPPER WAY: follow the rock around a deep white hollow before bending back to the eastern gallery. -->
@@ -120,9 +120,9 @@
 <g id="roof-ink" stroke="#1b1b1b" stroke-linecap="round" fill="none">
  <g stroke-width="1.2"><path d="M84 157 l-10 -18 M91 161 l-19 -7 M113 153 l-4 -18 M123 155 l-13 -10 M157 154 l-5 -17 M174 155 l7 -14 M218 143 l11 -17 M234 146 l12 -16"/>
  <path d="M322 159 l-7 -16 M333 170 l4 -18 M343 165 l11 -19 M366 174 l-1 -18 M374 176 l12 -18 M387 179 l4 -18 M402 186 l10 -17 M419 184 l7 -13"/>
- <path d="M455 163 l7 -16 M468 160 l10 -12 M485 151 l4 -16 M522 143 l-2 -15 M548 142 l7 -16 M583 143 l8 -15"/></g>
- <g stroke-width=".75"><path d="M73 156 l-5 -10 M193 160 l9 -6 M293 161 l-6 -9 M357 173 l-3 -7 M396 191 l9 -4 M439 185 l9 -8 M494 156 l10 -8 M563 150 l9 -4"/></g>
- <g stroke-width="1.05"><path d="M112 156 l-14 -7 M165 149 l-3 -14 M241 150 l7 -11 M330 168 l-9 -12 M395 180 l3 -13 M462 165 l-12 -6 M575 139 l-8 -12"/></g>
+ <path d="M455 163 l7 -16 M468 160 l10 -12 M485 151 l4 -16 M522 147 l-2 -15 M541 154 l7 -11"/></g>
+ <g stroke-width=".75"><path d="M73 156 l-5 -10 M193 160 l9 -6 M293 161 l-6 -9 M357 173 l-3 -7 M396 191 l9 -4 M439 185 l9 -8 M494 156 l10 -8 M531 150 l8 -5"/></g>
+ <g stroke-width="1.05"><path d="M112 156 l-14 -7 M165 149 l-3 -14 M241 150 l7 -11 M330 168 l-9 -12 M395 180 l3 -13 M462 165 l-12 -6 M540 157 l-6 -12"/></g>
 </g>
 <!-- West side stone: clustered hatching that breaks before reaching the traversable floor. -->
 <g id="room-shoulder-hatching" fill="none" stroke="#202020" stroke-linecap="round">
@@ -141,7 +141,7 @@
   <path d="M204 262 l-17 1 M210 285 l-18 8 M219 335 l-18 -1 M247 384 l-13 7 M267 390 l-13 7 M291 397 l-8 12 M305 394 l-2 13 M327 393 l10 12 M347 394 l9 13 M393 387 l17 8 M429 351 l9 15"/>
  </g>
 </g>
-<!-- Counter-direction cuts and narrow ink wedges identify three different rock masses: throat, bed, south pocket. -->
+<!-- Counter-direction cuts and narrow ink wedges identify three different rock masses: throat, bed, eastward shoulder. -->
 <g id="concentrated-geological-ink" fill="none" stroke="#171717" stroke-linecap="round" stroke-linejoin="round">
  <g stroke-width="1.38">
   <path d="M200 250 l-15 10 M206 258 l-15 14 M210 268 l-18 14 M211 279 l-15 16 M205 292 l-17 12 M206 309 l-15 11 M207 319 l-14 14"/>
