@@ -2,22 +2,26 @@
 
 Updated: 2026-12-02
 
-**Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. Artistic and architectural judgment, rather than programmatic success, determines acceptance.
+**Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. Artistic and architectural judgment, not technical completion, decides what survives.
 
-## Latest drawing: 031 | The Shallow Cove
+## Latest drawing: 032 | The Chamber Behind the Turn
 
-**[OPEN THE ACTUAL EDITABLE SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/031-the-shallow-cove/map.svg)**
+**[OPEN THE ACTUAL EDITABLE SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/032-the-chamber-behind-the-turn/map.svg)**
 
-[Design criticism](experiments/031-the-shallow-cove/EVALUATION.md) · [030 retained architectural study](experiments/030-the-cove-behind-the-bend/map.svg) · [028 architectural baseline](experiments/028-the-passage-above-the-court/map.svg)
+[Design criticism](experiments/032-the-chamber-behind-the-turn/EVALUATION.md) · [031 rejected study](experiments/031-the-shallow-cove/map.svg) · [030 architectural cove study](experiments/030-the-cove-behind-the-bend/map.svg) · [028 two-route baseline](experiments/028-the-passage-above-the-court/map.svg)
 
-**Verdict: 031 is rejected as an improvement, but retained as meaningful drawing practice. 030 remains the more promising cove composition, though neither is finished cartography.**
+**Verdict: retain 032 as a useful architectural experiment, not as finished or superior cartography.** The new small protected room has been carved into the stone *beside* the upper turning passage, replacing the nearly vanished shallow cove of 031. The narrow entrance is distinct from the chamber's inner white center. The version with intersecting throat contours was discarded. The previous upper hatching that would cross the new room was removed; the retained local ink is individually editable. The west vestibule, offset inner entrance, northern stair, court and apse are preserved to expose rather than conceal the drawing's continued architectural imbalance.
 
-I drew successive alternate negative spaces and ink beds for the upper route. A swollen detached chamber was rejected; an excessively hatched stone wedge became a tartan texture; the final shallow chamber avoids the animal-head roof profile of 030 but destroys the protected spatial center. The west vestibule, displaced threshold, northern stair, wide court, and apse remain substantially inherited from 028. The new heavier stone hatching is still overly regular. The court is much too visually dominant. The drawing shows that linework cannot repair a weak relationship between adjacent positive and negative spaces.
+The structural drawing was rendered and inspected in iterations before committing, but the complete GitHub SVG, including inherited stone marks, has not been raster-rendered in the local environment. The committed vector source was fetched back from GitHub for verification. Do not confuse a stronger small void with a successful map.
+
+**Dyson Logos lens:** the tucked opening provides more exploration than a shallow bulge, yet the perimeter is too polygonal, much stone texture remains disconnected, and the rectilinear court still looks more convincing than the natural carving. Compare the actual contours and ink masses in [Caves of Carnage](https://dysonlogos.blog/2023/06/22/the-caves-of-carnage/).
+
+**Christopher Alexander lens:** a discernible sheltered inner center now exists, but its size and the surrounding huge bare court do not form a convincing hierarchy of adjacent centers. The architectural sequence remains incomplete.
 
 ## Next design move
 
-1. Draw a *single small side chamber* from the inside out as compelling white space carved into a **contiguous stone mass**, no hatching at first; it must have a constricted, bent entrance and a real inner center.
-2. Reject any chamber that looks appended or object-shaped. At actual map scale, test whether a traveler would recognize a place to pause as distinct from the route past it.
-3. Only then cut connected, irregular pen marks into the surrounding stone, retaining small deliberate white fissures. Revisit the excessive court scale before adding further decoration.
+1. Enlarge and redraw the newly discovered hidden room *at genuine map scale* as an asymmetrical white interior behind a substantial rock shoulder. Do not hatch until the contour itself convinces, and do not accept a decorative octagon.
+2. Reinspect the entire composition with this room in place. The court may need a drastic reduction or subdivision, not more incidental floor scratches.
+3. Build contiguous stone bodies through hand-placed clusters of pen cuts around deliberately reserved fissures. Compare them with excellent printed hand-inked maps; reject isolated fence-like stripes.
 
-This is a design project. No new geometry machinery or tests. Dyson Logos and Christopher Alexander remain distinct critical lenses, not personal judges.
+No new drawing engine, optimization system, or software test work. Dyson Logos and Christopher Alexander are distinct critical lenses, not judges who were consulted.
