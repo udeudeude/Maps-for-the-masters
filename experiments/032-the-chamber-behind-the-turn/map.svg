@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="790" viewBox="12 75 685 424"><title>032 | The Chamber Behind the Turn</title><desc>A new, separately editable small sheltered room cut into the eastern stone of the upper turning passage. The main upper and lower routes, offset inner threshold, and court are inherited; the north passage contour, bent room entrance and adjoining pen cuts are newly composed. Working architectural study, not finished cartography.</desc><rect x="0" y="0" width="720" height="540" fill="white"/><g id="lower-approach" fill="none" stroke="#161616" stroke-linejoin="round" stroke-linecap="round"><path stroke-width="2.25" d="M28 309 Q44 305 59 300 L76 302 Q89 288 106 291 L123 282 146 283 Q157 276 172 279 L191 276 Q206 280 219 276 L236 281 257 277 Q269 280 286 278"/><path stroke-width="2.05" d="M28 362 Q49 350 64 354 L84 346 103 348 Q117 340 130 346 Q148 354 166 347 L186 349 Q201 344 217 350 Q236 344 250 348 L268 337 286 339"/><path stroke-width=".8" d="M67 310 l13 -5 8 1 M116 337 l13 -4 9 2 M224 286 l13 2 M248 337 l11 -6"/></g><g id="masonry-outer-contours" fill="none" stroke="#111" stroke-linejoin="miter" stroke-linecap="square" stroke-width="3.8"><path d="M286 181 L337 181 379 181 M412 181 L454 181 512 181 585 181"/><path d="M286 181 L286 232 286 278 M286 339 L286 377 286 423"/><path d="M286 423 L352 423 409 423 473 423 529 423 585 423"/><path d="M585 181 L585 248 M585 354 L585 423"/></g><g id="masonry-inside-chisel" fill="none" stroke="#646464" stroke-width=".8" stroke-linecap="square"><path d="M293 187 H376 M415 187 H578 M293 187 V272 M293 344 V416 M293 416 H579 M579 187 V245 M579 358 V416"/></g><g id="northern-stair" fill="none" stroke="#171717" stroke-linecap="square"><path stroke-width="2.4" d="M379 181 L379 170 383 168 M412 181 L412 170 408 168"/><path stroke-width="1" d="M380 165 H410 M382 159 H408 M384 153 H406"/><path stroke-width=".8" d="M385 169 V179 M406 169 V179"/><path stroke-width=".65" d="M382 194 H408 M383 199 H407"/></g><g id="main-west-threshold" fill="none" stroke="#151515" stroke-linecap="square"><path d="M286 278 L276 278 272 286 272 293 M286 339 L277 339 273 333 273 324" stroke-width="2.7"/><path d="M273 291 l-7 3 M273 326 l-7 -3 M286 284 h11 M286 333 h11" stroke-width="1.2"/><path d="M305 289 v37 M309 291 v34" stroke-width=".7"/></g><g id="west-vestibule-and-off-axis-inner-threshold" fill="none" stroke-linecap="square" stroke-linejoin="miter">
+<!-- The lower entrance enters a deep, narrow vestibule. The north stair arrives on the far side. -->
+<g stroke="#131313" stroke-width="3.5">
+<path id="high-pier" d="M366 181 L366 240 366 295 366 343"/>
+<path id="low-pier" d="M366 385 L366 423"/>
+</g>
+<g stroke="#686868" stroke-width=".78"><path d="M374 188 L374 334 M374 392 L374 414"/></g>
+<g stroke="#171717"><path stroke-width="1.65" d="M366 343 l-9 3 -2 5 M366 385 l-8 -5 -2 -6"/>
+<path stroke-width="1" d="M374 337 h-10 M374 389 h-10 M379 352 v24 M383 356 v17"/></g>
+<g stroke="#777" stroke-width=".54" stroke-linecap="round" stroke-linejoin="round">
+<path d="M328 345 l11 -2 3 3 M342 353 l12 0 M335 362 l15 -2 M348 373 l9 -3 M390 361 l12 1 M392 375 l16 -1 M405 354 l12 -1"/>
+</g>
+</g><g id="apse-built-bay" stroke="#151515" fill="none" stroke-linejoin="round" stroke-linecap="square"><path stroke-width="3.8" d="M585 248 L607 248 Q633 249 647 267 Q662 285 660 303 Q659 334 632 348 Q614 355 585 354"/><path stroke-width=".9" d="M591 255 L608 255 Q628 255 641 273 Q653 289 653 303 Q652 328 629 341 Q614 347 591 347"/><path stroke-width="1" d="M585 272 h-8 M585 330 h-8 M607 254 l-3 -6 M608 347 l-2 6"/></g><g id="apse-step-bands" stroke="#151515" fill="none" stroke-linecap="square"><path d="M552 272 V332 M562 272 V332 M573 274 V330" stroke-width="1.2"/><path d="M551 271 H581 M551 333 H581" stroke-width=".85"/><path d="M553 287 l3 -2 M562 306 l3 2 M572 321 l3 -3" stroke-width=".55"/></g><g id="apse-table" stroke="#191919" fill="none" stroke-linejoin="round"><path d="M597 289 L632 289 Q639 290 638 297 L637 309 Q633 316 625 316 L596 315 Z" stroke-width="1.55"/><path d="M602 294 L630 294 L632 307 626 311 601 310Z" stroke-width=".65"/><path d="M605 290 l-1 5 M624 314 l3 2 M596 306 l-3 4" stroke-width=".62"/></g><g id="court-landing-wear" fill="none" stroke="#777" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width=".62" d="M318 288 l13 1 3 3 M338 290 l15 0 M311 305 l19 -1 M341 305 l15 2 M320 322 l12 0 3 4 M344 321 l13 -1 M314 338 l17 -2 M342 337 l11 -1"/>
+<path stroke-width=".46" d="M331 288 l-1 12 M337 309 l-2 13 M356 309 l-2 10 M331 326 l-1 10 M312 315 l-4 -1 M359 299 l4 -2" opacity=".55"/>
+</g><g id="worn-floor-grid" stroke="#929292" stroke-width=".47" opacity=".25" fill="none">
+<path d="M339 188 v62 M339 372 v47 M394 188 v56 M394 377 v42 M450 188 v53 M450 371 v48 M507 188 v56 M507 380 v39 M558 188 v71 M558 354 v65"/>
+<path d="M295 239 h58 M415 239 h60 M523 239 h54 M295 352 h55 M497 352 h80 M295 406 h67 M399 406 h60 M497 406 h79"/>
+</g><g id="north-bedded-stone" fill="none" stroke="#161616" stroke-linecap="square">
+<g stroke-width=".8">
+<path d="M301 180 l3 -5 M306 180 l4 -5 M313 181 l4 -5"/>
+<path d="M323 180 l3 -4 M330 180 l4 -5"/>
+<path d="M343 181 l4 -6 M350 180 l4 -4"/>
+<path d="M358 181 l4 -6 M366 181 l4 -6"/>
+<path d="M421 177 l6 -9 M425 178 l7 -9 M430 177 l5 -7 M432 168 l-5 -4 M436 172 l-5 -5"/>
+<path d="M442 171 l6 -7 M447 173 l7 -9 M451 177 l7 -8 M458 173 l-6 -5 M460 177 l-6 -4"/>
+<path d="M477 177 l6 -7 M481 178 l7 -7 M488 178 l6 -9 M491 168 l-5 -3 M494 173 l-6 -5"/>
+<path d="M499 170 l5 -6 M505 175 l7 -8 M509 178 l6 -7 M515 176 l-7 -6 M519 178 l-8 -5"/>
+<path d="M536 178 l6 -8 M541 178 l7 -9 M547 179 l6 -7 M550 173 l-5 -4"/>
+<path d="M556 177 l6 -9 M560 179 l5 -7 M566 176 l-5 -5 M569 177 l-6 -4 M575 179 l5 -6"/>
+</g><g stroke-width=".49"><path d="M299 177 l2 -4 M336 176 l3 -4 M356 176 l3 -3"/></g>
+</g><g id="southern-bedding" fill="none" stroke="#171717" stroke-linecap="square"><g stroke-width="1.04"><path d="M299 428 l-7 8 M303 430 l-7 8 M307 433 l-7 8 M310 436 l-7 8"/><path d="M311 430 l7 5 M310 435 l7 5 M308 440 l7 5"/><path d="M317 445 l7 -9 M322 446 l7 -9 M326 449 l7 -9"/><path d="M334 436 l-7 -5 M338 440 l-7 -5 M341 444 l-7 -5"/><path d="M343 443 l7 -9 M347 446 l7 -9 M351 449 l7 -9"/><path d="M357 439 l-7 -5 M361 443 l-7 -5 M365 447 l-7 -5"/><path d="M366 435 l7 -8 M370 438 l7 -8 M374 440 l7 -8"/><path d="M383 428 l-6 -4 M386 431 l-6 -4 M389 434 l-6 -4"/><path d="M406 428 l8 6 M405 432 l8 6 M404 436 l8 6"/><path d="M413 443 l7 -8 M417 445 l7 -8 M422 447 l7 -8"/><path d="M428 433 l-7 -5 M432 436 l-7 -5 M436 439 l-7 -5"/></g><g stroke-width=".87"><path d="M465 428 l8 6 M463 432 l8 6 M462 436 l8 6"/><path d="M475 438 l7 -8 M479 441 l7 -8 M483 444 l7 -8"/><path d="M492 431 l-6 -5 M496 434 l-6 -5 M500 437 l-6 -5"/><path d="M540 430 l-7 7 M545 433 l-7 7 M550 436 l-7 7"/><path d="M552 430 l7 5 M551 434 l7 5 M549 438 l7 5"/><path d="M563 438 l7 -8 M567 441 l7 -8 M571 444 l7 -8"/><path d="M580 430 l-6 -4 M582 433 l-6 -4"/></g><g stroke-width=".55"><path d="M292 445 l-3 5 M316 450 l-4 5 M335 456 l-4 5 M368 453 l3 -4 M401 442 l-4 5 M450 430 l-3 4 M461 444 l-2 4 M526 440 l-3 4 M574 449 l-3 4"/></g></g><g id="apse-stone-nibs" stroke="#1b1b1b" stroke-width=".95" fill="none" stroke-linecap="square"><path d="M649 262 l7 -7 M654 267 l7 -7 M659 272 l7 -7 M663 279 l7 -7"/><path d="M664 321 l7 6 M662 328 l7 6 M658 335 l7 6 M652 341 l7 6"/></g>
+
+
+
+
+
+
+
+<!-- 032: first the negative space. Follow the passage up from the southwest,
+     then turn east through a single narrow mouth into the small protected room. -->
+<g id="upper-route-and-hidden-room" fill="none" stroke="#151515" stroke-linecap="round" stroke-linejoin="round">
+ <path id="upper-outer-rock-contour" stroke-width="2.55" d="M151 279 Q149 266 150 252 L146 239 146 228 142 217 139 209 Q132 202 132 195 L136 186 143 179 154 175 166 177 172 170 182 168 197 169 207 165 223 169 237 165 249 167 263 166 277 169 291 167 304 171 322 168 339 170 359 168 379 169"/>
+ <path id="upper-inside-wall-and-room-contour" stroke-width="2.4" d="M209 279 Q204 267 209 255 L211 245 219 240 226 247 236 255 250 258 260 253 269 244 269 233 263 223 252 218 239 219 227 223 219 231 210 225 201 213 Q195 207 196 201 L200 192 Q209 183 223 185 L238 182 250 183 264 182 278 184 294 182 310 185 323 183 340 185 356 182 379 181"/>
+</g>
+<!-- Ink contacts the OUTSIDE of the room; the inner white center remains unmarked. -->
+<g id="room-perimeter-pen-cuts" fill="none" stroke="#171717" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke-width="1.05">
+  <path d="M219 258 l-7 7 M222 264 l-8 8 M229 267 l-8 9 M232 271 l-7 9"/>
+  <path d="M242 266 l-6 9 M248 268 l-6 10 M255 266 l-6 9"/>
+  <path d="M270 222 l8 -6 M275 230 l7 -6 M277 238 l6 -6 M275 246 l7 -6 M270 254 l10 -6"/>
+  <path d="M247 212 l4 -6 M254 212 l4 -7 M262 216 l4 -6"/>
+  <path d="M204 235 l-6 8 M201 244 l-5 9 M202 253 l-6 9"/>
+  <path d="M276 276 l7 6 M273 281 l8 7 M279 292 l6 5"/>
+  <path d="M279 353 l-8 -6 M279 363 l-7 -6 M277 371 l-8 -6 M275 380 l-7 -5"/>
+  <path d="M277 394 l-8 8 M281 400 l-8 8 M281 411 l-8 8"/>
+ </g>
+ <g stroke-width=".56">
+  <path d="M259 273 l-4 7 M270 261 l5 -4 M211 236 l-4 5 M232 212 l3 -4 M279 215 l4 -4"/>
+  <path d="M279 307 l-4 3 M271 317 l-4 3 M274 386 l-4 2"/>
+ </g>
+</g>
+<!-- Minute stratification is an indication of the surrounding stone, not a fill pattern. -->
+<g id="rough-beds-and-white-fissures" fill="none" stroke="#606060" stroke-linecap="round">
+ <path stroke-width=".63" d="M136 191 l8 -4 5 1 M165 177 l5 -4 M183 173 l6 2 M231 168 l7 -5 M301 175 l9 -3 M349 175 l7 -2"/>
+ <path stroke-width=".55" d="M133 216 l7 7 M147 250 l-4 4 M214 278 l4 4 M259 286 l5 2 M247 204 l4 -3"/>
+</g>
+</svg>
