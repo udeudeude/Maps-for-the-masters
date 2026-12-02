@@ -2,9 +2,33 @@
 
 Updated: 2026-12-02
 
-**Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. Judge drawing quality and the experience of space, never stroke counts or code.
+**Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. The criterion is the quality of the visible drawing, not path counts.
 
-## Latest visual experiment: 039 | Cove After the Turn
+## Latest whole-map design study: 040 | The Fold Beneath the Bell
+
+**[OPEN THE EDITABLE 040 SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/040-the-fold-beneath-the-bell/map.svg)**
+
+[040 design criticism](experiments/040-the-fold-beneath-the-bell/EVALUATION.md) · [039 independent cove fragment](experiments/039-cove-after-the-turn/map.svg) · [037 earlier complete map](experiments/037-rock-beds-at-the-hollow/map.svg)
+
+040 returns to the **complete system** rather than adding another unconnected cove fragment. The two western approaches now connect by a white zigzag fissure, and two intentionally open thresholds lead into differentiated parts of the sanctuary. The upper approach narrows between opposed stone shoulders, widens beneath a long folded roof, and meets a worked entrance. A small seepage place and loose stones offer a tentative center. The built rooms include a separated northern bay, cross-court opening, wall recess, descending stair, and eastern apse.
+
+The full exact SVG was locally rendered and examined, after rejecting a tower-shaped cave roof and fixing erroneous paired slits at the western doors. The new ink clusters include individually editable rock cuts, close contour work, and different masonry strokes. **The number of marks is not evidence of success.**
+
+**Dyson Logos lens:** The loop and two entries are readable; more ink clings to stone. The roof hatching still looks like grass, the natural banks sawtooth too evenly, and the constructed rooms are diagrammatic compared with accomplished hand-drawn maps. 039 retains more interesting isolated cave shoulders. [Direct reference](https://dysonlogos.blog/2023/09/25/index-card-dungeon-caves-1/).
+
+**Christopher Alexander lens:** Constriction, refuge, passage, court, side bay, and apse now belong to one system. Yet the sanctuary is too dominant and rectilinear, while the natural and built centers touch without mutually shaping one another. The seep is suggested, not a genuinely sheltered center. Neither critic personally assessed this work.
+
+**Verdict:** Significant whole-map drawing study, retained for comparison, **not accepted as a finished successor**. 037 remains the historical complete-map reference; 039 remains the stronger small experiment in opposed natural contours. 040's main contribution is the whole-system relation.
+
+## Next drawing move
+
+1. Redraw the sanctuary's entire western wall and the adjacent rock together, including both thresholds, so that cave and masonry belong to one architectural sequence rather than two juxtaposed diagrams.
+2. Make a single interlocking patch of stone dark enough to read as *solid mass*, with locally varied hatch families and consequential white seams. Reject a grassy perimeter.
+3. Render the exact complete revised SVG at map scale, compare it with 040 and Dyson Logos's originals, and choose based on visible improvement rather than code or volume.
+
+---
+
+## Earlier independent fragment: 039 | Cove After the Turn
 
 **[OPEN THE EDITABLE 039 SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/039-cove-after-the-turn/map.svg)**
 
@@ -18,7 +42,7 @@ The drawing process exposed a repeating failure: variations carved into the 037 
 
 **Christopher Alexander lens:** Constriction, resting chamber, and marked exit form differentiated centers. A true sheltered place still needs a more convincing enclosing relationship, and the study has not yet been joined to the wider route structure. Neither man personally reviewed this work.
 
-## Next drawing move
+## Prior proposed drawing move after 039
 
 1. Recompose the northern hollow of 037 at whole-map scale using the *relation* found in 039: a directed turn, a held place, and a threshold, not a pasted-on pocket.
 2. Make rock-edge strokes cohere into specific bedding masses with consequential white seams; discard detached patterned ink.
