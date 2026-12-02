@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="960" viewBox="0 0 1000 640">
+<title>034 | The Room Beyond the Narrow Turn</title>
+<desc>Original pen-and-ink architectural map: the upper way enters a protected natural chamber by a turning throat; a deeper southern approach passes separately through a bent threshold into a court, resting recess, and eastern sanctuary. Individually editable vector contours, masonry, shadows and pen cuts.</desc>
+<rect x="0" y="0" width="1000" height="640" fill="white"/>
+<!-- ONE ROOF, NOT A ROW OF OUTLINED SPIKES. Heavy accents fall where stone changes direction. -->
+<g id="upper-outer-cliff" stroke="#171717" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path stroke-width="2.7" d="M35 167 Q53 164 68 157 L87 161 104 151 124 155 140 149 Q152 155 166 151 L182 157 197 151 210 153 224 143 240 148 Q254 142 267 148 L285 152 298 155 317 157 334 169 348 165 367 174 386 178 402 186 423 184 439 176 453 165 472 159 487 150 508 145 528 142 541 141 558 138 577 141 589 138 606 140"/>
+ <path stroke-width=".7" stroke="#888" d="M94 157 l14 0 M183 161 l10 -2 M332 150 l8 -3 M458 146 l9 -3"/>
+</g>
+<!-- SOUTH BANK OF UPPER WAY: follow the rock around a deep white hollow before bending back to the eastern gallery. -->
+<g id="room-and-southern-upper-bank" stroke="#171717" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path stroke-width="2.9" d="M35 256 Q52 251 67 252 L90 244 Q106 247 121 241 Q142 245 156 238 L172 241 Q193 236 207 242 Q219 240 223 251 L231 263 Q232 274 225 287 L223 300 Q214 309 215 320 L221 334 Q217 348 232 357 L246 367 260 365 274 377 Q291 383 305 378 L323 385 Q337 382 346 375 L366 382 382 374 392 365 412 360 418 344 Q426 341 420 330 L427 318 418 310 401 309 385 302 Q371 302 363 313 L345 318 Q329 315 317 322 L303 315 Q286 314 284 304 L273 296 Q260 288 265 274 Q261 256 274 248 L292 240 314 232 Q329 227 340 230 L366 224 384 227 Q409 218 423 220 L449 216 Q468 218 485 212 L504 212 523 207 Q538 207 549 200"/>
+ <path stroke-width=".8" stroke="#666" d="M229 332 Q238 359 263 368 M299 381 q11 5 26 1 M370 377 q22 -5 33 -17 M421 329 l-1 9 M316 300 l12 2"/>
+</g>
+<!-- Physical throat is between the west wall at x~229 and contiguous eastern shoulder x~270. -->
+<!-- NARROW HAND-CUT ROCK BED: contact shadow on outer side of the boundary, not a floating object inside the room. -->
+<g id="rock-contact-dark" stroke="none" fill="#1a1a1a">
+ <path d="M209 243 Q228 239 230 262 L226 275 Q224 259 216 253 L207 246Z"/>
+ <path d="M228 311 Q217 326 227 345 L231 350 Q222 332 235 315Z"/>
+ <path d="M254 374 Q270 383 286 382 L288 388 Q267 387 250 379Z"/>
+ <path d="M342 380 Q358 387 382 375 L392 380 Q371 394 341 387Z"/>
+ <path d="M418 310 Q431 315 424 334 L430 337 Q436 315 426 306Z"/>
+ <path d="M272 265 Q273 245 295 239 L300 245 Q277 251 278 272Z"/>
+ <path d="M381 227 Q404 222 419 219 L423 224 Q400 230 382 231Z"/>
+</g>
+<!-- An INTEGRAL rocky shoulder protects the chamber; no unconnected projection, no isolated fin. -->
+<g id="rock-shoulder-facets" fill="none" stroke="#242424" stroke-linecap="round" stroke-linejoin="round">
+ <path stroke-width="1.25" d="M289 245 Q298 258 290 270 Q288 280 301 290"/>
+ <path stroke-width=".85" d="M295 253 l12 9 4 11 M308 283 l14 9 M341 300 l12 -4"/>
+ <path stroke-width=".8" stroke="#777" d="M234 288 l-6 12 M237 353 l8 11 M403 358 l-9 9"/>
+</g>
+<!-- Faint natural benches in the chamber respond to the protected floor, not arbitrary treasure marks. -->
+<g id="inner-cave-ledge" fill="none" stroke="#777" stroke-linecap="round">
+ <path stroke-width=".83" d="M237 343 l8 9 12 4 M345 363 l14 0 12 -9"/>
+ <path stroke-width=".55" d="M239 350 l5 7 9 4 M376 358 l9 -8"/>
+</g>
+<!-- The LOWER WAY has distance and a genuine intervening mass of stone from the chamber above. -->
+<g id="lower-natural-way" fill="none" stroke="#191919" stroke-linecap="round" stroke-linejoin="round">
+ <path stroke-width="2.75" d="M35 477 Q52 473 68 468 L81 471 Q101 463 117 466 L133 461 153 464 170 458 Q187 464 199 460 L218 466 240 459 259 462 Q276 457 290 465 L305 463 315 476 Q322 485 339 483 L351 478 365 466 373 456 Q390 460 406 457 L423 462 439 459 455 463 473 457 492 460 508 454 525 460 547 458"/>
+ <path stroke-width="2.8" d="M35 553 Q58 545 77 550 L99 539 119 544 Q138 538 154 543 L174 537 Q191 543 206 540 L222 544 241 540 264 546 282 540 Q296 547 313 541 L332 545 352 541 370 548 390 543 413 548 431 540 449 547 468 543 Q487 541 500 535 L515 529 Q527 520 534 511 L547 506"/>
+ <path stroke="#777" stroke-width=".62" d="M88 475 l9 -3 7 1 M169 548 l10 -3 M285 470 l14 1 M406 548 l8 1 M506 464 l8 -4"/>
+</g>
+<!-- East of the rock is a masonry complex whose rooms have different purposes and sizes. -->
+<g id="outer-masonry" fill="none" stroke="#161616" stroke-width="4.1" stroke-linecap="square" stroke-linejoin="miter">
+ <!-- west wall has two independent access points -->
+ <path d="M548 160 V184 M548 221 V458 M548 506 V547"/>
+ <path d="M548 160 H700 V136 Q703 129 711 129 H782 Q789 129 791 138 V160 H850 V328"/>
+ <path d="M850 432 V547 H548"/>
+ <!-- eastern apse, broken from exterior masonry at north and south -->
+ <path d="M850 328 H866 Q906 328 929 351 Q952 374 950 390 Q946 422 916 435 Q896 445 850 432"/>
+</g>
+<g id="outer-masonry-inner-lip" fill="none" stroke="#858585" stroke-width=".72">
+ <path d="M556 165 H707 V141 Q708 137 714 137 H778 Q783 137 783 143 V165 H839 V320 M556 230 V452 M556 513 V540 H841 V437"/>
+ <path d="M856 336 Q906 334 927 359 Q947 383 934 407 Q919 432 862 428"/>
+</g>
+<!-- two north steps: a clear material transition from wild cave to worked stone -->
+<g id="upper-natural-entry-stairs" fill="none" stroke="#151515" stroke-linecap="square">
+ <path stroke-width="1.3" d="M559 188 V219 M567 189 V218 M577 190 V216 M590 191 V215 M603 194 V214"/>
+ <path stroke-width=".75" d="M550 183 H609 M550 222 H609"/>
+</g>
+<g id="lower-entrance-threshold" stroke="#1c1c1c" fill="none" stroke-linejoin="miter">
+ <path stroke-width="2" d="M547 457 l-12 0 -5 8 M547 505 l-12 0 -5 -8"/>
+ <path stroke-width="1" d="M559 459 v45 M566 463 v38"/>
+</g>
+<!-- Upper gallery overlooks a broad central arrival space through a PORTAL. -->
+<g id="upper-gallery-and-wall" fill="none" stroke="#171717" stroke-linecap="square" stroke-linejoin="miter">
+ <path stroke-width="3.45" d="M622 160 V238 M622 284 V547"/>
+ <path stroke-width=".72" stroke="#888" d="M630 169 V231 M630 288 V539"/>
+ <path stroke-width="1.45" d="M622 238 l-9 5 -1 7 M622 284 l-9 -5 -1 -8"/>
+ <!-- Gallery runs above the main court, and opens into it near the far eastern side. -->
+ <path stroke-width="3.15" d="M622 299 H719 M759 299 H850"/>
+ <path stroke-width=".73" stroke="#777" d="M631 307 H711 M766 307 H842"/>
+ <path stroke-width="1.3" d="M719 299 v-10 M759 299 v-10"/>
+</g>
+<!-- Gallery threshold makes the elevated approach a sequence rather than a large rectangular room. -->
+<g id="northern-gallery-pier" fill="none" stroke="#1b1b1b" stroke-linecap="square">
+ <path stroke-width="3.2" d="M697 160 V226 M697 269 V299"/>
+ <path stroke-width=".72" stroke="#777" d="M705 164 V220 M705 274 V293"/>
+ <path stroke-width="1.1" d="M697 225 l-7 5 -2 6 M697 269 l-7 -4 -2 -5"/>
+</g>
+<g id="north-bay-stone-seat" fill="none" stroke="#444" stroke-linecap="square">
+ <path stroke-width="1.35" d="M720 146 H771 M720 148 V158 M771 148 V158"/>
+ <path stroke-width=".68" d="M727 152 H764"/>
+</g>
+<!-- South approach must bend to enter the more intimate court from offset doorway. -->
+<g id="vestibule-screen" fill="none" stroke="#171717" stroke-linecap="square" stroke-linejoin="miter">
+ <path stroke-width="3.9" d="M711 340 V383 M711 432 V547"/>
+ <path stroke-width=".7" stroke="#888" d="M719 346 V381 M719 436 V539"/>
+ <path stroke-width="1.45" d="M711 383 l-8 4 -2 8 M711 432 l-8 -3 -2 -6"/>
+ <path stroke-width=".95" d="M727 393 v30 M731 396 v25"/>
+</g>
+<!-- An inhabitable recessed bench grows from the western wall of the inner court, looking toward the apse. -->
+<g id="resting-recess" fill="none" stroke="#252525" stroke-linecap="round" stroke-linejoin="round">
+ <path stroke-width="2.25" d="M712 468 L730 468 Q744 468 745 482 V502 Q743 516 732 517 H712"/>
+ <path stroke-width=".9" d="M718 476 H729 Q737 476 738 485 V502 Q736 508 730 509 H718"/>
+ <path stroke-width=".8" stroke="#707070" d="M748 480 l7 -5 M746 506 l7 3"/>
+</g>
+<!-- The sanctuary's screen compresses movement before the apse. A readable threshold, not a wall with a mystery gap. -->
+<g id="inner-sanctuary-screen" fill="none" stroke="#171717" stroke-linecap="square">
+ <path stroke-width="3.7" d="M790 300 V358 M790 405 V547"/>
+ <path stroke-width=".7" stroke="#888" d="M798 311 V353 M798 410 V540"/>
+ <path stroke-width="1.3" d="M790 357 l-8 4 -2 6 M790 405 l-8 -4 -2 -6"/>
+ <path stroke-width=".9" d="M807 369 v26 M812 371 v22"/>
+</g>
+<!-- Three low steps turn the end into a place, rather than an apse attached to an uninhabited hall. -->
+<g id="apse-dais" stroke="#292929" fill="none" stroke-linecap="square">
+ <path stroke-width="1.35" d="M856 351 V420 M864 351 V420 M875 354 V416"/>
+ <path stroke-width=".75" d="M855 351 h16 M855 420 h16"/>
+</g>
+<g id="apse-niche" fill="none" stroke="#222" stroke-linecap="round" stroke-linejoin="round">
+ <path stroke-width="1.55" d="M890 376 Q899 366 912 373 Q921 379 920 393 Q914 410 897 408 Q886 403 890 376Z"/>
+ <path stroke-width=".65" stroke="#555" d="M895 381 Q902 375 911 380 L914 389 908 402 896 401Z"/>
+</g>
+<!-- A few weight-bearing ink marks rather than gridded floor noise. -->
+<g id="threshold-wear" fill="none" stroke="#878787" stroke-width=".62" stroke-linecap="round">
+ <path d="M570 475 l19 -2 7 3 M586 492 l14 1 M640 397 l20 -2 M645 414 l14 1 M682 430 l13 -2 M728 357 l21 -1 M770 379 l12 1"/>
+ <path d="M581 242 l18 0 M589 258 l17 -1 M657 318 l22 -1 M807 425 l17 -2"/>
+</g>
+<!-- The pen cuts live IN STONE. Ink is clustered and changes direction, not a repeated zipper. -->
+<g id="roof-ink" stroke="#1b1b1b" stroke-linecap="round" fill="none">
+ <g stroke-width="1.2"><path d="M84 157 l-10 -18 M91 161 l-19 -7 M113 153 l-4 -18 M123 155 l-13 -10 M157 154 l-5 -17 M174 155 l7 -14 M218 143 l11 -17 M234 146 l12 -16"/>
+ <path d="M322 159 l-7 -16 M333 170 l4 -18 M343 165 l11 -19 M366 174 l-1 -18 M374 176 l12 -18 M387 179 l4 -18 M402 186 l10 -17 M419 184 l7 -13"/>
+ <path d="M455 163 l7 -16 M468 160 l10 -12 M485 151 l4 -16 M522 143 l-2 -15 M548 142 l7 -16 M583 143 l8 -15"/></g>
+ <g stroke-width=".75"><path d="M73 156 l-5 -10 M193 160 l9 -6 M293 161 l-6 -9 M357 173 l-3 -7 M396 191 l9 -4 M439 185 l9 -8 M494 156 l10 -8 M563 150 l9 -4"/></g>
+ <g stroke-width="1.05"><path d="M112 156 l-14 -7 M165 149 l-3 -14 M241 150 l7 -11 M330 168 l-9 -12 M395 180 l3 -13 M462 165 l-12 -6 M575 139 l-8 -12"/></g>
+</g>
+<!-- West side stone: clustered hatching that breaks before reaching the traversable floor. -->
+<g id="room-shoulder-hatching" fill="none" stroke="#202020" stroke-linecap="round">
+ <g stroke-width="1.3">
+  <path d="M205 247 l-12 13 M212 251 l-10 15 M217 262 l-10 17 M220 275 l-15 14 M219 291 l-15 17"/>
+  <path d="M221 318 l-14 9 M221 328 l-13 15 M224 340 l-10 17 M235 356 l-11 18"/>
+  <path d="M247 374 l-8 17 M254 379 l-6 15 M267 382 l-6 16 M281 388 l-2 17"/>
+  <path d="M292 385 l-5 14 M302 383 l-2 17 M314 387 l3 15 M327 386 l4 14 M343 380 l7 16 M355 390 l5 15"/>
+  <path d="M378 380 l9 16 M395 373 l12 15 M412 360 l15 12 M423 346 l19 7 M432 332 l19 0"/>
+ </g>
+ <g stroke-width=".72">
+  <path d="M193 275 l-7 6 M201 303 l-8 10 M207 324 l-9 6 M218 360 l-8 8 M239 393 l-8 10 M258 402 l-5 7 M293 411 l-5 8 M321 409 l4 10 M351 416 l7 9 M382 411 l8 7 M414 399 l6 5 M445 348 l10 3"/>
+  <path d="M221 350 l-7 11 M278 402 l-3 6 M398 398 l8 7"/>
+ </g>
+ <g stroke-width="1.05">
+  <path d="M204 262 l-17 1 M210 285 l-18 8 M219 335 l-18 -1 M247 384 l-13 7 M267 390 l-13 7 M291 397 l-8 12 M305 394 l-2 13 M327 393 l10 12 M347 394 l9 13 M393 387 l17 8 M429 351 l9 15"/>
+ </g>
+</g>
+<!-- Counter-direction cuts and narrow ink wedges identify three different rock masses: throat, bed, south pocket. -->
+<g id="concentrated-geological-ink" fill="none" stroke="#171717" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke-width="1.38">
+  <path d="M200 250 l-15 10 M206 258 l-15 14 M210 268 l-18 14 M211 279 l-15 16 M205 292 l-17 12 M206 309 l-15 11 M207 319 l-14 14"/>
+  <path d="M225 348 l-14 10 M231 356 l-13 16 M243 368 l-11 17 M251 377 l-7 13 M264 378 l-11 18"/>
+  <path d="M288 391 l-6 15 M297 390 l-4 18 M307 391 l0 16 M320 389 l5 16 M336 384 l10 16"/>
+  <path d="M382 380 l10 13 M399 370 l13 11 M409 363 l16 12 M418 353 l17 6 M428 342 l18 5"/>
+ </g>
+ <g stroke-width=".93">
+  <path d="M183 270 l-8 8 M184 289 l-8 11 M187 318 l-8 8 M202 350 l-9 12 M221 377 l-7 10 M247 401 l-6 9 M272 415 l-8 8 M343 407 l8 8 M378 401 l9 6 M414 384 l10 5 M450 336 l8 0"/>
+  <path d="M205 271 l-17 3 M203 292 l-18 7 M222 359 l-15 1 M242 380 l-15 9 M279 406 l-8 7 M306 407 l-6 8 M330 399 l10 10 M420 370 l16 10"/>
+ </g>
+</g>
+<g id="few-solid-rock-chips" fill="#171717" stroke="none">
+ <path d="M207 304 L212 318 205 326 198 331 204 315Z"/>
+ <path d="M226 350 L234 360 223 376 218 371Z"/>
+ <path d="M282 383 Q296 386 308 383 L318 392 Q295 395 281 390Z"/>
+ <path d="M405 372 L422 353 425 369 420 376 418 364Z"/>
+ <path d="M270 270 L266 258 275 246 283 246 Q267 262 275 280Z"/>
+</g>
+<!-- Eastern stone behind the long shoulder: quieter marks make its continuity clear. -->
+<g id="eastern-rock-hatching" stroke="#202020" stroke-linecap="round" fill="none">
+ <g stroke-width="1.15"><path d="M292 234 l-5 -17 M301 231 l-4 -15 M316 228 l4 -16 M326 225 l12 -15 M349 232 l7 -14 M370 226 l4 -15 M398 226 l-1 -17 M436 220 l4 -17 M478 216 l8 -13 M523 210 l6 -12"/></g>
+ <g stroke-width="1.15"><path d="M413 299 l11 -12 M421 303 l15 -10 M430 314 l16 -7 M435 324 l16 1"/></g>
+ <g stroke-width=".7"><path d="M344 219 l5 -10 M362 218 l8 -6 M452 223 l10 -9 M446 302 l6 -5 M446 341 l6 6"/></g>
+</g>
+<!-- White interval between separate approaches is allowed to feel heavy and undisturbed. -->
+<g id="rock-between-ways" stroke="#262626" fill="none" stroke-linecap="round">
+ <g stroke-width="1.15"><path d="M68 467 l-8 -18 M81 473 l-2 -14 M112 465 l-6 -17 M171 458 l-2 -16 M187 460 l11 -16 M253 461 l-6 -20 M269 464 l1 -14 M327 462 l9 -19 M389 459 l-3 -16 M410 460 l9 -15 M479 457 l1 -17 M511 454 l6 -17"/></g>
+ <g stroke-width="1.1"><path d="M121 545 l-6 17 M129 543 l-1 15 M150 545 l9 18 M220 546 l-3 18 M236 547 l9 14 M291 544 l-5 18 M313 544 l6 16 M380 545 l6 18 M436 545 l10 18 M495 546 l4 18"/></g>
+ <g stroke-width=".7"><path d="M76 448 l-6 -9 M208 451 l3 -10 M359 452 l9 -6 M487 568 l3 9 M401 565 l6 9 M163 559 l-8 8 M76 557 l-12 7"/></g>
+</g>
+<g id="worked-stone-hatching" stroke="#202020" fill="none" stroke-linecap="round">
+ <g stroke-width="1.1"><path d="M571 159 l4 -13 M582 159 l8 -16 M603 159 l6 -12 M684 159 l-4 -15 M696 159 l8 -16 M707 128 l-5 -14 M724 128 l6 -13 M747 128 l2 -16 M766 128 l9 -14 M792 141 l11 -8 M823 159 l6 -15"/></g>
+ <g stroke-width="1.05"><path d="M548 243 l-13 3 M548 250 l-15 6 M548 273 l-12 7 M548 315 l-15 7 M548 340 l-10 8 M549 432 l-16 9 M548 443 l-10 10"/></g>
+ <g stroke-width="1.1"><path d="M563 550 l-9 13 M579 551 l-6 13 M597 551 l-3 11 M667 551 l5 17 M685 551 l9 13 M764 551 l8 17 M781 551 l11 12 M839 549 l8 14"/></g>
+ <g stroke-width="1.1"><path d="M923 348 l10 -11 M938 359 l12 -8 M948 373 l13 -3 M953 388 l15 2 M946 416 l14 12 M931 431 l7 13"/></g>
+ <g stroke-width=".7"><path d="M574 564 l-4 7 M694 567 l4 9 M777 573 l4 6 M835 572 l4 8 M945 340 l5 -8 M961 400 l7 5"/></g>
+</g>
+</svg>
