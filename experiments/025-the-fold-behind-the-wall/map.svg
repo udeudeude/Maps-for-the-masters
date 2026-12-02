@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="770" viewBox="10 78 680 436">
+<title>025 - The Fold Behind the Wall</title>
+<desc>Original design study in editable vector ink. A main threshold and a concealed upper cleft lead around a central stone wedge to a quiet constructed court. All contours and hatching are individual editable paths.</desc>
+<rect width="700" height="520" fill="#fff"/>
+<g id="court-grid" stroke="#999" opacity=".21" stroke-width=".5" fill="none">
+<path d="M340 186 V269 M340 286 V351 M340 370 V424 M400 186 V259 M400 276 V344 M400 360 V425 M460 186 V250 M460 360 V426 M520 186 V259 M520 358 V426 M580 186 V266 M580 282 V426"/>
+<path d="M287 241 H365 M382 241 H445 M463 241 H600 M287 301 H365 M381 301 H416 M529 301 H600 M287 361 H360 M378 361 H456 M476 361 H600 M287 421 H364 M385 421 H451 M470 421 H600"/>
+</g>
+<g id="southern-rift-edges" stroke="#1a1a1a" stroke-width="2.35" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M31 310 Q48 296 67 299 L80 293 101 290 120 278 Q137 276 148 281 L163 272 Q180 269 194 279 L214 276 229 280 Q247 275 263 278 L282 276"/>
+<path d="M31 357 Q48 346 65 347 L84 341 Q102 349 119 335 L140 334 Q159 338 174 344 L194 338 Q217 338 233 346 Q253 346 264 334 L282 331"/>
+</g>
+<g id="upper-rift-edges" stroke="#1b1b1b" fill="none" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M156 274 Q151 262 158 250 L155 233 164 219 Q163 207 173 191 L171 175 168 160 175 147 171 138 185 128 199 126 211 119 226 125 241 116 250 120 262 116 278 121 287 134 299 145 Q315 147 334 146 L358 148 379 151"/>
+<path d="M209 277 Q204 261 211 249 L208 237 213 220 Q217 208 234 207 L254 210 Q271 210 285 197 L304 177 Q328 171 349 175 L379 172"/>
+<path d="M177 178 Q187 167 199 165 L207 149 Q214 142 226 148" stroke-width=".85"/>
+</g>
+<g id="middle-rock-seam" fill="none" stroke="#222" stroke-width="1.1" stroke-linecap="round">
+<path d="M226 217 l-5 11 3 11 -5 9 M259 212 l12 8 5 11 M270 270 l-8 -9 -1 -8 M244 234 l-8 -4 -7 1"/>
+<path d="M211 316 l-7 -5 -8 -1 M259 341 l-7 12 -8 4 M143 338 l-6 9 -13 2"/>
+</g>
+<g id="court-outer-wall" fill="none" stroke="#111" stroke-width="4.5" stroke-linejoin="miter" stroke-linecap="square">
+<path d="M282 180 L328 180 378 180 M417 180 L465 180 526 180.3 599 180"/>
+<path d="M282 180 L282 218 282 276 M282 332 L282 427"/>
+<path d="M282 427 L353 427.3 422 427 487 426.8 546 427.1 599 427"/>
+<path d="M599 180 L599 247 M599 354 L599 427"/>
+</g>
+<g id="wall-inside-line" fill="none" stroke="#777" opacity=".53" stroke-width="1.05" stroke-linecap="square">
+<path d="M291 188 L374 188 M421 188 L592 188 M291 192 V274 M291 335 V419 M291 419 H592 M592 188 V246 M592 354 V420"/>
+</g>
+<g id="north-threshold" fill="none" stroke="#111" stroke-linecap="square" stroke-linejoin="round">
+<path d="M378 180 L378 171 385 167 M418 180 L418 171 413 167" stroke-width="2.7"/>
+<path d="M380 163 L414 163 M382 156 L412 156" stroke-width="1.3"/>
+<path d="M385 163 L385 179 M412 163 L412 179" stroke-width=".7"/>
+</g>
+<g id="west-threshold" fill="none" stroke="#111" stroke-linecap="square" stroke-linejoin="round">
+<path d="M282 276 L276 276 273 282 273 290 M282 332 L275 332 272 327 272 318" stroke-width="2.6"/>
+<path d="M273 290 L266 294 M272 318 L266 314" stroke-width="1.4"/>
+<path d="M282 282 H292 M282 325 H292" stroke-width="1.4"/>
+</g>
+<g id="apse" fill="none" stroke="#141414" stroke-linecap="round" stroke-linejoin="round">
+<path d="M599 248 Q621 248 636 254 Q661 266 666 291 Q673 323 648 344 Q630 356 599 354" stroke-width="4.1"/>
+<path d="M606 256 Q630 255 647 269 Q661 281 660 301 Q662 322 643 339 Q623 349 606 347" stroke-width=".95" opacity=".62"/>
+</g>
+<g id="apse-steps" fill="none" stroke="#171717" stroke-linecap="round">
+<path d="M554 273 L554 330 M564 273 L564 330 M575 276 L575 327" stroke-width="1.3"/>
+<path d="M551 271 L580 271 M551 332 L580 332" stroke-width="1"/>
+<path d="M560 279 l5 2 M570 314 l4 2 M555 307 l3 -2" stroke-width=".6"/>
+</g>
+<g id="apse-stone" fill="none" stroke="#191919" stroke-linejoin="round">
+<path d="M596 288 L632 286 Q640 286 642 293 L642 311 Q638 320 630 320 L596 319Z" stroke-width="1.7"/>
+<path d="M601 293 L630 292 Q635 293 636 298 L636 308 630 314 601 314Z" stroke-width=".85"/>
+<path d="M595 287 L592 295 M596 320 L593 315" stroke-width=".8"/>
+</g>
+<g id="hatching-north-of-court" fill="none" stroke="#161616" stroke-linecap="square" stroke-linejoin="bevel">
+<g stroke-width="1.05">
+<path d="M287 165 l7 -8 M291 170 l8 -8 M295 175 l8 -8 M301 174 l9 -9"/>
+<path d="M308 165 l-6 -6 M314 169 l-7 -6 M321 174 l-7 -6"/>
+<path d="M341 171 l7 -8 M346 175 l8 -7 M352 177 l7 -8"/>
+<path d="M362 163 l-6 -8 M366 169 l-6 -7 M372 175 l-6 -7"/>
+<path d="M436 170 l7 -9 M441 176 l8 -8 M448 176 l8 -9 M454 175 l7 -6"/>
+<path d="M468 163 l-6 -7 M475 169 l-6 -7 M481 176 l-6 -8"/>
+<path d="M507 174 l8 -8 M513 176 l7 -8 M521 175 l6 -7"/>
+<path d="M537 168 l-6 -7 M543 175 l-6 -7 M550 178 l-6 -8"/>
+<path d="M570 173 l9 -8 M579 177 l7 -8 M591 177 l5 -6"/>
+</g>
+</g>
+<g id="rock-hatching-between-routes" fill="none" stroke="#151515" stroke-linecap="square" stroke-linejoin="bevel">
+<g stroke-width="1.25">
+<path d="M231 221 l7 -9 M235 228 l8 -9 M241 232 l8 -9 M249 230 l7 -8"/>
+<path d="M255 225 l-6 -6 M260 232 l-6 -6 M266 237 l-7 -6"/>
+<path d="M233 246 l8 -8 M241 252 l8 -10 M250 254 l8 -8"/>
+<path d="M262 245 l-7 -5 M268 249 l-7 -6 M271 256 l-7 -6"/>
+<path d="M221 260 l7 -7 M227 266 l8 -9 M236 268 l7 -8"/>
+<path d="M248 269 l-7 -7 M255 274 l-8 -7 M261 279 l-8 -6"/>
+</g>
+<g stroke-width=".78">
+<path d="M232 216 l-4 -4 M239 214 l4 -6 M245 237 l-4 -3 M259 260 l4 -5 M239 275 l-4 -5"/>
+</g>
+</g>
+<g id="west-stone-ink" fill="none" stroke="#161616" stroke-linecap="square" stroke-linejoin="bevel">
+<g stroke-width="1.3">
+<path d="M273 203 l-8 -5 M270 209 l-8 -5 M276 216 l-8 -5 M272 224 l-7 -5 M278 231 l-8 -5"/>
+<path d="M259 207 l5 -8 M260 217 l6 -8 M264 226 l7 -9 M268 235 l7 -8"/>
+<path d="M273 243 l-8 -5 M270 250 l-8 -5 M277 257 l-8 -5 M276 266 l-8 -5"/>
+<path d="M258 248 l6 -8 M260 256 l7 -9 M264 264 l7 -8 M268 273 l8 -10"/>
+<path d="M268 347 l-9 -6 M275 354 l-9 -6 M272 363 l-8 -6 M276 372 l-8 -7"/>
+<path d="M260 353 l7 -8 M257 365 l8 -9 M264 374 l8 -9 M265 385 l8 -9"/>
+<path d="M270 392 l-8 -5 M273 401 l-9 -5 M277 410 l-8 -6 M275 419 l-7 -5"/>
+<path d="M258 398 l6 -8 M260 407 l7 -8 M263 417 l8 -8"/>
+</g>
+</g>
+<g id="apse-outside-stone" fill="none" stroke="#191919" stroke-linecap="square" stroke-width="1.0">
+<path d="M664 260 l8 -5 M667 265 l8 -6 M671 272 l8 -6 M675 280 l8 -5"/>
+<path d="M673 318 l8 6 M669 326 l8 7 M665 333 l7 8 M657 342 l6 8"/>
+</g>
+<g id="north-cave-rock" fill="none" stroke="#1a1a1a" stroke-linecap="square" stroke-width=".95">
+<path d="M169 135 l-8 -6 M176 127 l-7 -5 M187 118 l-4 -7 M198 113 l-4 -6"/>
+<path d="M225 105 l8 -7 M234 110 l7 -8 M245 107 l5 -7 M270 111 l7 -5"/>
+<path d="M175 196 l-7 6 M183 203 l-7 7 M190 213 l-5 7 M206 222 l-5 8"/>
+<path d="M299 129 l6 -8 M306 133 l6 -7 M321 138 l4 -7"/>
+</g>
+<g id="intermittent-fissure-ink" fill="none" stroke="#222" stroke-linecap="square" stroke-width=".85">
+<path d="M52 280 l-8 -4 M84 273 l-6 -4 M116 259 l6 -7 M145 264 l-4 -4"/>
+<path d="M59 361 l-7 8 M95 354 l-5 6 M157 352 l-4 8 M201 352 l-5 7"/>
+<path d="M96 267 l8 -5 M120 337 l-5 7 M242 349 l-6 9"/>
+</g>
+</svg>
