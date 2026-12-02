@@ -2,6 +2,24 @@
 
 Updated: 2026-12-02
 
+**Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. Visible quality, not quantities, determines promotion.
+
+## Latest focused study: 044 | The Refuge Between Strata
+
+**[OPEN THE DIRECT EDITABLE 044 SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/044-the-refuge-between-strata/map.svg)**
+
+[Contour-only design study](experiments/044-the-refuge-between-strata/outline.svg) · [044 adversarial evaluation](experiments/044-the-refuge-between-strata/EVALUATION.md) · [041 whole-map comparator](experiments/041-the-wall-borrowed-from-the-hill/map.svg) · [042 alternative](experiments/042-the-quiet-in-the-fold/map.svg)
+
+The 043 critique called for **two independent interlocking rock masses**, a short masonry return, a concealed entry turn and a resting place. 044 draws the hypothesis anew. Three inked candidates and the final uninked contour were rendered and inspected. Its opposing stone shoulders create a real constriction, unlike 043's scoop dangling from a single southern bank. A resting ledge and second sanctuary opening have been drawn into the shared wall and contour system.
+
+**What failed:** In the actual 044 image, the chamber remains a long, open white trough, not a protected inner center. The eastern rock shoulder is an elongated wafer; version three's angular revisions are more particular but verge on cartoon stone. Scattered hatching does not embody geological structure. The outline-only proof exposes the underlying lack of enclosure more clearly than the engraved version. Original Dyson Logos references supply a much higher standard of integrated ink and particular exploratory space; Christopher Alexander's concepts reveal that naming a refuge does not make it a strong center. Neither man reviewed the drawing.
+
+**Verdict:** Keep 044 as an instructive independent study, **reject promotion**, and **retain 041 as the strongest whole-map comparator**. 042 and 043 are also not accepted successors.
+
+**Next drawing move:** Compose a *small, sheltered room first* with a short oblique roof, an inward-facing natural seat and a masonry return screening the lower gate. Make its floor roughly half the length of the 044 trough. Its approach must turn sharply around an offset rock shoulder so that the inner room is not visible from the main gallery. Verify the uninked white-space relationships at map scale **before** doing any stone engraving. Then compare the complete junction with 041.
+
+---
+
 **Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. The quality of the visible drawing, not the number of paths, is the criterion.
 
 ## Latest focused study: 043 | The Gate Behind the Stone Shoulder
