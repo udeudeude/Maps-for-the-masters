@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1040" viewBox="230 135 730 520"><rect width="960" height="670" fill="white"/>
+<g fill="none" stroke="#171613" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<!-- principal western approach has a quite narrow floor -->
+<path d="M18 211 L42 209 71 212 Q93 204 117 208 L143 203 163 206 186 202 211 206 Q245 199 272 204 L300 199 Q328 205 351 191 Q374 186 395 193 L427 185 Q454 184 470 186 L498 178 Q529 182 550 186 Q575 181 596 189 Q619 186 636 196 L677 204 716 216 L748 229" />
+<!-- passage south bank, stopping for the narrow side turn -->
+<path d="M18 333 Q45 328 73 334 L107 329 143 332 Q173 328 201 332 L237 327 Q271 334 298 323 L326 328 346 321 Q363 318 371 330 L382 342 386 354 394 372 Q399 386 408 394" />
+<!-- opposing shoulder, right side of hidden entry -->
+<path d="M456 340 Q464 333 478 335 L508 333 Q539 330 565 328 L604 325 Q635 323 663 319 L690 315 726 316 L748 321"/>
+<!-- recessed connector opening from gallery, turning south-east -->
+<path d="M408 394 Q404 414 423 429 L447 444 462 448 Q489 451 511 450 L534 455 Q546 462 544 479 Q538 487 539 499"/>
+<path d="M456 340 Q442 359 449 377 Q459 393 475 398 L494 397 Q516 401 534 414 L555 415 Q573 412 580 420" />
+<!-- chamber: north cliff is oblique, deep within stone -->
+<path d="M580 420 Q593 411 605 405 Q622 397 644 402 L663 403 Q680 409 687 426 L698 439 Q704 451 701 465"/>
+<!-- chamber: lower rock turns inward and encloses a resting place -->
+<path d="M539 499 Q543 514 555 528 L571 538 Q589 550 610 552 L626 561 Q647 564 667 556 Q684 546 695 535"/>
+<!-- east stone cut marking outer vestibule -->
+<path d="M701 465 L710 473 L718 473"/>
+<path d="M695 535 L711 527 L719 528"/>
+<!-- inbuilt bench aligned with the cove's long lower wall -->
+<path d="M597 542 Q609 537 622 539 L635 546 Q646 547 660 540" stroke-width="1.55" />
+<path d="M602 549 Q625 553 636 554 L657 545" stroke-width=".9"/>
+</g>
+<!-- actual masonry binding the cove to the sanctuary -->
+<g fill="none" stroke="#1c1a18" stroke-width="5.6" stroke-linejoin="bevel" stroke-linecap="butt">
+<path d="M748 229 L770 240 L770 272 M770 310 L758 327 L758 370 L770 382 L770 463"/>
+<path d="M770 518 L759 539 L759 581 L773 596 L930 596 L930 240 L770 240"/>
+<path d="M718 473 L755 473 L770 463 M719 528 L751 528 L770 518" stroke-width="2.4"/>
+<path d="M770 382 L930 382 M859 240 L859 313 M859 347 L859 382 M855 382 L855 477 M855 512 L855 596" stroke-width="2.6"/>
+</g>
+<style>.cut{fill:none;stroke:#292723;stroke-width:1.36;stroke-linecap:round}.shadow{fill:none;stroke:#26231f;stroke-width:1.6;stroke-linecap:round}.hair{fill:none;stroke:#89837a;stroke-width:.75;stroke-linecap:round}.chip{fill:none;stroke:#4c4944;stroke-width:1.05;stroke-linejoin:round}</style><g id="west-bank" class="shadow">
+<path d="M257 345 l-8 13"/>
+<path d="M265 343 l-13 19"/>
+<path d="M269 354 l-7 11"/>
+<path d="M278 341 l-11 19"/>
+<path d="M285 346 l-12 18"/>
+<path d="M291 355 l-7 11"/>
+<path d="M308 338 l-13 21"/>
+<path d="M315 342 l-9 17"/>
+<path d="M321 352 l-8 13"/>
+<path d="M328 336 l-7 16"/>
+<path d="M337 337 l-10 18"/>
+<path d="M346 342 l-6 13"/>
+<path d="M276 357 l13 5"/>
+<path d="M299 349 l15 3"/>
+<path d="M321 363 l13 2"/>
+<path d="M340 352 l8 5"/>
+<path d="M254 365 l17 7"/>
+<path d="M283 370 l15 4"/>
+<path d="M296 363 l-6 15"/>
+<path d="M310 367 l-8 14"/>
+<path d="M319 374 l-4 10"/>
+<path d="M342 370 l-7 13"/>
+<path d="M364 361 l-7 18"/>
+<path d="M369 370 l-7 19"/>
+<path d="M375 379 l-5 14"/>
+<path d="M383 386 l-9 18"/>
+<path d="M395 394 l-8 17"/>
+<path d="M411 409 l-12 16"/>
+<path d="M415 421 l-10 15"/>
+<path d="M426 438 l-12 14"/>
+<path d="M437 450 l-9 18"/>
+<path d="M444 456 l-13 16"/>
+<path d="M397 405 l16 2"/>
+<path d="M415 435 l15 -3"/>
+<path d="M432 458 l14 0"/>
+</g><g id="roof-cut" class="cut">
+<path d="M259 202 l-9 -17"/>
+<path d="M268 203 l-7 -15"/>
+<path d="M280 197 l-13 -19"/>
+<path d="M293 197 l-10 -18"/>
+<path d="M302 199 l-13 -18"/>
+<path d="M316 193 l-10 -19"/>
+<path d="M329 189 l-12 -16"/>
+<path d="M344 187 l-13 -13"/>
+<path d="M362 188 l-15 -19"/>
+<path d="M374 188 l-12 -18"/>
+<path d="M402 183 l-11 -22"/>
+<path d="M417 173 l-14 -17"/>
+<path d="M432 168 l-9 -13"/>
+<path d="M446 170 l-12 -17"/>
+<path d="M462 167 l-16 -17"/>
+<path d="M490 175 l-15 -22"/>
+<path d="M505 175 l-10 -20"/>
+<path d="M519 175 l-11 -16"/>
+<path d="M538 174 l-10 -15"/>
+<path d="M553 174 l-14 -21"/>
+<path d="M580 180 l-13 -16"/>
+<path d="M592 181 l-9 -19"/>
+<path d="M614 186 l-13 -20"/>
+<path d="M626 185 l-10 -16"/>
+<path d="M649 188 l-17 -20"/>
+<path d="M669 190 l-14 -17"/>
+<path d="M692 199 l-11 -18"/>
+<path d="M709 202 l-15 -20"/>
+<path d="M730 202 l-13 -17"/>
+<path d="M749 209 l-9 -17"/>
+<path d="M776 220 l-17 -18"/>
+<path d="M788 217 l-14 -17"/>
+<path d="M810 223 l-12 -19"/>
+<path d="M829 227 l-18 -17"/>
+<path d="M843 236 l-10 -16"/>
+<path d="M861 234 l-13 -19"/>
+<path d="M880 239 l-12 -15"/>
+<path d="M349 180 l12 -1"/>
+<path d="M428 167 l14 1"/>
+<path d="M547 164 l13 -3"/>
+<path d="M698 189 l14 2"/>
+</g><g id="overhang" class="cut">
+<path d="M491 341 l-9 11"/>
+<path d="M505 340 l-13 15"/>
+<path d="M511 351 l-5 12"/>
+<path d="M522 339 l-12 17"/>
+<path d="M530 344 l-9 17"/>
+<path d="M537 349 l12 4"/>
+<path d="M546 341 l-9 20"/>
+<path d="M554 343 l-7 14"/>
+<path d="M564 345 l-13 21"/>
+<path d="M573 354 l-6 12"/>
+<path d="M586 341 l-14 21"/>
+<path d="M598 339 l-13 22"/>
+<path d="M612 337 l-12 21"/>
+<path d="M625 340 l-16 24"/>
+<path d="M637 337 l-13 21"/>
+<path d="M649 337 l-8 19"/>
+<path d="M663 335 l-13 21"/>
+<path d="M674 335 l-14 23"/>
+<path d="M690 338 l-11 21"/>
+<path d="M701 341 l-10 17"/>
+<path d="M717 344 l-13 19"/>
+<path d="M728 353 l-10 15"/>
+<path d="M742 351 l-9 19"/>
+<path d="M756 357 l-12 19"/>
+<path d="M771 358 l-8 17"/>
+<path d="M785 371 l-10 14"/>
+<path d="M800 375 l-10 16"/>
+<path d="M821 389 l-11 16"/>
+<path d="M512 364 l13 6"/>
+<path d="M543 365 l12 3"/>
+<path d="M575 375 l17 3"/>
+<path d="M607 365 l13 7"/>
+<path d="M638 375 l18 -1"/>
+<path d="M679 360 l14 5"/>
+<path d="M715 366 l18 4"/>
+<path d="M765 383 l13 -2"/>
+</g><g id="jaw-shadow" class="shadow">
+<path d="M465 355 l11 -5"/>
+<path d="M469 367 l12 -8"/>
+<path d="M476 375 l12 -12"/>
+<path d="M489 378 l12 -14"/>
+<path d="M496 386 l8 -13"/>
+<path d="M515 393 l12 -13"/>
+<path d="M522 399 l10 -16"/>
+<path d="M531 410 l14 -11"/>
+<path d="M547 405 l13 -13"/>
+<path d="M561 413 l11 -11"/>
+<path d="M587 408 l12 -9"/>
+<path d="M599 408 l12 -11"/>
+<path d="M613 408 l16 -8"/>
+<path d="M634 415 l12 -13"/>
+<path d="M655 417 l14 -12"/>
+<path d="M674 429 l11 -13"/>
+<path d="M687 439 l12 -12"/>
+<path d="M702 450 l14 -7"/>
+<path d="M570 409 l10 9"/>
+<path d="M595 410 l7 11"/>
+<path d="M622 415 l10 8"/>
+<path d="M667 424 l8 9"/>
+</g><g id="cove-edge" class="shadow">
+<path d="M545 528 l-9 16"/>
+<path d="M553 538 l-13 18"/>
+<path d="M564 549 l-11 18"/>
+<path d="M575 559 l-13 17"/>
+<path d="M589 570 l-12 19"/>
+<path d="M599 583 l-12 18"/>
+<path d="M611 584 l-13 20"/>
+<path d="M627 592 l-11 16"/>
+<path d="M641 598 l-11 19"/>
+<path d="M658 599 l-7 17"/>
+<path d="M674 594 l-9 16"/>
+<path d="M690 586 l-13 21"/>
+<path d="M702 584 l-12 18"/>
+<path d="M719 580 l-12 20"/>
+<path d="M560 568 l14 6"/>
+<path d="M578 581 l14 -2"/>
+<path d="M598 604 l13 3"/>
+<path d="M622 607 l16 5"/>
+<path d="M646 610 l12 2"/>
+<path d="M683 616 l14 -3"/>
+<path d="M572 582 l-10 11"/>
+<path d="M594 601 l-10 13"/>
+<path d="M610 614 l-8 17"/>
+<path d="M627 619 l-13 15"/>
+<path d="M643 624 l-12 14"/>
+<path d="M663 624 l-9 17"/>
+<path d="M682 623 l-11 15"/>
+<path d="M697 620 l-13 18"/>
+<path d="M717 625 l-14 19"/>
+<path d="M747 619 l-10 16"/>
+<path d="M775 610 l-11 18"/>
+<path d="M798 600 l-13 15"/>
+<path d="M820 590 l-13 16"/>
+</g>
+<!-- Geological seams, stronger toward major changes of direction. -->
+<g class="chip">
+<path d="M283 349 q13 6 22 4 M311 371 l9 8 13 1 M364 365 q7 13 9 18"/>
+<path d="M466 345 q9 12 7 22 M482 395 l13 -5 8 3 M543 373 q15 7 24 6"/>
+<path d="M599 357 q18 -6 31 -3 l13 4 M651 366 l15 3 7 10 M701 355 l16 5 12 0"/>
+<path d="M568 559 l13 8 11 2 M609 593 q15 8 29 7 M686 590 q17 -5 28 -4"/>
+<path d="M391 303 q11 -8 24 -5 M554 300 l18 -3 M786 306 l14 7"/>
+</g>
+<g class="hair">
+<path d="M514 414 l8 5 M540 482 l-8 7 M557 522 l7 9 M625 544 l12 2 M655 536 l11 -4"/>
+<path d="M736 450 l13 3 M755 514 l-5 -7 M782 547 l10 -6 M852 567 l9 5"/>
+</g>
+<!-- Clipped masonry returns; chisel signs and a little threshold wear. -->
+<g class="chip">
+<path d="M759 281 l13 8 M756 313 l12 7 M768 388 l10 -5 M760 537 l10 -7"/>
+<path d="M776 480 l10 1 M781 492 l11 1 M778 505 l10 0 M795 591 l15 -3 M917 579 l-11 -4"/>
+<path d="M807 253 l2 13 M913 308 l-7 -4 M924 378 l-8 -5"/>
+</g>
+<!-- A seat growing out of the wall: straight worn front, rough back, three joint scars. -->
+<g class="chip"><path d="M600 543 l17 -9 38 -2 11 -6 M605 547 l15 -7 37 -3"/>
+<path d="M613 538 l-2 7 M632 534 l0 6 M649 530 l1 8"/></g>
+<!-- Tiny floor signs give scale without cluttering the sheltered white center. -->
+<g class="hair"><path d="M608 494 l7 -4 6 4 -1 5 -9 0 Z M615 493 l3 2"/><path d="M658 487 l6 -2 4 6 -7 2 Z M482 281 l13 -3 M638 279 l11 2"/></g>
+<g class="shadow"><g id="entry-fracture"><path d="M341 350 l-12 15"/><path d="M345 348 l-16 20"/><path d="M351 359 l-11 14"/><path d="M355 354 l-16 19"/><path d="M357 367 l-14 17"/><path d="M349 380 l16 -16"/><path d="M358 386 l15 -15"/><path d="M362 377 l16 -16"/><path d="M369 391 l15 -20"/><path d="M375 377 l-11 17"/><path d="M382 391 l-11 14"/><path d="M390 391 l-11 22"/><path d="M394 401 l-9 16"/><path d="M365 386 l20 1"/><path d="M370 376 l14 8"/><path d="M392 412 l18 2"/><path d="M386 422 l15 -17"/></g><g id="overhang-root"><path d="M487 350 l-12 13"/><path d="M492 352 l-8 12"/><path d="M497 344 l-16 21"/><path d="M501 355 l-14 16"/><path d="M511 350 l-14 20"/><path d="M514 363 l-12 19"/><path d="M523 350 l-13 18"/><path d="M528 364 l-17 18"/><path d="M535 357 l-17 20"/><path d="M489 367 l17 -9"/><path d="M499 379 l18 -17"/><path d="M504 367 l20 -12"/><path d="M517 382 l17 -17"/><path d="M525 375 l19 -11"/><path d="M539 378 l-15 18"/><path d="M547 370 l-15 24"/><path d="M548 379 l11 -10"/><path d="M553 387 l-12 12"/></g><g id="under-ledge"><path d="M636 599 l-9 13"/><path d="M639 602 l-9 18"/><path d="M648 602 l-11 22"/><path d="M658 605 l-14 20"/><path d="M664 605 l-10 17"/><path d="M673 605 l-17 22"/><path d="M682 610 l-14 17"/><path d="M689 603 l-13 26"/><path d="M699 610 l-17 22"/><path d="M705 609 l-13 22"/><path d="M648 619 l13 6"/><path d="M657 620 l16 -2"/><path d="M665 634 l20 -13"/><path d="M675 629 l16 -9"/><path d="M683 636 l19 -10"/><path d="M696 628 l15 -5"/><path d="M708 623 l15 -12"/><path d="M719 628 l-14 21"/><path d="M724 616 l-10 19"/></g></g></svg>
