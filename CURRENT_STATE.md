@@ -2,28 +2,28 @@
 
 Updated: 2026-12-02
 
-**Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. The standard is a visibly good drawing, not a successful build.
+**Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. Judge by visible drawing and architecture, not by the number of SVG paths.
 
-## Latest drawing: 036 | The Listening Hollow
+## New drawing experiment: 037 | Rock Beds at the Hollow
 
-**[OPEN THE ACTUAL EDITABLE SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/036-the-listening-hollow/map.svg)**
+**[OPEN THE EDITABLE 037 SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/037-rock-beds-at-the-hollow/map.svg)**
 
-[036 design criticism](experiments/036-the-listening-hollow/EVALUATION.md) · [035 predecessor](experiments/035-behind-the-split-stone/map.svg) · [034 earlier cavern](experiments/034-room-beyond-the-narrow-turn/map.svg)
+[037 design criticism](experiments/037-rock-beds-at-the-hollow/EVALUATION.md) · [036 predecessor and current architectural baseline](experiments/036-the-listening-hollow/map.svg) · [035](experiments/035-behind-the-split-stone/map.svg)
 
-**Retained as a substantial drawing study and improvement in spatial definition; not accepted as finished ink cartography.**
+**037 is an engraving experiment, not yet an accepted replacement for the whole map.** The underlying two entrances, lower cut-through, north steps, offset inner door, and east apse remain unchanged. One broad rock mass immediately below the northern hollow has been selectively cleared of repeated old ink and given six hand-placed bedding regions with separately editable, locally directed cuts, fractures and white seams. A small seat grows from the court's west wall.
 
-The upper approach now compresses into a sheltered, asymmetrical white hollow, then passes a sloping shoulder and reaches the masonry. The narrow diagonal crosscut still joins the two outside ways; crucially, the separate lower masonry door, northern steps, and sanctuary remain functional. The southern retreat gains an actual wall-hugging ledge rather than unanchored line decoration.
+Seven local visual studies were examined. I rejected a scalloped lower-bank contour that produced twin teeth and a revised northern roof that produced a mushroom-like bump. The retained study makes rock more continuous than the sparse predecessor studies, but its fields still repeat angles too uniformly. The new stone is darker and has some useful inner structure; the architectural hollow itself is still too broad and insufficiently sheltered.
 
-This cycle also investigated the user's observation that the project needs more nodes, marks and specific drawing. A visually inspected local sequence moved from scattered cuts to isolated black hatch clumps to a uniform woven screen, then to differentiated stone masses with much denser, individually editable pen paths. The committed drawing carries approximately 9,700 genuine SVG paths. This is **not** a numerical achievement: the useful discovery is that more local drawing can make stone read as matter, but merely multiplying marks creates ugly patterns unless the strokes have a coherent relationship to the enclosing contour.
+**Visual limitation:** the complete 037 SVG was verified by readback as vector source; local proofs included the actual structure and newly drawn ink, but omitted other inherited 036 ink. Do not represent 037 as a fully visually accepted map.
 
-**Dyson Logos lens:** the floor/stones have substantially stronger separation and the fissure works as exploration. The ink still has brittle tangles and portions of overregular crossing. Compare [*The Caves of Carnage*](https://dysonlogos.blog/2023/06/22/the-caves-of-carnage/), where hatching supports stone without swallowing the path.
+**Dyson Logos lens:** Individual small cuts, white fractures and coherent masses are directionally better, but the texture still approaches a manufactured screen rather than geological ink. Compare [Index Card Dungeon – Caves 1](https://dysonlogos.blog/2023/09/25/index-card-dungeon-caves-1/).
 
-**Christopher Alexander lens:** the constriction, protected hollow, shoulder, fissure, vestibule, gathering court and apse form a clearer set of nested centers, but the cavern's interior focal place and the court's invitation to pause are still insufficient. These are design lenses, not endorsements by either person.
+**Christopher Alexander lens:** The nested route sequence remains. The west-wall seat begins a resting edge; no inner cove is yet a persuasive protected center. Neither artist personally judged this work.
 
 ## Next artistic move
 
-1. Draw a **small exemplary fragment of convincing stone penwork by deliberate strokes**, working from contour into rock beds, before repeating it across the map. Avoid black hedge clumps and broad wallpaper crosshatching.
-2. Enclose a **small protected center** within the northern hollow using only rock and threshold, not a detached token or hanging oval.
-3. Give the court a more meaningful sheltered edge; preserve proven navigable doorways.
+1. From blank white space, redraw a **small side cove opening obliquely from the northern hollow**, with a protective stone lip and a genuinely consequential threshold. Do not create dangling ovals, teeth, or mushroom-shaped protrusions.
+2. Work one adjacent rock face with individually considered clustered strokes and meaningful bedding gaps, not uniform computational fields.
+3. Only promote a new map after rendering and comparing the **complete exact drawing** at normal map size. Keep 036 as a legitimate architectural reference meanwhile.
 
-No machinery, hydraulic models, optimization, new geometry engines, or test suites.
+No hydraulic models, machinery, geometry engines, optimization or test-suite construction.
