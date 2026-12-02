@@ -4,7 +4,25 @@ Updated: 2026-12-02
 
 **Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. The criterion is the quality of the visible drawing, not path counts.
 
-## Latest whole-map drawing study: 041 | The Wall Borrowed from the Hill
+## Latest drawing experiment: 042 | The Quiet in the Fold
+
+**[OPEN THE DIRECT EDITABLE 042 SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/042-the-quiet-in-the-fold/map.svg)**
+
+[042 critical evaluation](experiments/042-the-quiet-in-the-fold/EVALUATION.md) · [041 established whole-map comparator](experiments/041-the-wall-borrowed-from-the-hill/map.svg)
+
+042 is a **new, complete SVG drawing study**, not an accepted successor to 041. I studied the last actual rendered 041 image and built a revised set of white spaces around an oblique fissure connecting upper and lower approaches, a turning side-cove with a small rock shelf, a subordinate lower recess, and a stepped masonry approach into a differentiated sanctuary. The illustration was rendered locally and inspected through four substantial variants. The first cove was an inflated bowl; an overcorrected shoulder became a spear point; a later moderated contour was retained for the study.
+
+The drawing's many individual, editable cuts include short cross-oriented clusters and deliberately drawn rock fractures. They create some stronger dark corners, but **they also expose the central failure: mechanically repeated hatch still reads as an applied pattern, not as stone**. The long northern gallery remains too empty; the southern recess is little more than a notch; and the masonry/rock threshold, a strength pursued in 041, is not clearly better. Thus 042 has discovery value but is **rejected as a promoted whole-map design**. Do not mistake increased mark count for achievement.
+
+**Dyson Logos critical lens:** Route legibility and variation improve; short ink clusters do not yet compose a convincing natural rock mass, and the built interiors remain diagrammatic. Reference his [Index Card Dungeon: Caves 1](https://dysonlogos.blog/2023/09/25/index-card-dungeon-caves-1/).
+
+**Christopher Alexander critical lens:** The fissure, turning cove, gates and court give differentiated centers, but the cove is insufficiently held by actual surrounding stone and the sanctuary still forms an oversized, independently conceived block. These are lenses of analysis, not personal judgments by either man.
+
+**Next drawing:** Take the cove together with the adjacent western sanctuary wall as a single fragment. Redraw both enclosing rock shoulders and the entry turn at enlarged scale; place the cove's resting ledge *inside the contour logic*, rather than decorating a blank room. Compose a few local hatch fields by eye, with purposeful white seams, then assess at whole-map scale against 041. Do not replace 041 until the drawing actually improves.
+
+---
+
+## Previous whole-map drawing study: 041 | The Wall Borrowed from the Hill
 
 **[OPEN THE EXACT EDITABLE 041 SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/041-the-wall-borrowed-from-the-hill/map.svg)**
 
@@ -20,7 +38,7 @@ The complete drawing was rendered and visually inspected at map scale in three l
 
 **Verdict:** 041 is a substantial, useful whole-map redesign. Retain it as a comparison study; **do not declare it finished or superior in every respect to 040**. The stone mass is stronger, but the accumulated hatch is still too patterned and the room of refuge unconvincing.
 
-### Next design move
+### Prior proposed drawing move after 041
 
 1. Recompose an actual side-cove by moving the chamber's rock contours so that a narrow turn opens into a *held* small place. Do not draw an oval or a symbol and call it refuge.
 2. Engrave a limited stone field with genuinely hand-composed short cuts, intersecting dark knots, long fractures and negative white seams. Reject grass, combs and homogeneous texture.
