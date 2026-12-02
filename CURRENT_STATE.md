@@ -2,26 +2,24 @@
 
 Updated: 2026-12-02
 
-**Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. Artistic and architectural judgment, not technical completion, decides what survives.
+**Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. The only meaningful milestones are changes visible in the drawing.
 
-## Latest drawing: 032 | The Chamber Behind the Turn
+## Latest drawing: 033 | The Chamber Under the Shoulder
 
-**[OPEN THE ACTUAL EDITABLE SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/032-the-chamber-behind-the-turn/map.svg)**
+**[OPEN THE ACTUAL EDITABLE SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/033-the-chamber-under-the-shoulder/map.svg)**
 
-[Design criticism](experiments/032-the-chamber-behind-the-turn/EVALUATION.md) · [031 rejected study](experiments/031-the-shallow-cove/map.svg) · [030 architectural cove study](experiments/030-the-cove-behind-the-bend/map.svg) · [028 two-route baseline](experiments/028-the-passage-above-the-court/map.svg)
+[Design criticism](experiments/033-the-chamber-under-the-shoulder/EVALUATION.md) · [032 predecessor](experiments/032-the-chamber-behind-the-turn/map.svg) · [028 two-route baseline](experiments/028-the-passage-above-the-court/map.svg)
 
-**Verdict: retain 032 as a useful architectural experiment, not as finished or superior cartography.** The new small protected room has been carved into the stone *beside* the upper turning passage, replacing the nearly vanished shallow cove of 031. The narrow entrance is distinct from the chamber's inner white center. The version with intersecting throat contours was discarded. The previous upper hatching that would cross the new room was removed; the retained local ink is individually editable. The west vestibule, offset inner entrance, northern stair, court and apse are preserved to expose rather than conceal the drawing's continued architectural imbalance.
+**Verdict: consequential architectural experiment retained; rejected as accomplished pen-and-ink map.** Starting from a *full render* of 032, I redrew both west routes, the chamber, and the whole court/apse structure. The hidden hollow is larger, its opening constricted by opposing rock lips. The southern route sits farther below it, separated by a visible band of solid stone. The built court is compressed and reorganized with an off-axis inner threshold, upper aisle and eastward screen. The upper stair still serves a different approach from the lower doorway. Contours, ink, masonry and steps remain genuine editable SVG.
 
-The structural drawing was rendered and inspected in iterations before committing, but the complete GitHub SVG, including inherited stone marks, has not been raster-rendered in the local environment. The committed vector source was fetched back from GitHub for verification. Do not confuse a stronger small void with a successful map.
+This is not a wholesale artistic success. The projected rock lips look like dangling strokes instead of one continuous geological shoulder. The left cove hatching turns into a mesh, and the northern roof retains a row of spikes. The compressed court has a more interesting spatial sequence but remains geometrically stiff. Compared with Dyson Logos's [The Caves of Carnage](https://dysonlogos.blog/2023/06/22/the-caves-of-carnage/), stone is still too often indicated by disconnected lines rather than compelling, coherent black-ink mass. Christopher Alexander's perspective rewards the separate approach, threshold and nested centers, but the chamber's edge and the hall's social center are unresolved.
 
-**Dyson Logos lens:** the tucked opening provides more exploration than a shallow bulge, yet the perimeter is too polygonal, much stone texture remains disconnected, and the rectilinear court still looks more convincing than the natural carving. Compare the actual contours and ink masses in [Caves of Carnage](https://dysonlogos.blog/2023/06/22/the-caves-of-carnage/).
-
-**Christopher Alexander lens:** a discernible sheltered inner center now exists, but its size and the surrounding huge bare court do not form a convincing hierarchy of adjacent centers. The architectural sequence remains incomplete.
+The locally inspected sequence included the full 032 rendering, 033 composition drafts, a close crop of the mouth, a contour-only version, and several alternate shoulder and court treatments. The floating enclosed tongues and snapping-jaw contour were rejected. This accepted study is about architectural discovery, not a claim of finished cartographic craft.
 
 ## Next design move
 
-1. Enlarge and redraw the newly discovered hidden room *at genuine map scale* as an asymmetrical white interior behind a substantial rock shoulder. Do not hatch until the contour itself convinces, and do not accept a decorative octagon.
-2. Reinspect the entire composition with this room in place. The court may need a drastic reduction or subdivision, not more incidental floor scratches.
-3. Build contiguous stone bodies through hand-placed clusters of pen cuts around deliberately reserved fissures. Compare them with excellent printed hand-inked maps; reject isolated fence-like stripes.
+1. At real map scale, redraw only the upper passage and room's mouth as **continuous, enveloping rock**. No hatch at first. The white turn itself must make shelter and the entrance make sense.
+2. Rebuild its adjacent ink in a few intentionally different close-cut clusters that follow stone masses, not a grille or sunburst. Judge against excellent hand-inked maps at the same display scale.
+3. Reconsider what the new inner court is *for*, by shaping a place worth lingering in rather than adding arbitrary objects to blank floors.
 
-No new drawing engine, optimization system, or software test work. Dyson Logos and Christopher Alexander are distinct critical lenses, not judges who were consulted.
+Do not pursue machinery, hydraulic models, optimization systems, new geometry engines or test suites. Dyson Logos and Christopher Alexander are distinct critical lenses, not actual reviewers.
