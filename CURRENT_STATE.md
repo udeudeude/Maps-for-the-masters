@@ -2,6 +2,26 @@
 
 Updated: 2026-12-02
 
+**Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. The quality of the visible drawing, not the number of paths, is the criterion.
+
+## Latest focused study: 043 | The Gate Behind the Stone Shoulder
+
+**[OPEN THE DIRECT EDITABLE SVG STUDY](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/043-gate-behind-the-stone-shoulder/map.svg)**
+
+[043 adversarial design criticism](experiments/043-gate-behind-the-stone-shoulder/EVALUATION.md) · [041 strongest whole-map comparator](experiments/041-the-wall-borrowed-from-the-hill/map.svg) · [042 exploratory predecessor](experiments/042-the-quiet-in-the-fold/map.svg)
+
+Five local visual candidates were drawn around the cove and western sanctuary wall; the exact retained SVG was rendered and inspected at enlarged scale. The work explored a stone shoulder forcing a change of direction, a tighter cove attached to a rock ledge, two unequal worked gates, and deliberately bounded local hatch patches. A denser first version resembled a wire carpet; a hanging roof tongue became a cartoon stalactite; moving the masonry wall west made it visually collide with the adjacent stone. Those variants were rejected.
+
+**Verdict: 043 is a useful failure, not an improvement over 041.** The revised cove still resembles a scoop dangling from one continuous southern bank. A short eastward cut is a tunnel on paper but not a convincing spatial threshold. The narrow lip drawn at the cove's bottom does not create a protected resting center. Hatching is less mechanically uniform than the dense trial, but several clusters still look like detached dashes rather than the rock's material. The large white corridor and built rooms remain too independent.
+
+**Dyson Logos lens:** The black-white readability is reasonable, but the material ink remains less coherent and purposeful than the edge-responsive penwork of [Index Card Dungeon: Caves 1](https://dysonlogos.blog/2023/09/25/index-card-dungeon-caves-1/). **Christopher Alexander lens:** The named sequence of approach, turn, place, and threshold has not been realized as nested positive centers. Neither person reviewed this drawing.
+
+**Keep 041 as the principal whole-map comparator. Do not integrate 043.**
+
+**Next design move:** Start on blank paper with **two independent interlocking rock masses** and a short, rock-engaged masonry return. Let those positive solids form a small white room with an indirect entrance, rather than folding one straight lower wall into a lollipop-shaped cave. Place its sheltered center and resting edge *before* hatching. Inspect the uninked outline at map/print scale; reject it if the cove is instantly visible or reads as a pendant shape. Ink only an excellent fragment after the composition succeeds.
+
+---
+
 **Design, not engineering.** [Decision 0003](decisions/0003-design-not-engineering.md) governs. The criterion is the quality of the visible drawing, not path counts.
 
 ## Latest drawing experiment: 042 | The Quiet in the Fold
