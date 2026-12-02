@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1590" height="1035" viewBox="0 0 1060 690">
+<title>046 | The Chamber Beyond the Counterturn | Contour study</title><rect width="1060" height="690" fill="white"/>
+<g fill="none" stroke="#181815" stroke-linecap="round" stroke-linejoin="round">
+<!-- upper traversal: a route in its own right, ending at one of two unequal sanctuary doors -->
+<path stroke-width="2.5" d="M24 171 L58 169 84 173 111 166 143 169 178 166 211 170 247 166 Q267 164 284 158 L310 160 337 154 Q356 159 375 153 L401 157 Q420 151 441 155 L476 150 Q493 153 507 157 L535 158 560 164 587 161 614 170 647 165 672 174 697 174 726 183 752 187 782 198 804 208"/>
+<!-- West flank of zigzag entrance descending from the public passage -->
+<path stroke-width="2.55" d="M24 291 L56 288 83 293 109 290 137 294 169 291 195 291 216 286 243 290 268 283 288 287 301 285 Q295 310 302 331 Q313 346 332 350 L355 357 Q372 363 377 379 Q381 393 394 401 L426 406 Q460 414 490 415 L515 427 Q527 440 534 456 Q542 480 560 493"/>
+<!-- A different solid rock mass makes the opposite flank of the entry, then roofs the protected room -->
+<path stroke-width="2.65" d="M346 284 L367 286 396 280 428 285 460 281 482 284 511 279 539 285 562 282 591 290 618 287 644 292 667 295 687 290 711 298 738 303 762 300 785 311"/>
+<path stroke-width="2.75" d="M346 284 Q353 306 365 322 Q374 334 394 338 L419 344 Q437 352 444 367 L452 385 Q465 399 486 397 L506 396 Q524 398 538 388 Q554 379 565 380 L578 373 Q589 360 603 361 Q617 361 625 375 L649 384 668 389 Q687 385 707 393 L734 398 757 397 784 404"/>
+<!-- substantial lower stone face, with the room cut into it and a narrow through-gate -->
+<path stroke-width="3.1" d="M560 493 Q576 510 600 518 Q616 523 635 519 L655 521 Q678 519 694 511 L712 507 Q737 509 762 506 L785 508"/>
+<path stroke-width="2.5" d="M24 580 L51 578 78 579 103 576 133 577 157 573 186 576 211 570 Q236 576 254 569 L281 572 Q305 570 328 565 L354 562 376 560 Q394 557 416 561 L440 558 Q458 554 470 549 L488 540 Q510 532 525 517 L542 502 560 493"/>
+<!-- Sanctuary: the wall bends as it meets geological obstruction. Two unequal gates. -->
+<path stroke-width="5.8" stroke-linejoin="bevel" stroke-linecap="butt" d="M804 208 L829 219 L829 250 M829 291 L821 306 821 371 L833 380 L833 429 M833 479 L822 493 822 561 L837 576 1022 576 L1022 223 L829 219"/>
+<path stroke-width="2.65" d="M784 404 L805 409 L833 429 M785 508 L803 502 833 479"/>
+<path stroke-width="3.6" d="M929 219 L929 290 M929 337 L929 383 L833 383 M832 504 L925 504 M927 503 L927 576 M928 383 L1022 383"/>
+<!-- masonry subdivisions and lively special furnishings -->
+<path stroke-width="1.5" d="M853 256 l18 -6 17 6 4 15 -18 8 -19 -9 Z M861 261 l14 -5 12 5 -1 7 -13 5 -11 -5 Z"/>
+<path stroke-width="1.4" d="M954 444 l22 -7 19 9 -1 20 -19 8 -20 -11 Z M962 446 l14 -4 13 7 0 14 -13 6 -14 -9 Z"/>
+<!-- stone resting place belongs to alcove at the roof edge -->
+<path stroke-width="1.75" d="M575 381 Q589 379 599 381 L622 386 638 394"/>
+<path stroke-width="1" d="M578 388 L596 387 617 392 631 399 M591 382 l-2 7 M610 384 l-2 7 M626 389 l-2 7"/>
+<!-- small floor features leave the central quiet white -->
+<path stroke-width=".9" d="M604 453 l10 -4 7 6 -4 8 -11 -2 Z M612 455 l5 2 M647 462 l5 -2 6 4 -3 6 -7 1 Z"/>
+<path stroke-width="1" d="M805 428 l10 3 M802 435 l12 3 M800 442 l14 1 M799 453 l16 -1 M804 465 l11 -4"/>
+</g></svg>
