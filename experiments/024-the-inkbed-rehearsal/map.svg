@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="95 67 470 357">
+<title>024 | The Inkbed Rehearsal</title>
+<desc>Rejected drawing rehearsal at the northwest corner of an empty masonry room. Editable vector strokes test black pen cuts against reserved white channels; not finished cartography.</desc>
+<rect x="95" y="67" width="470" height="357" fill="#fff"/>
+<!-- The occupied space is deliberately almost empty; broken floor joints barely register. -->
+<g id="floor-lines" fill="none" stroke="#a3a3a3" stroke-width=".42" opacity=".29">
+<path d="M300 183 V258 M300 270 V337 M300 355 V417 M350 182 V249 M350 261 V339 M350 356 V417 M400 183 V266 M400 278 V343 M400 357 V418 M450 183 V255 M450 266 V336 M450 352 V417 M500 184 V263 M500 276 V339 M500 356 V417"/>
+<path d="M253 220 H328 M341 220 H414 M428 220 H558 M251 270 H331 M346 270 H425 M438 270 H557 M252 320 H320 M333 320 H417 M431 320 H557 M253 370 H331 M348 370 H427 M439 370 H557"/>
+</g>
+<!-- The stone has its own scale: short, close, broken, intersecting pen marks. -->
+<g id="northwest-woven-ink" fill="none" stroke="#161616" stroke-linecap="square" stroke-linejoin="bevel">
+ <!-- The northwest junction, not a tile: staggered white slivers form the center of the woven ink. -->
+ <g id="contact-bed" stroke-width="1.55">
+ <path d="M208 148 l-9 -10 M215 148 l-10 -12 M223 147 l-8 -10 M230 149 l-10 -9 M236 149 l-8 -10"/>
+ <path d="M203 153 l-11 -7 M211 156 l-11 -8 M220 157 l-12 -10 M228 156 l-11 -9 M236 158 l-9 -9"/>
+ <path d="M199 163 l-11 -5 M207 165 l-10 -8 M216 165 l-11 -8 M225 165 l-10 -8 M235 166 l-11 -8"/>
+ <path d="M217 135 l7 -10 M223 140 l9 -12 M231 142 l8 -11 M237 141 l9 -14"/>
+ <path d="M199 143 l7 -11 M206 148 l8 -11 M216 153 l8 -12 M226 158 l8 -13 M236 162 l8 -12"/>
+ <path d="M195 155 l9 -11 M203 160 l10 -12 M213 163 l10 -12 M224 164 l9 -10"/>
+ </g>
+ <g id="finer-necks" stroke-width=".9">
+ <path d="M198 139 l-6 -7 M205 134 l-7 -8 M210 143 l-6 -7 M218 133 l-5 -6 M230 134 l4 -6"/>
+ <path d="M189 149 l-6 -6 M198 158 l-8 -5 M208 159 l-7 -5 M218 160 l-6 -7"/>
+ <path d="M194 167 l-8 -4 M206 172 l-9 -5 M220 170 l-7 -6 M233 170 l-6 -5"/>
+ <path d="M240 154 l5 -8 M236 146 l6 -10 M223 152 l5 -8 M211 142 l6 -8"/>
+ </g>
+ <!-- Above and west of the junction, groups open outward without repeating the same shape. -->
+ <g id="outer-frayed-beds" stroke-width="1.15">
+ <path d="M179 136 l-8 -7 M183 143 l-9 -6 M188 132 l-6 -8 M192 137 l-9 -9 M187 145 l-9 -7"/>
+ <path d="M160 144 l-9 -2 M169 150 l-10 -5 M179 155 l-11 -5 M186 162 l-10 -4"/>
+ <path d="M174 165 l-9 -2 M184 171 l-8 -3 M194 177 l-9 -5 M203 179 l-8 -5"/>
+ <path d="M196 126 l6 -11 M203 129 l6 -11 M215 124 l6 -10 M226 123 l7 -13"/>
+ <path d="M171 152 l7 -9 M178 159 l8 -10 M187 166 l7 -8 M192 172 l7 -8"/>
+ </g>
+ <g id="uneven-contacts" stroke-width="1.3">
+ <path d="M231 174 l-9 -6 M224 180 l-10 -6 M235 179 l-9 -6 M230 185 l-9 -6"/>
+ <path d="M209 181 l-9 -6 M216 187 l-7 -5 M225 192 l-8 -7 M235 194 l-8 -5"/>
+ <path d="M226 135 l-7 -8 M238 128 l-6 -7 M240 145 l7 -8 M243 157 l9 -9"/>
+ <path d="M191 183 l8 -10 M201 187 l8 -10 M213 191 l9 -8"/>
+ </g>
+</g>
+<!-- Further bedded-rock passages are less dark: clusters, not an all-over surface. -->
+<g id="north-quiet-rock" fill="none" stroke="#171717" stroke-width="1.15" stroke-linecap="square">
+ <path d="M270 158 l11 -13 M276 165 l12 -13 M283 167 l9 -10 M294 159 l10 -10 M301 165 l11 -9"/>
+ <path d="M278 145 l-6 -8 M284 141 l-6 -9 M294 149 l-8 -8 M306 154 l-6 -7"/>
+ <path d="M352 162 l10 -12 M360 168 l9 -13 M371 164 l11 -11 M369 150 l-7 -8 M381 153 l-7 -7"/>
+ <path d="M436 160 l10 -11 M445 166 l8 -12 M458 161 l8 -10 M450 150 l-5 -8"/>
+ <path d="M509 163 l9 -9 M517 167 l10 -12 M526 161 l9 -8 M523 148 l-7 -7"/>
+</g>
+<!-- Small pen wedges anchor the two contact faces without joining the white slivers into an emblem. -->
+<g id="black-nib-tips" fill="#111">
+ <path d="M226 167 l-7 -6 9 4 8 5Z"/>
+ <path d="M237 162 l-5 -9 8 6 4 9Z"/>
+ <path d="M214 168 l-6 -7 8 4 7 8Z"/>
+ <path d="M200 165 l-6 -7 7 3 8 8Z"/>
+ <path d="M236 181 l-6 -8 8 4 7 7Z"/>
+ <path d="M284 165 l8 -9 6 -3 -7 12Z"/>
+ <path d="M365 166 l9 -10 5 -3 -7 13Z"/>
+ <path d="M522 167 l6 -11 7 -3 -8 13Z"/>
+</g>
+<g id="west-woven-ink" fill="none" stroke="#181818" stroke-linecap="square" stroke-width="1.18">
+ <path d="M227 207 l-12 -6 M230 214 l-11 -6 M226 219 l-11 -6 M233 227 l-10 -7 M230 234 l-12 -6 M234 241 l-12 -6 M231 249 l-12 -6"/>
+ <path d="M212 202 l-11 -7 M217 212 l-10 -6 M214 223 l-11 -5 M219 236 l-8 -5 M214 248 l-9 -4"/>
+ <path d="M211 197 l6 -8 M219 205 l8 -9 M209 219 l9 -10 M214 230 l8 -8 M219 242 l8 -10"/>
+ <path d="M196 208 l-9 -4 M202 215 l-10 -4 M196 226 l-7 -3 M207 236 l-9 -5"/>
+ <path d="M192 210 l6 -8 M199 225 l8 -9 M199 243 l10 -9"/>
+ <path d="M194 260 l12 5 M204 269 l13 7 M203 313 l12 5 M211 328 l10 5"/>
+ <path d="M224 343 l-10 -5 M222 356 l-12 -5 M224 365 l-11 -7 M229 382 l-13 -6 M229 396 l-12 -7"/>
+ <path d="M211 344 l7 -7 M208 363 l9 -10 M207 381 l9 -10 M209 399 l8 -10"/>
+ <path d="M192 364 l-10 -5 M195 375 l-10 -6 M201 386 l-8 -5 M205 396 l-9 -6"/>
+</g>
+<!-- A slight offset line makes the contact between finished masonry and stone legible. -->
+<g id="inner-wall-edge" stroke="#9c9c9c" opacity=".58" fill="none" stroke-width="1.4">
+ <path d="M252 178 L330 178 L404 178 L480 178 L558 178 M252 181 L252 267 M252 309 L252 420"/>
+</g>
+<!-- Room contour is not allowed to dissolve into hatching. -->
+<g id="masonry-wall" stroke="#101010" fill="none" stroke-linecap="square" stroke-width="4.4" stroke-linejoin="miter">
+ <path d="M243 171 L301 171 L364 171.3 L425 170.8 L493 171.1 L558 171"/>
+ <path d="M243 171 L243.2 219 L243 265 M243 308 L243 420"/>
+</g>
+<!-- The old blind doorway: kept intentionally secondary. -->
+<g id="blind-door" fill="none" stroke="#111" stroke-linecap="square" stroke-linejoin="round">
+ <path d="M243 265 L235 265 L233 271 L233 302 L236 308 L243 308" stroke-width="3.2"/>
+ <path d="M233 274 L219 274 L213 280 L213 291 L220 298 L233 298" stroke-width="2.2"/>
+ <path d="M220 280 L228 280 M221 293 L229 293" stroke-width="1.5"/>
+ <path d="M228 279 L228 293" stroke-width="1"/>
+</g>
+</svg>
