@@ -4,21 +4,19 @@ Updated: 2026-12-03
 
 **Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot is judged by better drawings, not code, strokes, or commits. Keep the hourly cadence and expiration unchanged.
 
-## Current experiment: 060 | The room above the stone tongue
+## Current experiment: 061 | The room after the blind throat
 
-**[VIEW CURRENT EDITABLE SVG DRAWING](experiments/060-the-room-above-the-stone-tongue/map.svg)** · [Rejected terminal court](experiments/060-the-room-above-the-stone-tongue/rejected-terminal-court.svg) · [Adversarial design evaluation](experiments/060-the-room-above-the-stone-tongue/EVALUATION.md)
+**[VIEW CURRENT EDITABLE SVG DRAWING](experiments/061-the-room-after-the-blind-throat/map.svg)** · [Rejected ink and spring](experiments/061-the-room-after-the-blind-throat/rejected-ink-spring.svg) · [Critique](experiments/061-the-room-after-the-blind-throat/EVALUATION.md).
 
-**The inherited weakness:** 059's headland concealed the approach but produced another widened corridor, not a protected court. The first three alternatives in 060 (funnel, lower-approach tooth, hard-cut terminal pocket) did not solve it.
+**What changed:** Began with 060's hollow, pointing stone separator. Drew and rendered a thick stone saddle, a competing masonry-return enclosure, and a third original court in which the northern cliff, southern rock, resting ledge and western sanctuary wall form one room. After inspecting the first oversized bowl, compressed the entry and narrowed the chamber; rendered and looked at it again. Retained the better **uninked** cove silhouette.
 
-**What changed:** Drew and visually inspected competing original plans, then changed the *relationship of places*: a northern resting court sits behind a dividing stone tongue while a distinct southern gallery reaches a second sanctuary door. The upper room and through-route now have different purposes and separate thresholds. Redrew the northern rock to enlarge the court and carved a small, integrated shelf into the southern stone partition. Rendered and enlarged the exact retained drawing. It is an **architectural experiment**, not a promoted whole map.
+**What failed:** The stone saddle became a sausage; the masonry return looked like a counter; the cove discarded the lower through-gallery that gave 060 its exploratory interest. Two ink treatments still produced graphical notation rather than convincing stone. The second trial included a spring, but this looked introduced to fill empty space. Rejected the ink rather than rewarding additional strokes.
 
-**What failed:** The tongue still resembles a pointing finger; its junction with the masonry reads as linework rather than actual stone. The court is shallow, and the ledge is not clearly inhabitable. Two manually drawn ink trials were rejected after looking at their renders: comb-like fringe on a terminal court, and a mechanically cross-hatched bandage on the divider. Keeping the better silhouette uninked was the correct decision.
+**Dyson Logos lens:** More legible quiet room and clearer turn; weaker branching, smooth dome-shaped geology, hatching too isolated to organize rock. Original [Caves 1](https://dysonlogos.blog/2023/09/25/index-card-dungeon-caves-1/) and [Dungeons 1](https://dysonlogos.blog/2023/09/27/index-card-dungeon-dungeons-1/) set a far higher standard. **Christopher Alexander lens:** Better distinction between throat and court, but generic positive space, an ambiguous seat and no independent southern route. Neither artist personally reviewed it.
 
-**Criticism:** For the Dyson Logos lens, the exploratory branch and two gates are more interesting, but the stone remains materially hollow and the ink does not approach the interlocking hatch fields of original [Caves 1](https://dysonlogos.blog/2023/09/25/index-card-dungeon-caves-1/) and [Dungeons 1](https://dysonlogos.blog/2023/09/27/index-card-dungeon-dungeons-1/). For the Christopher Alexander lens, there is a nascent hierarchy of route, retreat and sanctuary, but the partition, ledge and masonry fail to make a positive resting center. Neither artist personally reviewed the work.
+**Comparators:** **041 remains strongest whole map; 042 stronger branching alternative.** Fresh structural renders were inspected using their actual major paths, not their complete ink. 061 is only a local drawing study. No promotion.
 
-**Comparators:** **041 remains strongest complete drawing. 042 remains strongest branching alternative.** They were consulted in source and earlier comparative work, but their full fine ink was not freshly rendered in this run. 058 remains the complete-map foil; 059 remains a diagnosis. No whole-map promotion.
-
-**Next drawing move:** Transform the dividing tongue into a substantial, irregular rock body that makes an inhabitable sitting place together with the masonry return, and compare with a design that encloses a court without a peninsula. Assess the *silhouette* before adding hatches. Then test only the winning fragment against 041's actual entire circulation and the branching in 042. If neither alternative is better, record why rather than manufacturing activity.
+**Next:** On 041's own western sanctuary seam, retain its fissure and both routes while enclosing a modest off-axis resting room. Make a genuine upstream fork instead of attaching another pointing tongue to masonry. Reject an attractive isolated court if its integration impoverishes the whole map.
 
 ## Retained comparators
 
@@ -31,5 +29,6 @@ Updated: 2026-12-03
 - [058 | whole-map foil, no promotion](experiments/058-the-court-beyond-the-stone-screen/map.svg).
 - [059 | uninked headland diagnostic, no promotion](experiments/059-the-blind-headland/map.svg).
 - [060 | bifurcated side-court experiment, no whole-map promotion](experiments/060-the-room-above-the-stone-tongue/map.svg).
+- [061 | revised uninked room, loses the lower route; not promoted](experiments/061-the-room-after-the-blind-throat/map.svg).
 
 No geometry engines, fluid models, numerical optimization or new test suites.

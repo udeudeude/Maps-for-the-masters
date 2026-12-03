@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 960 640">
+<title>061 | The room after the blind throat: with spring and scarps</title><desc>Original enlarged cartographic study of a sheltered resting court and the western sanctuary wall. The approach turns around an elevated southern shoulder; a seat is hewn from the same rock beside the masonry return.</desc>
+<rect width="960" height="640" fill="white"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g id="north-shoulder-contour" stroke="#201f1c" stroke-width="2.6">
+<path d="M18 338 44 336 67 342 93 337 120 341 144 338 171 342 198 336 218 340 244 335 265 339 287 336 306 329 Q318 326 330 314 L342 297 Q350 275 368 256 L386 236 411 220 435 213 462 208 Q481 202 503 209 L524 205 550 211 571 209 592 217 Q618 220 639 228 L658 234 681 231 Q706 240 730 249"/>
+</g>
+<g id="south-shoulder-and-seat" stroke="#25221f" stroke-width="2.9">
+<path d="M18 433 46 429 65 435 91 428 116 432 142 429 169 433 193 429 218 435 Q245 431 259 422 Q273 410 288 409 Q306 408 321 398 L343 404 363 398 389 400 412 394 437 398 458 392 482 395 502 389 526 393 548 386 556 388"/>
+<path id="seat-cut" d="M556 388 L559 367 Q562 360 572 361 L593 362 609 356 630 361 655 357 Q670 355 680 364 L683 383"/>
+<path d="M683 383 703 389 730 396"/>
+</g>
+<g id="masonry" stroke="#171615" stroke-width="5.1">
+<path d="M730 249 730 208 750 188 803 188 815 170 915 170 929 187 929 264"/>
+<path d="M730 249 731 271 M731 318 731 394 716 397 699 397"/>
+<path d="M929 264 Q945 279 945 304 L945 420 928 436 817 436 802 422 802 399"/>
+<path d="M731 349 794 349 810 334 840 334 M865 334 928 334" stroke-width="3.3"/>
+<path d="M804 350 804 382 M804 399 804 423" stroke-width="3.3"/>
+</g>
+<g id="inner-masonry-face" stroke="#817970" stroke-width=".9">
+<path d="M738 259 738 212 753 198 803 198 817 181 914 181 M738 323 738 389 719 390"/>
+</g>
+<g id="door-on-upper-wall" stroke="#2e2b27" stroke-width="1.2"><path d="M730 270 h17 M730 318 h17 M730 271 Q767 283 772 310"/></g>
+<g id="resting-stone-inner-seam" stroke="#645e55" stroke-width="1.2"><path d="M561 370 Q577 369 591 373 L607 364 631 370 Q652 367 670 368"/><path d="M566 366 567 381 M669 368 674 377" stroke-width=".85"/></g>
+<!-- The roof and south lip are given weight only at the meeting points, not along every edge. -->
+<g id="selective-dark-scarps" fill="#292722" stroke="none">
+<path d="M299 332 Q316 321 324 311 L339 290 352 267 368 249 382 235 386 237 Q366 262 354 284 L340 305 Q322 328 307 335 Z"/>
+<path d="M263 423 Q283 406 306 404 L321 397 328 399 Q315 415 296 421 Q280 425 267 431 Z"/>
+<path d="M679 384 702 390 728 397 728 407 704 399 687 394 Z"/>
+</g>
+<g id="roof-fractures" fill="none" stroke="#24231f" stroke-linecap="round" stroke-linejoin="round">
+<path d="M306 327 l-10 -19 M316 317 l-4 -16 M329 307 l-12 -24 M346 291 l-5 -20 M353 269 l-9 -15 M366 253 l-5 -16 M380 238 l-4 -18 M394 231 l-11 -17" stroke-width="1.25"/>
+<path d="M303 311 l17 9 M316 292 l17 12 M342 263 l19 8 M364 237 l15 6 M379 215 l18 6" stroke-width=".95"/>
+<path d="M283 303 l9 -11 10 4 M331 255 l11 -12 13 6 M356 217 l17 -12 15 5" stroke="#817970" stroke-width=".8"/>
+</g>
+<g id="southern-turn-engraving" fill="none" stroke="#302d27" stroke-linecap="round">
+<path d="M267 430 l-8 17 M278 424 l-12 21 M291 420 l-7 20 M306 416 l-13 21 M318 408 l-7 19 M329 409 l-9 19" stroke-width="1.2"/>
+<path d="M270 438 l17 7 M289 434 l16 7 M306 423 l18 7" stroke-width=".87"/>
+<path d="M349 409 l-8 20 M364 402 l3 19 M378 401 l-9 19 M400 401 l-6 17 M420 401 l-8 16" stroke-width="1.12"/>
+<path d="M345 422 l19 7 M377 415 l21 8 M405 416 l17 -7" stroke-width=".87"/>
+</g>
+<g id="bench-stone-engraving" fill="none" stroke="#2f2c27" stroke-linecap="round">
+<path d="M563 389 l-4 18 M578 384 l-9 21 M592 385 l-7 17 M607 377 l-5 23 M622 381 l-8 20 M640 379 l-4 21 M653 381 l-4 19 M673 380 l-8 20 M692 396 l-6 15 M706 403 l-7 15" stroke-width="1.2"/>
+<path d="M567 404 l18 6 M591 398 l17 9 M618 399 l17 8 M643 400 l16 5 M674 400 l17 9" stroke-width=".85"/>
+<path d="M572 418 l16 6 12 -3 M640 418 l18 6 16 -4" stroke="#71685e" stroke-width=".73"/>
+</g>
+<!-- The little spring and its negative space give the rock seat something to face. -->
+<g id="spring-basin" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M541 299 Q550 290 562 288 L577 291 587 299 589 312 579 322 563 327 548 321 539 314 Z" stroke="#34312c" stroke-width="1.75"/>
+<path d="M544 308 Q550 300 558 298 M572 295 Q581 299 583 306 M580 315 Q567 321 556 317" stroke="#696159" stroke-width=".95"/>
+<path d="M552 304 l8 2 M575 309 l-6 3" stroke="#999087" stroke-width=".7"/>
+<path d="M529 303 l4 0 M590 323 l6 2 M546 332 l-3 4" stroke="#777168" stroke-width=".75"/>
+<path d="M545 294 l-3 -5 M584 292 l6 -3" stroke="#565149" stroke-width="1.0"/>
+</g>
+<g id="rock-bedding" fill="none" stroke="#817a70" stroke-width=".8" stroke-linecap="round"><path d="M223 312 l12 -3 8 4 M416 195 l14 -8 14 2 M548 194 l14 -8 18 5 M610 218 l12 -4 19 10"/><path d="M337 436 l13 -7 18 4 M475 414 l19 -5 13 2 M524 419 l21 -8 13 3"/></g>
+</g></svg>
