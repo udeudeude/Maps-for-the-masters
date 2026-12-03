@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="60 70 960 640">
+<title>049 alternative | The Forecourt as Room</title>
+<desc>Room-first alternative: a sheltered forecourt with a northern sanctuary gate and darks held by the rock shoulders.</desc>
+<rect x="0" y="0" width="1100" height="750" fill="#fff"/>
+<g fill="none" stroke="#23201d" stroke-linecap="round" stroke-linejoin="round">
+<!-- Upward shoulder: rock body defines west wall of an open square forecourt -->
+<path d="M32 289 Q73 287 107 293 L150 287 Q181 293 215 288 L253 289 Q286 286 311 300 L342 305 Q363 313 378 333 L396 349 Q411 358 421 347 Q444 329 442 299 Q439 267 413 223 Q433 217 455 222 L477 219 Q499 214 521 220 L545 218 Q566 222 587 218 L609 222" stroke-width="3.2"/>
+<!-- Lower western approach bends around the opposite shoulder and opens into the court -->
+<path d="M32 402 Q75 399 114 406 L152 401 Q189 403 222 408 L258 405 Q295 414 332 417 L360 414 Q385 422 409 411 Q396 428 406 452 L411 475 Q444 470 472 475 L510 470 Q541 475 566 470 L587 471 Q607 468 625 472" stroke-width="3.5"/>
+<!-- A deeply cut sanctuary wall retreats to make, rather than surround, the outdoor room -->
+<path d="M609 222 L680 224 L680 271" stroke-width="5"/>
+<path d="M680 327 L680 474 L625 472" stroke-width="5"/>
+<path d="M609 222 L610 90 L742 90 L762 110 L942 110 L960 128 L960 578 L943 590 L625 590 L625 472" stroke-width="5"/>
+<path d="M742 90 L742 227 M762 110 L762 226 M680 224 L716 224 M742 224 L828 224 M859 224 L960 224" stroke-width="3"/>
+<path d="M680 474 L765 474 M801 474 L893 474 M917 474 L960 474 M770 474 L770 530 M770 552 L770 590" stroke-width="3.2"/>
+<path d="M779 224 L779 329 M779 401 L779 474 M873 224 L873 297 M873 415 L873 474" stroke-width="3.1"/>
+<!-- Threshold stones and jambs -->
+<path d="M669 271 l11 -12 M680 327 l13 10 M766 329 l14 10 M780 402 l-13 -10" stroke-width="1.7"/>
+<!-- built-in seat along lower natural face -->
+<path d="M517 469 L525 455 L595 456 L613 447 L641 447 L643 463 L613 466 L590 470" stroke-width="2.2"/>
+<path d="M530 458 l59 2 20 -7 26 0 M591 460 l0 6" stroke="#8d857c" stroke-width=".9"/>
+<!-- sparse artifacts, not an ornamental pattern -->
+<path d="M451 309 l12 -5 11 7 -4 9 -15 -1 z M559 411 l10 -4 12 7 -3 10 -16 -2 z" stroke="#888078" stroke-width="1.05"/>
+<path d="M520 360 q16 -7 31 -4 M533 373 l18 1" stroke="#938a81" stroke-width=".85"/>
+<path d="M822 272 l21 -6 20 10 4 22 -22 10 -22 -11 z M830 280 l15 -7 13 8 0 14 -12 8 -15 -9 z" stroke-width="1.5"/>
+<path d="M820 509 l14 -5 15 8 -3 15 -17 7 -12 -9 z" stroke-width="1.25"/>
+</g>
+<!-- Ink concentrated in stone, not on the white room. Every cut remains a vector subpath. -->
+<g fill="none" stroke="#221f1d" stroke-linecap="round" stroke-linejoin="round">
+<!-- bedded upper ledge, reserve a white fracture gap at 498 -->
+<path stroke-width="1.6" d="M420 221l14 -24 M432 221l16 -30 M447 223l14 -26 M458 222l16 -20 M470 219l15 -32 M485 218l14 -25 M512 220l16 -27 M524 220l13 -24 M541 218l15 -27 M553 222l15 -22 M570 220l13 -24 M587 219l14 -19 M601 222l13 -20"/>
+<path stroke-width=".9" d="M428 199l-11 -11 M446 202l-8 -16 M457 193l-9 -11 M478 195l-13 -9 M520 197l-10 -9 M550 195l-10 -11 M573 203l-12 -10 M598 204l-10 -11"/>
+<!-- western broken face, shift direction as fracture turns -->
+<path stroke-width="1.4" d="M434 250l-18 -14 M439 263l-23 -19 M440 276l-21 -14 M439 287l-22 -20 M438 302l-25 -17 M436 317l-23 -21 M430 326l-25 -17 M420 343l-23 -20 M411 349l-19 -16 M397 353l-24 -16 M384 343l-20 -16"/>
+<path stroke-width=".95" d="M419 244l-14 18 M425 253l-19 21 M419 276l-20 23 M426 288l-19 22 M421 308l-20 20 M414 318l-18 18 M404 335l-15 19 M391 343l-12 14"/>
+<!-- upper western approach only enough ink to frame the turn -->
+<path stroke-width="1.35" d="M85 292l13 -19 M105 292l11 -23 M122 290l15 -25 M136 292l14 -18 M157 289l16 -29 M176 290l12 -23 M194 290l17 -29 M213 288l13 -18 M229 287l17 -26 M245 292l13 -21 M268 288l18 -27 M280 292l13 -18 M301 297l15 -25 M318 306l15 -22 M338 309l18 -22 M355 318l11 -24"/>
+<path stroke-width=".8" d="M95 277l-10 -10 M144 273l-7 -12 M185 269l-10 -11 M224 275l-10 -10 M259 278l-10 -9 M296 283l-10 -13 M333 288l-9 -11"/>
+<!-- lower rock shelf, darken only by the seating and foundation -->
+<path stroke-width="1.4" d="M414 472l16 25 M426 470l19 31 M443 471l16 24 M460 473l13 30 M475 475l17 25 M491 471l15 23 M506 473l16 27 M522 469l14 26 M539 474l14 25 M555 473l16 24 M577 470l15 31 M593 469l14 25 M608 470l16 29"/>
+<path stroke-width=".85" d="M428 487l20 13 M454 491l16 13 M483 486l20 17 M509 490l15 12 M544 488l18 13 M582 486l19 15 M599 482l18 10"/>
+<!-- lower route boundary grows a little ink at approach -->
+<path stroke-width="1.2" d="M76 405l15 25 M95 406l14 22 M115 407l15 28 M138 401l16 25 M162 406l18 30 M189 403l17 26 M211 407l16 26 M234 407l18 30 M260 407l16 27 M280 410l19 28 M302 416l17 28 M330 417l16 27 M352 416l17 29"/>
+<path stroke-width=".75" d="M88 416l-10 11 M142 417l-14 13 M200 420l-12 13 M264 424l-12 13 M324 430l-15 12"/>
+</g>
+<!-- Faults and laminae run across the ink in short, differently weighted strands. -->
+<g fill="none" stroke="#736d65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M499 177l17 -8 11 10 19 -5 9 8 M392 258l-15 -9 -14 4 M388 292l-15 -3 -9 12 M407 311l-13 0 -9 12" stroke-width="1.15"/>
+<path d="M430 514l18 8 14 -7 11 8 M552 514l18 4 17 -10 M190 455l18 -8 16 7 11 -5" stroke-width="1.1"/>
+<path d="M470 254q16 5 24 0l20 6 M552 283l12 -6 14 3 M472 434l15 -6 17 5" stroke-width=".8"/>
+</g>
+<g fill="none" stroke="#8c847a" stroke-width=".9" stroke-linecap="round">
+<path d="M138 337l16 -3 M246 359l12 -4 M480 326l14 -2 M588 392l12 1 M578 295l12 -6 M634 352l10 1 M517 416l14 -3"/>
+<path d="M618 241l-2 17 M632 242l-2 12 M670 243l-2 13 M690 423l13 3 M701 434l11 0"/>
+</g>
+</svg>
