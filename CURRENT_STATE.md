@@ -2,21 +2,21 @@
 
 Updated: 2026-12-03
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges better drawings, not files, node counts, ink density, or commits. Keep the original hourly cadence and expiration unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot measures drawings and visual judgment, not files, ink marks or commits. Original hourly cadence and expiration unchanged.
 
-## Current experiment: 063 | The folded bluff and small court
+## Current experiment: 064 | The dogleg that did not become a court
 
-**[VIEW CURRENT EDITABLE SVG DRAWING](experiments/063-the-folded-bluff-and-small-court/map.svg)** · [Uninked whole-map composition](experiments/063-the-folded-bluff-and-small-court/outline.svg) · [Rejected rock-island hypothesis](experiments/063-the-folded-bluff-and-small-court/rejected-island.svg) · [Adversarial evaluation](experiments/063-the-folded-bluff-and-small-court/EVALUATION.md).
+**[VIEW CURRENT EDITABLE SVG DIAGNOSTIC](experiments/064-the-dogleg-that-did-not-become-a-court/map.svg)** · [Rejected masonry alternative](experiments/064-the-dogleg-that-did-not-become-a-court/rejected-masonry-embrace.svg) · [Adversarial evaluation](experiments/064-the-dogleg-that-did-not-become-a-court/EVALUATION.md).
 
-**What changed:** After eleven consecutive unpromoted local studies, drew seven whole-map alternatives rather than one more correction to the bench. Kept a single bold arrangement: upper cliff, fissure, flatter opposing southern shoulder, tiny resting pocket by western sanctuary return, independent lower gallery, two entrances, and a more deliberate architectural hierarchy inside. Rejected the alternative with a free-standing rock island and rejected multiple hatching approaches (comb, ribbon, blanket). Rendered and inspected the exact retained SVG after locating seven geological engraving fields. Its committed Git blob matches the local source inspected: `e16f43702b8421cd9af7e5cbe890ec059ce59d25`.
+**What changed:** Drew and visually inspected six whole-map variations, moving the sanctuary's western wall inward, setting its gate off-axis from the natural throat, developing a larger possible court and integrating an open quarry-cut ledge with the lower shoulder. The crooked fissure, two approaches and independent lower gallery remain. Preserved a radically different masonry-arm alternative that failed. The exact uninked F source was freshly rendered at whole-map scale. Its committed blob is `bb7c1595fadc57293dd5b4be1899cafad727378a`.
 
-**What failed:** The new main cavern is still an over-large blank white shape; the seat is far too small to read as a place for a person to rest. The sheltered court is more implied than real. Repeated engraved marks still have a graphic crosshatch regularity rather than integrated geological weight. Alternative island added a route but looked arbitrary. No promotion.
+**What failed:** Neither the rock-contained nor the masonry-contained version formed a genuinely independent three-sided room. The west-facing cavern remains one elongated white space and the cliff still makes a V-shaped scoop. The ledge is visible but not securely inhabitable. A hand-composed hatch trial still looked like comb teeth; rejected. No accepted ink revision and **no promotion**.
 
-**Dyson Logos lens:** Clear independent approaches, distinct threshold, better black/white weight along the southern stone. Ink remains mechanical and stone unconvincing next to his original maps. **Christopher Alexander lens:** The rock and masonry make a more coherent turn, and the sanctuary has nested centers, but the smaller protected resting center is still missing. Neither artist personally reviewed the work.
+**Dyson Logos lens:** Clear fissure and alternative routes, but geological contour and ink below the quality of the originals. **Christopher Alexander lens:** Better off-axis threshold, but no protected center because court and passage remain one undifferentiated positive void. Neither artist personally reviewed the work.
 
-**Comparators:** **041 remains the best whole-map incumbent; 042 retains more exploratory branching.** Actual 041 principal paths were freshly rendered and inspected; full fine-ink renderings of 041 and 042 were **not** freshly inspected in this session, so claims of superior full engraving are withheld. 063 is an original exploratory study, not a replacement.
+**Comparators:** **041 remains strongest as a complete composition; 042 retains stronger branching.** Read their complete SVG sources and historical criticism; their full fine ink was not freshly rendered during this session. The prior exact render of 063 was visually inspected.
 
-**Next:** Redraw the negative space, not the ink. Compose a distinct three-sided vestibule or small court *between* the cave's branching circulation and the western sanctuary threshold. Make two genuinely different whole-map silhouettes, one with masonry pushed into the rock mass. Insist that the seat and protected court both read without explanation at whole-map scale, and preserve the separate lower route. Compare before any inking.
+**Next:** Stop lengthening or scooping the cove along the same east-west axis. Try a truly **perpendicular side-court**, with a narrow lateral turn off the upper approach and three enclosing faces, while a separate upper passage still reaches the sanctuary and the lower gallery remains an independent route. Draw empty white space first; hatching only if its spatial composition holds up.
 
 ## Retained comparators
 
@@ -34,3 +34,6 @@ Updated: 2026-12-03
 - [063 | bold whole-map alternative, richer cliff/masonry, court still undersized; not promoted](experiments/063-the-folded-bluff-and-small-court/map.svg).
 
 No geometry engines, fluid models, numerical optimization or new test suites.
+- [064 | off-axis dogleg, failed court hypothesis; no promotion](experiments/064-the-dogleg-that-did-not-become-a-court/map.svg).
+
+No geometry engine, hydraulic model, numerical optimization or new test suite.

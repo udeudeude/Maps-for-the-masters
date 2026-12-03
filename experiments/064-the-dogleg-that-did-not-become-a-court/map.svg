@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>064F | The wall within the hill, no decorative ink</title><rect width="1000" height="640" fill="white"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- upper cliff: dips, recovers, then becomes the court roof -->
+<g stroke="#201f1d" stroke-width="2.8"><path d="M27 209 47 207 63 209 84 205 105 207 128 201 151 204 171 199 195 204 Q231 201 251 215 L283 222 Q310 227 336 229 L357 241 Q387 257 411 283 L434 304 457 322 Q479 339 497 353 L511 357 Q524 351 533 335 L548 305 Q562 279 578 258 Q591 244 606 242 L625 235 646 237 667 247 684 246 701 248"/></g>
+<!-- upper approach, separating fault -->
+<g stroke="#272522" stroke-width="2.5">
+<path d="M27 291 53 289 77 291 105 287 129 290 155 288 183 291 208 289 235 290"/>
+<path d="M235 290 230 305 238 322 234 333 246 351 244 366 259 383 256 398 275 413 273 430 292 450"/>
+<path d="M280 301 275 317 286 333 282 349 294 360 292 375 311 390 307 405 326 424 322 437 338 450"/>
+</g>
+<!-- rock floor of north west cavern folds in on itself, allowing a narrow entrance into a larger court -->
+<g stroke="#201f1d" stroke-width="2.8">
+<path d="M280 301 310 312 331 329 355 348 Q384 373 406 383 L437 389 Q461 395 485 391 L501 387 Q517 381 529 391 L550 411 Q572 423 596 431 Q618 439 644 439 L667 437 683 441 701 431"/>
+</g>
+<!-- lower gallery independent, sheltering southern side of court -->
+<g stroke="#252320" stroke-width="2.6">
+<path d="M27 457 52 455 80 457 103 452 129 455 153 452 180 453 210 450 239 452 265 450 291 450 M338 450 360 447 382 451 409 446 433 451 458 445 480 448 505 449 530 450 555 452 577 455 605 456 633 458 657 457 681 462"/>
+<path d="M27 519 49 516 75 520 100 515 127 519 149 515 175 518 204 514 231 517 257 516 285 521 309 518 336 520 363 517 389 522 416 517 444 522 471 518 499 521 529 519 557 522 587 519 615 523 645 519 676 520"/>
+</g>
+<!-- sanctuary's western wall is displaced inward, creating space for the court -->
+<g stroke="#151514" stroke-width="4.2">
+<path d="M701 250 701 158 715 144 825 144 837 155 878 155 891 163 930 163 936 181 936 269"/>
+<path d="M701 250 701 281 M701 325 701 431 687 453 687 466"/>
+<path d="M687 505 687 539 704 553 915 553 936 535 936 404"/>
+<path d="M936 269 959 282 Q980 303 979 342 Q980 377 959 394 L936 404"/>
+</g>
+<g stroke="#1b1b19" stroke-width="3.75">
+<path d="M817 146 817 200 M817 225 817 267 M886 156 886 215 M886 244 886 280"/>
+<path d="M707 292 752 292 766 280 809 280 M841 280 887 280 904 288 936 288"/>
+<path d="M778 292 778 345 M778 386 778 430 799 446 M822 446 898 446 913 431 913 408 M913 375 913 299"/>
+<path d="M704 446 754 446 763 460 763 503 M763 527 763 552 M828 446 828 493 M828 521 828 552 M902 446 902 553"/>
+</g>
+<!-- composition still uninked. Court stone seat belongs to the shoulder -->
+<g stroke="#524d44" stroke-width="1.2"><path d="M575 423 L591 417 607 418 621 415 646 421 668 426 M591 417 l4 11 M621 415 l3 19 M646 421 l2 14"/><path d="M578 429 l11 3 M611 436 l8 2"/>
+<path d="M608 339 Q625 331 641 339 Q654 346 672 336 M611 348 Q632 356 654 347"/>
+<path d="M414 299 l8 -5 8 7 -5 8 -11 -1 Z M488 316 l6 -4 8 5 -3 9 -10 -1 Z M664 369 l5 -4 6 5 -4 7 -8 -2 Z"/></g>
+</g></svg>
