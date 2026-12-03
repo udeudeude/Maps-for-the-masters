@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1040" viewBox="0 0 900 650">
+<title>069 | The Listening Recess at the Sanctuary Joint</title>
+<desc>Three routes: the upper approach, a sheltered lateral court cut into a thick stone seam, and a separate lower gallery; the court and sanctuary's western wall are drawn as one spatial decision.</desc>
+<rect width="900" height="650" fill="white"/>
+<defs>
+<clipPath id="roof"><path d="M22 42 H684 V278 C650 268 623 256 600 242 Q583 238 562 221 L536 209 Q522 191 501 184 L476 171 Q459 151 445 148 L422 127 Q405 124 384 108 L363 116 343 110 320 128 291 131 Q270 150 249 154 L228 171 206 173 188 181 168 186 145 185 124 194 101 190 80 198 57 195 22 199 Z"/></clipPath>
+<clipPath id="middle-stone"><path d="M298 305 Q332 309 366 308 L411 310 Q451 313 482 307 L519 308 Q545 302 572 307 L608 306 Q645 312 677 312 L677 407 657 399 631 385 Q609 382 593 377 L571 363 Q546 361 532 364 L509 357 Q493 362 476 373 L459 371 Q443 379 429 393 L408 394 395 411 385 401 371 390 358 368 Q349 350 354 337 Q357 321 370 309 Z"/></clipPath>
+<clipPath id="south-stone"><path d="M22 478 Q53 473 83 479 L111 475 140 481 170 476 197 483 226 477 L246 477 261 490 271 511 295 511 Q313 500 326 484 L339 454 349 440 373 441 Q386 450 396 463 L413 479 Q436 492 465 496 L491 503 Q508 505 521 503 L529 504 L529 520 Q564 524 603 520 L606 503 616 501 Q636 500 652 506 L677 505 V553 H22 Z"/></clipPath>
+</defs>
+<!-- The continuous upper passage and its heavy northern geological roof -->
+<g id="upper-rock-contour" fill="none" stroke="#191918" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 199 57 195 80 198 101 190 124 194 145 185 168 186 188 181 206 173 228 171 249 154 270 150 291 131 320 128 343 110 363 116 384 108 405 124 422 127 445 148 459 151 476 171 501 184 522 191 536 209 562 221 583 238 600 242 623 256 650 268 677 278"/>
+<path d="M22 285 Q48 282 75 290 L105 284 135 288 164 279 195 285 218 281 242 288"/>
+<path d="M296 307 Q330 312 365 307 L410 311 Q449 315 482 307 L519 308 Q546 302 572 307 L609 306 Q645 312 677 312"/>
+</g>
+<!-- The fissure descends toward the small side chamber; widths uneven but continuously navigable -->
+<g id="crooked-fissure" fill="none" stroke="#1e1e1c" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round">
+<path d="M242 288 234 303 246 319 241 333 258 353 252 370 266 388 258 408 275 428 267 448 279 467 269 484 271 510"/>
+<path d="M296 307 288 324 298 339 293 355 309 370 304 388 321 403 314 423 327 439 322 458 334 472 326 484"/>
+</g>
+<!-- Middle rock mass is thick, NOT a single arbitrary finger; a folded overhang conceals the court from above -->
+<g id="court-northern-face" fill="none" stroke="#181817" stroke-width="3.35" stroke-linecap="round" stroke-linejoin="round">
+<path d="M370 309 Q357 321 354 337 Q349 350 358 368 L371 390 385 401 392 405 Q400 400 408 394 L429 393 Q442 379 459 371 L476 373 Q491 363 509 357 L532 364 Q545 361 571 363 L593 377 Q612 379 631 385 L657 399 677 407"/>
+</g>
+<g id="threshold-stone-cuts" stroke="#655f55" stroke-width="1.1" fill="none" stroke-linecap="round">
+<path d="M380 398 l8 -4 M362 442 l10 8 M377 416 l7 7"/>
+</g>
+<!-- The southern bank is carved deeply inward, rather than a small hill appended to the corridor -->
+<g id="court-southern-face" fill="none" stroke="#191918" stroke-width="3.35" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 478 Q53 473 83 479 L111 475 140 481 170 476 197 483 226 477 L246 477 261 490 271 511 295 511 Q313 500 326 484 L339 454 349 440 373 441 Q387 451 396 463 L413 479 Q436 491 465 496 L491 503 Q509 505 521 503"/>
+<path d="M521 503 529 504 529 520 Q564 524 603 520 L606 503 Q623 501 637 502 L653 506 677 505"/>
+<path id="lower-gallery-upper-edge" d="M22 554 Q43 553 58 550 L76 557 103 552 Q122 554 144 557 L167 550 199 557 230 552 Q247 559 270 557 L298 551 326 557 352 555 377 561 405 554 Q425 553 447 558 L479 554 508 559 Q529 556 541 552 L575 559 604 554 638 558 677 554" stroke-width="3"/>
+<path id="lower-gallery-lower-edge" d="M22 617 Q47 610 66 619 L98 615 127 623 156 613 Q171 616 190 618 L219 612 244 622 279 617 304 622 Q324 614 345 620 L377 621 409 615 442 623 Q463 616 479 615 L509 622 537 616 576 620 611 614 650 621 677 618" stroke-width="3"/>
+</g>
+<!-- Ledge: a place for a body; broad stone, two cut faces, inset surface; not a little abstract triangle -->
+<g id="carved-resting-ledge" stroke="#272521" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- A step carved BACK into rock; its north-facing stone slab is not a freestanding token. -->
+<path d="M531 505 Q567 510 602 505" stroke-width="1.75"/>
+<path d="M535 509 Q561 513 598 510 M539 516 Q566 518 593 516" stroke="#888278" stroke-width=".92"/>
+<path d="M528 519 l-8 7 M604 519 l9 8 M530 505 l-7 -7 M607 503 l5 -5" stroke-width=".95"/>
+</g>
+<!-- Sanctuary: constructed faces borrow the two stones, but the court has its own doorway -->
+<g id="sanctuary-masonry" fill="none" stroke="#171716" stroke-width="5.1" stroke-linecap="square" stroke-linejoin="bevel">
+<path d="M677 278 L677 245 693 225 784 225 796 237 832 237 841 246 864 246 880 263 880 374"/>
+<path d="M880 374 Q910 390 908 436 Q908 469 880 498 L880 609 865 624 695 624 677 605 677 576"/>
+<path d="M677 534 L677 505"/>
+<path d="M677 474 L677 449"/>
+<path d="M677 415 L677 407"/>
+<path d="M677 350 L677 312"/>
+<path d="M796 237 796 299 M796 331 796 364 M839 246 839 306 M839 336 839 372" stroke-width="4.4"/>
+<path d="M695 366 H752 M782 366 H879 M694 501 H754 M785 501 H879" stroke-width="4.1"/>
+<path d="M696 425 H751 M781 425 H879 M758 502 V554 M758 584 V623" stroke-width="3.6"/>
+</g>
+<g id="sanctuary-chisel-cuts" fill="none" stroke="#89857a" stroke-width=".95">
+<path d="M685 279 V249 L699 234 H781 M802 247 H829 M845 254 L871 270 V370 M886 389 Q907 439 888 488 M870 610 862 616 H698 L686 602 V578"/>
+<path d="M687 535 V509 M686 474 V452 M685 351 V317"/>
+</g>
+<!-- The open court contains almost no distracting furniture: the threshold, ledge and negative space do the work -->
+<g id="court-floor" fill="none" stroke="#a19c90" stroke-width=".92" stroke-linecap="round">
+<path d="M460 436 l12 -3 8 7 -6 8 -12 -3 Z M499 403 l7 -3 6 5 -4 6 -8 -2 Z M602 438 l8 -4 8 6 -5 8 -9 -2 Z"/>
+<path d="M437 458 l12 2 M487 472 l7 -2 M622 461 l12 -2 M582 409 l10 2" stroke-width=".75"/>
+</g>
+<!-- Hand-composed ink bands: separated geological directions, sparse and localized, not automatic contour fringes -->
+<g id="engraved-northern-roof" clip-path="url(#roof)" fill="none" stroke="#20201d" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="1.55"><path d="M130 189 l12 -16 17 -5 M152 185 l10 -21 16 -6 M177 179 194 162 206 159 M294 128 l6 -24 12 -10 M324 125 l16 -23 14 -4 M362 111 l14 -23 18 -2 M524 198 l-3 -19 -13 -12 M548 216 l6 -17 -8 -16 M572 231 l8 -20 -7 -12 M619 252 l-3 -18 -16 -16"/></g>
+<g stroke-width=".77"><path d="M121 187 l11 -15 19 -7 M138 185 l12 -22 M158 182 l17 -18 19 -4 M183 177 l16 -11 M200 174 l14 -13 M282 134 l4 -15 11 -9 M300 132 l4 -17 14 -7 M313 128 l11 -19 11 -4 M334 121 l14 -20 M347 114 l13 -19 M367 110 l10 -16 M383 107 l7 -17 M398 117 l6 -15 M514 187 l-12 -15 M530 204 l-4 -21 M539 209 l-4 -24 M557 218 l-3 -17 M566 223 l-3 -16 M584 238 l-5 -14 M602 243 l-8 -14 M611 248 l-4 -15 M630 258 l-6 -15 M644 265 l-4 -10"/></g>
+<g stroke="#68655b" stroke-width=".75"><path d="M103 179 q17 -11 24 -9 M259 142 q14 -17 21 -18 M366 94 q16 -5 28 0 M530 177 q13 9 18 20 M603 227 l14 12"/></g>
+</g>
+<g id="engraved-folded-stone" clip-path="url(#middle-stone)" fill="none" stroke="#252420" stroke-linecap="round">
+<!-- Dark pockets, narrow fan strokes and small strata, drawn as deliberately unequal islands. -->
+<path d="M402 351 l8 -15 7 -8 -6 16 Z M424 357 l9 -19 4 -3 -5 20 Z M459 345 l8 -13 5 -3 -8 18 Z M574 365 l6 -17 8 -7 -8 24 Z M608 377 l7 -21 5 -7 -7 28 Z" fill="#262522" stroke="none"/>
+<g stroke-width="1.15"><path d="M393 345 l13 -20 M405 354 l13 -25 M419 361 l15 -24 M447 351 l9 -21 M458 354 l12 -23 M472 343 l12 -19 M492 350 l12 -23 M503 354 l11 -19 M560 356 l7 -18 M576 368 l10 -26 M592 371 l9 -23 M620 381 l10 -25 M632 390 l7 -19"/></g>
+<g stroke-width=".57" stroke="#6c675f"><path d="M386 326 q22 -7 43 -5 M401 337 l17 -9 M417 343 l22 -13 M443 334 l20 -8 M463 335 l15 -11 M476 346 l12 -17 M487 327 l20 -8 M548 336 q14 -8 25 -8 M564 348 l16 -14 M580 343 l21 -7 M591 354 l15 -14 M610 363 l21 -13 M630 372 l10 -6"/></g>
+</g>
+<g id="engraved-southern-bank" clip-path="url(#south-stone)" fill="none" stroke="#24231f" stroke-linecap="round">
+<path d="M341 455 l-8 16 -12 12 13 -7 Z M396 466 l-6 20 -8 8 6 -26 Z M442 494 l-9 18 -10 5 11 -23 Z M618 505 l9 21 7 4 -7 -24 Z" fill="#252420" stroke="none"/>
+<g stroke-width="1.1"><path d="M334 466 l-9 16 M348 452 l-11 24 M368 449 l-8 21 M382 459 l-9 21 M395 468 l-7 21 M409 478 l-11 19 M424 488 l-10 17 M449 496 l-8 18 M460 497 l-9 20 M482 500 l-9 16 M495 504 l-7 15 M610 501 l8 20 M628 507 l10 21 M647 508 l11 17 M661 510 l11 18"/></g>
+<g stroke="#7b756e" stroke-width=".68"><path d="M302 523 q13 -8 24 -20 M377 503 q16 -4 22 -13 M405 515 l25 -9 M453 528 q16 -7 30 -8 M608 536 q24 -7 35 2"/></g>
+</g>
+</svg>
