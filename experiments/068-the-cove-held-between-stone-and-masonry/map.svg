@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1040" viewBox="0 0 900 650">
+<title>068 study C | The cove held between stone and masonry</title>
+<desc>Original hand-composed fragment. A broad court opens after a blind turn; its northern stone roof, southern seating rim and returned sanctuary wall are drawn as one enclosure, while a second gallery continues below.</desc>
+<rect width="900" height="650" fill="white"/>
+<!-- The stone is not an isolated finger: the massive upper shelf and western sanctuary bond are read together. -->
+<g id="stone-edge" fill="none" stroke="#1b1a18" stroke-linejoin="round" stroke-linecap="round">
+<g stroke-width="3.1">
+ <path id="northern-cliff" d="M25 194 49 193 69 198 91 192 119 192 141 186 158 190 184 183 201 173 223 171 240 157 257 145 279 141 292 126 313 119 330 107 352 111 372 102 394 111 410 128 430 141 443 159 466 164 481 180 506 186 521 201 543 208 561 224 583 232 610 247 635 251 662 265"/>
+ <path id="west-approach-south" d="M25 280 48 277 73 282 97 275 121 277 146 271 171 274 195 270 213 276"/>
+ <path id="fissure-west" d="M213 276 207 288 219 305 213 319 227 336 222 352 238 369 234 387 250 405 248 422 262 438 257 453 270 473 267 488"/>
+ <path id="fissure-east" d="M255 284 250 298 263 313 261 328 277 344 271 361 289 379 283 398 302 411 298 426 315 445 314 460 329 473"/>
+ <path id="upper-route-below" d="M256 284 Q288 291 309 292 L331 300 350 299 Q374 305 392 296 L413 292 429 298 448 306 468 311 488 310 508 303 528 300 553 302 577 292 600 288 631 293 662 290"/>
+ <path id="inner-shoulder-and-court-roof" d="M413 347 Q428 339 445 338 L465 342 482 350 499 361 511 365 Q527 362 542 354 L560 348 579 350 601 344 Q618 338 635 343 L662 351"/>
+ <path id="southern-bank" d="M25 456 55 454 81 459 108 453 134 458 163 451 192 457 217 452 242 456 267 488 289 488 314 472 328 453 Q340 434 351 416 L355 416 367 411 377 407 388 409 399 420 Q412 435 427 448 L449 463 474 474 494 478 514 482 518 496 529 502 546 503 565 498 574 484 582 480 596 473 614 473 633 480 662 478"/>
+ <path id="lower-gallery-upper" d="M25 535 52 531 80 537 109 532 138 536 165 531 193 535 222 531 249 537 280 531 309 536 338 531 366 537 394 532 423 536 451 532 481 535 510 532 538 536 567 533 595 535 627 533 662 536" stroke-width="2.65"/>
+ <path id="lower-gallery-lower" d="M25 604 51 600 78 606 107 600 134 605 161 599 192 605 220 600 249 605 280 600 309 607 339 601 368 605 397 600 424 605 452 600 481 605 510 600 539 606 568 600 597 606 627 602 662 606" stroke-width="2.65"/>
+ </g>
+</g>
+<!-- The sanctuary: its west wall IS the east face of the court and meets the stone at two points. -->
+<g id="sanctuary-masonry" fill="none" stroke="#161614" stroke-linejoin="miter" stroke-linecap="square">
+ <g stroke-width="4.8">
+  <path d="M662 265 662 166 676 149 771 149 786 163 815 163 828 175 850 175 867 191 867 290"/>
+  <path d="M662 290 662 321 M662 351 662 384 M662 423 662 478 M662 509 662 536 M662 574 662 606 677 621 849 621 867 603 867 445"/>
+  <path d="M867 290 Q893 301 895 340 Q899 390 867 445"/>
+  <path d="M778 153 778 211 M778 241 778 291 M823 169 823 233 M823 258 823 294"/>
+  <path d="M680 305 735 305 747 292 775 292 M804 292 831 292 867 308"/>
+  <path d="M678 393 723 393 M756 393 809 393 867 393"/>
+  <path d="M680 488 724 488 M757 488 818 488 818 443 M818 417 818 309"/>
+  <path d="M680 539 727 539 M759 539 813 539 813 621 M742 539 742 576 M742 600 742 621"/>
+ </g>
+ <g stroke="#8b857a" stroke-width=".85"><path d="M671 265 671 170 680 157 770 157 M672 355 672 382 M671 425 671 476 M671 576 671 606 680 614 851 614 M863 294 Q892 314 889 349 Q892 391 863 437"/></g>
+</g>
+<!-- The stone ledge is extracted from a wide southern recess, not a freestanding box. -->
+<g id="seating-recess" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M522 494 533 485 554 486 563 494 M527 498 541 493 559 495" stroke="#171716" stroke-width="2.2"/>
+ <path d="M533 486 532 492 M555 486 557 493 M532 500 552 499" stroke="#736b5e" stroke-width=".85"/>
+</g>
+<!-- The entrance is seen only after turning around the two irregular stone lips. -->
+<g id="threshold-stone" fill="none" stroke="#514d45" stroke-linecap="round" stroke-width="1.15"><path d="M408 344 421 342 431 347 M389 382 399 385 405 393"/><path d="M417 334 426 332 M379 398 388 406" stroke-width=".8"/></g>
+<!-- Local ink, composed as a handful of darker fractures rather than a uniform fringe. -->
+<g id="roof-stone-ink" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke="#25231f" stroke-width="1.5">
+ <path d="M89 191 l9 -12 M96 192 l9 -15 M103 190 l9 -10 M108 188 l6 -12 M115 191 l10 -13 M123 189 l8 -11 M130 187 l9 -10"/>
+ <path d="M235 159 l9 -13 M243 156 l10 -17 M249 152 l11 -15 M255 148 l11 -13 M264 144 l6 -13 M274 141 l11 -16 M281 137 l9 -15 M292 126 l10 -17"/>
+ <path d="M327 108 l9 -12 M336 108 l7 -17 M343 109 l7 -12 M351 111 l13 -17 M365 105 l9 -11"/>
+ <path d="M541 209 l10 -14 M547 210 l14 -12 M553 217 l9 -14 M566 226 l11 -13 M573 229 l11 -14 M583 231 l8 -10"/>
+ <path d="M612 248 l10 -12 M623 250 l11 -13 M633 251 l8 -11 M642 256 l10 -10"/>
+ </g>
+ <g stroke="#5b554d" stroke-width=".95">
+ <path d="M96 182 l12 4 M112 178 l9 5 M124 178 l11 3 M241 143 l14 6 M252 137 l11 4 M265 134 l13 7 M281 127 l11 5 M334 95 l8 9 M351 99 l12 7 M547 197 l13 7 M564 210 l12 7 M617 236 l10 8"/>
+ <path d="M231 145 l10 -5 M276 126 l10 -5 M329 93 l11 -4 M544 195 l8 -2 M598 224 l10 5"/>
+ </g>
+ <path d="M242 153 249 143 257 145 251 152 Z M276 135 284 125 290 129 282 140 Z M557 219 566 208 572 215 564 225 Z" stroke="none" fill="#292722"/>
+</g>
+<g id="shoulder-stone-ink" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke="#292622" stroke-width="1.45">
+ <path d="M462 314 l-6 10 M465 318 l-9 13 M470 317 l-6 13 M475 320 l-8 11 M483 319 l-7 13 M488 316 l-8 15 M493 313 l-8 13"/>
+ <path d="M584 300 l-7 11 M591 299 l-9 15 M596 297 l-8 12 M601 298 l-9 14 M608 297 l-7 12 M613 297 l-10 16 M619 297 l-9 16 M629 296 l-9 13 M639 295 l-9 13"/>
+ </g>
+ <g stroke="#696157" stroke-width=".85"><path d="M457 326 l12 4 M467 331 l13 4 M475 326 l13 3 M488 324 l10 4 M582 312 l13 3 M592 310 l13 3 M603 311 l12 4 M614 311 l12 3 M628 307 l12 5"/></g>
+ <path d="M467 331 l8 -10 3 7 -6 8 Z M591 308 l8 -13 4 8 -7 12 Z M617 311 l9 -14 3 9 -6 10 Z" fill="#272521" stroke="none"/>
+ <g stroke="#3e3932" stroke-width="1.0"><path d="M497 321 507 320 M517 320 523 317 M559 315 568 309 M647 313 657 307"/></g>
+</g>
+<g id="south-bank-ink" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke="#292721" stroke-width="1.55">
+ <path d="M108 454 l-7 13 M115 458 l-8 15 M122 457 l-7 12 M128 458 l-9 17 M138 459 l-8 14 M145 457 l-9 16"/>
+ <path d="M365 409 l-11 13 M370 410 l-10 15 M376 409 l-11 16 M384 411 l-11 14 M390 416 l-9 13 M399 422 l-9 15"/>
+ <path d="M428 449 l-8 14 M436 454 l-9 19 M443 463 l-9 17 M454 470 l-9 17 M461 472 l-11 17 M469 477 l-9 15 M476 477 l-10 17 M486 480 l-9 15"/>
+ <path d="M595 475 l-8 14 M602 474 l-8 17 M610 474 l-10 17 M619 477 l-9 15 M628 480 l-9 16 M636 480 l-8 13 M645 482 l-11 16"/>
+ </g>
+ <g stroke="#686157" stroke-width=".9">
+ <path d="M110 466 l10 3 M123 471 l9 2 M133 468 l10 4 M359 422 l13 7 M367 420 l10 6 M382 427 l10 5 M428 466 l10 5 M435 477 l10 4 M446 483 l12 4 M460 491 l12 5 M594 490 l10 4 M603 488 l13 7 M616 493 l13 5 M631 492 l14 5"/>
+ </g>
+ <path d="M364 418 373 408 378 419 371 429 Z M431 468 438 455 444 463 436 477 Z M459 483 468 469 474 478 463 495 Z M600 486 608 475 614 481 605 493 Z" fill="#302d28" stroke="none"/>
+</g>
+<g id="natural-faults" fill="none" stroke="#817b70" stroke-linecap="round" stroke-width=".95">
+ <path d="M171 164 181 161 193 165 M292 111 308 105 321 104 M409 111 429 119 442 134 M488 166 502 172 514 171"/>
+ <path d="M320 490 340 479 352 483 M442 508 461 503 472 508 M594 515 615 513 624 516"/>
+</g>
+<g id="floor-signs" stroke="#888177" stroke-width=".9" fill="none" stroke-linecap="round">
+ <path d="M334 340 l9 -5 8 6 -4 8 -10 -1 Z M373 365 l6 -4 7 5 -2 7 -8 -1 Z M581 419 l9 -4 7 7 -5 8 -10 -2 Z"/>
+ <path d="M598 445 l6 -2 M612 430 l7 3 M471 431 l8 -4" stroke-width=".7"/>
+</g>
+</svg>
