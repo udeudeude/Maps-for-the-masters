@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="276 155 560 390" width="1120" height="780">
+<title>059 | The blind headland, uninked retained study</title><desc>A narrow northern approach rounds a massive southern stone headland; behind it a small, square court is contained by the northern rock roof, its eastern masonry wall and the doubled southern shoulder. Original editable architectural study.</desc>
+<rect width="940" height="620" fill="white"/>
+<g fill="none" stroke="#24221f" stroke-linecap="round" stroke-linejoin="round">
+<g id="north-rock" stroke-width="2.3">
+<path id="upper-cliff" d="M20 178 L46 174 70 177 94 171 119 174 141 169 169 173 194 170 218 175 242 174 267 178 294 177 320 175 344 180 359 179 376 185 397 185 415 187 437 189 461 186 478 194 493 191 508 199 523 200 535 207 550 210 560 222 574 229 587 244 610 258"/>
+<path id="roof-underlip" d="M431 201 q26 1 43 9 m30 3 q30 5 53 25" stroke="#6c6760" stroke-width="1"/>
+</g>
+<g id="headland-from-south" stroke-width="2.6">
+<path id="headland-inner-edge" d="M20 322 43 319 68 321 92 317 119 319 143 314 168 316 193 316 221 313 245 311 271 312 291 307 310 308 331 307 347 299 361 288 373 276 391 267 405 269 419 257 433 261 446 279 454 287 466 307 468 327 461 347 449 362 443 377 446 400 461 420 477 432 494 435 510 441 518 420 523 409 537 403 552 408 566 424 571 432 589 429 609 418"/>
+<path id="lower-exterior-edge" d="M20 405 43 402 69 405 91 401 118 399 141 403 165 398 193 399 220 392 245 392 268 390 292 383 309 381 327 384 347 381 362 394 380 408 393 430 409 443 437 457 466 462 486 466 513 468 544 463 571 469 601 464"/>
+</g>
+<g id="lower-gallery" stroke-width="2.15"><path d="M20 492 L43 488 67 493 90 488 117 491 141 486 161 488 187 483 209 484 233 478 257 484 282 479 305 480 327 477 349 481 371 480 392 484 415 481"/><path d="M20 560 46 555 66 558 92 554 118 554 143 548 167 551 192 548 218 547 240 543 266 549 288 545 314 545 340 546 367 547 386 552"/></g>
+<g id="sanctuary-built-edge" stroke="#141411" stroke-width="4.35">
+<path d="M610 258 L610 207 627 189 692 189 692 147 706 135 792 135 801 153 859 153 878 170 878 275"/>
+<path id="west-wall-above-gate" d="M610 258 616 267 616 325"/>
+<path id="west-wall-below-gate" d="M616 379 610 385 610 418 610 472"/>
+<path id="lower-stone-wall" d="M610 472 622 506 654 523 684 523"/>
+<path d="M878 275 Q913 302 917 350 Q923 400 890 433 L878 446 878 528 859 543 701 543 684 523"/>
+<path d="M616 326 L631 328 M632 380 L617 379" stroke-width="2.1"/>
+<path d="M619 283 694 283 707 297 776 297 M817 297 L877 297" stroke-width="3"/>
+<path d="M684 523 684 448 760 448 775 431 775 401 M775 362 L775 297" stroke-width="3"/>
+</g>
+<g id="masonry-and-strata" stroke-width="1.05" stroke="#756e64">
+<path d="M624 208 624 275 696 275 M700 144 710 153 788 153 M865 161 872 175"/>
+<path d="M391 270 q10 8 13 21 M414 274 l-13 13 M450 369 q13 -8 20 -18 M476 430 q12 8 27 7"/>
+</g>
+<g id="seat-hewn-in-the-south-wall" fill="none" stroke="#534e47" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"><path d="M522 414 536 411 551 414 562 426 M527 421 537 419 552 421 M529 430 l-2 5 M557 427 l3 5"/><path d="M531 410 l4 -5 M550 410 l2 -2" stroke-width=".7"/></g>
+</g></svg>
