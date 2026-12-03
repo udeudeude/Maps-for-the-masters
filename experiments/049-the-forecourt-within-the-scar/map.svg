@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1590" height="1080" viewBox="255 85 795 540">
+<title>049 | The Forecourt Within the Scar</title>
+<rect width="1050" height="650" fill="#fff"/>
+<g fill="none" stroke="#231f1c" stroke-linecap="round" stroke-linejoin="round">
+<!-- southern edge of north strata, compressing upper approach into a dogleg -->
+<path d="M24 192 Q53 188 84 195 L110 190 Q147 197 177 191 Q213 189 248 203 L285 198 Q317 206 348 201 Q382 196 404 202 Q430 187 452 198 L478 211 Q494 232 496 250 L501 288 Q504 316 522 341 L539 360 556 355 Q572 343 575 327 L575 308 Q592 290 613 280 Q648 279 678 271 L723 278" stroke-width="3.3"/>
+<!-- central rock body north boundary: upper passage floor -->
+<path d="M24 299 Q58 295 87 300 L117 297 Q149 307 183 301 L220 304 Q247 301 272 309 L302 307 Q340 315 368 320 L396 331 Q419 347 429 361 Q432 380 447 393 L476 406 Q499 413 522 398 L544 375 Q556 369 567 376 Q574 388 585 412 L614 426 L650 444 Q671 451 695 450" stroke-width="3.5"/>
+<!-- central rock south face: lower route ceiling and stepped return around the courtyard -->
+<path d="M24 463 Q49 468 72 462 L101 465 Q131 457 158 465 L189 461 Q222 471 249 465 L286 469 Q312 466 340 467 Q363 461 388 463 L418 455 Q438 448 458 449 Q486 446 506 454 L531 471 Q549 482 566 481 Q590 481 612 470 L642 460 Q668 458 695 450" stroke-width="3.5"/>
+<!-- lower corridor opposite face -->
+<path d="M24 571 L58 566 Q84 570 112 565 L149 570 Q172 565 201 568 L237 563 Q272 565 298 570 L332 565 Q365 570 388 568 Q413 573 434 566 L456 557 Q479 562 496 553 L519 543 Q549 539 573 526 Q594 511 611 489 L642 460" stroke-width="3.2"/>
+<!-- northern court ledge, stone marries upper masonry return -->
+<path d="M723 278 L742 274 762 276 L788 273" stroke-width="3.4"/>
+<!-- southern court ledge, stone becomes bench and lower masonry return -->
+<path d="M695 450 L722 454 750 453 L770 461" stroke-width="3.4"/>
+<!-- WESTERN WALL OF THE SANCTUARY: recess into masonry rather than cave outgrowth -->
+<path d="M742 106 L742 241 L763 252 L763 276 L827 276 L827 355" stroke-width="5"/>
+<path d="M827 390 L827 466 L768 466 L740 485 L739 591" stroke-width="5"/>
+<!-- built volume to the east -->
+<path d="M742 106 L764 91 L893 91 L911 109 L1010 109 L1026 130 L1026 566 L1007 590 L739 591" stroke-width="5"/>
+<path d="M893 91 L893 249 M911 109 L911 249 M827 276 L869 276 M888 267 L942 267 M964 267 L1026 267" stroke-width="3.3"/>
+<path d="M827 466 L897 466 M919 466 L1026 466 M893 466 L893 516 M893 546 L893 591" stroke-width="3.4"/>
+<!-- threshold and return walls -->
+<path d="M814 355 l12 -10 M827 392 l12 9 M884 266 l10 8 M916 466 l-9 -12" stroke-width="1.6"/>
+<!-- interior partition, piers, and niche -->
+<path d="M892 286 L892 342 M892 406 L892 467 M943 267 L943 335 M943 407 L943 466" stroke-width="3.2"/>
+<path d="M894 341 L908 341 M894 405 L907 405" stroke-width="2.2"/>
+<!-- Resting ledge grows from both the south cliff and masonry return -->
+<path d="M722 455 Q736 446 751 451 L774 452 L782 445 L812 445 L812 454 L777 462 L751 461" stroke-width="2.3"/>
+<path d="M772 459 L797 455 M797 455 L806 455" stroke="#88817a" stroke-width=".95"/>
+<!-- floor clues -->
+<path d="M684 362 q19 -9 37 -4 M700 369 q20 4 37 -1" stroke="#989087" stroke-width=".9"/>
+<path d="M621 330 l12 -5 10 6 -4 9 -14 0 z M745 403 l13 -5 12 8 -3 9 -19 -3 z" stroke="#77726b" stroke-width="1.1"/>
+<path d="M780 317 l13 -8 8 8 -9 12 -13 -2 z" stroke="#80796f" stroke-width="1.1"/>
+</g>
+<!-- Deliberately composed rock cuts, each subpath retains editable vector nodes. -->
+<g fill="none" stroke="#24211f" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="1.3" d="M282 195l13 -18 M298 195l19 -25 M315 198l12 -22 M330 195l16 -23 M344 197l19 -29 M364 196l13 -19 M380 198l14 -25 M400 196l14 -22 M416 194l15 -20 M433 194l14 -17 M451 200l17 -25 M469 213l17 -19 M487 226l18 -16 M492 245l17 -15 M503 266l15 -18 M507 284l17 -20 M511 303l17 -18 M520 321l14 -20"/>
+<path stroke-width=".8" d="M292 188l-8 -15 M333 187l-10 -10 M370 184l-9 -13 M412 187l-9 -14 M458 190l-7 -12 M491 237l-12 -8 M509 272l-13 -10 M526 310l-15 -10"/>
+<path stroke-width="1.35" d="M277 313l19 29 M293 316l17 23 M308 316l20 30 M326 318l15 25 M344 324l18 25 M361 326l20 29 M379 336l19 26 M394 343l17 28 M408 351l19 26 M422 363l16 30 M436 377l18 23 M451 392l20 23 M468 402l17 25 M481 407l19 28 M499 410l19 21 M511 403l20 23"/>
+<path stroke-width=".95" d="M286 331l13 15 M313 344l14 12 M365 347l13 18 M405 373l17 15 M440 397l19 14 M468 417l18 10 M503 425l16 10"/>
+<path stroke-width="1.2" d="M284 470l16 -29 M304 467l13 -22 M324 471l15 -25 M344 469l17 -29 M362 464l15 -22 M385 465l14 -27 M404 458l19 -31 M427 452l14 -22 M444 449l13 -20 M463 447l15 -26 M488 453l10 -21 M513 459l16 -26 M540 473l14 -25 M557 479l14 -23 M577 480l14 -20"/>
+<path stroke-width=".8" d="M290 454l-15 -10 M323 453l-12 -14 M356 445l-15 -9 M383 446l-11 -13 M423 433l-15 -12 M471 435l-18 -16 M534 460l-14 -11"/>
+<!-- Convex and counter-convex shoulder: concentrated ink at structural stress. -->
+<path stroke-width="1.55" d="M471 218l19 -17 M484 237l20 -16 M495 256l18 -15 M501 278l22 -19 M505 301l23 -20 M515 318l20 -19 M521 338l21 -16 M533 346l-14 17 M546 356l-19 15 M557 376l-22 -16 M543 386l-21 -19 M534 395l-20 -19 M511 403l-16 -21 M485 415l-18 -27"/>
+<path stroke-width="1.05" d="M490 233l18 15 M498 253l19 18 M505 269l19 18 M507 293l16 20 M514 308l18 23 M532 340l-18 16 M540 363l-19 15 M525 385l-15 -14 M500 407l-15 -18 M474 401l-17 -18"/>
+<!-- At the forecourt: different geology above and below, not one texture everywhere. -->
+<path stroke-width="1.6" d="M593 288l14 -21 M603 282l17 -26 M615 281l16 -21 M629 278l15 -20 M645 279l14 -20 M662 275l15 -19 M680 270l14 -21 M700 275l17 -23 M714 279l14 -17"/>
+<path stroke-width=".85" d="M602 269l16 10 M615 258l15 15 M638 260l16 13 M660 257l16 14 M684 259l14 12 M706 259l15 14"/>
+<path stroke-width="1.5" d="M615 427l16 27 M630 437l16 29 M644 443l18 32 M657 447l17 30 M669 450l14 31 M683 451l16 32 M698 450l13 29 M713 455l11 28 M731 453l10 25"/>
+<path stroke-width=".85" d="M621 447l20 13 M641 455l21 10 M656 466l20 13 M669 461l19 12 M691 472l17 11 M717 463l16 12"/>
+<path stroke-width="1.25" d="M312 569l16 27 M333 566l19 27 M350 569l15 23 M368 567l17 27 M385 569l17 24 M405 570l16 28 M428 565l14 24 M449 559l18 25 M467 561l13 19 M492 553l15 22 M511 545l17 23 M535 540l13 21 M556 533l16 22 M581 521l13 20"/>
+</g>
+<g stroke="#6f685f" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M260 166l18 -12 14 8 15 -10 19 7 M306 372q21 -10 33 -5l20 6 13 -7 M459 367l-10 10 8 15 -6 15 M668 247l11 -8 20 7 12 -9 M611 478l-9 -15 -12 -5 2 -13 M360 609l18 -7 14 10 16 -5" stroke-width="1.0"/>
+<path d="M343 286l15 2 M406 304l9 7 M584 372l10 1 M635 369l13 -4 M704 396l10 3 M742 320l17 -2 M537 507l16 -4" stroke-width=".8"/>
+</g>
+<!-- Open resting edge, a deliberate horizontal counterpoint to the battered stone -->
+<g fill="none" stroke="#3d3833" stroke-linejoin="round" stroke-linecap="round">
+<path d="M709 452l21 -11 36 2 19 -5 31 0 -1 16 -29 1 -20 4 -38 -2 -18 2" stroke-width="1.7"/>
+<path d="M733 447l28 0 23 -5 22 0 M733 457l0 6 M769 458l0 6" stroke="#81786d" stroke-width=".85"/>
+<path d="M850 362l17 0 M850 371l18 0 M850 380l17 0" stroke="#938c82" stroke-width="1"/>
+</g>
+</svg>
