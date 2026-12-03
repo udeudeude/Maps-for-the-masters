@@ -2,21 +2,21 @@
 
 Updated: 2026-12-02
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot is judged by actual artistic quality, spatial coherence and exploration, never by number of nodes, strokes, scripts or commits.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot is judged by the quality of the visual artifacts, not by stroke counts, automation runs or technical activity.
 
-## Current experiment: 049 | The Forecourt Within the Scar
+## Current experiment: 050 | The Room after the Blind Bend
 
-**[VIEW THE PREFERRED EDITABLE 049 ROOM-FIRST SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/049-the-forecourt-within-the-scar/room-first.svg)**
+**[VIEW THE EDITABLE 050 SVG ARTWORK](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/050-the-room-after-the-blind-bend/map.svg)**
 
-[049 alternate corridor-first SVG](experiments/049-the-forecourt-within-the-scar/map.svg) · [049 adversarial design criticism](experiments/049-the-forecourt-within-the-scar/EVALUATION.md) · [041 strongest whole-map comparator](experiments/041-the-wall-borrowed-from-the-hill/map.svg) · [042 alternative](experiments/042-the-quiet-in-the-fold/map.svg)
+[Adversarial evaluation](experiments/050-the-room-after-the-blind-bend/EVALUATION.md) · [Previous 049 preferred drawing](experiments/049-the-forecourt-within-the-scar/room-first.svg) · [041 whole-map comparator](experiments/041-the-wall-borrowed-from-the-hill/map.svg) · [042 branched alternative](experiments/042-the-quiet-in-the-fold/map.svg)
 
-**What changed:** Experiment 049 inverted the failed cave-pocket premise. The first vector drawing retreated the western sanctuary wall to define an exterior court between northern and southern rock shelves, with a resting ledge and differentiated hatch fields. Visual inspection showed that the court was still a long, wedge-shaped widening of a passage. A contrasting **room-first** SVG was then drawn around a near-square white center held by an upper stone shoulder, lower shelf and recessed masonry wall, with a wall-attached bench and the sanctuary entrance displaced north of the western sightline. Both genuine editable SVG drawings were rendered and inspected; alternate outlines and ink versions were rejected before retaining these studies.
+**What changed:** Direct redrawing of the western natural approach and the sanctuary's western edge, not an added engineering layer. The broad west route now climbs around a substantial lower stone shoulder, turns sharply, then releases into a smaller court, with the sanctuary gate displaced south of the approach. Two outline compositions were rendered; the long corridor-like first proposition was rejected. The first overly regular hatch pass was also rejected; concentrated fractured fields and sparse distant engraving were drawn and inspected. The ledge and shallow floor depression are placed as subordinate centers.
 
-**What failed:** The room-first study improves enclosure locally but its western approach is still too straight: the center is revealed before the threshold does any work. The upper shoulder resembles a stylized hook, the hatch bands resemble comb teeth more than lived geological fracture, and the sanctuary remains spatially isolated from the rock. This is not a sufficiently convincing whole-map composition.
+**What failed:** At reduced scale, the lower shoulder still looks somewhat like a curling tongue; the northern rim is too level; the ink retains rows of picket-like strokes and a number of floating scars. Both masonry joins are blunt perpendicular terminations. The depression is an unconvincing oval. Cropping the study exposes a better local reveal, not a complete map. The court cannot yet carry a whole-map composition.
 
-**Verdict:** The [room-first study](experiments/049-the-forecourt-within-the-scar/room-first.svg) is the stronger local design proposition in 049, but **it is NOT promoted as a better complete map**. Preserve [041 | The Wall Borrowed from the Hill](experiments/041-the-wall-borrowed-from-the-hill/map.svg) as the strongest whole-map reference. [042](experiments/042-the-quiet-in-the-fold/map.svg) still has more lively branching movement than this fragment. Compare these actual drawings rather than treating the newest number as progress.
+**Verdict:** 050 improves one specific local failing of 049: the court is concealed by an actual bend rather than visible from the incoming corridor. It **does not displace 041** as strongest overall plan; 042 still offers greater exploratory branching. Do not conflate the latest drawing with the best drawing.
 
-**Next:** Draw a **genuinely thick and irregular western rock shoulder** that forces a sharp, concealed turn before entering the forecourt. Let its northern rock mass meet the masonry as a substantial shared edge rather than hanging from a long flat gallery contour. Establish the protected room at whole-map scale before adding any hatch. Then engrave faults and bedding that explain the physical stone, not uniformly spaced slashes. Reject at outline stage if it becomes another corridor or appendage.
+**Next:** Redraw the natural-to-masonry junctions and thick southern shoulder together at enlarged scale. Make the wall visually emerge from and disappear into bedding, without sacrificing the forecourt's positive enclosure. Look at the bare outline first and reject any new handle-shaped pocket or weak T-junction before inking.
 
 ## Durable comparison drawings
 
