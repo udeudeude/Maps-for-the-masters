@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="930" viewBox="0 0 960 620">
+<title>060 | The Room Above the Stone Tongue</title>
+<desc>A competing study: a hidden resting court opens north of a stone tongue, while a separate gallery continues to a second sanctuary gate.</desc>
+<rect width="960" height="620" fill="white"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g id="northern-stone" stroke="#211f1c" stroke-width="2.6">
+<path id="upper-boundary-branch" d="M22 287 49 283 74 288 102 282 130 287 153 284 184 288 211 282 239 291 264 284 294 292 322 288 348 291 370 286 392 293 415 300 421 282 431 257 447 207 466 192 484 187 509 179 534 181 555 175 578 181 602 189 623 202 648 218"/>
+<path id="upper-outer" d="M22 123 50 118 82 122 109 119 135 125 163 118 194 123 225 120 250 116 279 120 307 115 338 123 365 120 391 125 414 115 441 120 473 113 497 120 521 113 551 117 581 113 611 123 639 133" stroke="#8a867c" stroke-width=".9"/>
+</g>
+<g id="solid-partition-with-sheltered-head" stroke="#211f1c" stroke-width="2.7">
+<path id="upper-edge-of-partition" d="M649 314 620 312 597 305 575 303 553 295 536 286 519 284 499 283 478 289 461 303 447 317 441 328"/>
+<path id="lower-edge-of-partition" d="M441 328 450 344 468 352 490 349 511 345 530 343 550 340 569 338 590 339 611 339 631 340 649 340"/>
+<path d="M447 325 455 321 469 322" stroke="#847e74" stroke-width=".9"/>
+</g>
+<g id="southern-rock" stroke="#211f1c" stroke-width="2.6">
+<path id="lower-route" d="M22 404 51 400 77 404 105 398 129 404 158 400 183 405 210 399 237 405 266 401 293 405 320 401 345 406 373 400 394 402 419 400 444 403 467 394 487 399 510 397 531 401 555 394 576 397 597 392 618 398 649 399"/>
+<path id="lower-outer" d="M22 497 53 494 81 499 108 492 139 497 163 492 192 497 220 493 248 500 278 495 307 502 335 497 363 501 391 497 420 504 450 498 482 502 513 497 548 503 578 498 612 503 648 499" stroke="#8a867c" stroke-width=".9"/>
+</g>
+<g id="sanctuary" stroke="#171615" stroke-width="4.4">
+<path d="M648 218 648 182 663 169 723 169 723 138 743 126 826 126 834 142 906 142 921 158 921 269"/>
+<path d="M648 218 650 230 650 255 M650 279 650 314 M650 340 650 346 M650 370 649 399 636 420 614 423"/>
+<path d="M921 269 Q939 288 939 313 Q939 348 921 372 L921 516 904 532 737 532 718 512 718 469"/>
+<path d="M650 218 719 218 736 251 790 251 M820 251 920 251" stroke-width="3.4"/>
+<path d="M734 252 734 309 M734 342 734 407 756 423 M787 423 881 423 891 409 891 377 M891 350 891 252" stroke-width="3.3"/>
+<path d="M718 469 730 457 753 457 M782 457 898 457" stroke-width="3.1"/>
+</g>
+<g id="masonry-thickness" stroke="#817c74" stroke-width=".85"><path d="M656 264 656 241 655 184 666 177 729 177 M733 142 746 134 822 134"/><path d="M656 291 656 311 M658 375 656 394 638 416"/></g>
+<g id="resting-ledge-cut-in-the-dividing-stone" stroke="#746f68" stroke-width=".95"><path d="M499 292 516 296 537 299 553 304"/><path d="M505 295 l-3 5 M547 302 l0 5" stroke-width=".65"/></g>
+<g id="entry-marks" stroke="#2b2925" stroke-width="1.2"><path d="M649 255 h13 M649 279 h13 M650 255 q16 5 18 16 M649 346 h13 M649 370 h13 M650 346 Q668 354 669 362"/></g>
+</g></svg>
