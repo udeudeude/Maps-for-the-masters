@@ -2,21 +2,21 @@
 
 Updated: 2026-12-02
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot is judged by the quality of the visual artifacts, not by stroke counts, automation runs or technical activity.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Judge the seven-day pilot by visual quality, not strokes, sessions or code.
 
-## Current experiment: 050 | The Room after the Blind Bend
+## Current experiment: 051 | The Dividing Stone
 
-**[VIEW THE EDITABLE 050 SVG ARTWORK](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/050-the-room-after-the-blind-bend/map.svg)**
+**[VIEW THE EDITABLE 051 INKED SVG](experiments/051-the-dividing-stone/map.svg)**
 
-[Adversarial evaluation](experiments/050-the-room-after-the-blind-bend/EVALUATION.md) · [Previous 049 preferred drawing](experiments/049-the-forecourt-within-the-scar/room-first.svg) · [041 whole-map comparator](experiments/041-the-wall-borrowed-from-the-hill/map.svg) · [042 branched alternative](experiments/042-the-quiet-in-the-fold/map.svg)
+[Uninked SVG](experiments/051-the-dividing-stone/outline.svg) · [Adversarial evaluation](experiments/051-the-dividing-stone/EVALUATION.md) · [050 immediate predecessor](experiments/050-the-room-after-the-blind-bend/map.svg) · [041 comparator](experiments/041-the-wall-borrowed-from-the-hill/map.svg) · [042 alternative](experiments/042-the-quiet-in-the-fold/map.svg)
 
-**What changed:** Direct redrawing of the western natural approach and the sanctuary's western edge, not an added engineering layer. The broad west route now climbs around a substantial lower stone shoulder, turns sharply, then releases into a smaller court, with the sanctuary gate displaced south of the approach. Two outline compositions were rendered; the long corridor-like first proposition was rejected. The first overly regular hatch pass was also rejected; concentrated fractured fields and sparse distant engraving were drawn and inspected. The ledge and shallow floor depression are placed as subordinate centers.
+**What was attempted:** The rock-and-masonry joint was redrawn in a deliberately contrary composition. Rather than another curled peninsula hiding a forced bend, an independent faceted stone divides arrival into two walkable routes, rejoining in front of the offset sanctuary gate. The upper and lower wall joints receive differently angled bedding banks and interrupted stone returns; the ledge connects to the lower bank. The SVG contains editable original paths, not an embedded raster.
 
-**What failed:** At reduced scale, the lower shoulder still looks somewhat like a curling tongue; the northern rim is too level; the ink retains rows of picket-like strokes and a number of floating scars. Both masonry joins are blunt perpendicular terminations. The depression is an unconvincing oval. Cropping the study exposes a better local reveal, not a complete map. The court cannot yet carry a whole-map composition.
+**What failed:** A first deep U-shaped rock curtain was rejected at uninked stage because it repeated the dangling-cove problem. The revised uninked plan was accepted for inking as a hypothesis, but the first ink pass remained a fence of parallel strokes. The retained hatch pass is more selective, yet the rocky faces are still thin and graphic, the isolated stone resembles a placed boulder, the waiting place lacks shelter, and the court remains too open. Cropping the rendered fragment exposes those weaknesses rather than fixing them. Two-route circulation does not automatically confer spatial life.
 
-**Verdict:** 050 improves one specific local failing of 049: the court is concealed by an actual bend rather than visible from the incoming corridor. It **does not displace 041** as strongest overall plan; 042 still offers greater exploratory branching. Do not conflate the latest drawing with the best drawing.
+**Verdict:** 051 is useful as an alternative exploration study, **not promoted** as the leading map. Its two routes are genuinely different from 050's blind bend, but 050 has a stronger single reveal; 041 is still the best whole-map composition and 042 is more branched. Dyson Logos's original ink remains substantially richer.
 
-**Next:** Redraw the natural-to-masonry junctions and thick southern shoulder together at enlarged scale. Make the wall visually emerge from and disappear into bedding, without sacrificing the forecourt's positive enclosure. Look at the bare outline first and reject any new handle-shaped pocket or weak T-junction before inking.
+**Next artistic move:** Stop changing the whole west approach. Make *two close enlarged drawings solely of the upper and lower rock-to-masonry seams*, drawing different ways stone might grip, conceal and interrupt a built return. Keep contour, short hatch groups and heavy black mass jointly composed, then test the winning joint inside a proper positive court. Reject another isolated scoop, decoratively floating ink or blunt T-intersections before promotion.
 
 ## Durable comparison drawings
 
