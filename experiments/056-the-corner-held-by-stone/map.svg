@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="285 270 565 347">
+<title>056 | The sitting court at the western sanctuary wall</title>
+<rect x="285" y="270" width="565" height="347" fill="white"/>
+<g fill="none" stroke="#22211f" stroke-linejoin="round" stroke-linecap="round">
+<!-- The threshold makes the northern stone heavy, descending into a blind western turn. -->
+<path id="upper-floor" stroke-width="2.7" d="M282 344 Q308 341 327 345 L343 340 Q358 344 375 342 L391 346 Q410 352 425 362 L442 372 Q459 376 471 394 L489 405 Q507 418 517 434 Q524 441 532 441 Q540 432 542 418 L549 401 Q558 385 573 379 Q582 372 596 379 L611 384 Q627 378 639 382 L655 385 666 381 Q677 386 687 388"/>
+<!-- The other shoulder bulges inward before turning to embrace the place of rest. -->
+<path id="lower-floor" stroke-width="2.7" d="M282 455 L302 456 318 450 338 455 Q358 451 377 457 L395 451 Q414 456 430 448 L452 450 Q466 443 476 450 Q491 455 497 465 Q507 469 514 481 Q523 483 528 478 L541 463 550 454 558 452 Q563 459 561 470 L560 482 Q561 491 573 501 L593 513 Q606 515 615 514 L629 513"/>
+<!-- Resting ledge and eastern masonry share one L-shaped corner instead of being independent icons. -->
+<path id="seat-rock-cut" stroke-width="2.45" d="M629 513 L636 498 Q644 492 658 494 L672 496 683 508"/>
+<path id="seat-inner" stroke-width="1.15" d="M636 504 Q652 501 669 502 M638 496 L638 504 M672 497 L672 505"/>
+<path id="seat-bedding" stroke="#77736b" stroke-width=".9" d="M641 517 q13 4 23 0 l11 -1 M648 488 l12 -1"/>
+<!-- Outer stone and its fault cross the room edge obliquely, no extruded cartoon 'roof'. -->
+<path id="north-inner-bedding" stroke-width="1.2" d="M474 340 Q490 346 502 354 L512 354 523 367 534 368 M556 351 Q566 358 583 356 L593 362 M621 364 L641 359 660 365"/>
+<path id="interrupted-shear" stroke-width="1.3" d="M479 366 Q491 377 494 387 M496 389 l12 5 7 12 M548 379 l11 -11 12 -2"/>
+<!-- Sanctuary eastern boundary, continuous above and below a deliberately drawn gate. -->
+<path id="wall-upper" stroke-width="5" d="M687 388 L694 389 694 348 713 333 713 304 744 304 744 280"/>
+<path id="wall-lower" stroke-width="5" d="M694 413 L694 483 683 508 683 533 717 555 717 578 761 578 761 595 817 595"/>
+<path id="gate-jambs" stroke-width="1.8" d="M690 413 l8 0 M690 388 l8 0"/>
+<path id="door-and-swing" stroke-width="1.2" d="M694 413 L712 395 Q705 388 698 388"/>
+<path id="stone-masonry-seam" stroke-width="1.5" d="M683 508 l-8 4 -4 -3"/>
+<!-- Face-to-edge ink is composed by rock stratum, not a uniform surrounding fringe. -->
+<g id="sheared-northern-fold" stroke="#272623" stroke-width="1.15">
+  <path d="M470 363 l12 7 8 1 M476 352 l9 13 M482 344 l11 9 -2 9"/>
+  <path d="M491 362 l12 14 6 2 M499 357 l6 10 -1 7 M504 350 l11 10 -3 9"/>
+  <path d="M513 364 l11 10 -3 8 M525 372 l-4 13 12 4 M530 382 l-7 11"/>
+  <path d="M510 386 l9 5 -5 9 M520 393 l10 7 -6 13 M528 403 l11 5 -7 12"/>
+  <path d="M538 403 l-7 13 M543 393 l-8 8 -4 14 M546 387 l5 -9"/>
+  <path d="M497 376 l-8 3 M518 378 l-5 6 M521 421 l9 2" stroke-width=".8"/>
+</g>
+<path id="fold-dark-crush" fill="#292824" stroke="none" d="M515 399 l6 5 2 7 6 7 -3 5 -7 -6 -4 -10 Z"/>
+<g id="roof-bedded-scars" stroke="#37342f" stroke-width="1.03">
+  <path d="M575 353 l9 -6 9 2 M585 357 l6 -8 7 -1 M596 360 l6 -10"/>
+  <path d="M611 369 l12 -8 8 3 M623 375 l9 -12 M635 373 l7 -6 11 4"/>
+  <path d="M640 354 l10 -8 6 3 M649 359 l10 -7 M663 366 l8 -7"/>
+  <path d="M652 376 l9 -8 M666 378 l7 -5 M673 383 l5 -3"/>
+</g>
+<path id="wall-rock-shale" fill="#2c2a27" stroke="none" d="M665 379 l8 -8 5 -11 1 14 -7 11 -5 0 Z"/>
+<g id="lower-west-fault" stroke="#2b2a26" stroke-width="1.07">
+  <path d="M465 470 l13 11 5 -1 M478 473 l10 10 -4 8 M488 486 l11 9 7 1"/>
+  <path d="M499 493 l7 14 -2 8 M508 504 l13 10 M519 514 l6 12 10 4"/>
+  <path d="M529 520 l11 5 3 8 M534 531 l11 5 4 2 M543 537 l11 9"/>
+  <path d="M479 466 l5 3 M488 477 l5 2 M509 487 l5 5 M524 503 l6 6" stroke-width=".85"/>
+</g>
+<path id="southern-compression" fill="#34312c" stroke="none" d="M505 495 l6 6 2 9 6 7 -8 -3 -6 -10 Z"/>
+<g id="ledge-shadow" stroke="#2d2b27" stroke-width="1.12">
+  <path d="M628 519 l6 8 7 1 M638 519 l7 11 5 -2 M651 518 l5 8 7 3"/>
+  <path d="M668 519 l6 11 7 -1 M630 536 l8 7 11 -2 M658 540 l7 -8"/>
+  <path d="M671 534 l9 3 M638 529 l-2 5" stroke-width=".7"/>
+</g>
+<!-- The intrusive south shoulder has a folded shale face rather than a plain cone. -->
+<g id="rock-screen-face" stroke="#35322e" stroke-width="1.08">
+  <path d="M547 479 l6 7 2 10 M555 473 l-2 10 7 8 M567 500 l-2 10 8 5"/>
+  <path d="M551 492 l7 6 M572 508 l6 9 M580 518 l10 8"/>
+  <path d="M548 486 l-4 2 M565 514 l9 4" stroke-width=".77"/>
+</g>
+<path id="rock-screen-shadow" d="M557 481 l3 8 5 6 -5 -1 -5 -7 Z" fill="#2c2a26" stroke="none"/>
+<!-- Local floor marks belong to use and time, never a contour-surrounding decoration. -->
+<g id="court-traces" stroke="#8b867b" stroke-width=".64">
+  <path d="M574 465 l10 -1 M604 466 l8 2 M585 483 l7 -2 M626 457 l8 0"/>
+  <path d="M560 452 l4 -3 M617 434 l6 1"/>
+</g>
+<g id="floor-chips" stroke="#716d66" fill="none" stroke-width=".7">
+  <path d="M578 478 l3 -1 4 2 M615 474 l4 2 2 -1 M587 463 l5 1 M653 467 l3 -1"/>
+</g>
+<!-- Dense near-edge hatch bands, interrupted where the stone changes direction. -->
+<g id="north-pinched-stone-hatch" stroke="#292724" stroke-width="1.05">
+ <path d="M477 384 l-10 -9 M481 388 l-8 -15 M489 399 l-12 -8 M495 403 l-9 -13"/>
+ <path d="M500 407 l-11 -9 M505 409 l-6 -13 M512 422 l-8 -13 M519 426 l-8 -12"/>
+ <path d="M525 433 l-4 -14 M530 432 l0 -11 M536 423 l6 -14 M542 409 l9 -14"/>
+ <path d="M548 402 l12 -12 M556 387 l9 -9"/>
+ <path d="M485 385 l13 4 M495 392 l11 6 M505 406 l12 5 M512 414 l16 5" stroke-width=".86"/>
+ <path d="M523 410 l10 3 M530 400 l8 4" stroke-width=".75"/>
+</g>
+<g id="east-pressed-bedding" stroke="#292724" stroke-width="1.15">
+ <path d="M623 378 l-7 -10 M630 379 l-5 -13 M638 376 l3 -12 M650 379 l7 -14"/>
+ <path d="M661 380 l8 -11 M667 384 l11 -9 M626 370 l13 1 M648 371 l14 1"/>
+</g>
+<g id="south-promontory-shadow" stroke="#2c2926" stroke-width="1.11">
+ <path d="M483 460 l10 11 M493 464 l7 13 M507 477 l7 14 M519 486 l6 11"/>
+ <path d="M540 469 l-4 12 M552 459 l-3 14 M563 485 l-5 12 M571 501 l-1 11"/>
+ <path d="M584 515 l-6 14 M599 516 l-8 14 M615 518 l-6 11 M638 515 l-3 9"/>
+ <path d="M496 472 l14 3 M524 488 l9 -3 M557 487 l8 4 M573 513 l13 5" stroke-width=".88"/>
+</g>
+</g></svg>

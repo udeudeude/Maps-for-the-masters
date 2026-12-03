@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="285 270 565 347">
+<title>056 B | A turned terrace concealed behind the southern spur | contour trial</title>
+<rect x="285" y="270" width="565" height="347" fill="white"/>
+<g fill="none" stroke="#22211f" stroke-linejoin="round" stroke-linecap="round">
+<!-- The floor ahead is not merely widened: one must turn north around the rocky spur. -->
+<path id="north-floor" stroke-width="2.7" d="M282 339 L310 344 327 340 Q344 346 362 341 L386 349 Q408 354 421 363 L445 370 Q463 372 473 383 L488 391 Q499 397 515 395 Q532 388 544 367 L555 349 Q559 329 576 321 L593 320 Q610 313 628 317 L649 314 Q668 321 684 321"/>
+<path id="south-floor" stroke-width="2.7" d="M282 454 Q312 454 328 450 L345 457 362 451 Q391 459 408 451 L428 455 453 449 Q473 443 488 450 Q499 460 509 456 L520 450 Q531 446 539 432 L548 427 Q559 426 566 413 Q574 405 589 404 L609 407 Q625 403 637 410 L653 410 667 414 Q676 409 684 411"/>
+<!-- Recessed terrace is sheltered on three sides, but opens only after the left-hand turn. -->
+<path id="terrace-ledge-face" stroke-width="1.5" d="M595 405 Q604 392 617 390 L641 392 Q652 398 665 396 L682 401"/>
+<path id="terrace-worn-top" stroke="#77736b" stroke-width="1" d="M601 385 Q618 384 634 386 l19 5"/>
+<path id="north-back" stroke-width="1.45" d="M439 292 L463 289 482 297 497 291 515 298 Q534 299 548 291 L567 292 Q586 286 603 293 L624 290 646 300 Q667 299 681 305"/>
+<path id="north-fault" stroke-width="1.25" d="M523 322 l14 10 7 -1 9 8 M565 310 l11 9 14 -2 M615 340 l13 6 10 -3"/>
+<path id="lower-back" stroke-width="1.4" d="M481 481 Q495 499 511 510 L530 529 Q547 545 568 544 L591 537 Q619 540 638 529 Q660 530 682 523"/>
+<path id="spur-cleavage" stroke-width="1.25" d="M517 480 l12 11 14 4 M548 471 l14 14 11 -1 M572 449 l15 9"/>
+<!-- Gate stands just beyond the turn, in the masonry that backs the quiet terrace. -->
+<path id="upper-wall" stroke-width="5" d="M684 321 L700 305 700 277 740 277 740 261"/>
+<path id="lower-wall" stroke-width="5" d="M700 349 L700 388 684 411 684 484 710 504 710 550 752 550 752 588 816 588"/>
+<path id="door" stroke-width="1.3" d="M700 349 L723 331 Q716 324 708 324"/>
+<path id="gate-jambs" stroke-width="1.9" d="M695 321 l10 0 M695 349 l10 0"/>
+</g></svg>
