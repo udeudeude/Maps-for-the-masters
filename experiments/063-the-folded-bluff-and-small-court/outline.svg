@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640"><title>063G | The Folded Bluff and Sanctuary Return</title><desc>An original cave and sanctuary composition with a turn between two massive rock shoulders, a small court bounded by masonry and cliff, a bedrock seat, a crooked fissure, and a separately accessible southern gallery.</desc><rect width="1000" height="640" fill="white"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g id="northern-cliff" stroke="#22211f" stroke-width="2.65">
+<path d="M26 209 51 208 66 210 87 206 104 207 123 203 147 205 163 201 186 204 207 203 Q234 206 250 212 L273 219 297 220 Q316 218 334 209 L355 197 379 182 Q403 169 424 177 L444 184 469 201 486 219 Q503 239 512 259 L519 284 Q522 295 526 301"/>
+</g>
+<g id="approach-and-southern-shoulder" stroke="#26241f" stroke-width="2.7">
+<path d="M26 291 49 288 69 290 91 287 113 290 136 288 159 291 184 289 209 290 235 289"/>
+<path d="M279 300 300 307 323 316 346 329 368 344 Q392 361 406 372 L426 384 Q442 397 462 400 L483 397 Q495 391 501 372 L507 347 Q511 335 523 334 L543 336 Q556 339 561 357 L570 375 Q580 387 600 389 L619 389"/>
+</g>
+<g id="fissure" stroke="#242320" stroke-width="2.45">
+<path d="M235 289 230 304 238 319 235 332 247 349 244 365 259 380 258 398 275 412 271 432 291 448"/>
+<path d="M279 300 276 315 286 331 280 345 295 360 292 374 310 389 305 405 325 423 322 435 339 448"/>
+</g>
+<!-- The rock below the court is thick enough to shelter the lower route as well. -->
+<g id="lower-gallery" stroke="#272520" stroke-width="2.45">
+<path d="M26 457 53 454 74 457 100 453 125 455 148 451 169 453 193 450 219 453 241 450 267 450 291 448 M339 448 361 442 389 447 412 440 433 443 456 437 479 440 502 438 527 441 551 437 574 440 605 440"/>
+<path d="M26 518 49 516 73 519 97 513 121 517 145 514 170 516 194 512 218 515 241 513 266 516 287 513 313 518 338 513 360 516 382 514 406 518 429 514 454 519 479 514 500 517 528 512 552 518 575 512 605 515"/>
+</g>
+<!-- The north edge of the little court is rock becoming masonry, not a separate fence. -->
+<g id="rock-masonry-seam" stroke="#24211f" stroke-width="3.2"><path d="M526 301 552 300 580 298 600 299 620 298"/></g>
+<g id="sanctuary-exterior" stroke="#171716" stroke-width="4.15">
+<path d="M620 298 620 156 633 142 752 142 768 153 820 153 830 162 902 162 907 180 907 273"/>
+<path d="M620 298 620 331 M620 369 619 388 605 400 605 426"/>
+<path d="M605 480 617 496 617 544 632 557 888 557 907 540 907 408"/>
+<path d="M907 273 934 283 Q958 307 955 342 Q956 381 931 399 L907 408"/>
+</g>
+<!-- Sanctuary rooms grow around a principal irregular chamber and eastern apse. -->
+<g id="sanctuary-cells" stroke="#1b1a19" stroke-width="3.9">
+<path d="M754 144 754 202 M754 228 754 264 M827 159 827 216 M827 243 827 286"/>
+<path d="M625 309 687 309 706 296 746 296 M778 296 825 296 844 286 906 286"/>
+<path d="M701 310 701 369 M701 404 701 450 724 468 M742 468 853 468 874 449 874 416 M874 382 874 301"/>
+<path d="M615 433 683 433 692 446 692 495 M692 517 692 556 M774 468 774 495 M774 519 774 555 M855 468 855 555"/>
+</g>
+<g id="inner-masonry-liner" stroke="#77726a" stroke-width=".75">
+<path d="M627 303 627 160 637 150 752 150 M627 370 627 379 616 398 M623 545 635 550 886 550 899 537 M900 414 900 534"/>
+</g>
+<!-- The seated shelf actually belongs to the southern bank's rise and the eastern wall's return. -->
+<g id="stone-seat" stroke="#33302a" stroke-width="1.5">
+<path d="M563 357 568 369 582 382 600 385 M561 367 568 377 582 388 606 392"/>
+<path d="M566 369 573 376 M584 382 591 386" stroke-width=".85"/>
+</g>
+<!-- Court's centered spring and scale-giving small stones. -->
+<g id="court-floor" stroke="#6d685e" stroke-width=".85">
+<path d="M578 333 Q587 327 596 332 Q604 333 609 329 M579 338 Q590 340 605 335"/>
+<path d="M383 293 l7 -4 8 5 -2 6 -10 1 Z M454 324 l7 -3 7 6 -4 6 -9 -1 Z M594 350 l6 -3 6 4 -3 6 -7 -1 Z"/>
+</g>
+</g></svg>
