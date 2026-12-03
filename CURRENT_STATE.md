@@ -1,34 +1,33 @@
 # Current state
 
-Updated: 2026-12-02
+Updated: 2026-12-03
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot is judged only by improvement to drawings, not by commits or time spent.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot is judged only by visible improvement in drawings, not files, commits, or hours.
 
-## Current experiment: 052 | When the Rock Takes the Wall
+## Current experiment: 053 | The Ledge Beyond the Hidden Turn
 
-**[VIEW 052 UPPER SEAM, EDITABLE SVG](experiments/052-when-the-rock-takes-the-wall/upper-seam.svg)** · **[VIEW 052 LOWER SEAM, EDITABLE SVG](experiments/052-when-the-rock-takes-the-wall/lower-seam.svg)**
+**[VIEW EDITABLE 053 ARTWORK](experiments/053-the-ledged-court-behind-the-shoulder/map.svg)** · [VIEW AT WHOLE-MAP SCALE](experiments/053-the-ledged-court-behind-the-shoulder/context.svg) · [Adversarial evaluation](experiments/053-the-ledged-court-behind-the-shoulder/EVALUATION.md)
 
-[Adversarial evaluation](experiments/052-when-the-rock-takes-the-wall/EVALUATION.md) · [051 prior experiment](experiments/051-the-dividing-stone/map.svg)
+**Most consequential weakness identified:** A junction can show attractive material contact without becoming a *place*. In 052 the upper and lower seams remained separate prolonged cliff lines; the ledge was neither sheltered nor a distinct center.
 
-**Most consequential weakness identified:** The sanctuary's west wall meets the rock at a mechanical T-junction. Hatching and longer rock outlines cannot substitute for a geological mass visibly gripping, sheltering or interrupting masonry.
+**What changed:** A genuinely new, coordinated drawing of two rock shoulders, a concealed western approach, a deliberately displaced sanctuary gate, a proposed ledge and different hatch concentrations. Three candidates were rendered and examined; the first pointed roof and openly visible doorway were rejected, then the second candidate's narrow tooth and unattached ledge revised. Committed SVGs are exact vector sources visually inspected at focused and 041-context scales. The gateway's placement now interrupts sightlines from the approach.
 
-**What changed:** Two enlarged, editable, original plan-view ink studies of the exact *kind* of seam that failed in 051. Upper: cliff disappears beneath a battered wall return. Lower: bedrock strata swallow the wall footing and form an attached ledge. The initial drawings accidentally resembled wall elevations; after looking at the renders, both were rejected and substantially redrawn as plans with narrow masonry thickness and selective joint markings.
+**What failed:** The apparent court is still a widened passage. The ledge still looks like a raised stratal lip, not a place to rest. The northern rock retains a theatrical hanging-tooth silhouette, the south forms a long ramp, and much of the ink still reads as parallel comb strokes. Extra lines cannot rescue weak shape. The fuller 041 drawing remains better; the new study is **not promoted**.
 
-**What failed:** Upper stone remains a long diagonal sawtooth with spaced, graphic hatching; the threshold is louder than the refuge. Lower stone has more coherent bedding, but its ledge is not a protected center, and a long planar cliff dominates the drawing. Neither fragment has an actual self-contained room. The exact final SVGs were locally rendered and visually inspected. Neither warrants promotion to a whole-map replacement.
+**Comparator limitation:** 041's actual source was inspected and a freshly rendered structural-contour/masonry comparator examined, *not* all its enormous ink content. 042's source was inspected; its full ink was not newly rendered. Preserve earlier whole-map assessments rather than pretending those were complete new visual comparisons.
 
-**Verdict:** 052 offers better material contact than 051 at local scale, **but not an improved map**. The strongest earlier whole map remains **041**, 042 has stronger branching, and 050 a better concealed arrival. A fresh render of 041 and 042 was not available in this session, so do not claim a fresh visual verdict beyond these established comparisons.
-
-**Next artistic move:** Stop drawing long cliffs. Create a compact stone-to-wall contact in a *small affirmative court* between a heavy upper shoulder, a short lower footing, and a displaced gate. The ledge must occupy a protected center. Resolve just the outline and a few dense ink masses before any decoration. Test the selected fragment at **041 whole-map scale**; discard if its spatial center does not survive reduction.
+**Next artistic move:** Draw two *uninked* alternatives at 041 scale. A: a small square resting recess behind the southern shoulder with a low masonry return. B: a split-level court sheltered by a broad northern rock mass. Reject whichever has worse spatial life **before adding hatching**, then put the surviving alternative next to the 041 whole-map drawing. If neither works, describe the failure precisely rather than producing a cosmetic commit.
 
 ## Durable comparisons
 
-- [041 | strongest whole-map composition](experiments/041-the-wall-borrowed-from-the-hill/map.svg), despite oversized cavern and repetitive hatching.
-- [042 | branched alternative](experiments/042-the-quiet-in-the-fold/map.svg), with less integrated natural/building junction.
-- [050 | strong concealed entry](experiments/050-the-room-after-the-blind-bend/map.svg), but curled rock handle.
-- [051 | dividing stone](experiments/051-the-dividing-stone/map.svg), a circulation alternative with an over-open court.
+- [041 | strongest complete-map composition](experiments/041-the-wall-borrowed-from-the-hill/map.svg), despite oversized cavern and repetitive hatching.
+- [042 | strong branching alternative](experiments/042-the-quiet-in-the-fold/map.svg), less integrated natural/building seam.
+- [050 | strong concealed entry](experiments/050-the-room-after-the-blind-bend/map.svg), but a curled rock handle.
+- [052 | detailed but uninhabitable wall seams](experiments/052-when-the-rock-takes-the-wall/EVALUATION.md).
+- [053 | coordinated court fragment; not promoted](experiments/053-the-ledged-court-behind-the-shoulder/map.svg).
 
 ## Artistic standards
 
-Original work: [Dyson Logos Caves 1](https://dysonlogos.blog/2023/09/25/index-card-dungeon-caves-1/) and [Dungeons 1](https://dysonlogos.blog/2023/09/27/index-card-dungeon-dungeons-1/). Distinct non-personal critical lenses: Dyson Logos for line, hatching, mystery, legibility and craft; Christopher Alexander for centers, thresholds, positive space and wholeness.
+Original studies: [Dyson Logos's Caves 1](https://dysonlogos.blog/2023/09/25/index-card-dungeon-caves-1/) and [Dungeons 1](https://dysonlogos.blog/2023/09/27/index-card-dungeon-dungeons-1/). Critical lenses, neither personal judgments: Dyson Logos for ink, hatching, legibility, mystery and craft; Christopher Alexander for positive space, nested centers, thresholds and wholeness.
 
-No hydraulic models, machinery, simulations, geometry engines, numerical optimization or new test suites. Retain the existing hourly pilot and expiration unchanged.
+Do not build hydraulic models, geometry engines, simulations, optimization or tests. Preserve the existing hourly pilot and expiration.
