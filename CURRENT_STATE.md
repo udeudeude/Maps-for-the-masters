@@ -2,21 +2,21 @@
 
 Updated: 2026-12-03
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot tests actual drawing quality, not activity counts. Hourly schedule and expiration unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges actual drawings rather than activity counts. Hourly schedule and expiration unchanged.
 
-## Current experiment: 070 | The Crosswise Chamber in the Bent Strata
+## Current experiment: 071 | The Threshold Behind the Folded Nose
 
-**[VIEW CURRENT EDITABLE SVG DRAWING](experiments/070-the-crosswise-chamber-in-the-bent-strata/map.svg)** · [Adversarial evaluation](experiments/070-the-crosswise-chamber-in-the-bent-strata/EVALUATION.md)
+**[VIEW CURRENT EDITABLE SVG DRAWING](experiments/071-the-threshold-behind-the-folded-nose/map.svg)** · [Adversarial evaluation](experiments/071-the-threshold-behind-the-folded-nose/EVALUATION.md)
 
-**What changed:** Drew a new whole-map original centered on a chamber transverse to the upper and lower routes, entered by a crooked fissure that turns into the west side. Redrew the adjoining sanctuary western wall and rock shoulders together, eliminating the accidental central doorway and making the upper and lower routes separately functional. Drew a faceted, attached stone resting ledge and explicitly distinct hatch fields around the northern roof, high court shoulder, southern bank and masonry seam. Drew and rendered four revisions, rejecting the first three after visual inspection.
+**What changed:** Two original whole-map empty-space compositions were drawn and rendered. The retained rock-nose composition was further redrawn so the lower shoulder approaches the upper nose, creating a definite entry turn. The resting shelf is cut into the east bank rather than drawn as a crescent on the south. The western sanctuary wall and both independent approaches remain.
 
-**What failed:** The first chamber was another horizontal bulb. The next two seats looked respectively like a floating canoe and a crescent decoration. The retained faceted terrace is clearer, but the court is still too nearly round, and the sanctuary overpowers it; the roof is a schematic mountain and some geological hatching remains crossed decoration. **Not a promotion over 041**.
+**What failed:** The alternative masonry-corner court made an accidental apparent route into the sanctuary. The first ink treatment was long perpendicular grass; the second is shorter but still reads as isolated contour eyelashes, not a convincing rocky mass. Even the retained room reads as a white, nearly round bean. **No promotion over 041.**
 
-**Dyson Logos lens:** A clearer hidden choice and readable traversable space, but monotonous geological ink. **Christopher Alexander lens:** A more autonomous side center and an attached ledge, yet insufficient depth of shelter and an over-dominant sanctuary. Neither artist personally judged it.
+**Dyson Logos lens:** Better articulated exploration and threshold, immature geological ink. **Christopher Alexander lens:** Two actual opposing rock shoulders form a threshold, but the cove is not yet a strong nested center and masonry overpowers the whole. Neither artist personally judged it.
 
-**Comparators:** Inspected 069's actual SVG and its exact previously rendered image, and fetched actual 041 and 042 SVG sources. Their complete fine ink was not freshly rendered; comparison to their spatial contours is qualified. Revisited original Dyson Logos cave examples. **041 remains the whole-map incumbent; 042 the branching foil.** The 070 committed Git blob is byte-for-byte the SVG locally rendered and inspected.
+**Comparators:** Fetched the actual 041/042 drawings and freshly rendered structural extracts of their principal contours and masonry, not their complete fine ink; inspected the actual 070 rendering and relevant original Dyson Logos maps. **041 remains the whole-map incumbent; 042 the branching foil.** The committed 071 drawing's Git blob matches the exact local SVG rendered and inspected.
 
-**Next:** Compare two fresh empty-space silhouettes before inking: an excavated chamber *behind* a broad rock nose versus one made from the sanctuary's thick masonry-rock corner. Do not draw another enlarged version of the same bay, and do not promote weak ink for activity.
+**Next:** Stop polishing the bean. Enlarge and recompose the *solid* stone enclosure: a clearly excavated, angular chamber, a generous embedded ledge, and a masonry-rock joint that encloses without opening a spurious third route. Prove the negative space before adding a dense hand-composed hatch field. Abandon this side-court premise if it fails.
 
 ## Retained comparators
 
@@ -44,3 +44,5 @@ Updated: 2026-12-03
 No geometry engines, hydraulic models, numerical optimization or new test suites.
 
 - [070 | transverse chamber and attached faceted bench, not promoted](experiments/070-the-crosswise-chamber-in-the-bent-strata/map.svg)
+
+- [071 | threshold between opposing shoulders; short ink remains eyelash-like; unpromoted](experiments/071-the-threshold-behind-the-folded-nose/map.svg)

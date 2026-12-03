@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1008" viewBox="0 0 1100 720">
+<title>071 | The Threshold Behind the Folded Nose</title><rect width="1100" height="720" fill="white"/>
+<g fill="none" stroke="#201e1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<!-- upper traverse -->
+<path d="M25 244 Q49 239 72 245 L104 238 137 244 169 238 198 244 232 236 Q262 236 284 232 L310 233 Q330 225 351 217 L370 220 386 207 403 211 Q418 194 431 197 L447 208 467 203 Q492 219 510 219 L528 226 548 222 574 234 599 239 620 251 649 255 Q674 264 696 263 L721 268 746 269"/>
+<path d="M25 323 L63 318 93 325 131 318 163 323 200 315 224 318 250 314"/>
+<!-- stone bank top, a high thick nose separates court from upper route -->
+<path d="M342 320 Q376 316 396 320 L423 326 Q449 328 458 350 L456 370 441 386 446 404 460 414"/>
+<path d="M635 318 Q662 317 684 324 L711 324 746 330"/>
+<!-- zigzag fissure from upper to lower, side opening crosses its east bank -->
+<path d="M250 314 L267 326 276 345 268 361 289 380 281 398 301 418 295 434 317 453 321 472 346 494 363 495"/>
+<path d="M342 320 L337 342 352 362 339 383 356 406 346 425 367 444 363 461 384 480 393 478"/>
+<!-- room, nested behind nose: gap between west shoulder and deep enclosure -->
+<path d="M460 414 Q486 407 496 391 L511 375 536 361 569 360 592 354 Q613 361 628 377 L650 405 655 428 680 443 678 467 664 487 640 501 621 507"/>
+<path d="M404 492 Q420 473 435 456 L449 452 Q460 456 467 472 L478 494 495 507 518 516 548 520 574 515 598 518 621 507"/>
+<!-- lower route and its northern cut edge -->
+<path d="M25 554 L59 551 96 555 129 547 163 556 195 552 231 552 251 556 Q276 566 301 554 L325 537 353 527 379 509 404 492"/>
+<path d="M655 521 L678 515 708 530 746 540"/>
+<path d="M25 631 Q48 625 69 632 L104 625 138 632 174 625 207 630 243 625 279 630 314 626 346 633 380 627 416 633 450 627 485 633 518 626 550 632 585 627 621 632 658 627 693 634 720 630 746 632"/>
+</g>
+<!-- sanctuary: no extra middle entrance -->
+<g fill="none" stroke="#1c1b1a" stroke-width="5.1" stroke-linecap="square" stroke-linejoin="round">
+<path d="M746 268 L746 197 765 182 866 182 883 194 967 194 980 208 1042 208 1061 229 1061 620 1043 638 768 638 746 618"/>
+<path d="M746 330 L746 540 M746 632 L746 618"/>
+<path d="M866 182 L866 245 M866 283 L866 329 M980 208 L980 259 M980 301 L980 330"/>
+<path d="M746 330 L815 330 M852 330 L934 330 M974 330 L1061 330"/>
+<path d="M747 449 L844 449 M880 449 L989 449 M1024 449 L1061 449"/>
+<path d="M746 538 L835 538 M873 538 L964 538 M1004 538 L1061 538"/>
+<path d="M872 449 L872 496 M872 524 L872 538 M991 449 L991 488 M991 520 L991 538"/>
+</g>
+<!-- bench cut into south shoulder -->
+<path d="M678 452 L661 453 645 464 628 466 622 479 645 479 665 485 M675 464 L659 465 642 474 632 477" fill="none" stroke="#48443e" stroke-width="1.7" stroke-linecap="round"/>
+<!-- Deliberately composed short hatch clusters. Each patch responds to an edge, fracture or fold; interior floors remain open. -->
+<g id="northern-engraving" fill="none" stroke="#24221e" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="1.25"><path d="M103 240 l-10 -11 m3 12 l-5 -14 m-2 14 l-12 -8 M113 242 l5 -17 m-10 17 l9 -11 M125 240 l13 -15 m-20 16 l17 -8 M130 242 l17 -13"/>
+<path d="M237 237 l-8 -12 m13 12 l-2 -18 m8 17 l7 -20 M256 234 l9 -17 m-3 17 l15 -12 M270 232 l16 -14"/>
+<path d="M358 219 l-5 -14 m11 12 l0 -18 m8 19 l7 -22 M384 211 l10 -16 m-7 14 l14 -10 M401 211 l18 -15 M423 198 l8 -17"/>
+<path d="M490 210 l-2 -15 m8 20 l7 -21 M501 215 l12 -14 m-4 16 l15 -11 M516 220 l14 -7"/>
+<path d="M645 254 l-5 -16 m12 16 l4 -19 M664 257 l11 -19 m-4 22 l13 -14 M682 261 l15 -13 M691 261 l15 -9"/></g>
+<g stroke-width=".8"><path d="M97 233 l-10 -5 m11 8 l-7 -11 M106 235 l3 -17 M119 236 l13 -15 M125 236 l19 -9"/>
+<path d="M234 234 l-12 -5 M247 229 l3 -18 M260 230 l14 -20 M272 226 l17 -7"/>
+<path d="M359 209 l-10 -11 M373 210 l3 -19 M389 204 l12 -14 M399 202 l16 -7 M420 197 l4 -13"/>
+<path d="M488 207 l-8 -14 M500 211 l7 -16 M513 214 l14 -12"/>
+<path d="M643 247 l-11 -8 M656 250 l2 -18 M672 252 l13 -13 M685 257 l17 -9"/></g>
+<g fill="#27241f" stroke="none"><path d="M100 242 l-6 -11 4 -11 3 14 Z M247 236 l-1 -20 8 -10 -2 28 Z M380 215 l5 -20 9 -9 -8 23 Z M501 218 l7 -19 6 -5 -8 25 Z M659 258 l3 -20 8 -8 -5 25 Z"/></g>
+</g>
+<g id="nose-and-entry-ink" fill="none" stroke="#25231f" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="1.35"><path d="M357 322 l2 16 m6 -17 l5 15 M376 318 l7 17 M383 318 l15 16 M393 320 l15 10"/>
+<path d="M422 329 l-10 18 m19 -14 l-12 18 M440 337 l-15 21 M447 344 l-13 17 M454 357 l-12 18"/>
+<path d="M446 380 l-17 13 m18 -7 l-14 15 M448 399 l-14 13 M455 409 l-15 8"/></g>
+<g stroke-width=".75"><path d="M350 325 l-2 13 M372 326 l3 14 M389 323 l13 14 M408 328 l11 12"/>
+<path d="M429 340 l-17 14 M436 346 l-19 17 M443 354 l-15 15 M446 370 l-14 13"/>
+<path d="M437 393 l-16 12 M450 400 l-12 13 M456 411 l-16 11"/></g>
+<g fill="#25231e" stroke="none"><path d="M377 319 l8 2 -1 19 -6 -12 Z M423 329 l9 3 -12 22 -7 5 Z M446 348 l8 7 -15 23 -4 -6 Z M454 405 l11 4 -17 10 -8 -3 Z"/></g>
+<!-- short stone seam following fissure, not a mechanical ladder -->
+<g stroke="#5c564c" stroke-width=".85"><path d="M268 354 l12 6 M280 388 l8 5 M294 427 l9 6 M340 376 l8 5 M355 415 l7 6"/></g>
+</g>
+<g id="deep-cove-engraving" fill="none" stroke="#25231f" stroke-linecap="round" stroke-linejoin="round">
+<!-- short dense veins above the inner wall, with three dark fracture planes -->
+<g stroke-width="1.35"><path d="M519 371 l-7 -15 m12 13 l-2 -19 M531 363 l3 -18 M539 362 l8 -17 M550 360 l10 -16 M559 360 l15 -15"/>
+<path d="M585 356 l-2 -17 m9 17 l4 -18 M601 358 l9 -18 M612 362 l14 -18 M620 370 l18 -16 M629 377 l19 -12"/>
+<path d="M646 396 l19 -9 M652 405 l21 -7 M654 420 l17 -1"/></g>
+<g stroke-width=".72"><path d="M516 368 l-9 -13 M528 363 l-5 -16 M544 358 l7 -18 M564 357 l11 -10"/>
+<path d="M581 353 l-8 -13 M596 352 l4 -17 M609 359 l11 -18 M624 369 l17 -14 M642 390 l19 -9"/></g>
+<g fill="#24221e" stroke="none"><path d="M535 362 l5 -20 8 -9 -5 27 Z M592 358 l2 -20 9 -8 -3 26 Z M623 369 l14 -19 10 -6 -14 25 Z"/></g>
+<!-- chisel-like rock layers outside the eastern wall -->
+<g stroke-width="1.25"><path d="M686 445 l17 -14 M690 452 l21 -12 M686 463 l24 -9 M682 472 l24 -3 M677 483 l19 4"/></g>
+<g stroke-width=".72"><path d="M687 449 l14 -10 M692 460 l17 -8 M681 475 l23 -4 M679 484 l15 9"/></g>
+<g fill="#25231e" stroke="none"><path d="M692 454 l18 -15 7 -1 -21 20 Z M676 483 l22 4 11 9 -28 -6 Z"/></g>
+</g>
+<g id="southern-bank-engraving" fill="none" stroke="#26231e" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="1.25"><path d="M91 555 l-9 15 m15 -14 l-2 17 M107 554 l5 17 M119 553 l13 15 M136 550 l14 11"/>
+<path d="M251 558 l-8 17 m15 -14 l1 18 M268 562 l7 16 M281 560 l12 17 M295 556 l15 12"/>
+<path d="M345 531 l-10 17 m18 -23 l-5 18 M367 518 l1 18 M378 510 l8 17 M388 504 l12 16"/>
+<path d="M420 476 l-14 11 M431 459 l-12 13 M447 455 l-5 -18 M458 461 l5 -15"/>
+<path d="M477 498 l-6 16 M486 501 l1 16 M499 508 l8 16 M512 512 l13 12"/>
+<path d="M557 521 l-8 12 M573 516 l2 18 M591 518 l8 14 M610 512 l11 15"/>
+<path d="M660 492 l0 19 M674 510 l8 17 M695 525 l13 13 M716 531 l9 14"/></g>
+<g stroke-width=".72"><path d="M90 561 l-10 11 M107 561 l5 17 M130 559 l13 13"/>
+<path d="M255 567 l-10 14 M272 568 l7 15 M291 562 l14 11"/>
+<path d="M353 536 l-15 16 M377 521 l2 18 M387 513 l9 15"/>
+<path d="M419 482 l-14 11 M437 459 l-10 15 M459 459 l7 -16"/>
+<path d="M478 505 l-6 13 M504 518 l11 12 M583 520 l5 16 M614 519 l13 16"/>
+<path d="M670 504 l8 15 M698 529 l15 11"/></g>
+<g fill="#25231f" stroke="none"><path d="M107 554 l8 1 3 17 -9 -8 Z M272 563 l8 -4 5 21 -9 -8 Z M382 511 l9 -7 5 25 -9 -12 Z M453 456 l6 -8 11 19 -8 -9 Z M604 514 l10 -5 9 25 -12 -13 Z M684 521 l8 -5 14 21 -15 -10 Z"/></g>
+</g>
+<!-- wall joints are quiet: built work and cleft geology are deliberately distinguished -->
+<g id="constructed-corner" stroke="#68635b" stroke-width=".8" fill="none"><path d="M756 208 L768 195 855 195 M887 202 L963 202 M984 215 L1044 215 M1052 233 L1052 323"/><path d="M755 548 L755 614 M768 630 L1039 630 M1052 546 L1052 622"/></g>
+<g id="masonry-scars" stroke="#36332d" stroke-width="1.15" fill="none" stroke-linecap="round"><path d="M775 363 l25 0 m-24 7 l23 0 m-17 7 l17 0 M936 566 l23 0 m-26 8 l25 0"/><path d="M858 255 l-24 0 M854 262 l-17 0"/></g>
+<!-- resting shelf is physically part of eastern rock and has a readable front edge -->
+<g id="resting-platform" stroke="#34302a" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M678 453 L660 452 642 465 626 466 621 478 643 479 664 485" stroke-width="1.9"/>
+<path d="M677 459 L660 460 642 472 631 476" stroke-width="1.1"/>
+<path d="M636 468 l-3 -7 M654 464 l-1 -7 M645 480 l-2 -8" stroke-width=".8"/>
+</g>
+<g id="cove-gravel" fill="none" stroke="#777168" stroke-width=".7" stroke-linecap="round"><path d="M544 445 l7 -3 6 6 -3 5 -9 -2 Z M582 472 l6 -2 5 4 -4 5 -7 -1 Z M559 419 l7 -2 5 4 -5 4 Z"/><path d="M519 466 l9 -1 M605 439 l7 3"/></g>
+</svg>

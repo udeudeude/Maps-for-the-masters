@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1008" viewBox="0 0 1100 720">
+<title>071 | The Threshold Behind the Folded Nose</title><rect width="1100" height="720" fill="white"/>
+<g fill="none" stroke="#201e1a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<!-- upper traverse -->
+<path d="M25 244 Q49 239 72 245 L104 238 137 244 169 238 198 244 232 236 Q262 236 284 232 L310 233 Q330 225 351 217 L370 220 386 207 403 211 Q418 194 431 197 L447 208 467 203 Q492 219 510 219 L528 226 548 222 574 234 599 239 620 251 649 255 Q674 264 696 263 L721 268 746 269"/>
+<path d="M25 323 L63 318 93 325 131 318 163 323 200 315 224 318 250 314"/>
+<!-- stone bank top, a high thick nose separates court from upper route -->
+<path d="M342 320 Q376 316 396 320 L423 326 Q449 328 458 350 L456 370 441 386 446 404 460 414"/>
+<path d="M635 318 Q662 317 684 324 L711 324 746 330"/>
+<!-- zigzag fissure from upper to lower, side opening crosses its east bank -->
+<path d="M250 314 L267 326 276 345 268 361 289 380 281 398 301 418 295 434 317 453 321 472 346 494 363 495"/>
+<path d="M342 320 L337 342 352 362 339 383 356 406 346 425 367 444 363 461 384 480 393 478"/>
+<!-- room, nested behind nose: gap between west shoulder and deep enclosure -->
+<path d="M460 414 Q486 407 496 391 L511 375 536 361 569 360 592 354 Q613 361 628 377 L650 405 655 428 680 443 678 467 664 487 640 501 621 507"/>
+<path d="M404 492 Q420 473 435 456 L449 452 Q460 456 467 472 L478 494 495 507 518 516 548 520 574 515 598 518 621 507"/>
+<!-- lower route and its northern cut edge -->
+<path d="M25 554 L59 551 96 555 129 547 163 556 195 552 231 552 251 556 Q276 566 301 554 L325 537 353 527 379 509 404 492"/>
+<path d="M655 521 L678 515 708 530 746 540"/>
+<path d="M25 631 Q48 625 69 632 L104 625 138 632 174 625 207 630 243 625 279 630 314 626 346 633 380 627 416 633 450 627 485 633 518 626 550 632 585 627 621 632 658 627 693 634 720 630 746 632"/>
+</g>
+<!-- sanctuary: no extra middle entrance -->
+<g fill="none" stroke="#1c1b1a" stroke-width="5.1" stroke-linecap="square" stroke-linejoin="round">
+<path d="M746 268 L746 197 765 182 866 182 883 194 967 194 980 208 1042 208 1061 229 1061 620 1043 638 768 638 746 618"/>
+<path d="M746 330 L746 540 M746 632 L746 618"/>
+<path d="M866 182 L866 245 M866 283 L866 329 M980 208 L980 259 M980 301 L980 330"/>
+<path d="M746 330 L815 330 M852 330 L934 330 M974 330 L1061 330"/>
+<path d="M747 449 L844 449 M880 449 L989 449 M1024 449 L1061 449"/>
+<path d="M746 538 L835 538 M873 538 L964 538 M1004 538 L1061 538"/>
+<path d="M872 449 L872 496 M872 524 L872 538 M991 449 L991 488 M991 520 L991 538"/>
+</g>
+<!-- bench cut into south shoulder -->
+<path d="M678 452 L661 453 645 464 628 466 622 479 645 479 665 485 M675 464 L659 465 642 474 632 477" fill="none" stroke="#48443e" stroke-width="1.7" stroke-linecap="round"/>
+</svg>
