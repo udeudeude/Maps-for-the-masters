@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>065 A | The northern recess, perpendicular side court</title>
+<desc>Original map study in editable paths: a northern three-sided chamber reached through a small lateral stone gate from the upper path, while the southern gallery preserves the second approach to the sanctuary.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- Main approach northern rim, making a reverse-slope gate into the cove -->
+<g stroke="#211f1b" stroke-width="2.9">
+ <path d="M26 221 L49 219 72 222 91 217 112 219 132 215 154 218 176 212 198 216 221 213 Q255 213 278 227 L308 236 333 248 Q360 261 382 279 L415 293 Q439 303 459 296 L481 290 496 300 Q508 310 519 317"/>
+ <path d="M549 316 Q557 301 574 291 Q606 284 639 279 L662 274 684 277 705 284"/>
+<!-- Three rock walls of the north-facing side-court, visually a separate white room -->
+ <path d="M481 290 Q474 278 462 260 Q448 241 450 220 L451 190 Q453 174 464 162 L477 144 497 131 521 123 545 119 572 122 593 131 613 146 Q632 164 632 186 L630 211 Q625 230 610 242 L592 252 Q580 263 574 291"/>
+<!-- West shoulder extends into the lateral door -->
+ <path d="M481 290 Q496 300 518 306"/>
+<!-- East buttress, nearly meeting west shoulder to make a door -->
+ <path d="M574 291 Q557 300 549 306"/>
+<!-- Floor edge of upper route, returning to masonry gate -->
+ <path d="M279 301 Q306 313 331 335 L362 358 Q393 382 427 384 Q449 381 468 370 Q489 358 516 365 L551 376 Q577 378 597 371 L620 363 Q641 356 655 352 L683 350 706 350"/>
+</g>
+<!-- Cliff fracture and broken ledge of western approach -->
+<g stroke="#292720" stroke-width="2.25">
+ <path d="M26 292 L55 290 81 294 103 289 130 294 159 290 187 292 217 291 236 294"/>
+ <path d="M236 294 L230 307 239 326 235 343 248 359 245 376 264 394 261 412 282 434 281 451"/>
+ <path d="M279 301 L272 317 285 334 280 350 294 370 289 387 311 402 306 418 329 437 328 451"/>
+<!-- Independent southern gallery -->
+ <path d="M26 451 L50 448 77 452 103 449 132 451 157 448 182 452 209 448 236 450 260 449 281 451 M328 451 L352 449 377 452 405 448 434 449 460 446 485 449 508 447 535 451 564 450 594 449 622 450 651 449 677 452 707 450"/>
+ <path d="M26 520 L52 517 81 521 104 517 132 521 154 517 182 521 211 517 238 519 264 516 290 520 317 517 345 520 374 517 402 520 429 516 458 521 484 517 510 519 537 517 564 520 593 517 621 520 649 517 677 519 707 518"/>
+</g>
+<!-- Sanctuary: masonry west face has real upper and lower doors -->
+<g stroke="#171715" stroke-width="4.3">
+ <path d="M705 284 705 158 720 144 830 144 842 156 882 156 891 163 927 163 937 185 937 272"/>
+ <path d="M705 284 705 299 M705 339 705 450 M705 489 705 542 718 553 920 553 937 538 937 406"/>
+ <path d="M937 272 Q976 284 979 336 Q979 384 937 406"/>
+</g>
+<g stroke="#1a1a18" stroke-width="3.6">
+ <path d="M823 145 823 203 M823 228 823 265 M887 157 887 214 M887 244 887 280"/>
+ <path d="M713 291 759 291 771 280 809 280 M840 280 887 280 904 291 936 291"/>
+ <path d="M780 291 780 345 M780 383 780 430 800 447 M825 447 898 447 912 431 912 407 M912 373 912 299"/>
+ <path d="M714 446 754 446 765 462 765 502 M765 522 765 551 M831 446 831 488 M831 523 831 552 M903 446 903 553"/>
+</g>
+<!-- Standing stones and architectural traces, kept legible -->
+<g stroke="#544d43" stroke-width="1.25">
+ <path d="M335 314 l8 -5 10 7 -4 9 -12 -2 z M420 336 l9 -6 8 5 -4 10 -10 -1 z M652 313 l7 -4 8 6 -3 9 -9 -2 z"/>
+<!-- cut stone resting ledge, recessed into the court's eastern flank, not inserted in the corridor -->
+ <path d="M606 234 L597 229 Q584 230 572 233 L561 241 Q581 250 595 246 L609 242"/>
+ <path d="M563 243 Q583 258 600 251 M576 235 l4 12 M595 230 l4 14"/>
+<!-- damp rock face deeper in the court -->
+ <path d="M481 176 q-9 19 2 35 M488 183 q-6 18 -1 28 M494 215 q10 -4 18 1"/>
+</g>
+</g></svg>
