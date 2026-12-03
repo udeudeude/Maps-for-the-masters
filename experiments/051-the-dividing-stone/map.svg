@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="890" viewBox="90 95 900 500">
+<title>051 | The Dividing Stone: two approaches to the sanctuary</title><rect width="1000" height="650" fill="white"/>
+<g fill="none" stroke="#241f1b" stroke-linejoin="round" stroke-linecap="round">
+<!-- northern escarpment reads as a continuous mass, never a dangling pocket -->
+<path stroke-width="3.3" d="M18 329 L55 325 Q74 331 91 325 L115 323 144 330 165 328 191 335 213 327 Q229 325 244 313 L266 305 278 288 288 270 299 251 313 246 328 230 Q347 232 358 220 L381 226 Q397 214 421 217 L449 205 Q465 210 478 203 L493 209 Q513 201 526 215 L554 216 Q566 223 579 216 L611 229 624 221 652 236 Q669 239 682 230 L701 229"/>
+<!-- lower escarpment, continuous with low outcrop but not connected to the island -->
+<path stroke-width="3.5" d="M18 461 L52 456 81 460 106 454 135 459 165 454 188 461 215 460 Q236 466 251 469 L275 477 Q305 493 329 488 L359 495 Q379 491 399 488 L430 492 448 487 Q472 496 496 487 L522 491 553 490 581 497 Q607 491 627 490 L654 494 Q678 490 706 499"/>
+<!-- natural dividing boulder breaks direct sight and creates a north/south exploratory loop -->
+<path stroke-width="3.0" d="M274 379 Q290 365 309 359 L332 347 355 337 385 335 414 350 426 365 426 388 442 412 438 430 410 438 387 435 365 445 338 442 312 447 292 436 274 430 264 410 270 394 Z"/>
+<path stroke-width="1.3" stroke="#716962" d="M283 398l15 -9 9 -15 24 -9 15 2 13 -11 M313 423l21 -8 21 7 22 -13 27 3 M375 347l6 16 16 5 M384 432l9 -13 18 -3"/>
+<!-- northern rock-to-masonry joint, made oblique and embedded -->
+<path stroke-width="5" d="M701 229 L713 225 731 219 742 204 760 200 773 218 773 246 766 273 763 311 765 338"/>
+<path stroke-width="5" d="M766 388 L766 437 759 468 750 494 733 505 706 499"/>
+<!-- offset sanctuary door -->
+<path stroke-width="1.8" d="M762 337l-17 12 8 9 M766 388l-15 -7 -8 11"/>
+<!-- sanctuary grows north out of knoll and south along cliff -->
+<path stroke-width="4.5" d="M760 200 L769 126 792 111 823 111 842 124 909 124 925 143 925 260 955 278 978 320 978 410 959 439 925 456 925 535 909 555 785 555 767 534 766 437"/>
+<path stroke-width="3.1" d="M775 278 L842 278 M859 278 L925 278 M840 124 L840 221 M840 245 L840 278 M887 124 L887 210 M887 239 L887 278"/>
+<path stroke-width="3.1" d="M766 478 L827 478 M853 478 L925 478 M831 478 L831 554 M880 478 L880 525 M880 544 L880 555"/>
+<path stroke-width="3" d="M832 278 L832 340 M832 389 L832 478 M911 278 L911 347 M911 408 L911 478"/>
+<!-- ledge directly on south stone, sheltered from the north branch -->
+<path stroke-width="2.0" d="M527 478 L536 457 552 453 575 453 590 446 619 447 636 452 642 469 621 478 592 476 558 482z"/>
+<path stroke-width="1" stroke="#8b817a" d="M539 467l26 -8 24 0 29 -6 M560 475l24 -5 25 1"/>
+<path stroke="#777068" stroke-width="1.0" d="M527 478l-10 13 M642 469l7 23"/>
+<!-- central place not dominated by floating circular pool -->
+<path stroke-width="1.4" stroke="#696059" d="M617 317l10 -7 16 5 7 15 -11 14 -18 -3 -9 -13z M620 325l11 9 10 -6 M629 343l-2 10"/>
+<path stroke-width="1.0" stroke="#87827a" d="M492 310l11 -7 15 8 -3 12 -16 2 -9 -8z M692 411l11 -7 8 9 -10 11 -9 -6z"/>
+<path stroke-width="1.2" d="M855 368l15 -10 15 10 -1 17 -15 12 -14 -13z M862 373l9 -6 8 7 -1 8 -8 8 -8 -8z"/>
+</g><!-- Layered engraving, localized around faces and fractures rather than a continuous row of teeth. -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- The west is quieter. Five isolated chips allow the traveler to notice the later darks. -->
+<g stroke="#2d2723" stroke-width="1.3"><path d="M42 327l7 -11 M49 327l11 -17 M55 325l14 -16 M77 326l6 -10 M188 334l6 -11 M193 331l10 -17 M199 332l11 -14 M210 330l8 -11"/><path d="M82 458l5 14 M88 460l6 17 M97 454l11 22 M211 457l7 15 M216 460l10 18 M224 461l12 16"/></g>
+<g stroke="#72685c" stroke-width=".8"><path d="M60 302l17 -4 9 4 M146 301l20 -6 10 5 M112 493l20 -5 13 4 M198 490l19 -6 12 2"/></g>
+<!-- First bent bank. Distinct fan clusters: geological facets separated by unmarked edges. -->
+<g stroke="#29231f" stroke-width="2.1">
+<path d="M245 315l-6 -17 M250 312l-9 -24 M256 308l-14 -24 M263 306l-14 -19 M268 303l-19 -23 M274 295l-13 -21 M281 284l-19 -18"/>
+<path d="M300 252l-17 -20 M305 246l-18 -26 M313 245l-23 -28 M319 236l-21 -28 M325 230l-18 -31 M331 230l-14 -22 M337 229l-11 -34"/>
+<path d="M374 222l-8 -28 M380 223l-11 -29 M385 225l-7 -33 M389 224l-4 -26 M397 226l-6 -37 M402 225l-8 -24"/>
+</g>
+<g stroke="#302925" stroke-width="1.3">
+<path d="M247 303l18 -10 M254 294l15 -14 M262 279l22 -11 M279 251l15 -16 M301 230l24 -17 M305 214l25 -7 M327 209l18 -13"/>
+<path d="M365 208l22 -10 M373 197l18 -9 M380 211l20 -13 M378 190l14 -11 M386 201l19 -12"/>
+</g>
+<g stroke="#5f574f" stroke-width=".9"><path d="M243 278l17 -10 M275 224l12 -10 M292 199l23 -9 M343 185l21 -6 M390 173l21 -6 M323 180l7 -10"/></g>
+<g fill="#28221d" stroke="none"><path d="M261 287l-5 -20 13 11z M299 246l-6 -27 12 12z M336 230l-6 -24 12 16z M375 216l-8 -24 14 11z"/></g>
+<!-- A long shelf under the west route: strata crossing the contour at three unrelated angles -->
+<g stroke="#2a2420" stroke-width="1.75">
+<path d="M257 475l-8 22 M263 477l-7 30 M272 478l-9 31 M278 479l-6 25 M289 483l-11 31"/>
+<path d="M320 489l-13 24 M325 488l-13 31 M331 491l-10 29 M340 491l-9 35 M346 494l-8 32"/>
+<path d="M405 492l5 33 M410 491l5 30 M418 487l8 37 M424 490l9 31"/>
+</g>
+<g stroke="#42382e" stroke-width="1.15"><path d="M266 496l21 12 M271 505l25 14 M296 512l17 8 M318 516l21 10 M333 517l25 12 M401 509l17 13 M410 501l17 8"/></g>
+<g stroke="#8b8178" stroke-width=".95"><path d="M249 525l25 -8 19 9 M321 546l25 -12 17 7 M374 532l21 -8 16 4"/></g>
+<!-- Over the court, two little ragged hatching islands and a long breathing white joint. -->
+<g stroke="#29231f" stroke-width="1.85">
+<path d="M452 215l8 -24 M459 210l10 -27 M467 207l13 -33 M474 207l15 -30 M479 207l9 -22 M489 209l17 -35 M495 211l10 -28"/>
+<path d="M597 222l13 -26 M602 223l14 -32 M611 225l15 -34 M618 226l18 -32 M626 230l13 -25 M632 232l13 -23 M640 230l12 -19"/>
+</g>
+<g stroke="#4a3a30" stroke-width="1.25"><path d="M457 187l17 -8 M462 180l18 -13 M475 178l15 -13 M487 184l15 -10 M605 198l19 -15 M610 192l19 -13 M623 199l14 -11 M631 207l13 -10"/></g>
+<g stroke="#94867b" stroke-width=".8"><path d="M432 160l18 -9 16 5 M510 166l17 -9 13 5 M576 174l15 -9 12 3 M660 194l12 -10"/></g>
+<!-- A separate dark fault ramp builds into the *upper* sanctuary masonry join. -->
+<g stroke="#25201c" stroke-width="2.4">
+<path d="M665 232l-8 -24 M671 234l-5 -31 M678 235l-4 -35 M683 234l-3 -29 M689 232l5 -37 M696 231l4 -33 M704 227l9 -38 M710 223l12 -40 M718 224l17 -39 M725 222l13 -30 M734 218l17 -38"/>
+</g>
+<g stroke="#3a2d25" stroke-width="1.45"><path d="M670 210l21 -12 M676 203l24 -17 M688 196l25 -19 M699 194l23 -19 M717 188l22 -16 M728 199l18 -16"/></g>
+<g fill="#27221d" stroke="none"><path d="M670 231l-10 -23 18 13z M695 230l-2 -29 13 21z M716 223l7 -33 6 28z M747 194l-3 -20 13 18z"/></g>
+<!-- The column is a bedrock mass: shaded facets, an angled fault, and exposed white bedding. -->
+<g stroke="#28221d" stroke-width="1.85">
+<path d="M276 386l16 -17 M279 395l23 -27 M287 393l25 -29 M295 390l28 -30 M305 388l19 -24 M316 378l16 -19 M326 369l18 -20"/>
+<path d="M290 417l16 -10 M295 422l21 -16 M300 430l27 -19 M313 430l26 -19 M327 436l22 -16 M342 438l19 -16 M352 439l16 -21"/>
+<path d="M376 341l19 21 M382 346l20 26 M389 352l23 27 M396 360l24 32 M407 375l23 30 M417 397l15 21 M414 414l17 17"/>
+</g>
+<g stroke="#54473d" stroke-width="1.15">
+<path d="M288 374l14 9 14 -4 M301 366l17 5 15 -7 M323 363l16 8 16 -6 M302 416l15 8 17 -5 M346 397l16 7 20 -15 M359 416l17 -8 M385 401l20 -11 M390 421l12 -9"/>
+</g>
+<g stroke="#94897d" stroke-width=".7"><path d="M298 400l15 -5 M341 391l10 -8 M345 411l14 2 M381 381l14 -7 M382 429l17 -6"/></g>
+<g fill="#241f1b" stroke="none"><path d="M270 393l27 -26 -14 27z M325 344l27 -10 -16 19z M408 351l20 24 -5 14z M438 412l4 15 -20 6z M289 433l18 14 -5 -4z"/></g>
+<!-- A dense cut bank *behind* the ledge marks the south rock as an actual enclosing mass. -->
+<g stroke="#29231e" stroke-width="2.05">
+<path d="M468 488l1 27 M475 489l-3 30 M482 488l-8 33 M487 487l-9 26 M496 487l-4 34 M501 489l-1 30"/>
+<path d="M544 491l-9 28 M550 490l-8 33 M556 491l-7 39 M563 492l-4 32 M570 489l-9 33 M576 489l-4 29"/>
+<path d="M633 490l-5 33 M640 490l-8 38 M646 491l-7 30 M652 492l-11 35 M660 495l-9 24 M665 495l-10 28"/>
+</g>
+<g stroke="#3e342b" stroke-width="1.25"><path d="M465 508l22 17 M468 520l21 10 M487 508l18 17 M537 512l21 15 M544 520l24 15 M560 517l24 14 M627 512l21 17 M635 517l22 20 M651 516l23 15"/></g>
+<g stroke="#81766c" stroke-width=".9"><path d="M450 534l27 -6 18 5 M514 544l21 -13 17 7 M564 539l26 -9 18 5 M626 548l22 -12 18 9"/></g>
+<!-- The *lower* wall foot is crossed by bedding and partly obscured, an opposite relation to 050. -->
+<g stroke="#25201c" stroke-width="2.2"><path d="M687 497l-8 31 M692 497l-7 39 M698 499l-10 34 M706 500l-10 39 M711 500l-12 37 M720 502l-14 42 M730 504l-11 30 M744 498l-12 34 M754 484l-9 36"/></g>
+<g stroke="#473c32" stroke-width="1.15"><path d="M678 523l24 18 M688 518l25 19 M701 516l24 21 M716 519l20 21 M729 513l18 22 M744 506l13 15"/></g>
+<g fill="#28211c" stroke="none"><path d="M695 498l-2 30 -7 -11z M714 505l3 32 -12 -19z M746 498l-6 26 12 -14z"/></g>
+<!-- Quietly cut stone vs raw rock: few perpendicular tool scars within the masonry. -->
+<g stroke="#88817b" stroke-width=".9"><path d="M778 221l13 -2 M776 259l10 3 M772 301l14 -1 M776 439l12 1 M781 494l17 4 M781 529l10 -3 M842 170l11 2 M916 181l-3 17 M922 521l-7 4"/></g>
+<!-- Small independent tectonic fragments, so each ink field is not a tidy rectangle. -->
+<g stroke="#6d6359" stroke-width=".8"><path d="M392 154l22 -11 17 9 M530 185l22 -5 13 4 M645 178l17 -7 M275 541l16 -5 M565 564l18 -8 M687 562l18 -6"/></g>
+</g>
+<g fill="#322920"><path d="M259 249l4 -6 3 6z M309 198l3 -5 3 6z M393 179l4 -6 2 7z M479 169l3 -5 3 6z M669 192l4 -5 3 5z M688 555l3 -5 4 7z M343 544l4 -6 2 5z"/><circle cx="276" cy="202" r="1.2"/><circle cx="556" cy="174" r="1.3"/><circle cx="695" cy="563" r="1.3"/></g>
+</svg>
