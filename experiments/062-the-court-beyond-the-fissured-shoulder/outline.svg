@@ -24,7 +24,7 @@
 <!-- The western sanctuary wall: two separate entrances, and the wall adopts the rocky cove's southern corner. -->
 <g id="sanctuary-masonry" stroke="#171716" stroke-width="4.4">
 <path d="M706 250 706 181 724 161 799 161 811 172 863 172 877 185 877 282"/>
-<path d="M706 250 706 285 M706 320 706 429 691 430 680 431"/>
+<path d="M706 250 706 285 M706 320 706 430"/>
 <path d="M706 489 706 507 M706 539 708 584 724 597 888 597 906 580 906 477"/>
 <path d="M877 282 Q898 297 902 322 Q912 349 905 370 L905 477"/>
 <path d="M709 336 752 336 766 324 813 324 M842 324 901 324" stroke-width="3.4"/>
