@@ -2,32 +2,28 @@
 
 Updated: 2026-12-03
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot is judged only by visible improvement in drawings, not files, commits, or hours.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot is judged by better drawings, not code, strokes or commits.
 
-## Current experiment: 053 | The Ledge Beyond the Hidden Turn
+## Current experiment: 054 | The Room Behind the Southern Shoulder
 
-**[VIEW EDITABLE 053 ARTWORK](experiments/053-the-ledged-court-behind-the-shoulder/map.svg)** · [VIEW AT WHOLE-MAP SCALE](experiments/053-the-ledged-court-behind-the-shoulder/context.svg) · [Adversarial evaluation](experiments/053-the-ledged-court-behind-the-shoulder/EVALUATION.md)
+**[VIEW THE RETAINED SVG DRAWING](experiments/054-the-room-behind-the-southern-shoulder/map.svg)** · [At 041 whole-map coordinates](experiments/054-the-room-behind-the-southern-shoulder/context.svg) · [Adversarial evaluation](experiments/054-the-room-behind-the-southern-shoulder/EVALUATION.md)
 
-**Most consequential weakness identified:** A junction can show attractive material contact without becoming a *place*. In 052 the upper and lower seams remained separate prolonged cliff lines; the ledge was neither sheltered nor a distinct center.
+**Most consequential problem carried from 053:** an enticing concealment turned the entry into a widened gallery rather than a room. The supposed ledge remained a stratigraphic bump, with no inhabitably protected resting center.
 
-**What changed:** A genuinely new, coordinated drawing of two rock shoulders, a concealed western approach, a deliberately displaced sanctuary gate, a proposed ledge and different hatch concentrations. Three candidates were rendered and examined; the first pointed roof and openly visible doorway were rejected, then the second candidate's narrow tooth and unattached ledge revised. Committed SVGs are exact vector sources visually inspected at focused and 041-context scales. The gateway's placement now interrupts sightlines from the approach.
+**What changed:** Two contrasting uninked SVG designs were drawn and actually rendered. The stepped northern-terrace design (B) was rejected as an open corridor; the first southern-niche design (A) was too scooped. The south shoulder was redrawn to force a turn into a compact protected chamber. The doorway was shifted downward on the sanctuary wall after inspection, so it is geometrically hidden behind the shoulder. The room now contains a wall-attached stone bench and a short masonry return. The retained drawing is deliberately **uninked** because an inspected hatch trial remained artistically weak.
 
-**What failed:** The apparent court is still a widened passage. The ledge still looks like a raised stratal lip, not a place to rest. The northern rock retains a theatrical hanging-tooth silhouette, the south forms a long ramp, and much of the ink still reads as parallel comb strokes. Extra lines cannot rescue weak shape. The fuller 041 drawing remains better; the new study is **not promoted**.
+**What failed:** This is still a ladle-shaped pocket, not a fully living room. The northern rock is thin in visual expression; the bench is schematic, the wall contact abrupt, and the floor too generic. The manually placed ink trial repeated the comb-stroke problem and was rejected. No wholesale integration into 041 was attempted. **041 remains the strongest complete map**, and **042 retains better branching**.
 
-**Comparator limitation:** 041's actual source was inspected and a freshly rendered structural-contour/masonry comparator examined, *not* all its enormous ink content. 042's source was inspected; its full ink was not newly rendered. Preserve earlier whole-map assessments rather than pretending those were complete new visual comparisons.
+**Comparator limitation:** 041 and 042's current SVG sources were read; their real contours and masonry were transcribed and freshly rendered for a fair spatial comparison. Their complete thousands-of-stroke ink sources were **not** newly rendered. The 053 visual comparison used the actual previously verified raster of its committed SVG, whose source was also fetched and read in this run. Neither Dyson Logos nor Christopher Alexander assessed the work personally.
 
-**Next artistic move:** Draw two *uninked* alternatives at 041 scale. A: a small square resting recess behind the southern shoulder with a low masonry return. B: a split-level court sheltered by a broad northern rock mass. Reject whichever has worse spatial life **before adding hatching**, then put the surviving alternative next to the 041 whole-map drawing. If neither works, describe the failure precisely rather than producing a cosmetic commit.
+**Next artistic move:** Draw a north shoulder with real *material thickness* and a low eastern masonry return around this same court, not another independent corridor. Integrate the ledge into the southern face in top-down plan, rather than putting a small rectangle above it. Judge the silhouette before adding any ink. When ink is attempted again, use two localized, interlocking families of fractures, not evenly spaced perimeter hatching. See [054 evaluation](experiments/054-the-room-behind-the-southern-shoulder/EVALUATION.md).
 
-## Durable comparisons
+## Retained comparators
 
-- [041 | strongest complete-map composition](experiments/041-the-wall-borrowed-from-the-hill/map.svg), despite oversized cavern and repetitive hatching.
-- [042 | strong branching alternative](experiments/042-the-quiet-in-the-fold/map.svg), less integrated natural/building seam.
-- [050 | strong concealed entry](experiments/050-the-room-after-the-blind-bend/map.svg), but a curled rock handle.
-- [052 | detailed but uninhabitable wall seams](experiments/052-when-the-rock-takes-the-wall/EVALUATION.md).
-- [053 | coordinated court fragment; not promoted](experiments/053-the-ledged-court-behind-the-shoulder/map.svg).
+- [041 | strongest whole-map composition](experiments/041-the-wall-borrowed-from-the-hill/map.svg), despite oversized cavern and repetitive ink.
+- [042 | strongest branching alternative](experiments/042-the-quiet-in-the-fold/map.svg), less integrated stone/masonry seam.
+- [050 | stronger concealed entry, weaker curled shoulder](experiments/050-the-room-after-the-blind-bend/map.svg).
+- [053 | passage-court failed to become positive room](experiments/053-the-ledged-court-behind-the-shoulder/EVALUATION.md).
+- [054 | new protected chamber silhouette, ink trial rejected](experiments/054-the-room-behind-the-southern-shoulder/EVALUATION.md).
 
-## Artistic standards
-
-Original studies: [Dyson Logos's Caves 1](https://dysonlogos.blog/2023/09/25/index-card-dungeon-caves-1/) and [Dungeons 1](https://dysonlogos.blog/2023/09/27/index-card-dungeon-dungeons-1/). Critical lenses, neither personal judgments: Dyson Logos for ink, hatching, legibility, mystery and craft; Christopher Alexander for positive space, nested centers, thresholds and wholeness.
-
-Do not build hydraulic models, geometry engines, simulations, optimization or tests. Preserve the existing hourly pilot and expiration.
+Original reference maps: [Dyson Logos Caves 1](https://dysonlogos.blog/2023/09/25/index-card-dungeon-caves-1/) and [Dungeons 1](https://dysonlogos.blog/2023/09/27/index-card-dungeon-dungeons-1/). No geometry engines, fluid models, optimizations or test suites. Preserve the existing hourly schedule and expiration.

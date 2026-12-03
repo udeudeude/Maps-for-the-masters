@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>054 | The room behind the shoulder | retained uninked study</title>
+<desc>Hand-composed, original plan study. An off-axis room cut into the southern rock, a masonry return and an actual bench. No hatching: judge positive space first.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g fill="none" stroke="#1d1c1a" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Approach's roof face. The land rises after a rounded narrow threshold. -->
+  <path id="north-room-face" stroke-width="2.7" d="M285 325 Q305 321 325 328 L345 325 364 334 Q385 330 399 345 L420 349 435 363 445 376 Q456 386 465 388 L478 397 Q488 396 499 388 L515 386 530 382 544 385 556 380 572 392 590 394 603 404 620 399 636 401 649 393 657 394"/>
+  <!-- Approach's floor face; a rock beak screens entry to a south-side recess. -->
+  <path id="south-room-face" stroke-width="2.7" d="M284 452 L305 450 324 456 341 450 359 455 378 451 398 453 414 448 Q426 439 439 441 L457 432 473 429 490 422 502 426 Q510 430 513 444 L515 458 511 472 Q511 496 525 512 L536 522 548 530 562 527 578 529 592 525 608 528 620 524 635 522 648 512 660 503"/>
+  <!-- Chiseled sanctuary upper face and short south wall; doorway asymmetrically placed. -->
+  <path stroke-width="5.5" d="M658 394 L668 388 674 380 674 322 688 306 688 280 720 280 720 245 785 245 M674 380 L674 448"/>
+  <path stroke-width="5.5" d="M674 485 L674 503 689 518 689 552 745 552 745 584 810 584"/>
+  <path stroke-width="2.5" d="M671 449 L679 456 671 465 679 473 671 482"/>
+  <!-- Low built return creates the chamber's east edge without subdividing its floor. -->
+  <path stroke-width="3.8" d="M674 497 L651 497 642 502"/>
+  <!-- Actual flat bench set into a short southern-side niche, with tapering ends. -->
+  <path stroke-width="2.1" d="M548 530 L557 513 570 510 607 509 619 515 620 524 M557 513 L614 515 M567 527 L570 515 M606 529 L607 515"/>
+  <!-- Few detached contour chips, not hatching. -->
+  <g stroke="#85817a" stroke-width="1.15">
+   <path d="M530 400 l12 -5 12 3 M575 407 l7 4 M624 411 l14 -3"/>
+   <path d="M526 520 l9 6 M629 516 l7 -6"/>
+  </g>
+  <!-- Door threshold inside sanctuary is intentionally slight. -->
+  <path stroke-width="1.4" stroke="#77746e" d="M682 449 L685 484"/>
+</g>
+</svg>

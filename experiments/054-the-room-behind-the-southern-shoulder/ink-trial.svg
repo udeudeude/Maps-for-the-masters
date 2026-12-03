@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>054 | The room behind the southern shoulder | ink study</title>
+<desc>Hand-composed, original plan study. An off-axis room cut into the southern rock, a masonry return and an actual bench. No hatching: judge positive space first.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g fill="none" stroke="#1d1c1a" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Approach's roof face. The land rises after a rounded narrow threshold. -->
+  <path id="north-room-face" stroke-width="2.7" d="M285 325 Q305 321 325 328 L345 325 364 334 Q385 330 399 345 L420 349 435 363 445 376 Q456 386 465 388 L478 397 Q488 396 499 388 L515 386 530 382 544 385 556 380 572 392 590 394 603 404 620 399 636 401 649 393 657 394"/>
+  <!-- Approach's floor face; a rock beak screens entry to a south-side recess. -->
+  <path id="south-room-face" stroke-width="2.7" d="M284 452 L305 450 324 456 341 450 359 455 378 451 398 453 414 448 Q426 439 439 441 L457 432 473 429 490 422 502 426 Q510 430 513 444 L515 458 511 472 Q511 496 525 512 L536 522 548 530 562 527 578 529 592 525 608 528 620 524 635 522 648 512 660 503"/>
+  <!-- Chiseled sanctuary upper face and short south wall; doorway asymmetrically placed. -->
+  <path stroke-width="5.5" d="M658 394 L668 388 674 380 674 322 688 306 688 280 720 280 720 245 785 245 M674 380 L674 448"/>
+  <path stroke-width="5.5" d="M674 485 L674 503 689 518 689 552 745 552 745 584 810 584"/>
+  <path stroke-width="2.5" d="M671 449 L679 456 671 465 679 473 671 482"/>
+  <!-- Low built return creates the chamber's east edge without subdividing its floor. -->
+  <path stroke-width="3.8" d="M674 497 L651 497 642 502"/>
+  <!-- Actual flat bench set into a short southern-side niche, with tapering ends. -->
+  <path stroke-width="2.1" d="M551 527 L557 513 570 510 607 509 619 515 622 523 M557 513 L614 515 M567 526 L570 515 M607 526 L607 515"/>
+  <!-- Few detached contour chips, not hatching. -->
+  <g stroke="#85817a" stroke-width="1.15">
+   <path d="M530 400 l12 -5 12 3 M575 407 l7 4 M624 411 l14 -3"/>
+   <path d="M526 520 l9 6 M629 516 l7 -6"/>
+  </g>
+  <!-- Door threshold inside sanctuary is intentionally slight. -->
+  <path stroke-width="1.4" stroke="#77746e" d="M682 449 L685 484"/>
+
+<!-- Three unequal, deliberately interrupted stone-shadow fields. No marks on the protected floor. -->
+<g id="north-bedded-stone" fill="none" stroke="#242321" stroke-linecap="round" stroke-linejoin="round">
+  <g id="northern-cut-field-west" stroke-width="2.1">
+    <path d="M334 319 L326 305"/><path d="M344 320 L340 311"/>
+    <path d="M355 326 L343 310"/><path d="M369 332 L363 314"/>
+    <path d="M380 331 L372 318"/><path d="M391 339 L382 312"/>
+    <path d="M406 345 L408 329"/><path d="M418 346 L430 336"/>
+    <path d="M440 368 L449 351"/>
+  </g>
+  <g id="northern-cut-field-throat" stroke-width="1.8">
+    <path d="M467 388 L462 374"/><path d="M479 395 L484 375"/>
+    <path d="M488 391 L493 379"/><path d="M500 384 L511 364"/>
+    <path d="M514 383 L518 372"/><path d="M525 380 L537 360"/>
+    <path d="M544 380 L552 363"/>
+  </g>
+  <g id="northern-cut-field-east" stroke-width="2">
+    <path d="M566 383 L567 359"/><path d="M575 390 L584 374"/>
+    <path d="M589 390 L598 377"/><path d="M603 398 L616 376"/>
+    <path d="M616 397 L618 387"/><path d="M636 399 L642 381"/>
+    <path d="M651 389 L652 374"/>
+  </g>
+</g>
+<g id="southern-cut-stone" fill="none" stroke="#22211e" stroke-linecap="round">
+  <g id="low-shelf-shadow" stroke-width="2.4">
+    <path d="M350 458 L342 472"/><path d="M367 456 L355 486"/>
+    <path d="M379 453 L370 467"/><path d="M401 458 L390 480"/>
+    <path d="M413 451 L407 473"/><path d="M429 444 L417 466"/>
+    <path d="M442 440 L434 451"/>
+  </g>
+  <g id="thick-screen-hatches" stroke-width="2.6">
+    <path d="M472 432 L459 451"/><path d="M481 424 L469 461"/>
+    <path d="M496 427 L488 449"/><path d="M505 436 L487 474"/>
+    <path d="M511 452 L498 475"/><path d="M511 473 L498 490"/>
+    <path d="M517 494 L506 511"/>
+  </g>
+  <g id="deep-southern-bedding" stroke-width="1.7">
+    <path d="M542 526 L534 544"/><path d="M552 533 L546 543"/>
+    <path d="M579 531 L571 548"/><path d="M590 529 L598 547"/>
+    <path d="M617 527 L627 547"/><path d="M628 526 L638 539"/>
+    <path d="M652 509 L665 526"/>
+  </g>
+</g>
+<!-- A few rock masses are emphasized rather than surrounding everything with mechanical stripes. -->
+<g id="ink-in-the-cracks" fill="#282622" stroke="none">
+  <path d="M383 334 L395 343 406 343 398 332 389 329 Z"/>
+  <path d="M461 388 L478 397 489 392 484 386 473 379 Z"/>
+  <path d="M490 424 L501 426 512 439 508 450 504 439 Z"/>
+  <path d="M514 472 L514 488 524 511 516 504 508 490 Z"/>
+  <path d="M625 526 L649 514 658 503 657 514 644 527 Z"/>
+  <path d="M646 398 L657 394 674 381 673 394 660 400 Z"/>
+</g>
+<!-- Sparse distinct inner fractures: not continuous fake parallel ridges. -->
+<g id="fracture-recesses" fill="none" stroke="#53504a" stroke-width="1.5" stroke-linecap="round">
+  <path d="M321 306 l12 -7 14 4 8 -6"/>
+  <path d="M390 312 l8 -9 14 3 9 -6"/>
+  <path d="M461 361 l13 -14 13 0 7 -8"/>
+  <path d="M517 345 l12 -8 8 4 6 -6"/>
+  <path d="M589 360 l12 -7 10 2 8 -5"/>
+  <path d="M339 483 l18 4 13 -7 10 3"/>
+  <path d="M470 478 l13 2 -3 10 8 7"/>
+  <path d="M536 548 l17 -3 11 5"/>
+  <path d="M606 545 l12 2 9 -6 9 1"/>
+</g>
+<!-- Highly selective foot traffic, cut stones and a slightly off-centre court marker. -->
+<g id="floor-signs" fill="none" stroke="#77716a" stroke-linejoin="round" stroke-width=".85">
+  <path d="M537 451 l12 -5 10 5 -3 10 -13 2 -7 -6 Z"/>
+  <path d="M577 482 l8 -3 9 5 -2 8 -9 2 -7 -5 Z"/>
+  <path d="M638 469 l7 -4 7 4 -2 8 -8 0 Z"/>
+</g>
+</g>
+</svg>

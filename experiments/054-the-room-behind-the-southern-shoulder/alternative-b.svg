@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>054B | Under the broad roof | silhouette study</title>
+<desc>Original alternate study: a large northern stone mass and a split-level forecourt. All marks are editable; uninked silhouette for comparison.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g fill="none" stroke="#1d1c1a" stroke-linecap="round" stroke-linejoin="round">
+ <!-- The roof mass is not a pendant tooth; it has a thick broad hanging front. -->
+ <path id="north-roof" stroke-width="2.7" d="M284 319 L301 321 314 317 333 324 351 321 370 327 Q389 331 401 347 L421 352 Q442 359 452 376 L470 379 Q486 386 494 399 L503 407 523 408 534 404 Q546 392 552 377 L566 359 585 355 605 359 622 357 Q640 361 657 352"/>
+ <!-- Split-level court gains depth by dropping the south rock in two stages. -->
+ <path id="south-face" stroke-width="2.7" d="M284 453 L310 450 339 453 359 446 377 452 396 446 414 442 436 444 456 445 478 449 495 461 506 474 518 475 534 470 546 475 563 475 579 481 595 483 608 486 621 494 631 509 644 517 659 519"/>
+ <!-- Retaining edges double as rough steps of the split-level terrace. -->
+ <g stroke-width="2.1"><path d="M527 442 Q557 445 581 439 L623 439"/><path d="M534 454 Q561 454 583 450 L622 451"/><path d="M544 465 L586 465 621 468"/></g>
+ <!-- Sanctuary gate faces the upper level, just beyond screen of rock. -->
+ <path stroke-width="5.5" d="M658 352 L668 351 678 337 678 301 696 289 700 259 759 259 M678 352 L678 373"/>
+ <path stroke-width="5.5" d="M678 407 L678 519 696 538 696 566 759 566"/>
+ <path stroke-width="2.5" d="M675 376 L683 383 676 391 683 398 675 405"/>
+ <!-- Bench on terrace, unroofed to south. -->
+ <path stroke-width="2.1" d="M564 420 L605 420 615 426 615 433 562 433 562 426 Z M569 426 L607 426"/>
+ <g stroke="#89857e" stroke-width="1.15"><path d="M495 416 l14 5 10 -2 M561 370 l11 -5 M618 376 l12 -2"/><path d="M506 486 l13 4 M639 512 l9 6"/></g>
+</g>
+</svg>
