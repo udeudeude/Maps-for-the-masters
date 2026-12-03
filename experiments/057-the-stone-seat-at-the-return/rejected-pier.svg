@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1000" viewBox="445 315 350 269">
+<title>057 B | A recess made by bringing a stone pier across the court</title>
+<rect x="445" y="315" width="350" height="269" fill="#fff"/>
+<g fill="none" stroke="#24231f" stroke-linecap="round" stroke-linejoin="round">
+<path id="north-floor" stroke-width="2.75" d="M438 339 Q461 344 476 353 L495 361 Q512 364 523 381 L533 393 Q543 402 543 420 Q544 432 555 433 Q566 428 570 413 Q577 393 597 384 L616 379 632 386 Q649 381 665 388 L687 390"/>
+<path id="north-bedding" stroke-width="1.25" d="M480 328 l21 14 16 1 18 17 M564 355 l17 3 16 -5 17 7 M626 352 l13 5 18 -1"/>
+<path id="south-floor" stroke-width="2.75" d="M438 452 L464 454 481 448 Q499 446 509 456 L523 473 Q534 478 541 466 L552 448 Q558 447 562 456 L569 480 Q574 488 590 500 L607 507 Q623 508 631 501 L645 490"/>
+<!-- Alternative: seat turned north-south, projecting from masonry and protected by stone pier. -->
+<path id="pier" stroke-width="2.75" d="M645 490 Q658 482 659 469 L662 450 Q672 445 681 453 L689 461"/>
+<path id="seat-back" stroke-width="2.05" d="M689 461 L688 523 Q677 526 665 524 L665 474 Q672 469 689 470"/>
+<path id="seat-front" stroke-width="1.45" d="M655 475 Q662 468 669 465 L669 516 Q677 519 689 516"/>
+<path id="pier-underside" stroke-width="1.25" d="M619 527 L637 536 652 536 668 546 M646 496 l2 20"/>
+<path id="seat-wear" stroke="#69635b" stroke-width="1.0" d="M675 480 l9 -1 M673 492 l11 -1 M673 507 l8 -1"/>
+<path id="rock-cuts" stroke-width="1.12" d="M496 481 l15 9 7 1 M516 496 l14 7 M541 497 l12 8 10 1"/>
+<path id="west-wall-top" stroke-width="5" d="M687 390 L699 391 699 357 716 344 716 319 739 319 739 292"/>
+<path id="west-wall-low" stroke-width="5" d="M699 419 L699 544 718 556 718 578 765 578"/>
+<path id="door" stroke-width="1.5" d="M695 391 l9 0 M695 419 l9 0 M699 419 L719 400 Q706 391 700 391"/>
+<path id="footing" stroke-width="1.2" d="M689 524 l8 5 M670 542 l15 -3"/>
+<path id="floor-scratches" stroke="#aaa399" stroke-width=".6" d="M578 462 l9 -2 M603 459 l6 0"/>
+</g></svg>
