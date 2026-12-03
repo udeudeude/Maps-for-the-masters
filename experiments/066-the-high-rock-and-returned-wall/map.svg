@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>066 D | The High Rock and the Returned Wall</title>
+<desc>Original cartographic drawing study. Two independent approaches, a side court cut into a stone seam, a displaced entrance, inhabitable stone ledge, and an enclosing sanctuary masonry return. Editable, manually composed contours. The more elaborate hatch trial was rejected after rendering.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g fill="none" stroke="#20201d" stroke-linecap="round" stroke-linejoin="round">
+<!-- Upper slope and passage -->
+<g id="upper-stone-contour" stroke-width="2.65">
+<path d="M26 218 54 215 81 217 109 211 132 213 158 207 185 209 206 203 228 207 Q254 210 282 204 L304 197 323 192 Q342 184 359 177 L384 166 410 156 Q422 147 438 151 L455 154 471 163 485 179 500 192 523 197 539 207 557 207 569 220 591 229 607 237 623 239 644 251 665 259 686 270 705 279"/>
+</g>
+<!-- Two mouths of the angled fissure, held open as a path rather than a painted symbol -->
+<g id="upper-route-and-west-approach" stroke-width="2.7">
+<path d="M26 297 L55 294 86 298 112 295 145 295 171 291 206 293 232 291 251 291"/>
+<path d="M290 304 Q315 314 341 331 L374 351 Q390 360 409 364 L434 365 Q457 364 475 352 L492 344 Q505 346 517 359 L530 373"/>
+<path d="M558 374 Q577 372 594 366 L615 359 Q636 357 650 351 L675 347 705 342"/>
+<path d="M252 290 246 307 257 322 254 335 268 349 266 361 280 378 277 393 296 408 298 422 313 436 309 454 324 469 326 487 343 506 337 523"/>
+<path d="M290 303 284 317 295 330 293 348 309 365 306 383 323 401 323 416 338 433 334 454 354 470 355 489 365 508 358 520"/>
+</g>
+<!-- The white court: non-axial, carved into the lower stone shelf. The seam does NOT close into a dangling pouch -->
+<g id="court-rock-shoulders" stroke-width="2.9">
+<path d="M530 373 Q514 377 511 390 L499 398 497 416 489 427 501 438 499 451 515 469 534 477 548 481"/>
+<path d="M548 481 548 467 Q554 459 566 456 L600 455 611 464 614 481 632 480 651 476 668 470"/>
+<!-- inner rock shoulder and seat recess; ledge carved into the thick south rim -->
+<path d="M550 471 563 465 603 464 M551 478 565 475 606 476" stroke-width="2.25"/>
+</g>
+<!-- Rock bank over lower gallery, retaining a separate route -->
+<g id="lower-gallery" stroke-width="2.4">
+<path d="M26 527 55 523 80 526 108 521 139 526 166 521 194 523 219 521 242 523 267 522 295 525 313 519 338 523 M358 520 378 521 405 522 432 518 461 521 492 518 520 522 549 521 577 520 606 521 639 520 668 522 707 521"/>
+<path d="M26 587 55 584 83 588 110 584 139 589 170 584 199 589 226 586 250 590 282 585 307 588 335 584 367 587 397 584 430 589 457 583 483 588 516 584 546 587 578 583 605 587 634 583 668 588 705 585"/>
+</g>
+</g>
+<!-- Sanctuary: wall east of court serves as one enclosing face, and a physical westward foot turns to meet the court's stone bench. -->
+<g id="sanctuary-masonry" fill="none" stroke="#171716" stroke-linecap="square" stroke-linejoin="miter">
+<g stroke-width="4.4">
+<path d="M705 279 L705 161 718 146 834 146 847 157 896 157 907 168 932 168 944 185 944 275"/>
+<path d="M705 279 705 307 M705 341 705 383"/>
+<path d="M705 411 705 470 668 470"/>
+<path d="M705 496 705 522 M705 559 705 587 720 600 923 600 944 580 944 412"/>
+<path d="M944 275 Q978 286 981 330 Q983 379 944 412"/>
+</g>
+<g stroke-width="3.7">
+<path d="M828 147 828 202 M828 226 828 270 M899 158 899 214 M899 246 899 288"/>
+<path d="M718 292 760 292 773 280 816 280 M842 280 900 280 912 291 944 291"/>
+<path d="M787 289 787 344 M787 383 787 428 809 446 M837 446 903 446 919 432 919 402 M919 375 919 296"/>
+<path d="M718 470 749 470 766 483 766 520 M766 542 766 598 M836 446 836 503 M836 532 836 598 M907 447 907 598"/>
+</g>
+</g>
+<!-- Explicit threshold: stone nose partly masks the court mouth from western view. -->
+<g id="stone-threshold" fill="none" stroke-linecap="round">
+<path d="M517 358 522 367 530 373 M558 374 561 365 570 361" stroke="#33312c" stroke-width="1.35"/>
+<path d="M510 368 516 377 M568 378 576 382" stroke="#807a72" stroke-width=".75"/>
+</g>
+<!-- The ledge is hewn from the southern rim rather than drawn as freestanding furniture. -->
+<g id="sitting-ledge" fill="none" stroke="#514d45" stroke-linecap="round">
+<path d="M558 463 568 458 596 458 606 465" stroke-width="1.2"/>
+<path d="M555 470 566 467 604 467 M560 476 562 480 M595 476 598 481" stroke-width=".8"/>
+</g>
+<!-- Sparse floor signs indicate human scale and keep the route legible. -->
+<g id="floor-stones" fill="none" stroke="#615a4e" stroke-width=".9">
+<path d="M342 309 l9 -5 11 6 -5 8 -12 -1 Z M439 309 l8 -4 10 6 -3 8 -10 0 Z M656 309 l10 -4 7 6 -4 9 -12 -2 Z"/>
+<path d="M541 405 l5 -3 7 3 -2 6 -8 1 Z M622 394 l7 -4 6 6 -3 6 -9 -2 Z"/>
+</g>
+<!-- Retained uninked: the tested hatch fields weakened the geological reading. -->
+</svg>
