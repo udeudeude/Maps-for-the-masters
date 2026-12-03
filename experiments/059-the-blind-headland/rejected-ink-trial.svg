@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="276 155 560 390" width="1120" height="780">
+<title>059 | Rejected hatch trial</title><desc>A narrow northern approach rounds a massive southern stone headland; behind it a small, square court is contained by the northern rock roof, its eastern masonry wall and the doubled southern shoulder. Original editable architectural study.</desc>
+<rect width="940" height="620" fill="white"/>
+<g fill="none" stroke="#24221f" stroke-linecap="round" stroke-linejoin="round">
+<g id="north-rock" stroke-width="2.3">
+<path id="upper-cliff" d="M20 178 L46 174 70 177 94 171 119 174 141 169 169 173 194 170 218 175 242 174 267 178 294 177 320 175 344 180 359 179 376 185 397 185 415 187 437 189 461 186 478 194 493 191 508 199 523 200 535 207 550 210 560 222 574 229 587 244 610 258"/>
+<path id="roof-underlip" d="M431 201 q26 1 43 9 m30 3 q30 5 53 25" stroke="#6c6760" stroke-width="1"/>
+</g>
+<g id="headland-from-south" stroke-width="2.6">
+<path id="headland-inner-edge" d="M20 322 43 319 68 321 92 317 119 319 143 314 168 316 193 316 221 313 245 311 271 312 291 307 310 308 331 307 347 299 361 288 373 276 391 267 405 269 419 257 433 261 446 279 454 287 466 307 468 327 461 347 449 362 443 377 446 400 461 420 477 432 494 435 510 441 518 420 523 409 537 403 552 408 566 424 571 432 589 429 609 418"/>
+<path id="lower-exterior-edge" d="M20 405 43 402 69 405 91 401 118 399 141 403 165 398 193 399 220 392 245 392 268 390 292 383 309 381 327 384 347 381 362 394 380 408 393 430 409 443 437 457 466 462 486 466 513 468 544 463 571 469 601 464"/>
+</g>
+<g id="lower-gallery" stroke-width="2.15"><path d="M20 492 L43 488 67 493 90 488 117 491 141 486 161 488 187 483 209 484 233 478 257 484 282 479 305 480 327 477 349 481 371 480 392 484 415 481"/><path d="M20 560 46 555 66 558 92 554 118 554 143 548 167 551 192 548 218 547 240 543 266 549 288 545 314 545 340 546 367 547 386 552"/></g>
+<g id="sanctuary-built-edge" stroke="#141411" stroke-width="4.35">
+<path d="M610 258 L610 207 627 189 692 189 692 147 706 135 792 135 801 153 859 153 878 170 878 275"/>
+<path id="west-wall-above-gate" d="M610 258 616 267 616 325"/>
+<path id="west-wall-below-gate" d="M616 379 610 385 610 418 610 472"/>
+<path id="lower-stone-wall" d="M610 472 622 506 654 523 684 523"/>
+<path d="M878 275 Q913 302 917 350 Q923 400 890 433 L878 446 878 528 859 543 701 543 684 523"/>
+<path d="M616 326 L631 328 M632 380 L617 379" stroke-width="2.1"/>
+<path d="M619 283 694 283 707 297 776 297 M817 297 L877 297" stroke-width="3"/>
+<path d="M684 523 684 448 760 448 775 431 775 401 M775 362 L775 297" stroke-width="3"/>
+</g>
+<g id="masonry-and-strata" stroke-width="1.05" stroke="#756e64">
+<path d="M624 208 624 275 696 275 M700 144 710 153 788 153 M865 161 872 175"/>
+<path d="M391 270 q10 8 13 21 M414 274 l-13 13 M450 369 q13 -8 20 -18 M476 430 q12 8 27 7"/>
+</g>
+<g id="seat-hewn-in-the-south-wall" fill="none" stroke="#534e47" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"><path d="M522 414 536 411 551 414 562 426 M527 421 537 419 552 421 M529 430 l-2 5 M557 427 l3 5"/><path d="M531 410 l4 -5 M550 410 l2 -2" stroke-width=".7"/></g>
+<g id="engraved-bedrock" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- Roof: dark folds alternate with untouched chalk. Broken crossings, not evenly spread teeth. -->
+<g id="roof-near-choke" stroke="#252320" stroke-width="1.35">
+<path d="M352 179 l-6 -14 M359 180 l4 -22 M371 183 l10 -19 M385 184 l12 -11"/>
+<path d="M348 158 l20 15 M373 157 l14 17 M381 177 l11 4" stroke-width=".85"/>
+<path d="M440 189 l3 -14 M453 188 l10 -20 M465 192 l8 -11"/>
+<path d="M438 169 l20 15 M452 174 l18 13" stroke-width=".8"/>
+</g>
+<g id="roof-corner-at-masonry" stroke="#25231f" stroke-width="1.5">
+<path d="M542 210 l3 -17 M553 214 l10 -17 M565 225 l15 -16 M577 234 l19 -17 M592 248 l22 -11 M603 259 l13 -9"/>
+<path d="M548 196 l18 19 M558 193 l16 28 M571 208 l19 24 M589 221 l18 18 M591 245 l18 7" stroke-width=".9"/>
+<path d="M599 253 l12 -17 M607 247 l11 -8 M610 259 l13 -2" stroke-width="2.1"/>
+</g>
+<!-- South stone peninsula, a cluster of bedding and offset fractures. -->
+<g id="headland-folds" stroke="#24221e" stroke-width="1.45">
+<path d="M365 288 l11 15 M377 278 l12 23 M390 271 l5 28 M408 270 l-2 29 M421 267 l-11 23"/>
+<path d="M365 298 l20 -12 M376 308 l24 -19 M391 309 l23 -20 M406 307 l20 -17" stroke-width=".95"/>
+<path d="M376 334 l24 -20 M389 340 l25 -22 M400 356 l21 -20 M416 355 l17 -25"/>
+<path d="M379 312 l17 19 M394 313 l21 22 M410 316 l17 18" stroke-width="1.05"/>
+<path d="M423 362 l11 -9 M418 384 l10 -5 M427 405 l12 4" stroke-width=".85"/>
+<path d="M369 370 Q388 374 404 369 L416 371 M385 394 q22 0 39 9" stroke="#77736b" stroke-width=".7"/>
+</g>
+<g id="south-wall-strata" stroke="#25231f" stroke-width="1.2">
+<path d="M477 435 l-8 18 M493 438 l-1 19 M509 442 l9 16 M532 438 l14 19 M558 433 l19 20"/>
+<path d="M477 457 l22 -12 M496 461 l21 -13 M533 456 l18 -12 M550 461 l21 -14" stroke-width=".8"/>
+<path d="M588 433 l10 25 M602 423 l14 18 M610 418 l10 10 M594 450 l17 -10"/>
+</g>
+<!-- Architectural contact: stone grain dies into the wall, some lines obey the bond. -->
+<g id="seam-grain" stroke="#4b4740" stroke-width="1.05">
+<path d="M595 266 l-11 -3 M592 277 l-12 -4 M602 289 l-14 -5 M601 402 l-12 8 M598 415 l-14 12 M608 432 l-12 12 M628 412 l-9 8"/>
+<path d="M600 269 l7 -7 M602 283 l9 -4 M600 410 l8 -9" stroke-width="2"/>
+</g>
+<!-- Independent geology: folds and isolated pocks, kept sparse inside the walking void. -->
+<g id="bedding-lines" stroke="#9c9588" stroke-width=".85">
+<path d="M309 325 q19 4 31 -2 M318 344 l13 -3 M468 275 q11 13 12 26 M484 317 l-3 13 M497 365 q13 -9 30 -11 M528 351 l6 -3 M556 387 q17 -4 25 -2"/>
+<path d="M354 436 l12 5 M383 462 l15 -1 M539 469 l18 -3"/>
+</g>
+<g id="isolated-minor-cuttings" stroke="#2d2b28" stroke-width="1.1">
+<path d="M291 325 l10 3 M307 331 l4 9 M332 371 l12 -4 M355 375 l4 9 M478 199 l11 -4 M569 248 l5 7 M604 464 l-7 9"/>
+</g>
+</g>
+</g></svg>
