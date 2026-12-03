@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="890" viewBox="90 95 900 500">
+<title>051 | The Dividing Stone: uninked negative-space study</title><rect width="1000" height="650" fill="white"/>
+<g fill="none" stroke="#241f1b" stroke-linejoin="round" stroke-linecap="round">
+<!-- northern escarpment reads as a continuous mass, never a dangling pocket -->
+<path stroke-width="3.3" d="M18 329 L55 325 Q74 331 91 325 L115 323 144 330 165 328 191 335 213 327 Q229 325 244 313 L266 305 278 288 288 270 299 251 313 246 328 230 Q347 232 358 220 L381 226 Q397 214 421 217 L449 205 Q465 210 478 203 L493 209 Q513 201 526 215 L554 216 Q566 223 579 216 L611 229 624 221 652 236 Q669 239 682 230 L701 229"/>
+<!-- lower escarpment, continuous with low outcrop but not connected to the island -->
+<path stroke-width="3.5" d="M18 461 L52 456 81 460 106 454 135 459 165 454 188 461 215 460 Q236 466 251 469 L275 477 Q305 493 329 488 L359 495 Q379 491 399 488 L430 492 448 487 Q472 496 496 487 L522 491 553 490 581 497 Q607 491 627 490 L654 494 Q678 490 706 499"/>
+<!-- natural dividing boulder breaks direct sight and creates a north/south exploratory loop -->
+<path stroke-width="3.0" d="M274 379 Q290 365 309 359 L332 347 355 337 385 335 414 350 426 365 426 388 442 412 438 430 410 438 387 435 365 445 338 442 312 447 292 436 274 430 264 410 270 394 Z"/>
+<path stroke-width="1.3" stroke="#716962" d="M283 398l15 -9 9 -15 24 -9 15 2 13 -11 M313 423l21 -8 21 7 22 -13 27 3 M375 347l6 16 16 5 M384 432l9 -13 18 -3"/>
+<!-- northern rock-to-masonry joint, made oblique and embedded -->
+<path stroke-width="5" d="M701 229 L713 225 731 219 742 204 760 200 773 218 773 246 766 273 763 311 765 338"/>
+<path stroke-width="5" d="M766 388 L766 437 759 468 750 494 733 505 706 499"/>
+<!-- offset sanctuary door -->
+<path stroke-width="1.8" d="M762 337l-17 12 8 9 M766 388l-15 -7 -8 11"/>
+<!-- sanctuary grows north out of knoll and south along cliff -->
+<path stroke-width="4.5" d="M760 200 L769 126 792 111 823 111 842 124 909 124 925 143 925 260 955 278 978 320 978 410 959 439 925 456 925 535 909 555 785 555 767 534 766 437"/>
+<path stroke-width="3.1" d="M775 278 L842 278 M859 278 L925 278 M840 124 L840 221 M840 245 L840 278 M887 124 L887 210 M887 239 L887 278"/>
+<path stroke-width="3.1" d="M766 478 L827 478 M853 478 L925 478 M831 478 L831 554 M880 478 L880 525 M880 544 L880 555"/>
+<path stroke-width="3" d="M832 278 L832 340 M832 389 L832 478 M911 278 L911 347 M911 408 L911 478"/>
+<!-- ledge directly on south stone, sheltered from the north branch -->
+<path stroke-width="2.0" d="M527 478 L536 457 552 453 575 453 590 446 619 447 636 452 642 469 621 478 592 476 558 482z"/>
+<path stroke-width="1" stroke="#8b817a" d="M539 467l26 -8 24 0 29 -6 M560 475l24 -5 25 1"/>
+<path stroke="#777068" stroke-width="1.0" d="M527 478l-10 13 M642 469l7 23"/>
+<!-- central place not dominated by floating circular pool -->
+<path stroke-width="1.4" stroke="#696059" d="M617 317l10 -7 16 5 7 15 -11 14 -18 -3 -9 -13z M620 325l11 9 10 -6 M629 343l-2 10"/>
+<path stroke-width="1.0" stroke="#87827a" d="M492 310l11 -7 15 8 -3 12 -16 2 -9 -8z M692 411l11 -7 8 9 -10 11 -9 -6z"/>
+<path stroke-width="1.2" d="M855 368l15 -10 15 10 -1 17 -15 12 -14 -13z M862 373l9 -6 8 7 -1 8 -8 8 -8 -8z"/>
+</g></svg>
