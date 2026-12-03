@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="285 270 565 347">
+<title>055 | The sanctuary ledge under the folded roof | inked study</title>
+<rect x="0" y="0" width="1000" height="640" fill="white"/>
+<g fill="none" stroke="#24231f" stroke-linecap="round" stroke-linejoin="round">
+<!-- The western approach bends against a stout northern cap; the last turn opens into a court. -->
+<path id="north-rock-floor" stroke-width="2.65" d="M276 341 Q299 338 319 340 L337 337 354 343 Q373 339 393 352 L411 353 Q424 363 439 368 L454 381 474 388 489 401 Q496 409 501 424 L506 436 518 445 Q528 450 538 442 L550 421 562 405 Q571 398 584 403 L602 398 616 407 633 401 650 407 665 398 676 399"/>
+<!-- Northern stone recedes in several distinct planes, not as one uniformly hatched edge. -->
+<path id="north-shoulder-back" stroke-width="1.5" d="M412 291 L433 287 Q452 292 473 288 L492 298 514 295 Q528 302 542 302 L561 300 Q579 311 597 306 L614 310 Q632 309 647 319 L675 321"/>
+<path id="roof-fault" stroke-width="1.4" d="M448 310 Q465 315 469 325 L482 327 488 337 M493 344 L505 348 512 356 M513 357 L524 364"/>
+<path id="roof-masonry-bedding" stroke-width="1.2" d="M592 344 Q602 347 618 344 L634 352 647 350 Q655 355 670 356"/>
+<path id="north-shoulder-middle" stroke-width="1.6" d="M488 352 Q499 354 506 360 L520 362 528 374 Q542 371 552 378 M567 376 Q578 384 591 383 L606 389 621 382 633 391 650 388"/>
+<path id="north-nose-fissure" stroke-width="1.3" d="M467 353 Q479 362 486 378 L493 384 501 383 M506 382 L517 389 524 404 Q528 410 537 409"/>
+<!-- Lower rock brings a sharp nose across the approach, but retreats into an almost square chamber. -->
+<path id="south-rock-floor" stroke-width="2.65" d="M276 455 L298 456 317 452 338 458 357 454 376 457 396 451 Q416 454 431 448 L446 444 467 445 484 434 Q490 431 497 437 L501 449 499 466 Q502 484 518 499 L537 512 550 520 561 505 Q568 500 579 501 L602 502 Q613 501 619 511 L623 519 639 521 650 516 662 505 676 506"/>
+<!-- An asymmetrical bench carved INTO the southern edge: floor outline recesses at the ledge. -->
+<path id="ledge-inner-edge" stroke-width="1.55" d="M560 511 Q576 508 589 509 L611 509 M570 505 l-3 11 M613 509 l-1 9"/>
+<path id="ledge-worn-face" stroke-width="0.95" stroke="#89837a" d="M576 492 q11 -4 23 -3 l11 2"/>
+<path id="ledge-back-roughness" stroke-width="1.1" stroke="#605c54" d="M565 526 l6 -2 9 2 11 -3 9 4 14 -3"/>
+<!-- Upper material thickness and descending terraces. -->
+<path id="upper-stratum" stroke-width="1.0" d="M508 322 l10 8 14 1 M539 343 l9 5 17 -2 M573 350 l9 7 12 -1 M639 365 l13 7"/>
+<path stroke-width="1.05" stroke="#6d685e" d="M542 388 L555 386 563 390 M607 391 L620 394 M629 372 L645 378"/>
+<!-- Southern body and local bedding lines. -->
+<path id="lower-body" stroke-width="1.3" d="M486 492 Q500 513 515 523 L529 541 Q541 543 549 553 M556 554 Q576 562 597 554 L621 557 643 548 M457 469 L470 481 483 482"/>
+<path id="bottom-fault" stroke-width="1.6" d="M498 479 L514 487 516 499 M520 503 l6 9 M532 514 l10 3"/>
+<!-- Upper south-west fracture: interlocking fissure and cuts; each stroke drawn as its own decision. -->
+<g id="folded-roof-ink" stroke-width="1.05" stroke="#302d29">
+ <path d="M478 364 l5 -9 9 -3 M485 366 l9 -8 8 -1 M492 372 l5 -13"/>
+ <path d="M498 378 l11 -18 M500 380 l8 -6 4 -9 M510 384 l11 -18"/>
+ <path d="M516 390 l9 -16 M524 397 l7 -12 7 -5 M531 401 l6 -8 M539 398 l8 -10"/>
+ <path d="M461 329 l7 12 M467 329 l12 14 M476 331 l4 8 M483 339 l8 6" stroke-width="1.45"/>
+ <path d="M493 339 l-5 9 6 -3 M503 347 l-4 7 10 -2"/>
+</g>
+<path id="inner-dark-vein" fill="#38352f" stroke="none" d="M502 377 l7 5 4 8 8 5 3 9 -10 -9 -6 -11 Z"/>
+<!-- The upper eastern rock is compressed against the dressed wall in a separate bedding direction. -->
+<g id="eastern-roof-ink" stroke="#34322d" stroke-width="1.18">
+ <path d="M631 360 l8 -12 6 0 M641 366 l8 -11 M652 375 l11 -13 M661 380 l5 -7"/>
+ <path d="M612 364 l11 7 -5 8 M624 365 l10 11 M635 379 l8 5 M644 385 l5 -9"/>
+ <path d="M656 387 l11 -7 M663 390 l7 -8"/>
+</g>
+<path fill="#36332e" stroke="none" d="M650 389 l11 -8 6 -9 -1 15 -7 9 Z"/>
+<!-- Lower rock: one fracture fans towards the ledge, with deliberately discontinuous shade. -->
+<g id="lower-shoulder-ink" stroke="#2e2d29" stroke-width="1.04">
+ <path d="M473 464 l10 11 4 1 M486 470 l7 10 M491 483 l12 10 -2 6"/>
+ <path d="M502 498 l8 7 -1 8 M510 506 l13 8 -4 9 M519 514 l9 10 5 2"/>
+ <path d="M529 526 l9 7 -1 5 M540 537 l10 7 5 -1 M554 550 l7 3"/>
+ <path d="M624 532 l8 8 8 -2 M639 525 l6 11 M648 520 l8 6"/>
+</g>
+<path fill="#37342e" stroke="none" d="M497 488 l6 5 4 13 10 9 -12 -5 -7 -12 Z"/>
+<!-- Sanctuary wall and angled masonry return are made together with the rock boundaries. -->
+<path id="west-wall-above-gate" stroke-width="5.1" d="M676 399 L686 389 686 447 M686 389 L686 335 702 321 702 291 733 291 733 257 801 257"/>
+<path id="west-wall-below-gate" stroke-width="5.1" d="M686 480 L686 505 703 522 703 551 750 551 750 583 820 583"/>
+<path id="gate-jambs" stroke-width="2.0" d="M682 447 l9 0 M682 480 l9 0"/>
+<path id="gate-leaf-and-swing" stroke-width="1.3" d="M686 480 L711 456 Q704 449 696 448"/>
+<path id="return" stroke-width="3.65" d="M687 505 L661 506 652 511"/>
+<path id="door-sill" stroke="#8e887c" stroke-width="1.3" d="M692 446 L695 476"/>
+</g>
+</svg>
