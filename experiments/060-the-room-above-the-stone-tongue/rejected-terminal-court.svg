@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="930" viewBox="0 0 960 620">
+<title>060D | The room with a stone door jamb</title>
+<desc>Uninked radical alternative: an actual stone-walled court, with a tight west-facing door in the rock, not simply a flared gallery terminus.</desc>
+<rect width="960" height="620" fill="white"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g stroke="#211f1c" stroke-width="2.75" id="rock-faces">
+<path id="northern-path-and-upper-doorpost" d="M25 274 51 272 75 277 99 270 129 276 158 269 181 275 209 271 232 279 260 273 287 277 314 273 338 281 359 278 382 286 402 299 425 307 445 310 448 307 450 271 461 253 479 238 503 227 525 227 548 219 568 224 585 223 599 228 616 233 632 244 649 255"/>
+<path id="southern-path-and-lower-doorpost" d="M25 365 50 362 74 367 100 363 125 366 151 360 181 368 205 362 232 368 259 363 286 366 312 361 341 366 366 359 394 358 420 353 445 348 449 352 450 389 460 405 481 415 505 422 531 426 557 426 579 420 601 420 624 404 648 398"/>
+<path id="north-outer-cut" d="M25 184 52 177 77 183 108 181 128 183 160 174 184 177 212 175 239 181 265 174 290 177 318 170 344 177 368 174 395 179 419 169 445 176 475 168 502 172 532 166 560 172 589 164 623 181" stroke="#858078" stroke-width=".85"/>
+<path id="south-outer-cut" d="M25 480 52 477 78 483 104 475 129 482 153 478 184 483 212 476 239 483 262 479 293 486 320 480 346 481 375 479 405 482 434 483 460 490 493 488 522 493 554 486 582 490 612 484" stroke="#858078" stroke-width=".85"/>
+</g>
+<g id="western-sanctuary" stroke="#171615" stroke-width="4.4">
+<path d="M649 255 649 191 665 174 731 174 731 138 750 125 830 125 838 144 904 144 919 159 919 259"/>
+<path d="M649 255 651 273 651 315 M651 345 649 358 649 398 637 413 614 417"/>
+<path d="M919 259 935 280 Q945 315 934 346 L919 372 919 516 906 531 735 531 713 511 713 467"/>
+<path d="M651 248 716 248 731 264 787 264 M819 264 917 264" stroke-width="3.3"/>
+<path d="M737 264 737 311 M737 343 737 414 755 427 M785 427 880 427 895 414 895 380 M895 352 895 265" stroke-width="3.3"/>
+<path d="M713 467 729 457 748 457 M774 457 895 457" stroke-width="3.1"/>
+</g>
+<g stroke="#726d67" stroke-width=".9"><path d="M657 308 657 274 656 253 656 194 670 182 736 182 M742 141 752 133 825 133"/><path d="M656 353 655 396 635 406"/></g>
+<path d="M651 315 h12 M651 345 h12 M651 315 Q670 324 672 334" stroke="#35322d" stroke-width="1.2"/>
+</g></svg>
