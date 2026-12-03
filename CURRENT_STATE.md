@@ -2,31 +2,32 @@
 
 Updated: 2026-12-02
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** See [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot is judged by visible cartographic and architectural quality, not commits, stroke counts, or process artifacts.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot is judged by the actual beauty, coherence, and exploratory quality of drawings, not the number of cuts, commits, scripts, or iterations.
 
-## Current experiment: 047 | The Blind Listening Chamber
+## Current experiment: 048 | The Refuge Held by Two Materials
 
-**[VIEW THE ACTUAL EDITABLE 047 SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/047-the-blind-listening-chamber/map.svg)**
+**[VIEW THE ACTUAL EDITABLE 048 SVG](https://raw.githubusercontent.com/udeudeude/Maps-for-the-masters/main/experiments/048-the-refuge-held-by-two-materials/map.svg)**
 
-[047 whole-context SVG](experiments/047-the-blind-listening-chamber/context.svg) · [047 adversarial criticism](experiments/047-the-blind-listening-chamber/EVALUATION.md) · [046 predecessor](experiments/046-the-chamber-beyond-the-counterturn/map.svg)
+[048 adversarial criticism](experiments/048-the-refuge-held-by-two-materials/EVALUATION.md) · [047 previous drawing](experiments/047-the-blind-listening-chamber/map.svg) · [041 strongest whole-map comparator](experiments/041-the-wall-borrowed-from-the-hill/map.svg)
 
-**What changed:** Rejected a wide hanging scoop, redrew a compact room with an indirect entry between unequal stone shoulders, rejected grass-like perimeter hatches, then closed the far outlet. Its white floor is now a *blind resting place*, not a widening in a through-corridor. New individually editable hatch cuts and geological seams concentrate around the roof, neck, and base. The room's ledge and adjoining west sanctuary wall were worked together in the same view.
+**What changed:** A fresh local composition studies one small angular white chamber between unequal, opposed rock shoulders and a splayed return of the sanctuary's western wall. Its entry turns around the western shoulder; a shallow ledge is part of the masonry, not a curl on a cave roof. The northern and southern geological faces have distinct, discontinuous editable pen cuts and faults. The first wide scoop was rejected at outline stage; a second was shortened, softened in the galleries, and redrawn at the wall joint. The actual vector drawing was rendered and visually inspected at both enlarged and contextual scales.
 
-**What failed:** At its actual drawn size the room remains an ovoid appendage, the bench a curl on its roof. The dense slashes still look like a wire mesh rather than the body of stone. The large white galleries, middle stratum and rigid sanctuary do not truly shape one another. The focused view flatters it; the context view exposes that failure. See the evaluation for the specific visual comparisons.
+**What failed:** Despite the architectural intention, the interior still reads as a widened, tapering pocket; its entry is too open and the ledge looks more like a wall cupboard. The short hatch bursts are better separated than 047's mesh but still resemble formulaic diagonal scratches and disconnected black chips rather than a convincing stone body. The sanctuary is still too diagrammatically independent of the rock. The focused view flatters the local junction more than the complete composition does.
 
-**Verdict:** 047 is **not** a stronger whole map. Keep it as a local study only. The strongest complete-map comparator stays [041 | The Wall Borrowed from the Hill](experiments/041-the-wall-borrowed-from-the-hill/map.svg). [042](experiments/042-the-quiet-in-the-fold/map.svg) remains a useful alternative in exploratory movement, not an accepted successor. Do not integrate 047 automatically.
+**Verdict:** 048 is a **focused SVG study, NOT a stronger whole map**. Preserve [041 | The Wall Borrowed from the Hill](experiments/041-the-wall-borrowed-from-the-hill/map.svg) as the principal complete-map reference. [042 | The Quiet in the Fold](experiments/042-the-quiet-in-the-fold/map.svg) retains a livelier branching fissure but is not accepted as a replacement. Do not automatically integrate 048.
 
-**Next:** Reject the rounded bag as an architectural premise. Draw a small, angled protected white floor formed by two rock shoulders *and an oblique masonry return*, with the resting edge exactly where geology and building meet. Make the approach turn around a shoulder. Inspect this **without ink** at actual map size before selecting and hand-hatching a single rock face. Recompare with 041.
+**Next:** Test the opposite spatial premise: a small approximately square exterior forecourt made by an **oblique retreat of the sanctuary wall into the rock**, rather than a cave pocket swelling off a gallery. Draw the forecourt and shared built-natural boundary as positive white space first; approach it by one acute turn and one different, indirect sightline. Reject the outline at actual whole-map size if it still looks like a dangling trough. Only then ink one specific rock face. Compare directly with 041 and 042 before promotion.
 
-## Durable reference drawings
+## Durable comparison drawings
 
-- [041 complete map](experiments/041-the-wall-borrowed-from-the-hill/map.svg): strongest accepted comparator to date, though its repetitive stone hatch and excessive cavern bowl remain weak.
-- [042 whole-map alternative](experiments/042-the-quiet-in-the-fold/map.svg): a lively branching fissure but inadequate rock-and-wall integration.
-- [046 prior cove study](experiments/046-the-chamber-beyond-the-counterturn/map.svg): tried a through-route, failed to make a room.
-- [045](experiments/045-the-ledge-beyond-the-turn/map.svg), [044](experiments/044-the-refuge-between-strata/map.svg), [043](experiments/043-gate-behind-the-stone-shoulder/map.svg): previous rejected enclosure hypotheses, with separate evaluations in each experiment directory.
+- [041 complete map](experiments/041-the-wall-borrowed-from-the-hill/map.svg): strongest retained whole-map comparator; hatching is repetitive, cavern bowl oversized.
+- [042 whole-map alternative](experiments/042-the-quiet-in-the-fold/map.svg): interesting branching movement; weak natural-masonry integration.
+- [047 focused study](experiments/047-the-blind-listening-chamber/map.svg): closed the second exit, but its rounded cove remained an egg-shaped appendage.
+- [046 focused study](experiments/046-the-chamber-beyond-the-counterturn/map.svg): through-route failed to become a room.
+- [045](experiments/045-the-ledge-beyond-the-turn/map.svg), [044](experiments/044-the-refuge-between-strata/map.svg), [043](experiments/043-gate-behind-the-stone-shoulder/map.svg): earlier enclosure experiments; consult their evaluations.
 
 ## External artistic standard
 
-Compare the actual drawing with original work: [Dyson Logos: Caves 1](https://dysonlogos.blog/2023/09/25/index-card-dungeon-caves-1/) and [Dungeons 1](https://dysonlogos.blog/2023/09/27/index-card-dungeon-dungeons-1/). The Logos lens concerns expressive rock ink, spatial incident and exploratory mystery; the Christopher Alexander lens concerns positive rooms, nested thresholds, wholeness and mutually supporting centers. Neither artist personally reviewed the project.
+Actual original work: [Dyson Logos: Caves 1](https://dysonlogos.blog/2023/09/25/index-card-dungeon-caves-1/) and [Dungeons 1](https://dysonlogos.blog/2023/09/27/index-card-dungeon-dungeons-1/). Use the Logos lens for ink and cartographic exploration, the Christopher Alexander lens for nested centers, thresholds, positive space, and wholeness. Neither artist has personally judged these drawings.
 
-No numerical optimization, geometry engine, hydraulics, or new test suites.
+No geometry engines, machinery, hydraulic models, numerical optimization, or new test suites. The existing hourly pilot schedule and its expiration are unchanged.
