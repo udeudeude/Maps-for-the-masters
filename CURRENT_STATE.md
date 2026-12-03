@@ -2,21 +2,21 @@
 
 Updated: 2026-12-03
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot tests visible design improvement, not node, stroke or commit counts. Hourly schedule and expiration unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot tests actual drawing quality, not activity counts. Hourly schedule and expiration unchanged.
 
-## Current experiment: 067 | The split rock shoulder
+## Current experiment: 068 | The cove held between stone and masonry
 
-**[VIEW CURRENT EDITABLE SVG DRAWING](experiments/067-the-split-rock-shoulder/map.svg)** · [Adversarial evaluation](experiments/067-the-split-rock-shoulder/EVALUATION.md)
+**[VIEW CURRENT EDITABLE SVG DRAWING](experiments/068-the-cove-held-between-stone-and-masonry/map.svg)** · [Adversarial evaluation](experiments/068-the-cove-held-between-stone-and-masonry/EVALUATION.md)
 
-**What changed:** Enlarged the western sanctuary junction to redraw its upper and lower approaches, fissure, resting cove, carved ledge and returned masonry together. The crucial spatial correction is a real *thick rock shoulder with separately drawn north and south faces* between the through-route and the cove, rather than one ambiguous shared line. The fissure now terminates in the south bank. Retained H after rendering and inspecting opposing compositions and several engraved alternatives. This is an original editable SVG diagnostic, not the promoted full map.
+**What changed:** Reconstructed the western sanctuary junction in a tighter, original enlarged fragment rather than repairing the same rock tongue. The northern shelf and separately bounded court roof, western blind entry, southern stone bank, seating notch and sanctuary's western masonry now define an identifiable small resting court while the upper and lower approaches survive. Tested an alternate court inside the roof and rejected the balloon-like result. Hand-composed localized stone ink rather than accepting uniform fringe marks.
 
-**What failed:** Every ink field tested on this form: crosshatched combs and Xs (B/C); hard black engraving resembling asphalt or striped timber (D/E/G). The rounded-stone alternative I looked like a cigar extending from the wall. None was retained. The H shoulder is legible but still feels like a projecting finger; the tiny bench is more drawn object than inhabitable place. **No whole-map promotion.**
+**What failed:** A remained an exposed corridor; B resembled an appended balloon. Initial long hatches in D produced combs. The retained E replaces them with localized broken clusters, but those clusters remain spotty, decorative and insufficiently geological. The southern shoulder is still too mound-like; the seat still feels miniature. **No whole-map promotion.**
 
-**Dyson Logos lens:** Branching is readable, but stone and hatching still have inadequate craft and material variation. **Christopher Alexander lens:** The routes now have a genuine separating mass, but the court still fails to interlock persuasively with wider cavern centers. Neither artist personally assessed it.
+**Dyson Logos lens:** Legibility and local ink discipline improved slightly, but stone materiality, weight and hatch economy remain weak. **Christopher Alexander lens:** The side court has clearer separate boundaries, an offset arrival and masonry closure, but still lacks a convincingly sheltered, positive spatial center. Neither artist personally judged it.
 
-**Comparators:** Examined original 041 and 042 SVG sources and freshly rendered their **principal contours and masonry only**, not full ink. Studied original Dyson Logos cave drawings. **041 remains the whole-map incumbent, 042 the branching foil.**
+**Comparators:** Inspected exact original 041/042 SVG source; rendered selective structural previews (clipping contours and heavy masonry, **not** complete ink), and revisited Dyson Logos's original cave map imagery. **041 remains the whole-map incumbent; 042 remains the branching foil.** The committed 068 SVG is the exact source rendered and visually inspected.
 
-**Next:** Stop treating the protruding stone tongue as inevitable. Compose the northern cliff and masonry as a broader enclosing shoulder, with a spacious court formed by their relation. Judge the empty silhouette before testing any hatching.
+**Next:** Before more ink, draw a court *cut into a broad stone-and-masonry corner*, not pasted on as a side bubble or created by a protruding tongue. Judge the white space and human-scale ledge at enlarged scale. Challenge the premise if this also fails.
 
 ## Retained comparators
 
@@ -37,5 +37,6 @@ Updated: 2026-12-03
 
 - [066 | high rock and returned wall, diagnostic but not promoted](experiments/066-the-high-rock-and-returned-wall/map.svg)
 - [067 | split rock shoulder, spatial diagnostic, not promoted](experiments/067-the-split-rock-shoulder/map.svg)
+- [068 | held between stone and masonry, original enlarged ink study, not promoted](experiments/068-the-cove-held-between-stone-and-masonry/map.svg)
 
 No geometry engines, hydraulic models, numerical optimization or new test suites.
