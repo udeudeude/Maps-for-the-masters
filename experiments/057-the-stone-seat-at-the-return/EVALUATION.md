@@ -1,0 +1,19 @@
+# 057 | The stone seat at the return
+
+[Inked editable SVG](map.svg) · [Uninked silhouette](outline.svg) · [Rejected pier / wall bench](rejected-pier.svg)
+
+**Verdict: a useful local advance in sitting depth and wall attachment, not an improvement over 041 as a whole map.** No promotion.
+
+Read CURRENT_STATE, Decision 0003, and 056's evaluation first. Inspected the actual rendered 056 artwork and 055, reconstructed and visually examined the principal paths from 041 and 042 as *structural* comparators (their full fine ink was not rendered this session). Consulted [Dyson Logos's Caves 1](https://dysonlogos.blog/2023/09/25/index-card-dungeon-caves-1/) and [Dungeons 1](https://dysonlogos.blog/2023/09/27/index-card-dungeon-dungeons-1/) as original exemplars of deliberate geological hatching, strongly bounded rooms and suggestive small details.
+
+**Most consequential inherited defect:** The bench of 056 is an eight-unit decorative nick in a rock contour, not a place one can imagine sitting. Its bedding and masonry joint do not establish a credible seat depth, foot space or rear mass.
+
+**Drawing as discovery:** Compared two new uninked seats at identical large framing. A lengthwise stone platform quarried into the southern rock and secured to the western sanctuary wall; B a vertical stone pier and wall-attached seat. B's vertical projection crowded the corner and appeared to be a cupboard or fixture, not a protected place. Rejected B. In A, the first closed rear outline made the seat look like a basket suspended below the floor. Visually rejected that version and moved its substantial seat *into* the court edge. A second rendering still looked like a sofa because of paired curved strokes; redrew the frontage into irregular straight quarried facets and opened the backing into stone bedding. The retained version was rendered and viewed again, at the actual SVG's framing.
+
+**Dyson Logos lens:** Unlike 056's shallow shelf, the seat now has a distinct 20-plus-unit front-to-back top surface, legible adjoining floor, and a separate stone face. The door is readable; the western turn preserves some uncertainty. But the northern fold is still generic, and the sparse hatch marks are long graphic blades instead of deeply convincing rock. Their rhythm is less accomplished than the original reference maps. The three dark veins remain rather symbolic. Avoid another session spent merely adding strokes.
+
+**Christopher Alexander lens:** The seat now joins the stone screen and the eastern wall as a rudimentary *corner-within-a-court*: one can stand in the clear forecourt, turn, and sit facing away from the rear rock. The angled masonry return provides a partial second boundary. However, the shelter still has no powerful *back*, the upper cliff lacks a convincing thickness in this fragment, and the court's white space is still a widened end of a passage rather than a fully independent center. The stone seat is credible as a plan symbol, but inhabitation is not yet compelling.
+
+**Whole-map comparison:** 041 has a comprehensible sanctuary complex, two approaches and a more confident encounter between natural and built geometry. 042 retains the stronger branching and exploratory tension. This enlargement does not solve those compositional questions, and should not be copied into 041 by coordinates: its scale and eastern wall position were chosen for the fragment. **041 remains the complete-art incumbent; 042 remains the branching comparator.** Neither Dyson Logos nor Christopher Alexander personally evaluated our work.
+
+**Next design move:** Compose an *actual whole-map patch*, not another isolated ledge icon. Rework the sanctuary's western approach and eastern masonry return at the scale of 041, and let the seat be a modest consequence of a genuinely enclosed rock-and-wall corner. First see whether the protected white space is improved without hatch. Only then ink one short stretch at a level approaching the originals.
