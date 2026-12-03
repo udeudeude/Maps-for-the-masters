@@ -4,19 +4,19 @@ Updated: 2026-12-03
 
 **Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot tests actual drawing quality, not activity counts. Hourly schedule and expiration unchanged.
 
-## Current experiment: 069 | The Listening Recess at the Sanctuary Joint
+## Current experiment: 070 | The Crosswise Chamber in the Bent Strata
 
-**[VIEW CURRENT EDITABLE SVG DRAWING](experiments/069-the-listening-recess-at-the-joint/map.svg)** · [Adversarial evaluation](experiments/069-the-listening-recess-at-the-joint/EVALUATION.md)
+**[VIEW CURRENT EDITABLE SVG DRAWING](experiments/070-the-crosswise-chamber-in-the-bent-strata/map.svg)** · [Adversarial evaluation](experiments/070-the-crosswise-chamber-in-the-bent-strata/EVALUATION.md)
 
-**What changed:** Drew a new enlarged western sanctuary junction rather than adding corrections to 068. The northern approach is divided from the resting court by a separately bounded, continuous stone bank. The fissure bends into a quieter side court; the lower gallery remains independent. Connected a previously dangling overhang to the upper route, excavated a wide seating shelf *into* the southern bank rather than leaving a floating ledge, and engraved different northern, middle and southern hatch fields. Redrew the adjacent sanctuary wall alongside the stone.
+**What changed:** Drew a new whole-map original centered on a chamber transverse to the upper and lower routes, entered by a crooked fissure that turns into the west side. Redrew the adjoining sanctuary western wall and rock shoulders together, eliminating the accidental central doorway and making the upper and lower routes separately functional. Drew a faceted, attached stone resting ledge and explicitly distinct hatch fields around the northern roof, high court shoulder, southern bank and masonry seam. Drew and rendered four revisions, rejecting the first three after visual inspection.
 
-**What failed:** Candidate A's seat was a freestanding token and the hatching made long combs. B's northern overhang was a disconnected finger. The retained C repairs that literal discontinuity, but still reads as a horizontally elongated bay rather than a sufficiently protected court. Its rock ink remains too intermittent and directional; neither the geological weight nor the quiet spatial center compares favorably with the strongest earlier work. **No whole-map promotion.**
+**What failed:** The first chamber was another horizontal bulb. The next two seats looked respectively like a floating canoe and a crescent decoration. The retained faceted terrace is clearer, but the court is still too nearly round, and the sanctuary overpowers it; the roof is a schematic mountain and some geological hatching remains crossed decoration. **Not a promotion over 041**.
 
-**Dyson Logos lens:** Upper route, fissure, court and lower gallery are readable; however, the stone outlines remain schematic and the ink lacks the tonal cohesion of Logos's original cave work. **Christopher Alexander lens:** The ledge belongs to its enclosing bank and a stronger entry turn is present, but the negative space of the court is still a weak center dominated by the constructed sanctuary. Neither artist personally judged it.
+**Dyson Logos lens:** A clearer hidden choice and readable traversable space, but monotonous geological ink. **Christopher Alexander lens:** A more autonomous side center and an attached ledge, yet insufficient depth of shelter and an over-dominant sanctuary. Neither artist personally judged it.
 
-**Comparators:** Re-examined 068's retained image and exact source, 041 and 042's original SVG sources, fresh structural views based on their actual main paths (**not** complete ink), and original Dyson Logos cave maps. **041 remains the whole-map incumbent; 042 remains the branching foil.** The 069 file committed has the exact Git blob of the SVG locally rendered and visually inspected.
+**Comparators:** Inspected 069's actual SVG and its exact previously rendered image, and fetched actual 041 and 042 SVG sources. Their complete fine ink was not freshly rendered; comparison to their spatial contours is qualified. Revisited original Dyson Logos cave examples. **041 remains the whole-map incumbent; 042 the branching foil.** The 070 committed Git blob is byte-for-byte the SVG locally rendered and inspected.
 
-**Next:** Reject the horizontal-bay assumption. Draw an almost vertical transverse recess, entered tangentially from the fissure, genuinely cut back into the stone joint. First test its empty silhouette and human-scale ledge against 041 and 069; only then ink. Test a radically darker *localized* hatch treatment, not a blanket fringe.
+**Next:** Compare two fresh empty-space silhouettes before inking: an excavated chamber *behind* a broad rock nose versus one made from the sanctuary's thick masonry-rock corner. Do not draw another enlarged version of the same bay, and do not promote weak ink for activity.
 
 ## Retained comparators
 
@@ -42,3 +42,5 @@ Updated: 2026-12-03
 - [069 | listening recess and embedded seat, still no promotion](experiments/069-the-listening-recess-at-the-joint/map.svg)
 
 No geometry engines, hydraulic models, numerical optimization or new test suites.
+
+- [070 | transverse chamber and attached faceted bench, not promoted](experiments/070-the-crosswise-chamber-in-the-bent-strata/map.svg)

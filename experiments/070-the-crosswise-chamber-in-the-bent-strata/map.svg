@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1014" viewBox="0 0 1050 710">
+<title>070 | The Crosswise Chamber in the Bent Strata</title>
+<desc>Original editable black-ink map study. A transverse resting chamber is cut into the stone between a crooked fissure, independent upper and lower routes, and a sanctuary whose western wall meets the bank. Individual hand-composed paths form every contour and ink field.</desc>
+<rect width="1050" height="710" fill="#fff"/>
+<defs>
+<clipPath id="north-stratum"><path d="M28 38 H741 V265 L709 263 676 257 644 253 620 247 595 244 565 232 541 225 514 208 491 210 468 196 448 184 428 178 409 163 391 157 379 144 360 151 347 140 328 153 315 157 296 168 268 176 248 185 223 183 193 187 169 188 143 195 116 189 93 193 68 191 47 194 28 194 Z"/></clipPath>
+<clipPath id="middle-stratum"><path d="M332 316 Q361 319 387 317 L423 319 454 315 Q482 321 506 316 L545 320 576 316 Q607 320 637 317 L667 320 706 318 741 322 V484 L701 481 673 478 645 466 627 454 615 442 586 423 579 395 560 376 550 357 529 342 509 347 485 341 463 348 441 350 427 370 408 388 385 424 363 419 340 393 331 366 318 346 Z"/></clipPath>
+<clipPath id="lower-stratum"><path d="M28 505 L70 506 95 500 124 508 154 501 188 507 219 506 240 506 258 514 Q284 520 306 500 L330 483 351 475 370 471 389 480 404 505 419 524 446 539 471 550 499 554 530 553 554 544 575 527 592 510 611 495 631 489 654 497 678 505 702 503 741 510 V583 L706 577 672 582 640 579 608 583 575 580 543 585 509 578 478 583 441 580 404 585 370 579 336 582 305 580 272 582 238 579 201 582 166 578 130 582 92 580 59 583 28 580 Z"/></clipPath>
+</defs>
+<!-- TWO CONTINUING ROUTES: both remain choices, neither traverses the court -->
+<g fill="none" stroke="#1f1e1b" stroke-linejoin="round" stroke-linecap="round">
+<path stroke-width="3.3" d="M28 194 47 194 68 191 93 193 116 189 143 195 169 188 193 187 223 183 248 185 268 176 296 168 315 157 328 153 347 140 360 151 379 144 391 157 409 163 428 178 448 184 468 196 491 210 514 208 541 225 565 232 595 244 620 247 644 253 676 257 709 263 741 265"/>
+<path stroke-width="3.1" d="M28 309 67 306 98 312 133 305 168 309 194 305 219 310 240 308"/>
+<path stroke-width="3.1" d="M321 317 Q351 316 387 317 L423 319 454 315 Q482 321 506 316 L545 320 576 316 Q607 320 637 317 L667 320 706 318 741 322"/>
+<path stroke-width="3.2" d="M28 580 Q45 578 59 583 L92 580 130 582 166 578 201 582 238 579 272 582 305 580 336 582 370 579 404 585 441 580 478 583 509 578 543 585 575 580 608 583 640 579 672 582 706 577 741 583"/>
+<path stroke-width="3.15" d="M28 644 Q47 639 66 648 L101 642 135 647 164 641 198 646 229 640 259 644 292 640 328 644 362 640 393 646 427 641 460 646 495 640 529 645 563 642 598 647 632 641 666 647 700 642 741 644"/>
+</g>
+<!-- CROOKED FISSURE: the walls arrive at two different points on the side court -->
+<g id="fissure-edges" fill="none" stroke="#201f1c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M240 308 257 325 266 344 257 361 278 383 271 401 295 424 289 440 310 455 331 476 353 473 371 462 385 454"/>
+<path d="M321 317 319 337 341 360 331 378 355 403 350 413 368 425 385 424"/>
+</g>
+<!-- THE COURT: its height is greater than its width, west opening is tangential -->
+<g id="court-contour" fill="none" stroke="#171714" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M385 424 Q399 415 408 388 L427 370 441 350 463 348 485 341 509 347 529 342 550 357 560 376 579 395 586 423 584 447 596 465 588 484 601 502 590 519 575 527"/>
+<path d="M385 454 371 462 370 471 389 480 404 505 419 524 446 539 471 550 499 554 530 553 554 544 575 527"/>
+</g>
+<!-- Linked rock bank and sanctuary western wall: a carved shoulder is not a separate island -->
+<g id="rock-joints" fill="none" stroke="#25231e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<path d="M586 423 Q612 429 627 454 L645 466 673 478 701 481 741 484"/>
+<path d="M611 495 631 489 654 497 678 505 702 503 741 510"/>
+<path d="M28 505 70 506 95 500 124 508 154 501 188 507 219 506 240 506 258 514 Q284 520 306 500 L330 483 351 475 370 471"/>
+</g>
+<!-- Carved, usable ledge continuous with southeast rock, shelf and two lower risers -->
+<g id="resting-ledge" fill="none" stroke="#292821" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="2.3" d="M445 539 L458 522 479 515 506 509 537 511 557 519 575 527"/>
+<path stroke-width="1.5" d="M449 545 L468 534 490 526 514 522 535 523 556 529 573 530"/>
+<path stroke-width="1.05" d="M468 534 l-4 -8 M491 526 l-2 -9 M512 523 l-1 -10 M535 523 l-1 -11 M555 529 l-1 -11"/>
+</g>
+<!-- Layering in the stone is deliberate and irregular: ink islands rather than a repeat-pattern fringe. -->
+<g id="northern-rock-ink" clip-path="url(#north-stratum)" fill="none" stroke="#262521" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="1.55"><path d="M160 198 l23 -25 15 -10 M173 201 l25 -31 16 -5 M188 202 l19 -24 M222 192 l21 -27 M235 196 l15 -20 M314 166 l14 -30 13 -11 M328 174 l19 -34 21 -19 M345 170 l18 -22 M370 165 l18 -22 M387 178 l26 -22 M399 183 l22 -16 M418 192 l19 -19 M448 205 l20 -22 M465 212 l18 -17 M478 221 l16 -18 M609 254 l12 -28 M626 260 l13 -27 M647 265 l12 -28 M669 271 l12 -23"/></g>
+<g stroke-width="1"><path d="M166 182 l34 15 M178 170 l26 24 M197 162 l29 23 M212 164 l23 21 M322 145 l30 13 M334 134 l31 18 M350 128 l31 28 M377 143 l30 17 M395 155 l32 24 M418 170 l31 21 M451 189 l31 19 M468 201 l33 16 M597 236 l31 17 M618 233 l31 22 M638 238 l29 21 M660 250 l32 16"/></g>
+<g stroke-width=".8"><path d="M154 172 l12 -14 M202 185 l9 -11 M216 181 l14 -10 M290 157 l12 -14 M307 145 l14 -11 M354 125 l7 -19 M405 161 l6 -17 M438 177 l7 -16 M456 187 l8 -14 M584 235 l10 -12 M651 250 l7 -15 M697 260 l9 -13"/></g>
+<g stroke="none" fill="#23221f"><path d="M196 191 l12 -20 18 -8 -21 26 Z M330 156 l15 -24 18 -5 -18 25 Z M379 157 l12 -13 12 17 -12 -2 Z M646 259 l8 -21 8 2 -9 23 Z"/></g>
+</g>
+<g id="middle-stone-ink" clip-path="url(#middle-stratum)" fill="none" stroke="#25241f" stroke-linecap="round">
+<!-- Coal-dark area behind the outer shoulder accentuates the turn, not the resting void -->
+<g stroke-width="1.6"><path d="M398 322 l-22 30 M409 324 l-25 35 M424 321 l-22 39 M438 319 l-18 27 M462 321 l-12 27 M478 323 l-13 22 M501 326 l-8 21 M567 327 l-8 24 M582 328 l-11 25 M598 327 l-16 35 M617 327 l-15 35 M632 330 l-17 33 M661 330 l-13 38 M674 330 l-13 38 M687 332 l-13 34"/></g>
+<g stroke-width="1.0"><path d="M370 333 l28 20 M383 332 l29 17 M392 339 l25 18 M412 334 l28 16 M423 341 l31 15 M438 345 l31 16 M577 336 l23 22 M591 345 l23 23 M611 345 l31 25 M630 340 l23 26 M645 347 l24 26 M663 348 l24 22 M679 347 l18 17"/></g>
+<g stroke-width=".75"><path d="M411 367 l19 -19 M423 377 l20 -26 M445 367 l18 -20 M470 358 l10 -13 M551 367 l11 -23 M569 378 l13 -20 M585 393 l10 -19 M607 404 l12 -20 M622 427 l11 -18 M646 452 l16 -18 M664 468 l10 -19 M678 470 l12 -12"/></g>
+<g stroke="none" fill="#25241f"><path d="M394 345 l12 -19 6 3 -15 23 Z M420 346 l12 -24 9 1 -12 24 Z M605 355 l12 -29 8 3 -13 28 Z M652 370 l11 -35 9 1 -12 39 Z M630 454 l19 -13 -8 20 Z"/></g>
+<g stroke="#615f56" stroke-width=".6"><path d="M533 350 q18 -10 28 -11 M574 370 q14 -9 29 -9 M676 432 l26 -11 M641 444 l15 -18"/></g>
+</g>
+<g id="south-rock-ink" clip-path="url(#lower-stratum)" fill="none" stroke="#272621" stroke-linecap="round">
+<g stroke-width="1.4"><path d="M93 505 l-17 23 M104 510 l-15 24 M118 513 l-11 20 M130 510 l-8 24 M233 513 l-14 25 M247 521 l-16 22 M265 526 l-11 23 M284 519 l-9 26 M296 512 l-9 23 M413 535 l-17 27 M426 543 l-13 26 M440 552 l-12 26 M457 556 l-10 24 M473 562 l-9 18 M502 561 l-11 21 M522 561 l-10 25 M544 553 l-8 26 M572 542 l-8 26 M592 532 l-9 25 M621 510 l-13 28 M637 508 l-11 28 M656 512 l-13 31 M678 516 l-10 27 M694 518 l-10 29"/></g>
+<g stroke-width=".98"><path d="M81 516 l31 19 M96 517 l27 20 M110 518 l26 18 M238 530 l24 19 M253 526 l20 22 M274 530 l19 16 M401 544 l31 25 M419 549 l33 24 M437 561 l28 17 M460 560 l25 19 M481 563 l28 20 M517 562 l25 17 M547 556 l32 19 M572 543 l30 17 M620 524 l29 17 M638 522 l30 18 M659 525 l27 18"/></g>
+<g stroke="none" fill="#242320"><path d="M121 530 l15 -23 6 5 -12 26 Z M268 533 l11 -22 6 -3 -11 30 Z M424 561 l11 -25 9 10 -14 23 Z M472 566 l11 -19 7 9 -9 19 Z M619 519 l16 -16 10 5 -22 20 Z M676 536 l6 -24 8 3 -6 30 Z"/></g>
+<g stroke="#716c62" stroke-width=".7"><path d="M144 545 q22 5 41 -5 M310 553 l18 -13 M392 568 q15 6 28 1 M561 580 q20 -13 37 -13 M682 561 q19 -5 29 -17"/></g>
+</g>
+<g id="masonry-stone-seam" stroke="#272621" stroke-linecap="round" fill="none">
+<path stroke-width="1.3" d="M646 474 l13 16 M678 483 l9 15 M715 489 l10 13"/>
+<path stroke-width=".9" d="M659 489 l10 -9 M693 499 l13 -9 M721 505 l9 -10"/>
+<path fill="#25231f" stroke="none" d="M668 481 l14 5 6 12 -17 -5 Z M703 486 l9 5 5 12 -15 -3 Z M729 490 l11 2 0 15 -11 -3 Z"/>
+</g>
+<!-- Seated court: very few marks inside its useful, quiet white center -->
+<g id="court-floor" fill="none" stroke="#777167" stroke-linecap="round"><path stroke-width=".95" d="M450 410 l12 -6 M574 442 l9 9 M457 489 l12 5 M521 414 l15 -4"/><path stroke-width="1.1" d="M475 456 l10 -4 10 6 -4 9 -12 -1 Z M542 472 l5 -5 6 6 -5 6 Z"/></g>
+<!-- Masonry: irregular corners and thick western return are drawn with the geology -->
+<g id="sanctuary-masonry" fill="none" stroke="#1d1d1b" stroke-linecap="square" stroke-linejoin="miter">
+<path stroke-width="5.7" d="M741 268 766 240 H921 L941 258 H1004 L1024 281 V613 L1003 639 H769 L741 610 V587"/>
+<path stroke-width="5.7" d="M741 267 V326 M741 347 V563"/>
+<path stroke-width="4.25" d="M741 347 H835 M869 347 H941 M941 259 V348 M941 390 V461 M941 485 V588 M741 487 H834 M872 487 H1024 M741 565 H838 M868 565 H941"/>
+<path stroke-width="2.3" d="M835 347 v-17 M869 347 v-17 M941 348 h17 M941 390 h17 M834 487 v18 M872 487 v18 M838 565 v-19 M868 565 v-19"/>
+<path stroke-width="1.1" stroke="#777168" d="M749 264 770 248 H914 M750 351 V474 M748 517 V557 M750 591 V607 L772 631 H998 L1016 612 V284 L1001 271 H953 M947 269 V331 M950 396 V459"/>
+<!-- interior stair descending into sanctuary western gallery -->
+<path stroke-width="1.15" d="M764 383 h35 M767 392 h35 M770 402 h34 M771 413 h35 M776 423 h33 M779 433 h31"/>
+<path stroke-width="1.3" d="M962 596 h32 M962 604 h32 M962 612 h32"/>
+</g>
+<!-- Sparse rock fleas and joining fractures express earth rather than decorating floor -->
+<g id="joint-cuts" fill="none" stroke="#39372f" stroke-linecap="round" stroke-width="1.45"><path d="M397 397 l-11 -10 -5 -17 M422 379 l-1 -20 8 -12 M553 355 l14 -13 1 -10 M598 410 l16 -5 M608 468 l16 6 M606 493 l17 9 M370 476 l-8 16 -16 7 M404 506 l-18 3 M564 542 l4 16 13 8 M678 505 l12 -13 M294 424 l-9 11 M331 380 l-16 5"/></g>
+<g id="rock-grain" fill="#242320"><circle cx="355" cy="345" r="1.35"/><circle cx="368" cy="351" r="1"/><circle cx="395" cy="386" r="1.2"/><circle cx="419" cy="370" r=".9"/><circle cx="575" cy="384" r="1.1"/><circle cx="621" cy="400" r="1.4"/><circle cx="642" cy="457" r="1.2"/><circle cx="609" cy="520" r="1.3"/><circle cx="408" cy="548" r="1.4"/><circle cx="459" cy="569" r="1.4"/><circle cx="537" cy="568" r="1.2"/><circle cx="675" cy="539" r="1.2"/></g>
+</svg>
