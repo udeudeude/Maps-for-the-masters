@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="1000" viewBox="445 315 350 269">
+<title>057 A | A sitting ledge quarried out of the sanctuary abutment</title>
+<rect x="445" y="315" width="350" height="269" fill="#fff"/>
+<g fill="none" stroke="#24231f" stroke-linecap="round" stroke-linejoin="round">
+<!-- The northern roof falls across the approach, then bends back into the sanctuary. -->
+<path id="north-wall-of-court" stroke-width="2.75" d="M439 340 Q461 344 478 353 L494 359 Q511 365 518 379 L531 397 Q542 405 543 421 Q544 433 554 433 Q562 432 568 420 L575 405 Q583 394 599 389 L614 383 Q629 386 643 382 L662 387 Q675 383 690 391"/>
+<path id="north-rock-bedding" stroke-width="1.25" d="M480 327 Q500 335 511 347 L524 348 534 365 547 367 M574 355 l20 4 14 -5 18 6 M641 353 l14 5 17 -4"/>
+<path id="northern-rock-fault" stroke-width="1.1" d="M517 359 Q524 373 532 380 L538 392 M569 377 l-10 15"/>
+<!-- Southern screen gives a blind turn; its broad rear mass holds the bench. -->
+<path id="south-wall-of-court" stroke-width="2.75" d="M437 452 L463 451 481 447 492 450 Q505 448 513 457 L526 470 Q533 476 542 470 L553 454 Q557 448 561 453 L567 468 Q567 477 576 487 L588 498 604 505 617 508 626 494 634 491 647 490 660 491 671 490 680 498 688 505"/>
+<path id="stone-screen-bedding" stroke-width="1.2" d="M489 479 l14 12 8 0 M509 484 l10 13 11 5 M535 489 l13 12 6 13 M565 504 l10 10 14 1"/>
+<!-- The actual bench: long enough to occupy, deep enough for a body; its rear is bedrock. -->
+<path id="bench-front-cut" stroke-width="2.05" d="M617 508 L628 516 649 517 673 514 688 505"/>
+<path id="bench-deep-back" stroke-width="1.25" d="M630 517 l2 15 M669 515 l2 17"/>
+<path id="bench-worn-surface" stroke-width="1.05" stroke="#655f57" d="M635 498 l11 -1 M659 504 l8 -2 M643 509 l5 0"/>
+<path id="bench-sides" stroke-width="1.0" stroke="#504c45" d="M626 495 l-2 16 M677 495 l-3 15"/>
+<path id="under-bench-rock" stroke-width="1.2" d="M617 525 l9 11 15 3 M649 537 l13 -2 10 -5 M609 548 l10 5"/>
+<!-- Masonry side thickens into the rock platform rather than terminating at a point. -->
+<path id="sanctuary-west-wall-upper" stroke-width="5.0" d="M690 391 L699 391 699 357 716 344 716 319 739 319 739 292"/>
+<path id="sanctuary-west-wall-lower" stroke-width="5.0" d="M699 419 L699 490 688 505 688 535 715 552 715 578 764 578"/>
+<path id="gate" stroke-width="1.5" d="M695 391 l9 0 M695 419 l9 0 M699 419 L719 400 Q707 390 700 391"/>
+<path id="bedrock-meets-masonry" stroke-width="1.4" d="M677 535 l7 3 4 -3 M692 499 l-6 5"/>
+<!-- Deliberately nearly empty inhabitable court. -->
+<path id="small-worn-markings" stroke="#99938b" stroke-width=".62" d="M600 464 l8 -2 M648 467 l8 1 M581 452 l7 -1"/>
+<g id="drawn-rock-ink" fill="none" stroke="#2d2b27" stroke-width="1.05" stroke-linecap="round"><path id="northern-fault" d="M506 357 l8 15 8 4 M516 357 l8 9 2 10 M525 369 l11 9 -1 7 M530 375 l8 5 3 9 M544 390 l-8 12 M555 404 l-8 11"/><path id="northern-throat" d="M574 387 l8 -12 5 -1 M583 387 l8 -15 M589 389 l12 -9 M604 381 l8 -11 8 -2 M618 383 l8 -10"/><path id="roof-against-wall" d="M650 379 l4 -13 6 -3 M662 382 l8 -10 2 -6 M673 386 l9 -8 M682 385 l5 -5"/><path id="screen-shear" d="M498 459 l11 11 4 -1 M507 463 l7 13 7 1 M520 474 l10 10 -1 8 M532 476 l10 14 M540 487 l7 10"/><path id="south-shoulder" d="M557 457 l-1 12 M563 470 l7 8 M571 477 l3 14 M582 492 l-1 15 9 4 M595 502 l-1 12 9 4"/><path id="rock-at-seat" d="M606 511 l-3 14 M614 514 l-4 16 M621 530 l-2 9 M672 528 l5 8 M680 524 l7 5"/></g><g fill="#32302b" stroke="none" id="three-compressed-veins"><path d="M532 396 l7 12 8 10 -4 -2 -7 -7 -4 -8 Z"/><path d="M565 481 l6 9 6 5 -6 -2 -5 -5 Z"/><path d="M667 377 l7 -9 4 -2 -2 12 -6 6 Z"/></g></g></svg>
