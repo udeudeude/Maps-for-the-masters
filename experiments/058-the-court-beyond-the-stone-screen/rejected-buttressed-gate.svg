@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>058 | The court held by cliff and cloister</title>
+<desc>Original editable black ink dungeon drawing. Two natural approaches, sheltering headland, narrow reveal, a stone seat, and a fractured sanctuary built into the rock.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g fill="none" stroke="#22211e" stroke-linejoin="round" stroke-linecap="round">
+
+<!-- Northern long walking passage, top rock and under-wall -->
+<g id="western-natural-upper-passage" stroke-width="2.1">
+<path id="top-contour" d="M14 184 L38 181 52 185 69 178 84 180 102 175 121 180 142 175 158 177 177 173 193 177 212 175 231 181 Q253 186 269 195 L291 204 309 203 324 194 349 182 365 174 381 172 396 166 413 163 432 168 445 162 462 167 477 178 490 181 506 196 523 198 539 210 550 228 564 233 577 245 588 267"/>
+<path id="upper-passage-bottom-west" d="M14 265 37 264 55 267 75 265 95 267 113 263 129 267 152 267 171 270 190 267 213 272 228 271 243 275 255 270 274 274 292 281"/>
+<path id="upper-passage-bottom-central" d="M339 290 Q350 298 367 316 L390 342 412 355 439 365 458 365 478 356 501 341 513 320 529 302 544 291 554 288"/>
+</g>
+<!-- Long southern gallery with multiple turns -->
+<g id="western-natural-lower-passage" stroke-width="2.1">
+<path d="M14 467 33 466 47 470 68 466 86 468 102 462 118 465 139 463 158 466 177 460 193 462 214 460 235 464 253 463 266 466 287 463 301 467 320 462 336 466 352 461 367 460 386 464 407 462 426 464 445 457 462 461 481 455 497 462 514 458"/>
+<path d="M14 548 39 544 52 548 71 542 88 544 106 540 119 544 134 538 151 541 170 538 191 539 209 535 229 539 252 536 272 541 289 539 306 543 324 539 345 540 365 536 387 539 407 534 427 536 448 531 467 531 483 528 500 527 515 521"/>
+</g>
+<!-- Jagged transverse fissure: connection and threshold, not decorative zigzag -->
+<path id="western-fault-west-edge" stroke-width="2.0" d="M292 281 290 293 296 304 292 317 303 330 299 344 309 357 308 371 319 384 319 397 328 411 326 425 339 438 338 461"/>
+<path id="western-fault-east-edge" stroke-width="2.0" d="M339 290 336 303 344 314 339 327 351 342 346 357 361 370 357 387 369 402 367 416 381 429 379 448 387 464"/>
+<!-- A freshwater bowl attracts the eastbound explorer off the direct route. -->
+<g id="spring-in-rock" stroke-width=".95">
+<path d="M417 334 q12 -9 23 -7 l18 5 9 11 -6 14 -16 8 -21 -3 -12 -10 Z"/>
+<path d="M420 340 q16 6 29 -1 M427 352 q14 6 25 -2" stroke="#77736b" stroke-width=".65"/>
+<path d="M399 339 l10 -6 M471 361 l10 -11 M442 374 l-1 -8"/>
+</g>
+<!-- Isolated stones and meaningful bedding, not an even gravel texture -->
+<g id="threshold-stones" stroke-width="1">
+<path d="M370 289 l9 -7 13 4 -1 10 -14 2 Z M480 295 l8 -4 9 5 -4 9 -12 -2 Z M412 400 l7 -6 13 2 2 9 -12 5 Z"/>
+<path d="M220 480 l8 -4 6 7 -6 5 Z M467 487 l8 -3 7 5 -4 8 -10 -2 Z M526 264 l7 -6 9 6 -1 7 -8 3 Z"/>
+</g>
+
+<!-- Variant B: the much smaller court under a projecting masonry buttress, two stage reveal. -->
+<g id="court-b" stroke-width="2.4">
+<path id="north-face" d="M588 267 596 285 614 300 627 308 638 313 650 316 660 312 669 317 681 328 688 343"/>
+<path id="east-buttress" stroke="#151515" stroke-width="4" d="M698 320 688 343 688 360 M688 389 698 405"/>
+<path id="southern-stone-wall" d="M514 458 529 450 541 436 553 431 562 414 566 397 566 384 575 372 586 380 588 399 586 414 592 429 606 435 621 435 636 433 647 423 660 421 671 426 687 441 694 468"/>
+</g>
+<g id="ledge-b" stroke-width="1.5"><path d="M647 423 650 450 664 456 681 454 689 447"/><path d="M650 449 647 457 663 463 684 461 695 468 M659 428 l1 19" stroke="#66615c" stroke-width=".9"/></g>
+<g id="gate-b" stroke-width="1"><path d="M685 360 l7 0 M685 389 l7 0 M688 389 L714 373 Q699 361 688 360"/></g>
+
+<!-- Constructed sanctuary: continuous large outer volume and dissimilar inner centers. -->
+<g id="sanctuary-masonry" stroke="#151515" stroke-width="4.0">
+<path id="north-cornice" d="M698 320 698 188 709 177 749 177 749 140 771 128 835 128 842 143 915 143 932 158 932 266"/>
+<path id="outer-east-wall" d="M932 266 947 284 Q961 301 962 329 Q965 359 945 380 L931 397 931 529 918 544 742 544 730 534"/>
+<path id="lower-sanctuary-foot" d="M730 534 702 526 694 506 694 468"/>
+<path id="north-antechamber-wall" d="M698 243 759 243 774 255 825 255"/>
+<path id="north-antechamber-right" d="M852 255 930 255"/>
+<path id="nave-divider" d="M778 257 778 307"/>
+<path id="nave-divider-lower" d="M778 332 778 386 799 397"/>
+<path id="apse-walls" d="M824 387 877 387 886 376 886 348 M886 320 886 258"/>
+<path id="cloister-west-wall" d="M699 405 699 429 713 441 746 441"/>
+<path id="cloister-south-wall" d="M776 441 891 441 902 424 902 397"/>
+<path id="lower-cell-a" d="M765 443 765 482 M765 507 765 541"/>
+<path id="lower-cell-b" d="M840 443 840 541"/>
+</g>
+<!-- Fine wall counter-line indicates materially thick masonry. -->
+<g id="masonry-cut-lines" stroke="#74716b" stroke-width=".55">
+<path d="M706 318 706 191 711 184 754 184 754 145 775 135 831 135 838 150 914 150 925 160 925 264"/>
+<path d="M925 404 924 523 917 537 747 537 M711 502 717 524"/>
+<path d="M704 245 759 249 772 260 824 260 M855 260 924 260"/>
+<path d="M784 261 v41 M784 338 v45"/>
+</g>
+<!-- Screen, apse, altar, shallow water basin and stair giving different room purposes -->
+<g id="sanctuary-details" stroke-width="1.3">
+<path d="M747 208 l0 17 20 0 0 -17 M749 224 l-7 11 M762 225 l7 8"/>
+<path d="M798 175 818 164 843 172 846 192 824 205 802 196 Z"/>
+<path d="M806 183 823 174 836 180 838 188 821 197 808 191" stroke="#77746d" stroke-width=".8"/>
+<path d="M866 199 l23 -4 7 10 -6 13 -26 -2 Z"/>
+<path d="M819 351 l26 -13 17 11 -3 25 -26 7 -18 -14 Z"/>
+<path d="M828 355 l14 -8 12 9 -3 13 -18 5 Z" stroke="#6c6964" stroke-width=".7"/>
+<path d="M726 473 l16 0 0 19 -16 0 Z M726 480 l16 0"/>
+<path d="M795 476 l24 -4 5 13 -8 11 -23 -4 Z"/>
+<path d="M883 474 l20 0 -2 33 -17 0 Z M890 481 v19"/>
+</g>
+<g id="door-leaves" stroke="#33322f" stroke-width=".8">
+<path d="M759 238 v11 M767 238 v11 M826 250 v11 M850 250 v11 M775 306 h9 M775 329 h9 M881 320 h10 M881 350 h10 M747 436 v11 M777 436 v11 M760 484 h10 M760 507 h10"/>
+</g>
+
+<g id="ink-rock-fields" stroke="#24231f" stroke-width="1.05">
+<!-- roof at western fold: cracks branch, reverse, and disappear, with deliberate gaps -->
+<path d="M102 163 l12 15 13 6 M120 165 l7 9 11 3 M141 159 l13 17 M151 164 l12 6 2 11 M166 156 l12 13 6 3 M182 157 l9 16 7 3"/>
+<path d="M309 181 l-8 17 9 6 M322 177 l-4 14 7 4 M336 168 l-3 13 12 3 M350 158 l-3 15 M358 164 l4 8 11 3"/>
+<path d="M432 142 l6 16 M446 140 l-4 19 M453 151 l9 10 M467 152 l3 12 11 8 M481 164 l-2 11 M489 170 l12 6"/>
+<path d="M530 180 l-12 11 M539 191 l-17 8 10 3 M550 193 l-7 13 M552 207 l11 9 M557 223 l-11 2 6 10"/>
+<!-- compressed rock immediately north of court, no hatch intrudes into shelter -->
+<path d="M570 247 l15 -5 9 7 M582 252 l11 -3 5 10 M598 261 l12 -5 M603 273 l12 -11 5 -2 M614 280 l11 -5 8 6"/>
+<path d="M628 290 l3 -13 9 -5 M635 297 l6 -10 9 -3 M647 298 l4 -8 M658 296 l9 -10 7 -2 M673 301 l8 -12 8 -3"/>
+<path d="M645 279 l-2 10 8 4 M660 272 l-1 12 M685 297 l7 -11 M675 293 l-3 10"/>
+<!-- southern buttress: buried bed-lines and short scores avoid comb-tooth rows -->
+<path d="M464 473 l4 16 12 7 M486 465 l5 17 7 5 M505 470 l10 9 M518 468 l10 5 M530 456 l8 13 8 3"/>
+<path d="M545 452 l6 12 13 3 M560 439 l9 10 M566 447 l6 15 M578 440 l2 13 8 4 M589 448 l6 14"/>
+<path d="M597 460 l10 5 M610 458 l8 13 11 2 M627 464 l9 9 M602 475 l9 5 M575 464 l-6 11"/>
+<path d="M336 479 l12 -6 13 5 M355 484 l12 -9 M385 471 l15 -6 M405 477 l15 -8 M433 469 l6 10 M442 483 l7 6"/>
+<!-- central fissure, pocks and sliding bedding -->
+<path d="M272 294 l12 10 M271 312 l14 7 M278 329 l12 8 M287 348 l8 6 M302 369 l-11 2 6 9"/>
+<path d="M346 307 l10 -6 M355 329 l13 3 M360 347 l12 5 M370 375 l10 2 M380 403 l9 5 M388 424 l11 4"/>
+<path d="M419 297 l11 -7 M435 294 l9 -3 M453 306 l12 -6 M470 319 l14 -1 M399 391 l13 7"/>
+<!-- occasional doubled dark short cut forms irregular depth anchors -->
+<path stroke-width="2.4" d="M586 257 l8 -4 M619 286 l7 -6 M520 476 l5 5 M280 336 l6 5 M347 320 l4 4 M457 174 l5 2 M612 462 l4 5"/>
+</g>
+<g id="surface-wear" stroke="#918d84" stroke-width=".55">
+<path d="M93 290 l14 -2 M194 294 l15 0 M351 313 l11 4 M493 346 l12 -5 M492 502 l13 -2 M789 421 l21 0 M833 223 l12 -2"/>
+</g>
+</g></svg>
