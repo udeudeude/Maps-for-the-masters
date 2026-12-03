@@ -2,21 +2,21 @@
 
 Updated: 2026-12-03
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot measures visible drawing and judgment, not ink marks or commits. The existing hourly cadence and expiration have not been changed.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot tests visible design improvement, not node, stroke or commit counts. Hourly schedule and expiration unchanged.
 
-## Current experiment: 066 | The high rock and the returned wall
+## Current experiment: 067 | The split rock shoulder
 
-**[VIEW CURRENT EDITABLE SVG DRAWING](experiments/066-the-high-rock-and-returned-wall/map.svg)** · [Adversarial evaluation](experiments/066-the-high-rock-and-returned-wall/EVALUATION.md)
+**[VIEW CURRENT EDITABLE SVG DRAWING](experiments/067-the-split-rock-shoulder/map.svg)** · [Adversarial evaluation](experiments/067-the-split-rock-shoulder/EVALUATION.md)
 
-**What changed:** Drew, rendered and visually compared four versions of the western sanctuary junction. The retained D enlarges the southern side-court, displaces its northwest entrance, carves a broader ledge directly out of the southern rock edge, and joins the western sanctuary masonry return to that rock. It restores a taller northern roof profile, preserving independent upper and lower approaches. Inspected D at full 1600-pixel map scale and an enlarged cove crop. Exact rendered SVG Git blob: `4445ea8173151a2e78b82f3a5a57d154b2663a9b`.
+**What changed:** Enlarged the western sanctuary junction to redraw its upper and lower approaches, fissure, resting cove, carved ledge and returned masonry together. The crucial spatial correction is a real *thick rock shoulder with separately drawn north and south faces* between the through-route and the cove, rather than one ambiguous shared line. The fissure now terminates in the south bank. Retained H after rendering and inspecting opposing compositions and several engraved alternatives. This is an original editable SVG diagnostic, not the promoted full map.
 
-**What failed:** The first seat looked like a coffin; a larger court became a triangular bag. A deliberate multi-field engraved ink trial was rendered and inspected, then rejected because it produced roof combs, floating marks and striped rock rather than convincing geological mass. The final diagnostic is *uninked*, not falsely polished. The remaining court is not convincingly nested in the larger cavern and the bench does not yet feel like a resting *place*. **No whole-map promotion.**
+**What failed:** Every ink field tested on this form: crosshatched combs and Xs (B/C); hard black engraving resembling asphalt or striped timber (D/E/G). The rounded-stone alternative I looked like a cigar extending from the wall. None was retained. The H shoulder is legible but still feels like a projecting finger; the tiny bench is more drawn object than inhabitable place. **No whole-map promotion.**
 
-**Dyson Logos lens:** Branches and doorways remain readable, but stone still has almost no material authority. **Christopher Alexander lens:** A more legible threshold/court/masonry relationship, yet its centers still do not interlock; the court is too much an appended outline. Neither artist personally judged the work.
+**Dyson Logos lens:** Branching is readable, but stone and hatching still have inadequate craft and material variation. **Christopher Alexander lens:** The routes now have a genuine separating mass, but the court still fails to interlock persuasively with wider cavern centers. Neither artist personally assessed it.
 
-**Comparators:** Freshly rendered structural extracts from the actual contour and masonry paths of 041 and 042, **not their complete fine ink**. 041 remains strongest whole-map composition, 042 remains branching foil. Also studied original Logos images of *Index Card Dungeon: Caves 1* and *The River Cave*.
+**Comparators:** Examined original 041 and 042 SVG sources and freshly rendered their **principal contours and masonry only**, not full ink. Studied original Dyson Logos cave drawings. **041 remains the whole-map incumbent, 042 the branching foil.**
 
-**Next:** Stop drawing a room appended to a corridor. At enlarged scale, redraw the rocky protection, entry turn and masonry wall as a single architectural joint, then judge whether the perpendicular-court premise should be abandoned. Try a few compact true stone hatch masses only once the silhouette works.
+**Next:** Stop treating the protruding stone tongue as inevitable. Compose the northern cliff and masonry as a broader enclosing shoulder, with a spacious court formed by their relation. Judge the empty silhouette before testing any hatching.
 
 ## Retained comparators
 
@@ -36,5 +36,6 @@ Updated: 2026-12-03
 - [065 | perpendicular side room, new diagnostic but not promoted](experiments/065-the-side-court-in-the-stone-seam/map.svg)
 
 - [066 | high rock and returned wall, diagnostic but not promoted](experiments/066-the-high-rock-and-returned-wall/map.svg)
+- [067 | split rock shoulder, spatial diagnostic, not promoted](experiments/067-the-split-rock-shoulder/map.svg)
 
 No geometry engines, hydraulic models, numerical optimization or new test suites.

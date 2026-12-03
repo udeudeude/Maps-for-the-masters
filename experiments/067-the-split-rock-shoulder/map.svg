@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1000 700">
+<title>067 H | The sheltered turning ledge: enlarged western sanctuary joint</title>
+<desc>An original hand-composed pen-and-ink fragment of a cave/sanctuary architectural threshold. Independently editable rock shoulders, masonry, ledge, seams and hatch clusters. Study at enlarged scale.</desc>
+<rect width="1000" height="700" fill="#fff"/>
+<g id="rock-boundaries" stroke="#1c1b19" fill="none" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round">
+  <path id="high-cliff" d="M24 201 54 199 84 193 110 197 140 190 169 191 Q199 178 225 180 L250 171 275 161 295 152 312 142 336 137 359 123 Q379 115 401 106 L423 104 441 113 457 122 473 135 485 153 504 167 524 171 543 185 558 201 575 206 589 219 608 225 622 234 642 235 657 247 677 255 697 265 718 276"/>
+  <path id="upper-route-west" d="M24 294 60 291 95 294 127 286 157 289 187 282 214 285 242 280 265 289"/>
+  <path id="fissure-left" d="M265 289 258 308 270 325 263 341 278 360 275 378 291 395 284 411 300 428 298 444 314 464 312 480 328 499 330 512"/>
+  <path id="fissure-right" d="M315 298 308 319 325 337 320 355 336 375 331 393 348 410 343 428 362 446 357 461 375 479 375 490 390 500"/>
+  <path id="upper-route-to-turn" d="M315 298 Q337 299 360 312 L389 326 414 336 Q433 344 457 343 L478 338"/>
+  <path id="upper-through-route-below" d="M526 336 Q547 323 565 325 L588 330 617 327 651 335 683 334 718 343"/>
+  <path id="overhang-to-court" d="M526 336 Q540 345 550 359 L559 374 567 390 Q578 397 589 395 L611 387 Q630 384 647 390 L662 393 679 388 699 392 718 393"/>
+  <path id="southern-headland" d="M24 516 58 512 81 518 107 510 139 515 167 507 198 509 228 505 261 513 296 509 330 512 360 506 Q389 500 414 487 L438 470 458 453 478 449 Q491 457 497 470 L513 485 536 511 Q555 524 576 535 L586 533 589 517 604 509 649 507 665 512 671 531 680 533 702 524 718 523"/>
+  <path id="lower-gallery-north" d="M24 587 57 584 87 589 118 583 148 588 183 581 213 588 244 582 274 588 307 581 337 587 370 580 403 587 435 582 469 587 502 581 535 587 570 581 603 585 636 580 671 586 718 582" stroke-width="2.65"/>
+  <path id="lower-gallery-south" d="M24 664 57 660 92 665 122 659 155 666 186 660 218 665 249 658 283 662 317 657 351 664 385 658 418 664 451 657 484 664 516 658 549 665 584 659 617 666 651 660 682 664 718 660" stroke-width="2.65"/>
+</g>
+<g id="returned-sanctuary-wall" fill="none" stroke="#151514" stroke-linejoin="miter" stroke-linecap="square">
+<g stroke-width="4.8">
+ <path d="M718 276 718 165 735 150 838 150 850 162 897 162 907 173 942 173 955 190 955 281"/>
+ <path d="M718 276 718 308 M718 349 718 393 697 392"/>
+ <path d="M718 393 718 415 M718 454 718 523 702 524"/>
+ <path d="M718 548 718 585 M718 621 718 660 737 675 938 675 956 657 956 434"/>
+ <path d="M955 281 Q989 293 992 345 Q997 392 956 434"/>
+ <path d="M841 153 841 216 M841 245 841 291 M910 173 910 233 M910 258 910 293"/>
+ <path d="M736 307 788 307 804 296 840 296 M869 296 913 296 955 313"/>
+ <path d="M737 391 795 391 M827 391 901 391 955 391"/>
+ <path d="M736 513 788 513 M822 513 885 513 897 498 897 435 M897 393 897 315"/>
+ <path d="M737 584 797 584 M831 584 894 584 894 675 M802 585 802 622 M802 649 802 675"/>
+</g>
+<g stroke="#777269" stroke-width=".9"><path d="M724 275 724 168 737 157 836 157 M849 167 894 167 M915 179 949 191 M949 280 Q986 297 985 350 Q987 386 951 427"/><path d="M726 456 726 518 M725 624 726 658 740 667 940 667"/></g>
+</g>
+<!-- Rock seating is a subtraction from the southern bank, not a freestanding object. -->
+<g id="resting-ledge" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M600 521 Q611 516 624 517 L657 516 M599 528 614 524 652 526 667 524" stroke="#171715" stroke-width="2.7"/>
+<path d="M605 511 615 511 M645 510 651 509" stroke="#34302a" stroke-width="1.55"/>
+<path d="M615 523 617 516 M652 525 653 516" stroke="#8b8172" stroke-width="1.05"/>
+</g>
+<!-- A few drawn mineral strata and fractures, directional rather than even fringe. -->
+<g id="bedding-faults" fill="none" stroke="#69655b" stroke-width="1.1" stroke-linecap="round">
+ <path d="M106 175 Q148 162 183 165 M251 150 Q286 129 316 125 M370 106 Q389 92 409 92 M456 108 Q479 122 493 144"/>
+ <path d="M543 167 Q565 168 583 185 M606 206 620 208 632 219 M666 228 686 236"/>
+ <path d="M342 332 353 344 370 351 M389 345 408 363 M441 365 456 368"/>
+ <path d="M426 490 440 480 452 483 M516 500 527 504 M566 541 Q581 552 600 551"/>
+ <path d="M622 552 646 555 662 548 M685 547 706 538"/>
+ <path d="M295 346 304 354 M299 393 313 401 M315 446 326 454 M331 492 349 502"/>
+</g>
+<g id="small-stone-signs" fill="none" stroke="#716d64" stroke-width="1.0">
+<path d="M369 356 l8 -5 10 4 -2 8 -12 2 Z M432 385 l9 -5 8 6 -3 9 -11 -1 Z M579 440 l7 -3 5 5 -4 6 -8 -2 Z M646 449 l8 -4 7 6 -5 7 -11 -2 Z"/>
+<path d="M582 476 l3 -7 8 -1 M683 468 l6 -5 M610 456 l4 -3" stroke-width=".75"/>
+</g>
+</svg>
