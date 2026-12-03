@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="780" viewBox="290 200 680 390">
+<title>053 | The Ledge Beyond the Hidden Turn | retained fragment candidate</title>
+<desc>Original plan-view stone and masonry composition. Every contour, incision, hatching field and room mark is a separate editable vector path.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g fill="none" stroke="#292723" stroke-linejoin="round" stroke-linecap="round">
+<!-- Inhabitable contours. Rock overhang narrows a western gallery before opening to a room. -->
+<g id="stone-face" stroke-width="2.6">
+<path d="M24 228 L55 227 77 232 96 226 Q113 231 135 228 L156 233 175 230 197 234 Q221 234 238 245 L264 257 277 280 296 296 319 307 336 308 351 300 370 302 387 312 403 334 414 354 425 370 426 379 441 386 455 381 466 371 Q477 362 483 344 L491 325 509 312 531 309 546 300 569 302 589 287 608 291 626 280 646 286 657 291"/>
+<path d="M24 522 L52 518 73 520 98 513 128 517 157 512 180 516 208 510 238 514 259 520 282 518 303 512 323 509 348 494 364 483 379 459 393 442 409 431 426 418 442 420 456 431 470 432 487 445 504 458 522 468 547 471 558 464 565 452 581 445 600 447 617 457 633 472 648 492 660 497"/>
+</g>
+<!-- Chiseled sanctuary, two west wall sections. The upper return is buried behind an overhang. -->
+<g id="western-sanctuary-wall" stroke="#252321" stroke-width="4">
+<path d="M657 291 L665 281 668 264 668 154 678 140 757 140 769 149 853 149 867 163 923 163 929 181 929 285"/>
+<path d="M660 292 L660 320 M660 361 L660 497 L674 512 674 561"/>
+<path d="M678 289 L678 320 M678 361 L678 498 689 516 689 561"/>
+<path d="M929 285 Q955 294 961 320 Q970 357 954 387 L929 405 929 551 915 561 674 561"/>
+<path d="M678 290 L725 293 M751 293 L928 293" stroke-width="2.7"/>
+<path d="M689 489 L746 489 M776 489 L929 489 M772 140 L772 235 M772 260 L772 293" stroke-width="2.7"/>
+<path d="M853 149 L853 234 M853 261 L853 293 M751 293 L751 342 M751 390 L751 489 M851 293 L851 349 M851 417 L851 489" stroke-width="2.5"/>
+<path d="M763 489 L763 561 M847 489 L847 561" stroke-width="2.5"/>
+</g>
+<!-- Buttressing where wild stone eats worked stone. Broken ashlar is confined to wall thickness. -->
+<g id="stone-meets-masonry" stroke="#2e2a26" stroke-width="1.6">
+<path d="M635 280 L648 268 L657 274 L665 260 M648 286 L656 280 L666 288 M650 303 L660 310 L676 304"/>
+<path d="M665 284 L677 293 M661 316 L678 316 M661 343 L677 343 M661 431 L678 431 M661 456 L678 456 M661 479 L678 479"/>
+<path d="M645 485 L658 474 671 485 680 496 M636 495 L654 508 667 503 M652 507 L670 522 691 515"/>
+<path d="M675 163 L689 163 M671 197 L679 197 M668 231 L679 231"/>
+</g>
+<!-- Threshold with one hinged leaf; displaced from western approach. -->
+<g id="gate-and-turn" stroke="#272522" stroke-width="1.55">
+<path d="M660 319 L678 324 M660 361 L678 357 M677 360 L714 360 M678 324 Q707 327 714 355"/>
+<path d="M705 345 l9 10 -9 10"/>
+<path d="M751 342 l-12 11 M751 390 l-12 -10"/>
+</g>
+<!-- A resting ledge is made out of, rather than placed on, the lower rock. -->
+<g id="resting-ledge" stroke="#2b2925" stroke-width="2.0">
+<path d="M548 469 L556 455 570 452 582 443 608 443 618 452 636 473"/>
+<path d="M557 455 L574 458 586 454 606 453 620 460 M560 467 L583 466 603 465 628 475"/>
+<path d="M583 444 L586 454 M607 445 L607 453" stroke-width="1.0"/>
+</g>
+<!-- Legible floor; two small stones at the bend and an interior marker. -->
+<g id="floor-signs" stroke="#756f68" stroke-width="1.0">
+<path d="M471 401 l9 -7 13 6 -3 11 -12 3 -8 -6z M505 424 l8 -6 10 6 -2 8 -10 1z"/>
+<path d="M582 351 l11 -4 11 6 -4 12 -13 2 -8 -9z M585 356l9 -3 5 3"/>
+<path d="M813 377 l23 -14 22 13 0 24 -23 14 -22 -13z M820 382 l15 -10 15 9 0 14 -15 10 -15 -9z" stroke="#403a34" stroke-width="1.5"/>
+<path d="M701 537 l13 -4 M731 526 l6 4 M896 528 l12 -5"/>
+</g>
+<!-- Distinct hatching families at the blind turn: each starts from a shadow wedge, fades into rock. -->
+<g id="blind-turn-cutting" fill="none" stroke="#282420" stroke-linecap="round">
+<path stroke-width="1.6" d="M420 360 l-19 -19 M426 370 l-23 -19 M430 377 l-19 -23 M437 381 l-14 -25 M444 385 l-11 -25 M454 379 l-7 -29 M462 372 l1 -22"/>
+<path stroke-width="1.0" d="M409 350 l17 -26 M413 359 l17 -23 M421 365 l19 -21 M428 375 l17 -22 M435 386 l21 -32 M455 370 l14 -21"/>
+<path stroke="#665b52" stroke-width="0.75" d="M400 341 l18 4 M409 347 l19 8 M424 358 l17 9 M431 366 l18 8 M439 376 l18 6"/>
+</g>
+<!-- Fractured bedding wraps behind the shoulder and comes to rest at masonry; it is not a continuous border. -->
+<g id="rock-recesses" stroke="#39342f" stroke-width="1.05" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M311 279 Q335 259 354 258 L375 249 398 256 421 248 442 255"/>
+<path d="M383 289 l21 -9 22 4 17 -8 23 4 M462 292 l16 -18 17 -7 18 -17"/>
+<path d="M512 272 l17 -10 21 5 14 -10 17 5 M575 250 l18 -12 15 7 15 -9"/>
+<path d="M333 531 l22 -10 20 9 18 -15 M382 554 l23 -18 22 6 18 -14"/>
+<path d="M444 493 l14 -12 15 6 18 -10 M481 510 l17 -9 16 5 13 -11"/>
+<path d="M603 501 l15 -10 22 13 16 -4 M621 527 l19 -10 16 8"/>
+</g>
+<!-- Narrow physical threshold at the end of the turning passage, not a doorway drawn as a line through the rock. -->
+<g id="arrival-slab" fill="none" stroke="#847c72" stroke-width="1.0" stroke-linejoin="round">
+<path d="M484 394 l12 -9 20 6 10 12 -12 9 -24 -4z M492 398 l20 7"/>
+<path d="M526 411 l12 -6 13 6 -8 10 -13 -3z"/>
+</g>
+<!-- Rock strata: different rhythms. No patterns, repeated objects or generative noise. -->
+<g id="western-sparse-strata" stroke="#4f4943" stroke-width="1.0">
+<path d="M62 221 L76 204 93 204 M110 230 L118 211 M167 229 L176 209 193 206 M215 234 L229 218"/>
+<path d="M71 521 l4 18 M83 518 l9 28 M99 515 l11 19 M201 512 l10 24 M229 513 l9 25"/>
+<path d="M245 240 l-5 -20 M264 257 l-16 -29 M278 281 l-22 -23 M291 296 l-28 -17"/>
+</g>
+<g id="upper-shoulder-engraving" stroke="#332d29" stroke-width="1.65">
+<path d="M325 308 l8 -27 M340 303 l13 -34 M351 301 l19 -26 M361 303 l24 -35 M378 305 l26 -23 M391 316 l26 -29 M404 335 l29 -25 M415 361 l31 -33 M429 382 l26 -39 M444 381 l24 -37"/>
+<path d="M336 281 l21 12 M347 275 l22 14 M370 268 l22 13 M399 282 l20 17 M410 293 l21 13 M432 307 l18 16" stroke-width="1.0"/>
+<path d="M498 324 l17 -36 M511 312 l16 -31 M530 309 l8 -22 M545 302 l13 -26 M563 301 l16 -30 M575 294 l14 -22 M593 285 l19 -21 M613 287 l15 -29"/>
+<path d="M520 282 l21 -12 M546 277 l18 -15 M573 268 l24 -12 M598 263 l21 -16 M618 260 l16 -9" stroke-width="1.1"/>
+</g>
+<g id="upper-shadow-wedges" fill="#27221f" stroke="none">
+<path d="M410 344 L423 373 441 386 455 379 435 357 426 335z"/>
+<path d="M490 324 L508 312 515 289 502 300z"/>
+<path d="M588 290 L609 270 625 281 610 289z"/>
+<path d="M646 286 L665 260 665 286 658 297z"/>
+</g>
+<g id="lower-shoulder-engraving" stroke="#332e29" stroke-width="1.75">
+<path d="M307 510 l12 26 M324 506 l18 35 M342 495 l19 43 M354 490 l26 36 M368 477 l30 38 M385 454 l28 45 M399 443 l25 43 M415 429 l22 39 M432 420 l17 34"/>
+<path d="M355 522 l24 -13 M368 535 l25 -20 M386 514 l25 -17 M401 505 l27 -21 M422 484 l21 -16 M434 466 l22 -14" stroke-width="1.05"/>
+<path d="M460 432 l12 33 M471 436 l8 36 M487 445 l4 29 M505 459 l-3 35 M519 465 l-7 32 M540 474 l-7 37"/>
+<path d="M462 470 l23 19 M478 471 l25 15 M492 481 l18 17 M512 493 l18 17" stroke-width="1.0"/>
+<path d="M604 468 l-7 31 M618 467 l-3 34 M631 478 l-10 28 M650 491 l-10 32"/>
+</g>
+<g id="lower-dark-planes" fill="#2a2520" stroke="none">
+<path d="M378 462 L398 443 424 419 418 453 397 476z"/>
+<path d="M442 430 L462 435 480 445 466 459 455 447z"/>
+<path d="M638 476 L655 492 669 508 657 509z"/>
+</g>
+<g id="rock-minor-scars" stroke="#79736a" stroke-width="0.75">
+<path d="M355 250 l22 -8 10 5 M457 271 l15 -9 8 8 M522 254 l17 -8 11 8 M607 243 l21 -7"/>
+<path d="M271 558 l23 -7 M335 549 l15 -7 M451 499 l20 -8 M527 527 l12 -6 M636 525 l13 -7"/>
+</g>
+</g>
+</svg>
