@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>065 | The Side Court in the Stone Seam</title>
+<desc>Uninked original design trial: the sheltered resting court falls south from the continuing upper passage, separated by stone from the independent lower gallery, alongside the sanctuary's borrowed western wall.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#201f1c" stroke-width="2.9">
+<!-- The upper rock is a continuous heavy hillside, not a separate bulb -->
+<path d="M27 218 50 215 72 219 94 215 111 216 132 212 154 215 176 209 201 214 Q229 211 251 215 L280 221 Q318 226 350 241 L373 256 Q395 267 419 279 L443 290 Q463 296 487 289 L512 280 534 274 Q564 267 583 264 L615 262 Q642 262 660 267 L683 272 705 279"/>
+<!-- Upper gallery's southern edge interrupts into a true side room -->
+<path d="M279 302 301 311 Q323 322 343 344 L371 365 Q393 376 414 375 L444 367 Q462 361 479 365 L499 369 512 378"/>
+<path d="M585 381 612 366 Q633 357 655 350 L679 349 705 343"/>
+<!-- Inner south-court walls, with differentiated solid shoulders and an enclosed deep end -->
+<path d="M499 369 Q488 379 482 391 L477 405 483 422 475 434 485 451 504 462 519 479 542 477 558 470 577 473 594 461 604 444 609 423 601 407 605 393 585 381"/>
+<path d="M499 369 Q515 370 527 378"/>
+<path d="M585 381 Q577 378 564 378"/>
+</g>
+<!-- Fissured approach and independent lower road -->
+<g stroke="#26241f" stroke-width="2.35">
+<path d="M27 292 51 290 80 294 103 290 133 292 161 289 187 294 210 290 236 292"/>
+<path d="M236 292 231 305 239 323 235 342 248 359 245 374 264 392 261 410 281 431 280 457 290 473 287 491 298 505 282 523"/>
+<path d="M279 302 274 317 286 335 280 352 295 368 290 385 311 401 306 418 330 438 328 457 338 477 331 494 341 512 328 522"/>
+<!-- increased depth of the stone sill; lower gallery independent -->
+<path d="M27 524 51 521 78 525 103 522 132 526 156 520 182 523 210 520 239 522 266 520 282 523 M328 522 352 521 377 524 405 520 431 524 458 519 487 523 513 520 538 523 561 521 588 524 617 520 650 523 678 520 705 522"/>
+<path d="M27 587 51 585 77 589 103 584 132 588 160 584 187 589 211 585 240 588 268 584 296 589 322 585 350 588 379 585 406 589 436 584 463 589 491 584 518 588 544 585 573 589 600 584 630 588 656 584 682 589 706 587"/>
+</g>
+<!-- Sanctuary's wall gives the descending rock a built eastern return -->
+<g stroke="#171716" stroke-width="4.2">
+<path d="M705 279 705 157 719 143 828 143 840 155 881 155 891 164 927 164 938 185 938 271"/>
+<path d="M705 279 705 301 M705 341 705 452 636 452 618 447"/>
+<path d="M705 489 705 522 M705 563 705 584 721 597 919 597 938 579 938 406"/>
+<path d="M938 271 Q978 286 979 338 Q979 382 938 406"/>
+</g>
+<g stroke="#1b1b19" stroke-width="3.6">
+<path d="M822 144 822 202 M822 227 822 265 M887 158 887 214 M887 246 887 280"/>
+<path d="M714 288 756 288 767 278 809 278 M839 278 887 278 903 287 937 287"/>
+<path d="M779 287 779 345 M779 383 779 428 799 445 M824 445 899 445 913 430 913 405 M913 371 913 297"/>
+<path d="M714 450 753 450 766 463 766 507 M766 532 766 595 M831 446 831 497 M831 526 831 595 M903 445 903 595"/>
+</g>
+<!-- Few readable inhabited floor marks, seat carved into geological edge -->
+<g stroke="#504b42" stroke-width="1.2">
+<path d="M341 313 l8 -5 10 7 -5 9 -11 -2 z M446 316 l9 -5 8 6 -4 9 -10 -2 z M651 312 l8 -5 8 6 -5 9 -11 -2 z"/>
+<path d="M604 444 L596 433 583 439 573 451 586 458 595 456"/>
+<path d="M574 451 Q588 464 601 453 M581 441 l6 13 M596 436 l3 15"/>
+<path d="M503 431 Q519 426 529 432 M504 437 Q518 441 533 434"/>
+</g>
+
+</g></svg>
