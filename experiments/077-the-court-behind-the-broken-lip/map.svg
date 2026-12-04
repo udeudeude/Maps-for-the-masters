@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="960" viewBox="0 0 660 480">
+<title>077 | The Court Behind the Broken Lip, fine-ink study</title>
+<desc>Original hand-composed editable paths: a narrow bent entry widens behind a folded north shoulder into an asymmetrical stone court, closed by the west masonry return. The resting ledge is quarried into the rock floor.</desc>
+<rect width="660" height="480" fill="white"/>
+<g id="natural-rock-edges" fill="none" stroke="#1d1d1b" stroke-linejoin="round" stroke-linecap="round">
+<path id="ceiling" d="M18 186 Q42 183 64 185 L90 182 Q108 184 124 180 L148 183 166 183 Q185 180 198 190 L217 201 Q232 211 245 221 L259 238 Q269 252 283 264 L296 267 Q313 262 326 250 L341 236 Q354 214 375 201 L396 197 Q419 193 440 201 L460 206 482 218 513 224" stroke-width="3.15"/>
+<path id="floor" d="M18 312 L44 310 69 312 96 308 117 312 143 308 170 310 Q196 306 216 304 L237 303 Q256 300 268 292 Q280 280 291 283 Q306 290 312 307 L320 320 Q334 338 355 346 L382 348 Q394 349 403 364 L418 378 Q429 389 446 392 L464 392 478 385 Q494 372 504 355 L518 344" stroke-width="3.05"/>
+<path id="northern-bedding" d="M125 177 l17 -9 14 4 M194 184 l11 -14 18 8 M254 232 l15 -10 10 7 M330 235 l11 -15 14 3 M399 190 l15 -10 13 6 M460 198 l13 -4 12 12" stroke="#74695e" stroke-width=".8"/>
+<path id="southern-fractures" d="M246 300 l-4 13 9 8 M274 291 l8 12 M312 309 l-9 9 M327 326 l-9 12 M346 345 l-9 14 M382 350 l-7 14 M419 378 l-8 11" stroke="#786d60" stroke-width=".75"/>
+</g>
+<!-- Almost-hidden sideways opening: the court is 80 deep and 150 wide, not a drawn box. -->
+<g id="western-sanctuary-masonry" fill="none" stroke="#1e1e1c" stroke-linejoin="miter" stroke-linecap="square">
+<path d="M513 224 L513 145 526 134 644 134" stroke-width="4.2"/>
+<path d="M513 224 L513 262 M513 310 L513 344 534 358 644 358" stroke-width="4.2"/>
+<path d="M562 135 L562 192 M562 219 L562 265 M513 174 L584 174 597 183 645 183" stroke-width="3.5"/>
+<path d="M513 265 L537 266 548 280 M548 302 L535 314 513 310" stroke-width="2.1"/>
+<path d="M523 145 l0 69 M526 329 l0 17 M572 177 l-2 6 M613 180 l0 7" stroke="#8b8379" stroke-width=".75"/>
+<path d="M509 253 l11 4 M509 319 l13 4" stroke="#766c60" stroke-width=".9"/>
+</g>
+<!-- Recessed seat: on the solid south bank; its front is part of the rock, not a floating platform. -->
+<g id="rock-seat" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M432 389 L438 377 Q453 372 465 373 L482 365 499 353" stroke="#2a2825" stroke-width="2.15"/>
+<path d="M439 380 L452 379 466 381 485 369 495 359" stroke="#625b51" stroke-width=".9"/>
+<path d="M441 379 l-3 10 M464 381 l-1 10 M483 368 l-2 15 M499 355 l-3 10" stroke="#3e3a33" stroke-width="1.05"/>
+<path d="M438 390 L451 394 464 393 479 385" stroke="#736b60" stroke-width=".72"/>
+</g>
+<!-- Short, deliberately placed engraving: the edge is blackest; irregular knots dissipate into the rock. -->
+<g id="ink-rock-fields" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#201f1c" stroke-width="1.1">
+<path d="M187 185 l-5 -7 m9 10 -7 -6 m11 8 -5 -9 m11 14 -7 -8 m10 9 -6 -6 m11 10 -5 -7 m8 9 -5 -6 m9 11 -7 -7 m12 12 -6 -7 m11 11 -6 -7 m10 10 -5 -6 m9 11 -6 -7"/>
+<path d="M225 210 l-8 -3 m12 8 -8 -2 m12 7 -8 -3 m12 9 -7 -4 m13 10 -7 -3 m14 13 -8 -4 m12 10 -6 -5 m10 10 -6 -5 m9 10 -5 -5"/>
+<path d="M263 243 l5 -9 m1 13 5 -8 m1 12 6 -8 m1 10 6 -6 m1 7 6 -5"/>
+<path d="M329 251 l8 -7 m-4 4 9 -8 m-6 3 8 -8 m-5 4 7 -9 m-4 5 7 -9 m-5 4 7 -9 m-5 4 7 -9 m-4 4 8 -8 m-3 4 8 -7 m-4 4 7 -8"/>
+<path d="M351 218 l4 8 m2 -13 4 7 m2 -11 5 6 m2 -10 5 7 m4 -11 5 8 m3 -10 6 5"/>
+<path d="M251 308 l-5 9 m12 -10 -6 9 m12 -13 -7 10 m14 -14 -7 10 m13 -16 -6 9 m13 -9 -6 8"/>
+<path d="M310 322 l-6 6 m12 1 -6 8 m12 -2 -7 8 m13 -3 -7 8 m13 -2 -8 8 m14 -3 -7 8 m12 -3 -8 7"/>
+<path d="M397 366 l-6 7 m12 2 -8 8 m11 -2 -7 8 m12 -2 -7 8 m11 -1 -5 7 m13 -6 -5 8"/>
+</g>
+<g stroke="#514c44" stroke-width=".75">
+<path d="M190 172 l6 6 m0 -10 7 8 m2 -7 7 8 m-2 -8 7 8 m-3 -8 7 10 m0 -8 7 10 M214 204 l8 -6 m-4 11 10 -7 m-6 12 8 -6 m-3 11 11 -8 m-5 12 11 -6"/>
+<path d="M242 220 l9 -3 m-5 10 8 -2 m-3 11 8 -2 m-4 11 8 -4 m1 10 7 -4 M270 242 l-8 -3 m13 8 -8 -2 m12 9 -7 -2"/>
+<path d="M322 250 l8 3 m-1 -9 9 4 m-3 -10 9 4 m-2 -10 8 4 m-3 -10 9 4 m-2 -10 9 4 m-2 -10 8 4 m-1 -11 10 4 M358 202 l7 3 m-4 -8 7 5"/>
+<path d="M253 314 l9 3 m-4 5 11 -1 m-6 7 10 -4 m-1 9 9 -7 M302 324 l9 3 m-6 8 11 3 m-6 7 12 1 m-4 9 12 -3 m-4 9 11 -4"/>
+<path d="M384 359 l9 2 m-3 7 11 4 m-5 7 11 3 m-5 8 12 2 m-4 8 10 -2"/>
+</g>
+<g stroke="#292723" stroke-width=".75">
+<path d="M205 190 l3 -3 m7 10 4 -2 m7 9 4 -3 m8 13 4 -2 m7 10 5 -3 m5 12 4 -3 m11 14 4 -2 M324 241 l-4 -3 m9 -7 -4 -3 m11 -5 -5 -2 m12 -4 -4 -3 m10 -5 -5 -2 m12 -4 -5 -3"/>
+<path d="M258 312 l-2 4 m8 -11 -3 5 m11 -13 -3 6 m39 39 5 -3 m5 10 5 -3 m9 10 6 -3 M390 368 l4 -3 m9 13 5 -2 m8 16 4 -2"/>
+</g>
+</g>
+<g id="floor-marks" fill="none" stroke="#9a9288" stroke-linecap="round" stroke-width=".7">
+<path d="M82 277 l14 -2 M132 255 l8 2 M185 269 l10 -2 M352 287 l15 -2 M398 289 l11 2 M467 269 l13 -3 M360 322 l7 -1"/>
+</g>
+</svg>
