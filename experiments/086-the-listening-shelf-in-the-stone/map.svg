@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="940" viewBox="363 128 343 293">
+<title>086 | The western listening shelf in the existing chamber</title>
+<desc>Original editable ink study at 041's western sanctuary coordinates. An unpromoted study of the western sanctuary joint and a ledge belonging to the natural roof, framed by rock shoulders and a turning entry. Every geological cut is an independently editable vector stroke.</desc>
+<rect x="350" y="110" width="385" height="350" fill="white"/>
+<!-- Mass is shaped with the contours. These individual cuts are placed as part of the rock edge, not scatter over blank paper. -->
+<g id="north-outcrops" stroke="#211e1b" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="2.4" d="M365 189 L391 186 403 190 414 181 428 180 436 176 441 172 L442 186 452 194 469 194 479 191 487 182 493 164 504 168 509 179 526 185 534 198 540 196 546 211 550 224 561 229 570 239 581 238 591 246 603 247"/>
+<!-- a fossil shelf: projected from the bedrock rather than an inserted bench -->
+<path stroke="#6b6258" stroke-width=".85" d="M444 182 l8 -7 15 2 13 -6 7 -5 M452 185 l15 -3 12 -4"/>
+<path stroke-width=".7" stroke="#514c43" d="M412 190 l-4 5 5 4 M494 165 l5 -3 M539 202 l5 -1 3 5"/>
+</g>
+<g id="southern-outcrops" stroke="#211e1b" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="2.5" d="M365 398 L382 394 394 397 405 390 415 393 428 381 443 384 455 375 466 362 479 361 489 349 501 344 506 331 520 326 528 310 539 303 550 304 561 288 575 291 586 281 603 278"/>
+<path stroke-width=".9" stroke="#565149" d="M444 392 l8 -6 8 2 M463 372 l-3 9 M501 353 l5 -4 M526 325 l5 2"/>
+</g>
+<!-- The hatching is deliberately partitioned: flattened bedding to the west, fractured cross-grain over the shelf, then a darkening compressed fold toward the doorway. No global hatch generator. -->
+<g id="rock-engraving" fill="none" stroke="#211e1a" stroke-linecap="round">
+<g id="western-thin-bedding" stroke-width=".86">
+<path d="M369 188 l4 -7 M374 186 l5 -8 M381 185 l5 -7 M388 184 l6 -9 M398 187 l3 -6 M405 187 l4 -7 M413 178 l4 -7 M423 178 l4 -8"/>
+<path d="M371 179 l3 -5 M379 174 l4 -6 M391 175 l5 -6 M401 174 l4 -6 M417 169 l3 -6 M426 167 l3 -7"/>
+<path d="M382 187 l4 3 M392 188 l5 2 M407 184 l3 3 M415 178 l5 3 M423 174 l5 3" stroke-width=".62"/>
+</g>
+<g id="shelf-understrata" stroke-width=".78">
+<path d="M442 181 l6 -8 M446 186 l7 -8 M450 189 l7 -7 M455 190 l6 -7 M463 190 l7 -7 M472 190 l6 -8 M480 187 l6 -7"/>
+<path d="M447 177 l-3 -4 M454 173 l-3 -5 M462 170 l-4 -5 M473 172 l-4 -5 M482 168 l-4 -4" stroke-width=".65"/>
+<path d="M449 181 l6 -5 M458 186 l6 -5 M470 186 l6 -6 M483 180 l5 -6" stroke-width=".6"/>
+</g>
+<g id="upper-fold-two-planes" stroke-width=".93">
+<path d="M497 163 l4 -7 M501 166 l5 -7 M508 177 l6 -8 M514 183 l7 -9 M524 186 l6 -7 M532 194 l7 -8 M540 199 l5 -7 M545 210 l7 -9 M550 221 l6 -8"/>
+<path d="M505 155 l5 4 M512 158 l5 5 M520 166 l5 4 M527 174 l5 5 M538 185 l4 5 M549 198 l4 5" stroke-width=".72"/>
+<path d="M506 171 l6 -4 M517 178 l6 -5 M533 191 l6 -5 M543 204 l6 -5" stroke-width=".67"/>
+</g>
+<g id="doorway-fold" stroke-width=".88">
+<path d="M560 228 l6 -6 M563 233 l6 -7 M570 237 l6 -6 M579 240 l6 -7 M587 245 l6 -7 M593 244 l5 -5"/>
+<path d="M561 220 l4 5 M571 225 l4 6 M579 229 l4 6 M586 232 l4 7" stroke-width=".68"/>
+</g>
+<g id="lower-west-bedding" stroke-width=".86">
+<path d="M371 399 l5 7 M380 396 l5 8 M392 399 l5 6 M402 393 l6 7 M412 396 l6 7 M425 386 l5 7 M437 388 l6 8"/>
+<path d="M372 409 l4 5 M389 407 l4 5 M404 403 l4 4 M425 400 l6 6 M437 398 l5 6" stroke-width=".69"/>
+<path d="M378 404 l5 -1 M396 406 l6 -2 M416 403 l6 -4 M431 401 l5 -3" stroke-width=".66"/>
+</g>
+<g id="rising-cut-planes" stroke-width=".9">
+<path d="M448 385 l6 7 M455 380 l6 8 M464 370 l6 8 M472 365 l6 8 M483 362 l6 7 M491 352 l6 7 M503 345 l6 7 M511 331 l7 8 M520 327 l7 7"/>
+<path d="M452 395 l5 5 M467 390 l5 5 M478 383 l6 6 M494 375 l6 6 M509 361 l6 7 M525 347 l5 6" stroke-width=".67"/>
+<path d="M459 381 l4 -6 M475 367 l5 -6 M492 350 l5 -6 M507 332 l5 -6" stroke-width=".71"/>
+</g>
+<g id="throat-interlocking-planes" stroke-width=".9">
+<path d="M527 318 l6 7 M535 308 l6 8 M542 310 l5 6 M550 307 l6 7 M560 290 l6 9 M573 293 l6 7 M583 286 l6 7"/>
+<path d="M538 323 l6 6 M550 319 l5 6 M560 309 l5 5 M574 308 l5 5" stroke-width=".7"/>
+<path d="M527 328 l5 -5 M545 309 l4 -5 M562 293 l5 -5 M578 291 l4 -5 M590 280 l5 -5" stroke-width=".72"/>
+</g>
+</g>
+<!-- Short, dark, uneven rock-seam teeth concentrate contrast exactly at the stone turn. -->
+<g id="fold-darkness" fill="#201d1a">
+<path d="M505 177 l4 2 5 5 -10 -2 Z M525 183 l9 13 -8 -7 -6 -7 Z M540 197 l5 14 -7 -9 Z M550 224 l10 10 -10 -4 Z M578 235 l9 9 -7 -3 Z"/>
+<path d="M491 349 l10 -5 -4 10 -7 3 Z M510 330 l8 -7 -3 11 -8 4 Z M528 310 l11 -8 -5 13 -7 3 Z M557 289 l10 -3 -7 11 -8 4 Z M583 280 l10 -3 -6 9 -9 5 Z"/>
+</g>
+<!-- Quarried masonry, conspicuously rectilinear against broken natural edge. Western sanctuary entry is 31 units high. -->
+<g id="sanctuary-wall" stroke="#1a1918" fill="none" stroke-linecap="square" stroke-linejoin="miter">
+<path stroke-width="4.3" d="M603 160 L603 247 M603 278 L609 286 618 298 618 364 608 380 608 417"/>
+<path stroke-width="3.4" d="M603 160 L621 148 704 148 M618 310 L704 310 M608 417 L704 417"/>
+<path stroke-width=".8" stroke="#5f5952" d="M610 164 L611 236 M613 301 L613 355 M626 316 l65 0 M620 412 L698 412"/>
+<!-- Deeper reveal through doorway; a cut-stone threshold, not an extra room -->
+<path stroke-width="1.2" stroke="#504b44" d="M603 247 l-7 -1 M603 278 l-8 2 M599 249 l5 5 M597 277 l6 -6"/>
+</g>
+<g id="human-scale-floor-clues" fill="none" stroke="#666159" stroke-width=".65" stroke-linecap="round">
+<path d="M404 313 l5 -2 6 2 -2 4 -7 0 Z M425 322 l6 -2 4 4 -3 3 -5 -1 Z M464 290 l9 1 M509 278 l8 -2 M531 266 l6 0"/>
+</g>
+</svg>

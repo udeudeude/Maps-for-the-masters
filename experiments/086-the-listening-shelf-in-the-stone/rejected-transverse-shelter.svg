@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 900 600"><rect width="900" height="600" fill="white"/><title>Rejected: transverse room behind off-axis stone fin</title>
+<g fill="none" stroke="#1e1c19" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="3.4" d="M787 279 L732 277 Q694 266 658 282 L622 294 Q596 302 561 302 L524 290 Q502 273 488 250 L464 209 Q445 178 423 168 L391 162 Q369 167 352 181 L335 202 Q318 209 290 201 Q270 194 250 202 Q229 210 223 232 L221 266 Q224 285 243 294 L273 302 Q303 309 318 290 Q337 269 356 269 Q376 272 379 293 L380 315"/>
+<path stroke-width="3.4" d="M380 315 Q383 336 410 350 Q438 365 454 380 Q471 398 493 400 Q522 399 542 414 Q580 435 610 437 L653 426 Q712 407 787 424"/>
+<path stroke-width="3.4" d="M243 294 Q223 316 235 341 Q250 369 288 377 Q319 378 337 367 L356 354 Q375 349 393 355"/>
+</g>
+<g stroke="#696259" stroke-width="1.1" fill="none" stroke-linecap="round">
+<path d="M256 347 q17 13 40 12 l32 -12 14 -13"/>
+<path d="M253 350 l-5 6 M341 334 l7 7"/>
+</g>
+<g fill="none" stroke="#201e1b" stroke-width="5" stroke-linejoin="miter"><path d="M789 132 L789 276 M789 359 L789 528"/><path d="M789 132 L898 132 M789 528 L898 528"/></g>
+</svg>

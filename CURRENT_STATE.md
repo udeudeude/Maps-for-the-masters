@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 085)
+Updated: 2026-12-04 (experiment 086)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The pilot judges better drawings, not additional code, strokes, or commits. The existing hourly schedule and expiration remain unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges better drawings, not code, commits or stroke count. The hourly schedule and expiration have not been changed.
 
-## Current experiment: 085 | The Dark Stone at the Western Turn
+## Current experiment: 086 | The Listening Shelf in the Stone
 
-**[VIEW EDITABLE SVG](experiments/085-the-dark-stone-at-the-western-turn/map.svg)** · [Rejected black-band alternative](experiments/085-the-dark-stone-at-the-western-turn/rejected-black-band.svg) · [Adversarial evaluation](experiments/085-the-dark-stone-at-the-western-turn/EVALUATION.md)
+**[VIEW EDITABLE SVG](experiments/086-the-listening-shelf-in-the-stone/map.svg)** · [Rejected transverse room](experiments/086-the-listening-shelf-in-the-stone/rejected-transverse-shelter.svg) · [Adversarial evaluation](experiments/086-the-listening-shelf-in-the-stone/EVALUATION.md)
 
-**What changed:** Compared the exact 084 ink study with the structural 041 and 042 sources and original Dyson Logos cave maps. Drew a new, larger western wall-and-rock composition and examined six rendered variants. The retained fragment tests connected dark undercuts at the stone-to-masonry joint and dispersed black chisel cuts. It attaches both rock shoulders to the sanctuary jamb and leaves the turning entry open, rather than placing another capsule outside the chamber.
+**What changed:** Began with the exact 085 render, read Decision 0003 and evaluation 085, inspected original Dyson Logos maps, and freshly rendered structural-only comparators from the source paths of 041 and 042. Drew and inspected independent pocket alternatives, then returned to the original 041 western wall coordinates. A revised natural shelf sits on the stone side of the northern lip, and shorter incised hatch families follow each bank rather than floating far into the rock.
 
-**What failed:** The continuous-black alternative became a mechanical rail of dark ink with white sleepers. Subsequent interwoven fields remain detached marks floating over unconvincing rock; the natural banks read as a wavy passage, not a protected resting center. The ledge is inconspicuous and not inhabitable. **Not promoted.** This is a real drawing study, not evidence of cumulative improvement in the map.
+**What failed:** Two independent cove outlines repeated the capsule or incoherent doubled recess. A downward-growing roof spur became a dangling tooth. The retained shelf is not a sheltered architectural center: its foreground belongs to circulation, and its strokes still resemble orderly packets rather than convincingly dense stone engraving. **Not promoted.**
 
-**Two distinct lenses:** Dyson Logos: greater local dark mass, but poor integration and visual legibility of the engraving. Christopher Alexander: an apparent pinch and expansion, but no protected center with a convincing back. Neither artist has judged the drawing.
+**Dyson Logos lens:** Better edge adherence, insufficient geological weight and incidental complexity. **Christopher Alexander lens:** Narrowing doorway, but no three-sided resting center, nested positive space or inhabitable foreground. Neither artist personally judged it.
 
-**Comparison:** 041 remains the whole-map incumbent, and 042 remains the stronger branching foil. Their complete fine ink was **not** freshly rendered; this comparison relies on their sources and previous structural views.
+**Comparators:** 041 remains the strongest complete map; 042 remains the branching alternative. Their full fine engraving was not rendered afresh this cycle, only structural contours and architectural walls.
 
-**Next:** Compose a very small sheltered space independently, without bench, sanctuary or ink. Retain only if the white-space geometry shows a protected seat and a meaningful oblique prospect. Draw rock contours and short cuts concurrently in a separate 50-unit fragment rather than decorating complete contours.
+**Next:** Compose an enclosed positive resting hollow with a genuinely off-axis threshold before adding ink or a bench; test it in 041's whole map without compromising either approach. Then engrave only the walls that convincingly create its center.
 
 ## Retained comparators
 
@@ -70,3 +70,4 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 
 - [084 | western threshold ledge and adjacent-bundle engraving diagnostic, not promoted](experiments/084-the-lip-at-the-western-threshold/map.svg)
 - [085 | dark undercut and western wall joint; ink and rest-center still unsuccessful; not promoted](experiments/085-the-dark-stone-at-the-western-turn/map.svg)
+- [086 | shorter near-edge ink, the open resting center still fails; not promoted](experiments/086-the-listening-shelf-in-the-stone/map.svg)
