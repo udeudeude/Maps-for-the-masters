@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1395" height="1050" viewBox="0 0 930 700">
+<title>085 | The dark stone at the western turn: first drawing</title>
+<desc>An original editable ink drawing of a sheltered fold contiguous with the sanctuary western wall. The two opposing stone shoulders turn the entry toward an unmarked resting ledge. Every mark is independent vector ink, with continuous dark undercuts opened by short white mineral cuts.</desc>
+<rect width="930" height="700" fill="#fff"/>
+<defs>
+ <clipPath id="upper-solid"><path d="M0 0 H665 V270 L633 285 Q600 281 563 286 Q534 280 523 255 Q510 225 483 224 Q461 220 434 233 Q407 246 380 277 Q357 303 330 280 Q296 249 250 242 Q208 234 175 216 Q133 192 91 191 Q53 185 0 198 Z"/></clipPath>
+ <clipPath id="lower-solid"><path d="M0 505 Q84 485 151 482 L184 463 Q199 437 225 419 Q245 408 268 410 Q291 410 305 394 L326 362 Q341 351 361 357 L386 361 Q413 359 432 338 L458 329 Q481 328 498 338 Q527 349 547 340 L594 319 Q622 318 650 336 L650 700 H0 Z"/></clipPath>
+</defs>
+<!-- The two stone banks deliberately retain white outer fields; weight is concentrated at the cut face. -->
+<g id="upper-undercut" clip-path="url(#upper-solid)" fill="#171716">
+ <path d="M-10 168 Q82 153 151 171 Q218 201 258 214 Q306 218 339 253 L353 263 369 245 Q418 199 465 197 Q514 190 540 230 L566 253 640 252 658 287 557 308 521 274 Q510 246 477 244 Q430 245 393 275 Q352 317 324 296 Q283 266 245 260 Q195 248 160 231 Q104 209 52 210 L-10 220Z"/>
+ <path d="M145 178 Q194 170 229 193 L272 204 Q302 202 319 223 L289 238 240 232 205 211Z"/>
+ <path d="M404 206 Q425 179 455 184 L486 199 457 218 425 230 395 247Z"/>
+ <path d="M510 193 Q536 199 545 218 L570 228 586 256 565 270 531 259 520 229Z"/>
+</g>
+<g id="upper-white-chisel-cuts" clip-path="url(#upper-solid)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+ <path stroke-width="4.8" d="M45 209 l19 -25 M79 201 l10 -29 M109 203 l22 -19 M157 229 l10 -31 M198 243 l22 -28 M238 253 l20 -21 M281 267 l17 -35 M328 287 l-3 -20 M349 293 l18 -29 M390 271 l-9 -29 M427 238 l13 -35 M459 221 l-9 -22 M499 232 l15 -21 M532 249 l9 -31 M556 282 l24 -28 M604 284 l-5 -23"/>
+ <path stroke-width="2.5" d="M33 201 l16 -12 M57 207 l12 -21 M91 204 l11 -21 M120 211 l18 -16 M167 225 l18 -23 M207 240 l18 -19 M247 247 l10 -13 M275 255 l14 -24 M301 274 l16 -17 M341 286 l12 -19 M375 273 l5 -19 M408 252 l17 -18 M440 234 l10 -18 M478 226 l-3 -19 M520 247 l12 -19 M558 276 l17 -17 M590 282 l8 -22"/>
+ <path stroke-width="1.6" d="M27 207 l8 -7 M70 202 l7 -10 M101 205 l9 -9 M148 218 l8 -15 M187 239 l6 -13 M226 245 l9 -11 M267 255 l10 -17 M289 265 l5 -8 M315 285 l5 -17 M364 285 l8 -9 M393 260 l7 -16 M420 239 l7 -12 M466 225 l7 -12 M502 244 l5 -8 M550 273 l7 -9 M576 284 l7 -15"/>
+</g>
+<!-- Feathered ink broken into several distinct directions rather than a checkerboard. -->
+<g id="roof-engraving" clip-path="url(#upper-solid)" fill="none" stroke="#22211f" stroke-linecap="round">
+ <path stroke-width="2.7" d="M25 155 l27 38 M40 147 l22 31 M69 156 l25 30 M98 151 l28 36 M132 164 l18 24 M160 172 l21 28 M185 163 l30 37 M212 181 l28 34 M235 180 l31 31 M272 190 l28 38 M306 199 l27 39"/>
+ <path stroke-width="2.3" d="M357 219 l-23 42 M369 206 l-24 45 M390 190 l-27 53 M406 180 l-25 50 M421 174 l-29 54 M447 176 l-19 40 M475 176 l-17 35 M499 184 l-8 30"/>
+ <path stroke-width="1.6" d="M80 166 l23 30 M116 159 l18 28 M172 182 l13 19 M201 175 l29 34 M262 201 l20 26 M284 210 l26 32 M328 216 l11 24 M374 181 l-23 38 M415 192 l-18 40 M438 197 l-11 18 M472 194 l-7 17"/>
+ <path stroke-width="2" d="M546 210 l23 41 M566 211 l23 44 M589 215 l20 40 M613 220 l19 34 M624 246 l9 19 M559 228 l19 38 M597 230 l10 29"/>
+ <path stroke-width="1.4" d="M52 147 l21 32 M100 161 l13 22 M145 170 l25 35 M220 193 l12 17 M265 208 l26 28 M374 220 l-16 34 M413 198 l-19 35 M543 233 l17 26 M582 225 l14 31"/>
+</g>
+<!-- Main bank: an irregular, contiguous dark stratum wraps the ledge and entrance turn. -->
+<g id="lower-undercut" clip-path="url(#lower-solid)" fill="#191918">
+ <path d="M-10 483 Q76 468 145 458 L166 451 179 426 Q197 392 222 388 Q252 375 270 388 Q300 390 316 366 L334 329 Q349 323 370 330 L392 335 Q413 329 431 309 L455 304 Q482 303 507 314 Q530 327 550 317 L594 296 Q626 292 661 320 L661 386 600 350 551 371 Q524 382 493 364 Q461 350 441 365 Q414 397 380 390 L350 379 Q337 381 320 417 Q305 438 277 439 Q236 430 219 458 Q192 484 170 490 L-10 534Z"/>
+ <path d="M160 446 Q184 398 213 384 Q241 362 269 379 L251 418 219 431 195 470Z"/>
+ <path d="M326 361 L337 314 373 315 389 342 354 366Z"/>
+ <path d="M444 305 Q469 288 500 306 L520 328 487 345 449 330Z"/>
+ <path d="M553 323 Q578 291 600 288 Q627 287 655 307 L640 340 588 332Z"/>
+</g>
+<g id="lower-white-chisel-cuts" clip-path="url(#lower-solid)" fill="none" stroke="#fff" stroke-linejoin="round" stroke-linecap="round">
+ <path stroke-width="5.2" d="M37 487 l19 28 M73 485 l28 26 M114 476 l23 28 M160 466 l25 32 M195 432 l25 25 M224 410 l18 28 M266 413 l22 21 M305 392 l27 25 M344 355 l-8 29 M366 359 l19 31 M410 350 l22 23 M454 333 l17 32 M497 341 l22 29 M545 347 l19 31 M589 319 l18 38 M624 322 l16 22"/>
+ <path stroke-width="2.7" d="M18 486 l18 22 M51 490 l16 17 M91 481 l22 20 M143 475 l19 19 M173 450 l17 25 M208 424 l19 26 M238 406 l18 25 M282 410 l20 20 M319 375 l21 22 M341 346 l-12 34 M378 353 l21 28 M424 345 l17 26 M462 326 l21 29 M513 349 l18 20 M563 341 l14 22 M607 318 l17 25"/>
+ <path stroke-width="1.7" d="M41 489 l10 13 M77 489 l12 13 M129 476 l12 18 M188 442 l15 21 M229 417 l11 15 M254 408 l13 13 M310 381 l16 20 M354 355 l-4 17 M391 352 l11 18 M437 343 l11 15 M484 332 l12 16 M530 345 l9 13 M573 328 l11 19 M614 327 l10 15"/>
+</g>
+<g id="lower-engraving" clip-path="url(#lower-solid)" fill="none" stroke="#22211f" stroke-linecap="round">
+ <path stroke-width="2.7" d="M29 531 l27 -37 M58 547 l29 -44 M95 536 l23 -41 M126 546 l32 -49 M168 548 l18 -50 M206 526 l15 -53 M238 527 l14 -49 M274 519 l18 -50 M304 496 l21 -51 M327 463 l25 -47"/>
+ <path stroke-width="2.6" d="M361 406 l35 -29 M355 429 l45 -35 M388 431 l44 -44 M410 421 l39 -48 M432 421 l39 -44 M457 422 l39 -46 M492 408 l36 -45 M519 414 l31 -40 M556 401 l30 -42"/>
+ <path stroke-width="2.4" d="M597 365 l39 34 M584 381 l35 36 M564 407 l39 35 M597 415 l35 30 M629 366 l27 27 M607 445 l36 33"/>
+ <path stroke-width="1.6" d="M43 554 l24 -35 M79 555 l22 -37 M119 558 l27 -41 M151 555 l21 -42 M211 544 l17 -48 M286 518 l16 -43 M332 488 l18 -44 M377 440 l31 -33 M422 449 l33 -42 M473 450 l33 -40 M539 433 l31 -42 M584 420 l36 37"/>
+ <path stroke-width="1.0" d="M17 522 l12 -22 M62 528 l17 -28 M102 515 l14 -21 M190 514 l12 -33 M260 500 l11 -30 M347 441 l21 -27 M395 414 l20 -23 M443 435 l23 -29 M489 442 l22 -32 M562 426 l23 -27 M613 390 l14 21"/>
+</g>
+<!-- Edges reassert the cavern as white space. The ledge is a thickened, weathered continuation of the bank rather than a separate bench. -->
+<g id="natural-contours" fill="none" stroke="#111110" stroke-linecap="round" stroke-linejoin="round">
+ <path stroke-width="2.65" d="M0 198 Q53 185 91 191 Q133 192 175 216 Q208 234 250 242 Q296 249 330 280 Q357 303 380 277 Q407 246 434 233 Q461 220 483 224 Q510 225 523 255 Q534 280 563 286 Q600 281 633 285"/>
+ <path stroke-width="2.95" d="M0 505 Q84 485 151 482 L184 463 Q199 437 225 419 Q245 408 268 410 Q291 410 305 394 L326 362 Q341 351 361 357 L386 361 Q413 359 432 338 L458 329 Q481 328 498 338 Q527 349 547 340 L594 319"/>
+ <path stroke-width="1.12" stroke="#4e4b45" d="M399 360 Q416 351 433 347 L449 344 Q467 343 486 350 M421 367 Q446 354 463 358 Q480 360 493 361"/>
+ <path stroke-width=".95" stroke="#4a4842" d="M407 354 l6 -4 M452 345 l8 -3 M472 353 l7 5 M495 353 l6 6 M340 365 l-7 7 M312 389 l-4 8"/>
+</g>
+<!-- Stone flakes not evenly sprinkled; concentrate around changes of geological direction. -->
+<g id="scattered-knapped-rock" fill="none" stroke="#2a2926" stroke-linecap="round" stroke-linejoin="round">
+ <path stroke-width="1.25" d="M186 286 l12 -6 -1 9 11 -3 M220 297 l15 -4 -6 9 M301 317 l9 -6 11 3 M398 306 l10 -4 -2 8 M535 302 l7 -3 4 6 M291 470 l6 -9 -1 15 M373 434 l9 -6 -2 13 M525 394 l7 -8 1 12"/>
+ <path stroke-width=".8" d="M113 360 l6 -3 3 4 M146 374 l10 -4 M260 331 l7 -4 5 4 M309 333 l5 -2 M499 279 l6 -2 M548 311 l8 -1 M315 451 l5 -4 M480 395 l9 -2"/>
+</g>
+<!-- Western sanctuary. Heavier double outline is deliberately different from the rock's broken face. -->
+<g id="western-sanctuary-wall" fill="none" stroke="#141413" stroke-linecap="square" stroke-linejoin="miter">
+ <path stroke-width="6.6" d="M653 108 L653 249 M653 326 L653 570"/>
+ <path stroke-width="2.1" d="M665 109 L665 241 M665 334 L665 558"/>
+ <path stroke-width="6.0" d="M655 110 L703 110 715 122 928 122 M653 570 L702 592 928 592"/>
+ <path stroke-width="3.8" d="M667 247 l44 0 M667 328 l45 0"/>
+ <path stroke-width="1.2" d="M645 249 l-10 -7 M648 326 l-13 8 M678 117 l0 10 M714 123 l-7 10 M686 568 l-3 12 M694 340 l-3 10"/>
+ <path stroke-width="3.1" d="M714 122 L714 244 M714 329 L714 495 M748 124 L748 156 M748 185 L748 245 M748 327 L748 383 M748 412 L748 494 M714 496 L749 496 764 510 764 589"/>
+ <path stroke-width="1.7" d="M714 248 l34 0 M714 325 l35 0"/>
+</g>
+<g id="small-masonry-chips" fill="#292724">
+ <path d="M670 190 l8 -3 2 5 -7 4Z M681 418 l7 -3 3 4 -9 3Z M721 535 l6 -5 4 5 -8 5Z"/>
+</g>
+<!-- Two contrasting entrance markers support orientation without forcing a furnishing. -->
+<g id="floor-grit" fill="none" stroke="#514f49" stroke-linecap="round" stroke-width="1">
+ <path d="M198 354 l3 -2 4 3 -2 3 -4 -1Z M267 358 l4 -2 3 4 -4 2Z M400 302 l3 -2 4 3 M510 309 l3 -2 2 3 M585 292 l3 -1 3 2"/>
+</g>
+</svg>
