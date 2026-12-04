@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 086)
+Updated: 2026-12-04 (experiment 087)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges better drawings, not code, commits or stroke count. The hourly schedule and expiration have not been changed.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges better drawings, not code, commits or stroke count. The existing hourly schedule and expiration are unchanged.
 
-## Current experiment: 086 | The Listening Shelf in the Stone
+## Current experiment: 087 | The Ledge Below the Western Door
 
-**[VIEW EDITABLE SVG](experiments/086-the-listening-shelf-in-the-stone/map.svg)** · [Rejected transverse room](experiments/086-the-listening-shelf-in-the-stone/rejected-transverse-shelter.svg) · [Adversarial evaluation](experiments/086-the-listening-shelf-in-the-stone/EVALUATION.md)
+**[VIEW EDITABLE SVG](experiments/087-the-ledger-below-the-western-door/map.svg)** · [Uninked doorway study](experiments/087-the-ledger-below-the-western-door/uninked-threshold.svg) · [Adversarial evaluation](experiments/087-the-ledger-below-the-western-door/EVALUATION.md)
 
-**What changed:** Began with the exact 085 render, read Decision 0003 and evaluation 085, inspected original Dyson Logos maps, and freshly rendered structural-only comparators from the source paths of 041 and 042. Drew and inspected independent pocket alternatives, then returned to the original 041 western wall coordinates. A revised natural shelf sits on the stone side of the northern lip, and shorter incised hatch families follow each bank rather than floating far into the rock.
+**What changed:** Read the actual 086 drawing, current state, Decision 0003 and evaluation; inspected original Dyson Logos cave drawings and freshly rendered structural comparisons from 041 and 042. Tried a series of independent hollows and rock-shoulder compositions. Instead of another pointed hollow, moved the sanctuary's west entrance about 20 drawing units north and explored a natural ledge below the crossing. Drew eight localized fields of individually editable pen cuts and rendered and inspected the exact SVG now committed.
 
-**What failed:** Two independent cove outlines repeated the capsule or incoherent doubled recess. A downward-growing roof spur became a dangling tooth. The retained shelf is not a sheltered architectural center: its foreground belongs to circulation, and its strokes still resemble orderly packets rather than convincingly dense stone engraving. **Not promoted.**
+**What failed:** The new layout still has no inhabitable three-sided rest center. The patchwork hatching resembles torn textiles or grilles instead of contiguous stone. Several alternative hollows became bulbs, teeth, or keyholes. At whole-map scale 041's original branching and natural chamber remain stronger than the attempted sanctuary joint. **087 is a rejected visual diagnostic; do not promote.**
 
-**Dyson Logos lens:** Better edge adherence, insufficient geological weight and incidental complexity. **Christopher Alexander lens:** Narrowing doorway, but no three-sided resting center, nested positive space or inhabitable foreground. Neither artist personally judged it.
+**Dyson Logos lens:** The ink is closer to contours but its repetitive intersections do not convincingly carve geological planes. **Christopher Alexander lens:** Moving the doorway does not produce an inward-facing resting center; the chamber floor is still exposed circulation. Neither artist personally judged the artwork.
 
-**Comparators:** 041 remains the strongest complete map; 042 remains the branching alternative. Their full fine engraving was not rendered afresh this cycle, only structural contours and architectural walls.
+**Comparators:** 041 retains the strongest complete composition and 042 the more exploratory branching. Fresh structural views were used for comparison, not the complete fine engraved renderings.
 
-**Next:** Compose an enclosed positive resting hollow with a genuinely off-axis threshold before adding ink or a bench; test it in 041's whole map without compromising either approach. Then engrave only the walls that convincingly create its center.
+**Next:** Stop trying to turn the sanctuary's west-door vestibule into a quiet place. Test the resting place deeper inside 041's larger chamber, with a distinct turned threshold and enclosure carved out of the existing rock mass. Judge a whole-map drawing before any hatching. If its empty space does not work, reject it without adding decorative ink.
 
 ## Retained comparators
 
@@ -71,3 +71,4 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [084 | western threshold ledge and adjacent-bundle engraving diagnostic, not promoted](experiments/084-the-lip-at-the-western-threshold/map.svg)
 - [085 | dark undercut and western wall joint; ink and rest-center still unsuccessful; not promoted](experiments/085-the-dark-stone-at-the-western-turn/map.svg)
 - [086 | shorter near-edge ink, the open resting center still fails; not promoted](experiments/086-the-listening-shelf-in-the-stone/map.svg)
+- [087 | north-shifted western doorway and concentrated hatch fields, but no protected resting center; not promoted](experiments/087-the-ledger-below-the-western-door/map.svg)
