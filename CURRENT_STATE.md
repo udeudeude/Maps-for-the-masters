@@ -2,21 +2,21 @@
 
 Updated: 2026-12-03
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges actual drawings rather than activity counts. Hourly schedule and expiration unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot evaluates the quality of actual drawings, not activity counts. Existing hourly schedule and expiration unchanged.
 
-## Current experiment: 071 | The Threshold Behind the Folded Nose
+## Current experiment: 072 | The Deep Shoulder and the Quarried Seat
 
-**[VIEW CURRENT EDITABLE SVG DRAWING](experiments/071-the-threshold-behind-the-folded-nose/map.svg)** · [Adversarial evaluation](experiments/071-the-threshold-behind-the-folded-nose/EVALUATION.md)
+**[VIEW CURRENT EDITABLE SVG DRAWING](experiments/072-the-deep-shoulder-and-quarried-seat/map.svg)** · [Uninked court](experiments/072-the-deep-shoulder-and-quarried-seat/outline.svg) · [Adversarial evaluation](experiments/072-the-deep-shoulder-and-quarried-seat/EVALUATION.md)
 
-**What changed:** Two original whole-map empty-space compositions were drawn and rendered. The retained rock-nose composition was further redrawn so the lower shoulder approaches the upper nose, creating a definite entry turn. The resting shelf is cut into the east bank rather than drawn as a crescent on the south. The western sanctuary wall and both independent approaches remain.
+**What changed:** Five original drawn and rendered candidates led from a shallow, nearly toothless side court to an angular excavation behind a blind stone nose. The critical discovery was that the previous southern edge also seemed to be the lower gallery's boundary, denying the court a convincing supporting rock mass. 072 establishes an **independently bounded, thick southern shoulder** between court and lower approach, lengthens the bench into the bank, places a small spring near its center, and retains the sanctuary's continuous western masonry with no false third doorway. The two approaches remain independent.
 
-**What failed:** The alternative masonry-corner court made an accidental apparent route into the sanctuary. The first ink treatment was long perpendicular grass; the second is shorter but still reads as isolated contour eyelashes, not a convincing rocky mass. Even the retained room reads as a white, nearly round bean. **No promotion over 041.**
+**What failed:** A full crossed hatch ribbon resembled wicker fencing; it was replaced by broken, weighted ink fields. The retained black facets can still look like glued-on paper and the short hatching remains schematic. The spring mark resembles an eye; the bench remains slot-like rather than habitable. The court is structurally clearer but still too appended. **No promotion over 041.**
 
-**Dyson Logos lens:** Better articulated exploration and threshold, immature geological ink. **Christopher Alexander lens:** Two actual opposing rock shoulders form a threshold, but the cove is not yet a strong nested center and masonry overpowers the whole. Neither artist personally judged it.
+**Dyson Logos lens:** Better distinction between void and stone; still insufficient integrated geological engraving, weight, and varied craft. **Christopher Alexander lens:** A more substantial southern rock bank and better threshold yield a clearer nested court, but the enclosed place has too little independent spatial life, and the sanctuary still dominates. Neither artist personally evaluated the work.
 
-**Comparators:** Fetched the actual 041/042 drawings and freshly rendered structural extracts of their principal contours and masonry, not their complete fine ink; inspected the actual 070 rendering and relevant original Dyson Logos maps. **041 remains the whole-map incumbent; 042 the branching foil.** The committed 071 drawing's Git blob matches the exact local SVG rendered and inspected.
+**Comparators:** Visually inspected the actual retained 071 raster and fresh structural renderings extracted from the actual 041/042 SVG files, **not their complete fine ink**; also studied original Dyson Logos cave maps. **041 remains whole-map incumbent; 042 remains branching foil.** The committed 072 SVG Git blob `64484c1449da35e3c44bac8e7b0e0c6cc460feb8` matches the exact locally rendered and inspected drawing.
 
-**Next:** Stop polishing the bean. Enlarge and recompose the *solid* stone enclosure: a clearly excavated, angular chamber, a generous embedded ledge, and a masonry-rock joint that encloses without opening a spurious third route. Prove the negative space before adding a dense hand-composed hatch field. Abandon this side-court premise if it fails.
+**Next:** Work at enlarged fragment scale. Redraw seat, spring (including a no-spring alternative), entry turn, overhang and masonry as a single inhabitable place. Challenge the entire side-court hypothesis if it still feels annexed. Do not accumulate another corrective hatch layer.
 
 ## Retained comparators
 
@@ -46,3 +46,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [070 | transverse chamber and attached faceted bench, not promoted](experiments/070-the-crosswise-chamber-in-the-bent-strata/map.svg)
 
 - [071 | threshold between opposing shoulders; short ink remains eyelash-like; unpromoted](experiments/071-the-threshold-behind-the-folded-nose/map.svg)
+
+- [072 | deep southern shoulder and quarried seat; still diagnostic, not promoted](experiments/072-the-deep-shoulder-and-quarried-seat/map.svg)
