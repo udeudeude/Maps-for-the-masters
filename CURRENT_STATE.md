@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 089)
+Updated: 2026-12-04 (experiment 090)
 
 **Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges better drawings, not code, commits or stroke count. The existing hourly schedule and expiration are unchanged.
 
-## Current experiment: 089 | The Terrace Behind the Long Headland
+## Current experiment: 090 | The Hollow Within the Middle Bank
 
-**[VIEW EDITABLE SVG](experiments/089-the-terrace-behind-the-long-headland/map.svg)** · [Adversarial evaluation](experiments/089-the-terrace-behind-the-long-headland/EVALUATION.md)
+**[VIEW EDITABLE SVG](experiments/090-the-hollow-within-the-middle-bank/map.svg)** · [Adversarial evaluation](experiments/090-the-hollow-within-the-middle-bank/EVALUATION.md)
 
-**What changed:** Read prior state, Decision 0003 and evaluation 088. Fetched and inspected the SVGs for 088, 041 and 042, viewed 088's verified exact render, and revisited original Dyson Logos cave engravings. Drew an alternative northward bulging room, rejected it as a balloon. Drew a longer rock screen dividing a raised side gallery from the lower sanctuary route; then recut its stone nose, redrew a quarried lip as part of the cliff, and revised the crest and headland hatch fields. Rendered and visually inspected outline alternatives and multiple inked revisions. **089 is an original editable whole-composition study, unpromoted.**
+**What changed:** Inspected 089's verified exact SVG rendering; read 041/042 source paths and original Dyson Logos cave maps. Drew and rendered a cup-in-the-bank, a no-refuge foil, two fissure-entered rooms, and inked revisions. Retained the simpler off-axis fissure room as an editable whole-map spatial diagnostic, not a finished composition.
 
-**What failed:** The room behind the stone is still a tapering gallery, not a sheltered center. A visually detached, lozenge-like rock screen does not become a convincing enclosing bank when crosshatched. The rise is not clearly established by the steps. The western roof hatching still reads as regular eyelashes. Its simplified sanctuary has weaker wholeness than the geometry in 041.
+**What failed:** The resting room is a small burrow, not a protected center. A longer approach became a tube; near-wall hatch trials became thick crossed sticks or disconnected scratches. The ink treatments were rejected rather than rationalized. The retained 090 diagram is uninked deliberately.
 
-**Dyson Logos lens:** Some denser, interwoven hatching on the central headland, but insufficient integration with the hillside and too little geological intricacy or exploratory mystery. **Christopher Alexander lens:** A useful distinction between a passing route and an upper floor, but neither the upper floor nor its entrance has sufficient positive space, protection or nested centers. Neither artist personally evaluated it.
+**Dyson Logos lens:** No ink progress over 041; sparse or mechanical engraved stone is worse than well-composed white space. **Christopher Alexander lens:** Entering sideways from a fissure separates rest from sanctuary traffic but does not create a convincing nested resting center. Neither artist personally assessed the work.
 
-**Comparators:** 041 remains the strongest whole-map composition; 042 the more exploratory branching alternative. Their original SVG sources and structural design were checked; their full fine engraving was not freshly rendered.
+**Comparators:** 041 remains the strongest whole-map composition; 042 remains the branching alternative. Their original SVG source contours were reviewed, but their complete fine engraving was not freshly rendered.
 
-**Next:** Reject free-ended rock screens. Instead, excavate a modest asymmetrical refuge directly from the thick middle bank of 041, with a broad back and off-axis entry; judge the two white floor spaces without hatching. Also test no resting niche at all. No new engineering, code infrastructure or metric-driven promotion.
+**Next:** Test a resting *condition* within 041's existing natural chamber, not a detached new room. Explore no dedicated resting niche if that is visually stronger. Preserve the incumbents unchanged.
 
 ## Retained comparators
 
@@ -76,3 +76,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [088 | paired shoulders and a broader bluff: focused design diagnostic, not promoted](experiments/088-the-bay-behind-paired-shoulders/map.svg)
 
 - [089 | side terrace behind rock headland, two floors not enough to create refuge; unpromoted](experiments/089-the-terrace-behind-the-long-headland/map.svg)
+
+- [090 | off-axis fissure refuge: uninked spatial diagnostic, not promoted](experiments/090-the-hollow-within-the-middle-bank/map.svg)

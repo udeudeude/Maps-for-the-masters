@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="975" viewBox="0 0 1000 650">
+<title>090 | The Hollow Within the Middle Bank</title>
+<desc>Editable original pen-and-ink cartographic composition. An off-axis carved refuge in the middle bank preserves two routes to the sanctuary. Composition study.</desc>
+<rect width="1000" height="650" fill="#fff"/>
+<g id="map-contours" stroke="#171715" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.65">
+<path d="M26 210 L53 210 69 205 88 210 110 200 130 203 148 198 169 201 190 196 209 202 230 205 249 215 265 231 Q288 241 309 232 L338 222 367 208 386 196 Q415 171 438 164 L458 155 Q471 153 486 162 L501 166 520 187 540 195 555 206 578 221 605 229"/>
+<path d="M24 291 Q65 285 99 289 L135 288 165 291 196 285 219 287 249 286"/>
+<path d="M247 286 l-7 13 8 12 -2 14 11 12 -5 14 13 13 -2 15 12 13 -1 15 15 16 -1 14 15 15"/>
+<path d="M292 296 l-2 13 9 12 -3 12 12 12 -3 13 13 14 -2 14 11 6 L342 381 357 377 Q365 379 373 379 L384 371 401 366 421 371 436 368 456 377 466 389 461 403 448 416 437 423 413 419 390 416 378 408 367 402 355 398 341 410 329 418 337 431 343 446"/>
+<path d="M25 456 Q63 448 94 451 L129 450 157 451 187 450 223 452 249 448 276 450 302 445"/>
+<path d="M342 446 Q373 440 400 442 L432 435 457 438 480 432 508 434 537 439 564 438 591 441 608 442"/>
+<path d="M27 523 Q81 519 117 518 L154 514 184 516 217 516 245 519 280 519 312 522 345 518 382 518 414 516 454 518 494 514 540 515 580 515 609 511"/>
+</g><g id="middle-bank" stroke="#171715" fill="none" stroke-width="2.65" stroke-linejoin="round" stroke-linecap="round"><path d="M292 296 L315 301 336 314 356 328 384 337 410 340 441 342 Q463 349 477 358 Q493 362 507 351 L532 327 Q551 305 563 300 L586 292 605 292"/></g><g id="sanctuary-walls" fill="none" stroke="#171715" stroke-width="4.3" stroke-linejoin="round">
+<path d="M620 229 L620 157 636 143 752 143 769 152 819 152 833 160 900 160 909 183 909 275"/>
+<path d="M620 229 L605 236 603 247 M603 278 L618 298 618 363 608 380 608 430"/>
+<path d="M608 483 L616 499 616 543 629 555 L890 556 908 541 908 405"/>
+<path d="M909 275 L932 285 Q955 303 955 339 Q958 375 930 398 L908 405"/>
+<path d="M753 145 L753 205 M753 229 L753 268 748 281 M828 158 L828 214 M828 242 L828 283"/>
+<path d="M618 311 L693 311 705 298 746 298 M778 298 L826 298 845 287 907 287"/>
+<path d="M697 311 L697 371 M697 405 L697 450 720 469 M741 469 L853 469 875 450 875 420 M875 385 L875 299"/>
+<path d="M616 431 L680 431 692 448 692 496 M692 519 L692 554 M775 470 L775 497 M775 521 L775 554 M857 470 L857 553"/>
+</g>
+<g id="west-door-jambs" stroke="#171715" fill="none" stroke-width="2.2"><path d="M596 246 l12 0 8 7 M597 280 l12 -1 8 -7 M597 430 l9 4 M596 479 l11 3"/></g>
+<g id="sanctuary-detail" fill="none" stroke="#858179" stroke-width=".95"><path d="M638 152 l110 0 M771 162 l48 0 M842 170 l57 0 M631 329 l54 0 M798 311 l35 0 M635 443 l46 0 M714 459 l-2 -42 M751 478 l98 0 M625 518 l0 27 M887 417 l0 127 M774 149 l2 12 M859 171 l-2 9 M642 555 l2 -10 M732 553 l2 -10 M811 554 l-1 -9"/></g>
+<path d="M804 377 l13 -6 13 9 -4 14 -17 -1 Z" fill="white" stroke="#36332d" stroke-width="1.35"/>
+<path d="M782 395 l19 -7 M814 384 l8 -1" fill="none" stroke="#aba69b" stroke-width=".75"/>
+<g id="floor-chips" fill="none" stroke="#726d64" stroke-width="1.1" stroke-linejoin="round"><path d="M188 257 l7 -4 8 4 -1 9 -8 1 Z M464 274 l6 -4 7 6 -3 7 -9 -1 Z M564 350 l5 -4 8 4 -2 8 -10 -1 Z M522 409 l8 -4 7 5 -3 9 -9 -2 Z M158 482 l12 -2 M376 480 l15 1 M553 473 l12 -2 M341 263 l11 -2 M513 245 l16 0"/></g>
+<g id="back-stone-bench" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M440 413 L452 398 453 386" stroke="#201e1b" stroke-width="2.2"/><path d="M436 411 L448 395 449 384" stroke="#817b70" stroke-width="1"/><path d="M439 419 l-5 -4 M450 412 l-4 -3" stroke="#262421" stroke-width="1.4"/></g></svg>
