@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 080)
+Updated: 2026-12-04 (experiment 081)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges visible drawings. The existing hourly cadence and expiration remain unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges visible drawings; the existing hourly schedule and expiration remain unchanged.
 
-## Current experiment: 080 | Stone Face in Three Directions
+## Current experiment: 081 | Gneiss at the Listening Turn
 
-**[VIEW EDITABLE SVG ARTWORK](experiments/080-stone-face-in-three-directions/map.svg)** · [Adversarial evaluation](experiments/080-stone-face-in-three-directions/EVALUATION.md) · [Rejected court silhouette](experiments/080-stone-face-in-three-directions/rejected-court-outline.svg)
+**[VIEW EDITABLE SVG DRAWING](experiments/081-gneiss-at-the-listening-turn/map.svg)** · [Adversarial evaluation](experiments/081-gneiss-at-the-listening-turn/EVALUATION.md) · [Rejected whole-context design](experiments/081-gneiss-at-the-listening-turn/rejected-whole-context.svg)
 
-**What changed:** Read the governing files, opened the actual latest rendered drawing, revisited sources and Dyson Logos originals. Drew and rendered three alternate resting-void arrangements, then an independent original stone-engraving study with differently angled fields and a concentrated fold. Rendered and visually inspected it at two framings; saved the close crop and rejected a flat-black undercut variant. The drawing was used to identify a specific ink failure, not to inflate stroke counts.
+**What changed:** Inspected 080's actual rendered ink; compared structural source contours in 041/042 and Dyson Logos originals. Drew, rendered and rejected a whole-context sanctuary-and-cove silhouette. Drew, rendered, critiqued and pared back an original close-scale engraving study with separated short-cut mineral fields. The final linked artwork is the exact retained SVG actually rendered and inspected.
 
-**What failed:** All tested rooms still became passage enlargements or appended bulbs. Long, nearly parallel hatching still suggests grilles and carpenter's lines rather than geological engraving. A black-shadow alternative looked like paper pasted along the edge. This experiment is not an improved whole-map composition.
+**What failed:** The underlying cove outline remains a bulbous tooth with two pointed shoulders rather than positive inhabitable space. The rejected whole context made the masonry dominate and its bench look like a trough. In the retained crop, hatches are smaller and more interleaved than 080 but still read as isolated marks rather than strongly woven geological mass. No convincing whole-map advance.
 
-**Dyson Logos lens:** clearer deliberate changes of stroke direction than 079, but no convincing braided dark rock. **Christopher Alexander lens:** no success at nesting inhabitable centers; the retained ink fragment has no architecture to credit. Neither artist personally judged the work.
+**Dyson Logos lens:** some better local cut scale, still insufficiently integrated and expressive ink. **Christopher Alexander lens:** no nested resting center or satisfactory threshold. Neither artist personally evaluated anything.
 
-**Comparators:** 041 remains the strongest complete map; 042 retains stronger branching. Their SVG source contours were inspected; complete fine ink was not freshly rendered. Preserve both. **080 is a rock-only craft diagnostic, not a promoted map.**
+**Comparators:** 041 remains the strongest complete composition; 042 retains stronger branching. Their full fine ink was **not freshly rendered** for this cycle. **081 is an unpromoted local engraving diagnostic**, with the failed whole-context alternative preserved.
 
-**Next:** In a much smaller rock corner, practice short, dense, nonuniform woven cuts with controlled clear seams, and inspect the resulting engraving. In parallel compose two nested resting voids independently, before attaching a sanctuary or bench.
+**Next:** Draw two truly different tangentially entered shelters, prioritizing the white inhabitable area and the actual rock thickness. Neither an inserted bench nor a rectangular sanctuary should be drawn until the space is compelling. Reject another appended bulb rather than polishing its hatching.
 
 ## Retained comparators
 
@@ -62,3 +62,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [078 | split-wing sanctuary and solid tongue, original whole-map exploratory ink study; no promotion](experiments/078-the-stone-tongue-and-two-wings/map.svg)
 - [079 | solid hooked shoulder and returned masonry wall; a local diagnostic, no promotion](experiments/079-a-court-of-returning-stone/map.svg)
 - [080 | independent stone-fold engraving study; unsuccessful, not promoted](experiments/080-stone-face-in-three-directions/map.svg)
+
+- [081 | small-cut rock engraving with rejected whole-context cove; not promoted](experiments/081-gneiss-at-the-listening-turn/map.svg)
