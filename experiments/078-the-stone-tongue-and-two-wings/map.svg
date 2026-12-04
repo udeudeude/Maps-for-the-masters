@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>078 | The Stone Tongue and Two Wings</title>
+<desc>Original editable design study. The natural branching stone and a sanctuary divided into unequal north and south wings form a single open arrival court rather than a secondary cove attached to a rectangular hall. Hand-composed hatching describes the geological masses.</desc>
+<rect width="1000" height="640" fill="white"/>
+<defs>
+<clipPath id="upper-mass"><path d="M70 206 L95 202 118 206 Q146 197 165 198 L190 190 217 195 235 183 Q255 175 280 181 L308 169 Q325 158 347 156 L370 145 Q385 143 400 156 L416 169 435 174 Q455 184 462 203 L478 216 493 226 Q514 234 534 236 L550 65 55 65 Z"/></clipPath>
+<clipPath id="island-mass"><path d="M372 333 L387 324 393 308 413 306 426 289 444 291 457 305 475 310 Q492 318 494 336 L506 351 502 369 486 387 476 406 455 414 436 426 409 422 Q387 434 369 417 L346 403 335 384 349 358 372 333Z"/></clipPath>
+<clipPath id="lower-mass"><path d="M70 550 Q109 545 139 550 L171 543 Q208 551 236 546 L266 543 Q292 539 306 522 L324 514 Q345 511 359 501 L379 486 Q404 485 421 496 Q436 510 461 505 L488 502 514 494 532 481 L555 476 L559 620 62 620 Z"/></clipPath>
+<clipPath id="middle-tongue"><path d="M506 351 Q526 339 549 342 L567 354 Q585 357 598 345 L617 324 644 312 L660 318 671 332 661 348 651 359 Q644 377 638 394 L622 425 599 425 Q568 442 552 433 L538 414 Q536 396 524 382 L502 369Z"/></clipPath>
+</defs>
+<g fill="none" stroke="#1e1e1c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<!-- The rock almost enters the sanctuary; a pair of independent small masonry wings cradle a natural court. -->
+<path d="M70 206 L95 202 118 206 Q146 197 165 198 L190 190 217 195 235 183 Q255 175 280 181 L308 169 Q325 158 347 156 L370 145 Q385 143 400 156 L416 169 435 174 Q455 184 462 203 L478 216 493 226 Q514 234 534 236"/>
+<path d="M70 291 Q97 285 125 290 L154 285 Q181 292 203 285 L232 289 Q254 297 266 313 Q282 328 297 327 L317 315 Q335 308 353 315 L372 333"/>
+<!-- the inward natural island makes a pinched first entrance and two routes around the stone -->
+<path d="M372 333 L387 324 393 308 413 306 426 289 444 291 457 305 475 310 Q492 318 494 336 L506 351 502 369 486 387 476 406 455 414 436 426 409 422 Q387 434 369 417 L346 403 335 384 349 358 372 333Z"/>
+<path d="M70 479 Q103 478 131 481 L163 475 190 478 Q219 476 244 467 L270 454 Q299 452 316 434 L335 409"/>
+<path d="M70 550 Q109 545 139 550 L171 543 Q208 551 236 546 L266 543 Q292 539 306 522 L324 514 Q345 511 359 501 L379 486 Q404 485 421 496 Q436 510 461 505 L488 502 514 494 532 481 L555 476"/>
+<!-- from the island, a high return wall protects a court with two directions to enter -->
+<path d="M534 236 L558 222 576 219 593 224 L614 238 Q628 253 630 274 L644 292"/>
+<path d="M506 351 Q526 339 549 342 L567 354 Q585 357 598 345 L617 324 644 312 L660 318 671 332 661 348 651 359 Q644 377 638 394 L622 425 599 425 Q568 442 552 433 L538 414 Q536 396 524 382 L502 369"/>
+<path d="M555 476 Q573 470 585 460 L601 455 622 458"/>
+<!-- two opposed masonry wings, not an appended perfect rectangle -->
+<path d="M558 222 L558 182 577 163 744 163 761 180 761 248 M761 278 L761 318" stroke-width="5.0"/>
+<path d="M761 318 L790 335 810 357 810 420 795 436 769 436" stroke-width="4.6"/>
+<path d="M622 458 L635 468 636 537 656 555 833 555 848 540 848 461 828 446 769 436" stroke-width="5"/>
+<path d="M644 312 L658 298 675 300 688 312 693 324" stroke-width="3.8"/>
+<path d="M622 425 L643 421 654 407 668 403" stroke-width="3.7"/>
+<!-- upper wing -->
+<path d="M629 164 L629 215 M629 248 L629 284 M696 163 L696 213 M696 247 L696 300 M558 248 L588 248 M616 248 L662 248 M696 248 L760 248" stroke-width="3.7"/>
+<!-- southern wing -->
+<path d="M707 437 L707 491 M707 525 L707 554 M782 440 L782 490 M782 521 L782 555 M636 490 L692 490 M723 490 L781 490 M812 490 L848 490" stroke-width="3.7"/>
+</g>
+<!-- Three discrete geological voices: a quiet western approach, folded crown, fractured east headland. -->
+<g id="cliff-engraving" clip-path="url(#upper-mass)" stroke-linecap="round" fill="none">
+<g stroke="#1d1c1a" stroke-width="1.15">
+<path d="M96 195 l-9 -13 M103 196 l-8 -15 M116 199 l-7 -16 M132 196 l-8 -19 M139 190 l-5 -15 M151 194 l-7 -18 M165 191 l-9 -17"/>
+<path d="M233 179 l6 -17 M241 177 l11 -21 M249 179 l12 -22 M261 173 l9 -18 M275 174 l13 -20 M284 174 l13 -17 M302 163 l14 -20 M310 160 l11 -15"/>
+<path d="M340 151 l7 -17 M352 148 l11 -19 M362 146 l10 -13 M376 141 l12 -18 M384 146 l15 -20 M392 149 l17 -17 M405 155 l12 -13"/>
+<path d="M426 172 l12 -16 M434 170 l11 -12 M446 179 l15 -18 M456 187 l14 -16 M465 200 l14 -16 M475 208 l14 -13 M486 219 l16 -13 M501 224 l17 -11 M516 231 l15 -11"/>
+</g>
+<g stroke="#59534a" stroke-width=".86">
+<path d="M100 182 l17 5 M109 176 l19 7 M121 175 l17 8 M133 179 l14 5 M154 174 l15 7"/>
+<path d="M232 162 l24 7 M242 154 l25 9 M259 154 l22 7 M275 149 l22 10 M290 143 l21 9 M309 144 l22 7 M327 142 l16 10"/>
+<path d="M345 131 l20 8 M355 127 l21 11 M369 128 l20 13 M383 128 l20 14 M397 139 l19 10 M409 149 l18 10"/>
+<path d="M430 160 l21 11 M444 163 l21 12 M457 175 l20 15 M468 190 l18 11 M476 200 l21 11 M490 210 l22 10 M507 219 l18 11"/>
+</g>
+<g stroke="#211f1c" stroke-width="1.8">
+<path d="M255 168 l18 9 M293 153 l14 12 M321 151 l15 8 M378 130 l15 12 M411 146 l12 17 M454 168 l12 17 M489 211 l17 9"/>
+</g></g>
+<!-- The island is a solid geological actor; oblique grouped strokes change bearing across its clefts. -->
+<g id="natural-island-engraving" clip-path="url(#island-mass)" stroke-linecap="round" fill="none">
+<g stroke="#211f1b" stroke-width="1.18">
+<path d="M338 381 l15 -18 M340 390 l18 -19 M348 397 l21 -21 M356 403 l22 -24 M365 412 l20 -24 M374 418 l23 -23 M383 423 l19 -24"/>
+<path d="M383 337 l12 -17 M390 342 l14 -20 M398 339 l12 -19 M405 337 l15 -19 M416 333 l15 -21 M424 330 l18 -20 M437 331 l17 -18 M449 334 l19 -17"/>
+<path d="M464 350 l15 -13 M470 361 l15 -13 M476 372 l16 -13 M473 383 l18 -15 M463 395 l18 -17 M452 406 l17 -15 M440 415 l16 -13 M425 425 l16 -16"/>
+<path d="M385 366 l10 19 M398 356 l13 17 M411 351 l14 17 M427 349 l14 17 M439 353 l13 17 M449 361 l14 17 M456 371 l12 15"/>
+</g>
+<g stroke="#5a5145" stroke-width=".88">
+<path d="M339 375 l20 10 M348 364 l21 14 M358 359 l20 12 M371 353 l20 13 M382 348 l20 14 M393 340 l18 12 M407 337 l20 13"/>
+<path d="M392 324 l21 11 M405 316 l24 10 M415 311 l23 10 M430 303 l22 11 M443 308 l23 11 M451 315 l23 12 M461 325 l21 12"/>
+<path d="M401 386 l23 0 M409 395 l25 -1 M414 404 l22 -2 M427 411 l20 -8 M435 387 l25 -8 M450 380 l21 -5"/>
+</g>
+<g stroke="#171715" stroke-width="1.8">
+<path d="M352 375 l18 -15 M385 343 l18 11 M415 318 l21 8 M459 325 l15 13 M470 371 l12 -11 M414 405 l19 -5"/>
+</g></g>
+<!-- The southern shelf is made from a return in the stone, not a stand-alone rectangular bench. -->
+<g id="lower-stone-engraving" clip-path="url(#lower-mass)" stroke-linecap="round" fill="none">
+<g stroke="#22201d" stroke-width="1.17">
+<path d="M98 549 l-7 19 M113 548 l-7 18 M125 551 l-8 19 M138 549 l-10 17 M150 543 l-9 19 M162 545 l-9 16"/>
+<path d="M225 548 l-7 18 M240 544 l-8 19 M253 543 l-10 20 M266 544 l-8 22 M280 535 l-10 20 M295 530 l-10 20 M309 526 l-11 20"/>
+<path d="M336 519 l-12 18 M347 511 l-10 20 M359 505 l-8 23 M373 494 l-7 23 M386 489 l-6 20 M400 490 l-3 21 M414 497 l-5 21"/>
+<path d="M447 510 l-10 16 M463 510 l-12 20 M480 507 l-13 23 M496 498 l-12 20 M510 495 l-11 22 M525 486 l-14 20 M537 480 l-14 23 M550 479 l-16 19"/>
+</g>
+<g stroke="#635b51" stroke-width=".89">
+<path d="M104 565 l17 4 M114 562 l21 8 M132 560 l19 6 M148 563 l20 6 M235 560 l21 8 M247 558 l21 10 M259 554 l25 10 M283 552 l22 9"/>
+<path d="M322 533 l23 8 M338 524 l21 9 M351 518 l25 10 M368 513 l21 12 M387 512 l24 8 M401 518 l20 6"/>
+<path d="M444 519 l23 5 M460 514 l24 5 M474 516 l27 -1 M491 510 l26 -6 M513 507 l23 -10 M527 501 l26 -10"/>
+</g>
+<g stroke="#22201c" stroke-width="1.9">
+<path d="M262 550 l13 10 M333 523 l17 10 M364 502 l16 15 M403 504 l12 14 M478 510 l19 -7 M535 490 l16 -10"/>
+</g></g>
+<!-- No bench was accepted: the apparent ledge in the first ink version floated outside its rock. -->
+<g id="rock-tongue-engraving" clip-path="url(#middle-tongue)" fill="none" stroke-linecap="round">
+<g stroke="#26241f" stroke-width="1.1">
+<path d="M514 349 l15 14 M522 347 l18 16 M532 340 l18 19 M544 344 l16 19 M557 347 l17 20 M569 350 l17 17 M581 352 l16 18"/>
+<path d="M599 341 l-12 19 M608 334 l-13 19 M617 329 l-13 18 M631 315 l-13 24 M641 318 l-12 22 M650 326 l-13 21 M663 335 l-17 18"/>
+<path d="M536 383 l19 15 M544 398 l20 15 M554 405 l21 15 M564 419 l19 9 M580 420 l18 8 M599 414 l17 10"/>
+<path d="M590 383 l-8 17 M600 377 l-8 23 M609 369 l-8 24 M620 363 l-12 23 M629 356 l-11 22 M639 351 l-12 21 M650 343 l-11 22"/>
+</g>
+<g stroke="#5a5148" stroke-width=".91">
+<path d="M522 359 l21 -8 M529 370 l23 -12 M543 370 l25 -12 M554 378 l23 -12 M566 382 l24 -13 M575 392 l23 -11"/>
+<path d="M600 350 l21 7 M606 339 l23 9 M619 333 l21 10 M630 323 l23 12 M633 343 l20 12"/>
+<path d="M542 411 l22 -2 M549 420 l23 -4 M570 421 l23 -4 M591 416 l20 -10 M603 405 l23 -11 M615 389 l22 -13"/>
+</g>
+<g stroke="#151513" stroke-width="1.65"><path d="M524 354 l19 11 M556 357 l17 11 M602 338 l17 10 M634 334 l14 12 M562 404 l18 15 M603 408 l17 -10"/></g>
+</g>
+<!-- Architectural marks: unequal thresholds, a narrow stair, and a few worn flags. -->
+<g id="construction-and-threshold-marks" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M580 181 l-9 11 1 23 M733 172 l13 12 M754 299 l-12 -8 M640 531 l12 10 M656 545 l19 2" stroke="#7e786d" stroke-width=".95"/>
+<path d="M661 195 L678 195 M660 203 L682 203 M658 212 L678 212 M657 220 L680 220" stroke="#545049" stroke-width="1.15"/>
+<path d="M719 468 l19 0 M718 480 l19 0 M720 492 l17 0" stroke="#817a71" stroke-width="1"/>
+<path d="M772 368 L780 357 794 366 792 388 779 396 765 388 Z M774 370 L781 363 788 369 788 386 779 392 771 385Z" stroke="#38332e" stroke-width="1.6"/>
+<path d="M779 373 l6 -1 -1 8 M779 384 l5 0" stroke="#8a8177" stroke-width=".85"/>
+<path d="M653 307 l7 -6 M663 405 l9 1 M619 427 l12 0 M634 457 l10 10" stroke="#7f776c" stroke-width=".85"/>
+</g>
+<g id="faint-floor-evidence" fill="none" stroke="#a39b91" stroke-width=".72" stroke-linecap="round">
+<path d="M115 254 l12 -2 M190 252 l15 -2 M249 265 l9 4 M299 283 l13 -2 M405 262 l11 -2 M512 279 l12 3 M582 309 l12 -2 M682 347 l10 2 M732 407 l15 -2 M535 461 l11 -3 M329 478 l12 -3 M253 500 l8 3"/>
+</g>
+</svg>
