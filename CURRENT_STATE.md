@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-03 (experiment 075)
+Updated: 2026-12-03 (experiment 076)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot judges drawings, not activity. Existing hourly schedule and expiration unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges the drawings, not activity. Existing hourly schedule and expiration unchanged.
 
-## Current experiment: 075 | The Room Within the Stone Joint
+## Current experiment: 076 | The Landing Borrowed from the Hill
 
-**[VIEW EDITABLE SVG FRAGMENT](experiments/075-the-room-within-the-stone-joint/map.svg)** · [Whole-context view](experiments/075-the-room-within-the-stone-joint/whole-context.svg) · [Adversarial evaluation](experiments/075-the-room-within-the-stone-joint/EVALUATION.md)
+**[VIEW EDITABLE FULL SVG](experiments/076-the-landing-borrowed-from-the-hill/map.svg)** · [No-cove whole-map control](experiments/076-the-landing-borrowed-from-the-hill/no-cove-alternative.svg) · [Rejected descending fold](experiments/076-the-landing-borrowed-from-the-hill/rejected-rock-fold.svg) · [Adversarial evaluation](experiments/076-the-landing-borrowed-from-the-hill/EVALUATION.md)
 
-**What changed:** Designed and actually inspected several nearly rectangular stone-cell alternatives, as well as two different ink treatments. Instead of letting the cove wall double as the main corridor edge (the serious defect of 074), the retained drawing separates the chamber's floor from the outer gallery with visibly thick stone. A narrow turned entrance and a shallow seat along the north wall remain connected to the sanctuary's western masonry.
+**What changed:** Broke from the 065–075 appended side-cell sequence. Drew three full-map alternatives rooted in 041: a natural chamber without any dedicated cove; a resting shelf carved into the existing middle chamber, with connected rock shoulder and masonry return; and a much deeper northern rock fold creating an eastern pocket. Rendered and visually compared them. Also tested much denser engraving and revised the retained shelf at enlarged scale after its rock shoulder was visibly disconnected.
 
-**What failed:** The room still reads as an inserted box or altar chamber; the hatching becomes fences, grills and crosses. The black-shadow alternative looked like arbitrary objects in a strip and was rejected. The whole-context view remains compositionally weaker than 041. No promotion.
+**What failed:** Neither the unappointed chamber nor the integrated shelf forms a genuinely alive resting place. The shelf remains a canoe-like glyph on the south wall. The radical rock fold looked like a dangling claw and made a cramped secondary pocket. Added dense crosshatching produced rectangular lattices, not geological mass. The whole sanctuary remains over-dominant. All versions **inferior to 041 as finished compositions**; no promotion.
 
-**Dyson Logos lens:** some improvement in the rock/void distinction, not the geological ink craft. **Christopher Alexander lens:** a stronger threshold and enclosing stone, but no convincing center within the whole. Neither artist personally assessed the work.
+**Dyson Logos lens:** Better open legibility than the cell lineage, but still smooth roof silhouettes and sparse comb-like hatching. **Christopher Alexander lens:** Returning the question to the main chamber is sounder than an annex; however the shelf is an object rather than a protected nested center. Neither artist personally evaluated the work.
 
-**Comparators:** Freshly rendered and inspected structure-only extracts from the actual 041/042 drawings, plus 074's exact close and whole source. Full fine ink for 041/042 was not freshly rendered. **041 remains the strongest complete composition, 042 the branching foil.**
+**Comparators:** Inspected 075's exact rendered fragment; fresh **structure-only** renders of 041 and 042 and their actual source shapes (not their complete original fine ink); original Logos maps *Hive in Carver's Cave*, *Travellers Caves*, and *Index Card Dungeon: Caves 1*. **041 stays the strongest whole-map drawing; 042 stays the better branching foil.** The experiment 076 SVG's committed blob matches the exact drawing rendered and inspected.
 
-**Next:** Break the 065–075 lineage. Return to 041's broad chamber and test, in uninked whole-map drawings, both an integrated sheltered place and **no special cove at all**. Only then reconsider ink. If both fail, the experiment is evidence that the premise needs replacing, not a mandate for more paths.
+**Next:** Stop placing a seat within an already decided outline. Draw two **new whole-map void-and-stone compositions** in which a protected resting place is formed by an inside turn jointly bounded by rock and sanctuary masonry, before drawing any bench. Reconsider the too-regular sanctuary silhouette. In parallel, test one genuinely localized, dense, irregular ink wedge at the natural/built joint, not a pattern of extra lines. Judge directly against 041; do not automatically promote.
 
 ## Retained comparators
 
@@ -55,3 +55,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 
 
 - [075 | small room genuinely inside the stone joint, still an unsuccessful fragment](experiments/075-the-room-within-the-stone-joint/map.svg)
+
+- [076 | whole-composition no-cove and integrated-ledge alternatives; radical fold rejected, no promotion](experiments/076-the-landing-borrowed-from-the-hill/map.svg)
