@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1080" viewBox="0 0 1100 720">
+<title>073 C | The Place in the Turn - Silhouette</title>
+<desc>A different spatial hypothesis: resting court as a naturally sheltered enlargement in the bent approach itself, not an appended chamber. Two independent sanctuary routes.</desc>
+<rect width="1100" height="720" fill="white"/>
+<g id="rock-outlines" fill="none" stroke="#23211e" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+<!-- upper cliff bends down into the place, then opens along the sanctuary bluff -->
+<path d="M19 182 Q46 178 70 184 L91 180 119 184 Q143 173 166 178 L190 172 219 181 241 173 Q270 180 291 171 L314 171 335 168 Q357 161 373 163 L392 155 Q409 161 427 159 L446 164 458 156 475 164 491 171 508 186 521 191 535 211 555 219 573 242 589 259 606 271 615 287 Q634 289 645 306 L662 309 677 302 691 309 711 300 732 282 749 260 766 247 787 240 812 239 832 232 854 234 877 226 920 230"/>
+<!-- lower edge of upper route, with bent itinerary around a sheltered seat in solid rock -->
+<path d="M19 321 L54 318 Q75 330 101 323 L134 326 164 322 194 329 224 326 250 337 280 339 304 351 324 357 345 375 362 388 382 409 405 421 423 443 Q445 460 456 480 L484 490 509 511 532 516 546 528 573 531 592 527 606 513 622 512 638 494 655 480 669 456 685 436 697 408 716 391 731 373 751 359 764 347 785 340 812 327 832 326 852 318 877 320 920 315"/>
+<!-- lower gallery northern edge independent of the seat bank -->
+<path d="M19 558 L50 555 78 562 106 558 136 566 166 560 193 571 220 565 250 575 284 573 313 582 341 586 368 582 393 584 419 599 444 603 470 610 496 622 526 628 552 629 582 625 607 630 639 619 669 618 701 608 729 605 753 600 782 598 812 589 849 586 879 577 920 579"/>
+<path d="M19 656 Q47 651 72 660 L104 654 134 661 163 655 195 662 223 654 253 664 286 655 318 663 351 657 383 663 413 655 446 662 480 657 512 665 545 657 577 665 607 660 637 667 671 659 702 662 734 656 770 664 805 657 838 663 869 654 896 657 920 658"/>
+</g>
+<g id="seat-carved-into-bank" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M543 525 L558 512 589 511 616 501 636 491 M558 526 L588 526 606 519" stroke="#292723" stroke-width="2"/>
+<path d="M553 537 L574 547 603 545 629 527 635 496 M555 537 L557 548 M574 547 L575 558 M603 545 L604 554" stroke="#686157" stroke-width="1"/>
+</g>
+<g id="masonry" stroke="#1a1917" stroke-width="5.2" fill="none" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M920 230 L920 138 942 121 1085 121 M920 315 L920 579 M920 658 L920 707"/>
+<path d="M920 418 L993 418 M1032 418 L1098 418 M920 579 L989 579 M1030 579 L1098 579"/>
+<path d="M1004 121 L1004 184 M1004 226 L1004 276 M1004 318 L1004 418 M1004 418 L1004 483 M1004 522 L1004 579"/>
+</g>
+</svg>
