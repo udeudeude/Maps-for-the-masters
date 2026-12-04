@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 083)
+Updated: 2026-12-04 (experiment 084)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges better visible drawings, never additional code or commit counts. The existing hourly schedule and expiration remain unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The pilot judges better drawings, not additional code, strokes, or commits. The existing hourly schedule and expiration remain unchanged.
 
-## Current experiment: 083 | The Quarried Listening Corner
+## Current experiment: 084 | The Lip at the Western Threshold
 
-**[VIEW RETAINED EDITABLE SVG FRAGMENT](experiments/083-the-quarried-listening-corner/map.svg)** · [Adversarial evaluation](experiments/083-the-quarried-listening-corner/EVALUATION.md) · [Two uninked proposals](experiments/083-the-quarried-listening-corner/wall-assisted-outline.svg) / [independent retreat](experiments/083-the-quarried-listening-corner/rock-alone-outline.svg) · [Rejected stone return](experiments/083-the-quarried-listening-corner/rejected-inner-rock-tongue.svg)
+**[VIEW EDITABLE CLOSE-SCALE SVG](experiments/084-the-lip-at-the-western-threshold/map.svg)** · [Whole-map structural context](experiments/084-the-lip-at-the-western-threshold/whole-context-outline.svg) · [Adversarial evaluation](experiments/084-the-lip-at-the-western-threshold/EVALUATION.md)
 
-**What changed:** Drew two original near-square chamber hypotheses with a natural carved seat, one borrowing shelter from the sanctuary wall and one isolated from it. Rendered both before engraving. Developed the wall-assisted version: materially narrowed the connecting approach into a dogleg that meets the masonry doorway, connected the back-wall shelf to the carved rock, removed decorative floating exterior rock outlines, and hand-composed uneven, interwoven short-stroke hatch fields. Inspected the rendered first and revised ink passes. Tested an inner rock spur and rejected its intrusive tooth-like silhouette. Inspected the exact retained SVG at full size.
+**What changed:** Returned from 083's detached capsule to the east end of 041's existing central natural chamber. Drew and rendered competing inset-bay, open-terrace, and sanctuary-wall-joint outlines. Rejected a tooth-like bay and exposed terrace. Retained a small stone lip carved in 041's rising bank beside the western sanctuary doorway, preserving both upper and lower approaches. Drew and inspected several hatch versions, rejecting the crossed grilles and black diamonds. The retained editable fragment tests adjacent bundles of short strokes rather than superposed lattices.
 
-**What failed:** Despite shortening the chamber, its white center still looks like an overinflated pocket. The bench is more securely joined to the geological wall but still lacks human scale. Ink is now less gridded than 082, yet looks like radial eyelashes along an outline, not substantial stone. The independent shelter hypothesis was geometrically different but perceptually too similar. The inner stone return became a distracting protrusion rather than a protective spatial center.
+**What failed:** The bundles still look like separated fabric stripes, not integrated rock mass. The carved lip does not define an inhabitable resting center; the masonry wall provides juxtaposition but no convincing reciprocal enclosure. The contextual outline shows the location in 041 but is not a whole-map fine-ink successor. **084 is NOT promoted.**
 
-**Dyson Logos lens:** Better attached, legible threshold and some improved short-cut interleaving; weak mass, sparse planar hatching, too much exposed blank stone. **Christopher Alexander lens:** The doorway, returning passage, chamber and carved shelf form a hierarchy, but the large inner void is not positive, inhabited space. Neither artist personally evaluated the work.
+**Dyson Logos lens:** Better material-side placement than 083's radial lashes, but the hatching consists of conspicuous separate motifs. **Christopher Alexander lens:** Reusing the chamber and both approaches improves the premise, but the ledge remains a border detail rather than a protected spatial center. Neither artist has personally judged the drawing.
 
-**Comparison:** Opened the exact 082 drawing; extracted the original structural contours and sanctuary wall strokes from 041 and 042 and rendered those reduced previews. This comparison is genuine for spatial structure, not a complete fresh comparison of their fine engraving. Against their whole-map architecture, 083 cannot yet be inserted without damaging the strong dual approaches. **041 remains the strongest complete composition; 042 the stronger branching alternative. 083 is NOT promoted.**
+**Comparison:** Inspected the exact 083 artwork. Opened original 041 and 042 sources and rendered fresh structural-only comparisons, not complete original fine ink. **041 remains the strongest whole-map incumbent; 042 the branching alternative.**
 
-**Next design move:** Instead of attaching another separate resting capsule, redraw an inhabitable ledge within 041's already existing natural chamber and long rock transition, preserving both approaches. Separately, study one small wedge of crosshatched stone from original Dyson maps, concentrating on overlapping clustered masses rather than radial fringe marks.
+**Next design move:** Draw one small rock mass as contiguous dark stone with irregular white cuts, rather than disconnected stripe bundles. Separately test the narrowing between existing roof and rising bank as the center, with no drawn bench.
 
 ## Retained comparators
 
@@ -67,3 +67,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 
 - [082 | compact tangential-entry shelter with faceted rock ink, still unpromoted](experiments/082-the-inward-facing-room-beyond-the-sill/map.svg)
 - [083 | a narrower entrance and woven short-cut engraving, but still an inflated resting pocket; not promoted](experiments/083-the-quarried-listening-corner/map.svg)
+
+- [084 | western threshold ledge and adjacent-bundle engraving diagnostic, not promoted](experiments/084-the-lip-at-the-western-threshold/map.svg)

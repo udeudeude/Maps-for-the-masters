@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="973" height="1001" viewBox="515 262 139 143"><title>084 | The stone ledge at the western threshold, close engraving study</title><desc>Original editable pen-and-ink study redrawing the natural stone ledge and western sanctuary masonry as one spatial joint. Short, differently inclined hatch fields collected into geological wedges, not line fringes.</desc><rect x="505" y="250" width="150" height="180" fill="white"/>
+<!-- The stony bank has mass: the dark areas are entirely on its material side. -->
+<!-- Hand-composed mutually adjacent hatch families. Their cuts alternate by geological plane; they are not drawn as superposed grids. -->
+<g id="bank-engravings" fill="none" stroke-linecap="square">
+<g id="shelf-strata"> 
+ <path d="M543 348 l7 -9 M546 351 l7 -9 M550 352 l7 -9 M554 352 l6 -8" stroke="#211f1b" stroke-width="1.05"/>
+ <path d="M563 338 l8 6 M565 336 l9 7 M569 336 l8 8 M572 337 l7 6" stroke="#292621" stroke-width="1.0"/>
+ <path d="M580 346 l7 -9 M584 349 l7 -10 M588 348 l6 -9" stroke="#191817" stroke-width="1.17"/>
+ <path d="M550 359 l8 6 M553 356 l8 7 M557 357 l7 7 M561 359 l6 6" stroke="#28251f" stroke-width="1.03"/>
+ <path d="M571 367 l8 -10 M574 369 l9 -11 M578 369 l8 -10 M582 368 l6 -8" stroke="#1f1d1a" stroke-width=".95"/>
+ <path d="M585 355 l7 5 M587 353 l8 6 M591 353 l7 6" stroke="#3c362e" stroke-width=".73"/>
+</g>
+<g id="turning-rock-plates">
+ <path d="M587 366 l8 7 M589 364 l9 8 M593 364 l8 7 M597 364 l7 6" stroke="#27231e" stroke-width="1.08"/>
+ <path d="M606 385 l7 -10 M609 387 l7 -9 M612 390 l6 -9" stroke="#1f1c19" stroke-width="1.12"/>
+ <path d="M588 394 l8 -9 M591 395 l9 -11 M595 397 l8 -9 M599 394 l6 -8" stroke="#27221d" stroke-width="1.03"/>
+ <path d="M601 400 l8 7 M603 397 l9 8 M607 396 l8 7 M610 397 l7 6" stroke="#22201c" stroke-width="1.0"/>
+ <path d="M591 418 l9 -9 M593 421 l10 -10 M598 422 l8 -8 M602 423 l8 -8" stroke="#22201c" stroke-width="1.1"/>
+ <path d="M608 416 l7 6 M611 415 l6 6 M615 415 l4 6" stroke="#423d36" stroke-width=".86"/>
+</g>
+<g id="bedded-rock-plates">
+ <path d="M513 394 l7 -10 M517 396 l8 -11 M521 399 l8 -10 M524 400 l8 -10" stroke="#2b2822" stroke-width="1.02"/>
+ <path d="M533 394 l8 6 M535 392 l8 6 M538 392 l8 7 M542 393 l7 6" stroke="#2e2a23" stroke-width=".97"/>
+ <path d="M551 401 l7 -10 M555 403 l8 -11 M559 404 l8 -10" stroke="#29241f" stroke-width="1.04"/>
+ <path d="M524 410 l8 6 M526 408 l9 7 M529 407 l8 7 M532 408 l9 7" stroke="#3b332a" stroke-width=".89"/>
+ <path d="M541 422 l7 -10 M544 423 l7 -10 M548 424 l7 -9 M552 424 l6 -8" stroke="#22201b" stroke-width="1.08"/>
+ <path d="M560 416 l8 7 M562 414 l9 8 M565 413 l8 7 M569 414 l7 6" stroke="#322d26" stroke-width=".89"/>
+</g>
+<!-- Small separate incision groups create a receding tone, not a giant mesh. -->
+<g id="minor-rock-flecks" stroke="#49453e" stroke-width=".67">
+ <path d="M533 373 l5 -5 M539 379 l6 -5 M560 379 l7 3 M572 382 l5 -7 M579 393 l5 2"/>
+ <path d="M515 406 l6 3 M528 425 l7 2 M573 425 l8 -3 M583 410 l4 -5 M611 355 l3 3"/>
+</g>
+</g>
+<g id="dark-knapped-edge" fill="#24211d">
+ <path d="M539 331 l7 -5 -3 8 -6 4 Z M556 318 l7 -2 -5 5 -7 1 Z M582 316 l7 -8 -3 9 -5 5 Z"/>
+ <path d="M603 291 l7 3 -3 5 -6 -5 Z"/>
+</g>
+<g id="close-cut-lamination" fill="none" stroke="#292720" stroke-width=".83" stroke-linecap="round">
+<path d="M544 343 l5 -6 M546 345 l6 -7 M551 347 l7 -8 M557 349 l6 -6 M567 343 l5 -6 M570 345 l6 -7 M573 349 l6 -7"/>
+<path d="M583 342 l6 -8 M585 345 l7 -8 M591 343 l5 -6 M595 349 l6 -8 M598 353 l7 -7"/>
+<path d="M548 347 l5 3 M558 346 l6 3 M569 348 l5 3 M585 349 l5 4 M592 352 l7 3" stroke="#38352d" stroke-width=".7"/>
+<path d="M585 369 l6 6 M587 372 l5 6 M598 377 l5 4 M607 384 l5 5"/>
+</g>
+<!-- Main contour and a chiseled ledge follow 041's native rising bank, no additional pod. -->
+<g id="stone-face-and-carved-seat" fill="none" stroke="#191817" stroke-linecap="round" stroke-linejoin="round">
+<path d="M508 376 Q521 361 531 344 L541 329 Q544 319 551 315 L562 316 573 315 584 311 602 292" stroke-width="2.7"/>
+<path d="M542 333 Q547 330 553 330 M560 329 l8 1 M573 327 l7 -3" stroke="#48443d" stroke-width=".75"/>
+<path d="M542 335 l4 -1 M551 333 l6 1 M575 332 l7 -4" stroke-width=".7"/>
+<path d="M523 363 l3 -4 7 1 M514 381 l-7 5 M599 289 l5 -5" stroke="#5a554a" stroke-width=".72"/>
+</g>
+<!-- Crude masonry, subtly different from naturally folded edges. A real turning opening. -->
+<g id="sanctuary-west-wall" fill="none" stroke="#181818" stroke-linejoin="miter" stroke-linecap="square">
+<path d="M603 247 L603 251 M603 278 L609 287 618 299 618 363 608 379 608 430" stroke-width="4.1"/>
+<path d="M622 310 l0 11 M625 350 l0 8" stroke-width=".7"/>
+<path d="M604 277 l-8 -1 M603 249 l-8 -1" stroke-width=".8"/>
+<path d="M618 309 L655 309 M618 430 L655 430" stroke-width="3.6"/>
+</g>
+<!-- Two tiny floor stones, not an inserted bench object. -->
+<g id="floor-stones" fill="none" stroke="#55524c" stroke-width=".65" stroke-linejoin="round">
+<path d="M555 279 l2 -1 3 1 -1 2 -3 0 Z M580 273 l2 -1 3 1 -1 2 -3 0 Z"/>
+<path d="M545 292 l3 -1 3 1 M572 294 l5 -2" stroke-width=".5"/>
+</g>
+</svg>
