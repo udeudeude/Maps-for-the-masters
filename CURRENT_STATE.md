@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 087)
+Updated: 2026-12-04 (experiment 088)
 
 **Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges better drawings, not code, commits or stroke count. The existing hourly schedule and expiration are unchanged.
 
-## Current experiment: 087 | The Ledge Below the Western Door
+## Current experiment: 088 | The Bay Behind the Paired Rock Shoulders
 
-**[VIEW EDITABLE SVG](experiments/087-the-ledger-below-the-western-door/map.svg)** · [Uninked doorway study](experiments/087-the-ledger-below-the-western-door/uninked-threshold.svg) · [Adversarial evaluation](experiments/087-the-ledger-below-the-western-door/EVALUATION.md)
+**[VIEW EDITABLE SVG](experiments/088-the-bay-behind-paired-shoulders/map.svg)** · [Adversarial evaluation](experiments/088-the-bay-behind-paired-shoulders/EVALUATION.md)
 
-**What changed:** Read the actual 086 drawing, current state, Decision 0003 and evaluation; inspected original Dyson Logos cave drawings and freshly rendered structural comparisons from 041 and 042. Tried a series of independent hollows and rock-shoulder compositions. Instead of another pointed hollow, moved the sanctuary's west entrance about 20 drawing units north and explored a natural ledge below the crossing. Drew eight localized fields of individually editable pen cuts and rendered and inspected the exact SVG now committed.
+**What changed:** Read the prior state, design decision and 087 evaluation; inspected the actual latest rendered drawing, fresh structural reconstructions of 041 and 042 from their SVGs, and original Dyson Logos cave maps. Tried several complete-map arrangements of a resting cove deeper within 041's main chamber. The inflated roof bulb, eye-like cove, shallow ledge, and tooth-shaped southern screen failed visibly. Moved to a larger inked fragment containing both rock shoulders, a turned approach, an attached stone ledge, and the western sanctuary wall. Drew and inspected three revisions. The retained version gives the lower bluff a broader, blunter profile and concentrates short pen cuts at rock folds.
 
-**What failed:** The new layout still has no inhabitable three-sided rest center. The patchwork hatching resembles torn textiles or grilles instead of contiguous stone. Several alternative hollows became bulbs, teeth, or keyholes. At whole-map scale 041's original branching and natural chamber remain stronger than the attempted sanctuary joint. **087 is a rejected visual diagnostic; do not promote.**
+**What failed:** The cove is still not an inhabitable sheltered center. Its ledge looks like an ornamental arc, its floor is open to the main route, and the hatching still resembles sparsely laid combs rather than dense geological ink. The wider passage is not fixed by extra strokes. **088 is an unpromoted focused study, not a replacement for 041.**
 
-**Dyson Logos lens:** The ink is closer to contours but its repetitive intersections do not convincingly carve geological planes. **Christopher Alexander lens:** Moving the doorway does not produce an inward-facing resting center; the chamber floor is still exposed circulation. Neither artist personally judged the artwork.
+**Dyson Logos lens:** Some improvement in local stroke scale and location; not a convincing dark stone body, geological variety or exploratory map. **Christopher Alexander lens:** A better-defined bluff and bend, but no sufficiently independent upper place with its own protected floor. Neither artist personally judged the artwork.
 
-**Comparators:** 041 retains the strongest complete composition and 042 the more exploratory branching. Fresh structural views were used for comparison, not the complete fine engraved renderings.
+**Comparators:** 041 remains the strongest whole-map composition. 042 retains the more promising branching. Both were re-inspected as structural renderings rather than full fine-ink drawings.
 
-**Next:** Stop trying to turn the sanctuary's west-door vestibule into a quiet place. Test the resting place deeper inside 041's larger chamber, with a distinct turned threshold and enclosure carved out of the existing rock mass. Judge a whole-map drawing before any hatching. If its empty space does not work, reject it without adding decorative ink.
+**Next:** Draw a two-level chamber as **two positive floor spaces**, a lower route continuing to the sanctuary and a higher resting terrace protected behind a broad stone screen. Connect them with a short side-entered stair or rough steps. Begin at whole-map scale in pure outline and reject immediately if the secondary space has no life. Alternative: accept that the map needs no separate rest space.
 
 ## Retained comparators
 
@@ -72,3 +72,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [085 | dark undercut and western wall joint; ink and rest-center still unsuccessful; not promoted](experiments/085-the-dark-stone-at-the-western-turn/map.svg)
 - [086 | shorter near-edge ink, the open resting center still fails; not promoted](experiments/086-the-listening-shelf-in-the-stone/map.svg)
 - [087 | north-shifted western doorway and concentrated hatch fields, but no protected resting center; not promoted](experiments/087-the-ledger-below-the-western-door/map.svg)
+
+- [088 | paired shoulders and a broader bluff: focused design diagnostic, not promoted](experiments/088-the-bay-behind-paired-shoulders/map.svg)
