@@ -1,22 +1,24 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 092)
+Updated: 2026-12-04 (experiment 093)
 
 **Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges visible drawings and discernment, not commits or stroke counts. Preserve the existing hourly schedule and expiration.
 
-## Current experiment: 092 | The Stone Bearing at the Western Door
+## Current experiment: 093 | The Western Door Rooted in Stone
 
-**[VIEW EDITABLE SVG](experiments/092-the-stone-bearing-at-the-western-door/map.svg)** · [Adversarial evaluation](experiments/092-the-stone-bearing-at-the-western-door/EVALUATION.md) · [Rejected black apron](experiments/092-the-stone-bearing-at-the-western-door/rejected-black-apron.svg)
+**[VIEW EDITABLE SVG](experiments/093-the-western-door-rooted-in-stone/map.svg)** · [Adversarial evaluation](experiments/093-the-western-door-rooted-in-stone/EVALUATION.md)
 
-**What changed:** Opened 091 at whole-map and joint scale, studied original Dyson references, and drew three opposing engraving hypotheses for the cove and western sanctuary wall. Retained an interrupted, three-plane stone treatment with localized dark wedges; slightly reshaped the eastern shoulder contour. The black rock apron and even woven stripe were rejected after inspecting their renders.
+**What changed:** Read the governing files, examined 092's exact SVG source and retained raster image, consulted 041/042's original SVGs and Dyson Logos cave maps. Drew and inspected five original joint sketches. Retained a closer-scale fragment (C) where rock shoulders, threshold grit, low ledge and quarried masonry are addressed together. Tested a radical rock-finger incursion (D) and extended hatch masses (E); rejected both.
 
-**What failed:** These remain marks applied to an insufficiently specific smooth ramp. The black apron resembled a railroad embankment, and the woven trial an engraved plank. The retained variation is less repetitive, but the western sanctuary remains generic and its rock-to-masonry contact lacks a compelling threshold. It is not an improved complete map.
+**What failed:** The cove remains a scallop in an enormous exposed passage; the shelf is a curved graphic mark, not an inhabitable place. The sanctuary remains a generic box. The lower rock turn joins masonry without a strong intervening spatial center. D produced a claw-like stone obstacle; E produced grille-like crosshatching and black spears. Substantial additional ink made the result worse. No promotion.
 
-**Two lenses:** Dyson Logos: a few sounder dark creases but no persuasive geological mass or finely controlled hatch rhythm. Christopher Alexander: the existing two-route chamber retains wholeness, yet the joint still offers no protected, inhabitable center. Neither artist personally evaluated the work.
+**Two lenses:** Dyson Logos: the dark lower crease helps slightly, but most stone remains a smooth contour plus comb marks, lacking the weight, variety and mystery of the originals. Christopher Alexander: the shelf and entrance are not mutually supportive nested centers; the floor is not sheltered and the sanctuary does not grow naturally from the cave. Neither artist personally evaluated this work.
 
-**Comparators:** 041 remains incumbent; 042 retains stronger branching. Their original SVG geometry was read; their very large full fine-ink drawings were not freshly rendered this session. The 091 drawing and 092 alternatives were actually rendered and scrutinized. **No promotion.**
+**Comparators:** **041 still the strongest complete drawing**, **042 still a branching foil**. Their SVG source contours were revisited, but their full dense fine-ink versions were not freshly rendered. 092 was revisited as a retained rendered image; 093 was rendered and inspected at normal and enlarged scales. The exact Git blob SHA for the committed 093 artwork was matched to the local SVG that was rendered.
 
-**Next:** Stop altering surface engraving over a generic contour. Draw a new small joint *from its floor and stone masses together*, making the rock face, open threshold and masonry mutually dependent. Do not assume a designated resting niche is needed.
+**Methodological diagnosis:** Eleven unsuccessful local refinements through 083–093 are evidence that this procedure is not yielding the pilot's desired improvement. Continuing to add detailed hatches and tiny ledges would be documentation masquerading as design.
+
+**Next:** Return to 041's **whole-map negative space** and make two genuinely different uninked silhouettes of arrival, enclosure, and the sanctuary's location before drawing ledges or hatching. Keep 041 and 042 untouched. If the silhouettes still show a box attached to three horizontal stone bands, reject them before ornamentation.
 
 ## Retained comparators
 
@@ -82,3 +84,4 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [091 | existing chamber reinterpreted without forced ledge; improved stone-directed hatch, still no promotion](experiments/091-the-resting-fold-without-another-room/map.svg)
 
 - [092 | selective dark-bearing ink and altered eastern shoulder, still unpromoted](experiments/092-the-stone-bearing-at-the-western-door/map.svg)
+- [093 | whole stone-and-wall joint fragment with rejected over-ink and rock finger, still unpromoted](experiments/093-the-western-door-rooted-in-stone/map.svg)
