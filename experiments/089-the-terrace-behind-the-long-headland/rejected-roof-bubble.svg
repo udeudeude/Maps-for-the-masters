@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="975" viewBox="0 0 1000 650">
+<title>089 A - The high terrace behind the transverse screen</title><rect width="1000" height="650" fill="white"/>
+<g fill="none" stroke="#171715" stroke-linejoin="round" stroke-linecap="round">
+<!-- west approach with an excavated upper shelf and sanctuary-facing eastern shoulder -->
+<path stroke-width="2.8" d="M28 220 L51 218 72 214 91 218 111 214 135 216 157 212 179 217 Q201 212 223 218 L247 220 261 213 279 205 299 199 315 186 326 170 325 157 338 140 358 135 377 140 397 130 420 135 438 128 455 139 472 139 485 150 497 153 505 171 502 185 492 200 502 211 511 231 516 244 530 248 536 263 548 271 567 270 Q585 279 604 293"/>
+<!-- upper terrace southeasterly edge, low carved parapet -->
+<path stroke-width="2.0" d="M384 237 Q404 231 426 239 Q449 239 468 233 L482 237 Q489 237 495 230"/>
+<path stroke-width="1.1" stroke="#888178" d="M386 229 Q421 225 449 230 L475 225"/>
+<!-- high terrace west wall by steps, opening and side turn -->
+<path stroke-width="2.2" d="M325 157 Q317 175 323 196 L332 209 Q337 218 330 229 L327 238"/>
+<path stroke-width="2.4" d="M327 238 Q326 250 337 261"/>
+<path stroke-width="1.2" d="M334 247 l21 5 M338 255 l24 4 M341 263 l23 3"/>
+<!-- open lower floor main route -->
+<path stroke-width="2.7" d="M28 352 Q75 349 112 351 L140 346 161 351 Q186 345 209 352 L233 348 Q247 354 259 367 L273 387 291 405 Q319 421 345 427 Q366 432 383 438 Q410 450 432 442 Q451 437 465 422 Q480 401 492 379 Q506 357 522 354 L552 351 Q575 348 604 354"/>
+<!-- the lower route and crooked split -->
+<path stroke-width="2.6" d="M28 518 Q86 511 125 511 L169 509 196 516 219 516 245 511 Q263 495 283 483 L304 463 321 456 Q343 453 366 461 Q392 468 416 472 L456 475 481 471 Q503 468 533 473 L604 469"/>
+<path stroke-width="2.5" d="M239 351 L244 364 240 378 253 391 248 407 267 421 263 434 275 450 272 470 284 483"/>
+<path stroke-width="2.5" d="M267 354 L278 366 276 382 291 392 291 410 306 425 303 444 321 456"/>
+<!-- western sanctuary masonry with 2 entries and nested wings -->
+<g stroke-width="5" stroke-linejoin="miter">
+<path d="M624 289 L624 182 L641 170 765 170 779 182 923 182 M624 367 L624 442 611 459 611 486 M611 519 L611 562 L928 562"/>
+<path d="M767 172 L767 227 M767 256 L767 289 M778 182 L778 240 M778 266 L778 289"/>
+<path d="M624 377 L697 377 708 390 708 445 M708 473 L708 561"/>
+<path d="M708 410 L766 410 M791 410 L924 410 M845 410 L845 563"/>
+<path d="M624 303 L699 303 M727 303 L925 303 M924 182 L924 563"/>
+</g>
+<path stroke-width="2.0" d="M623 289 l-17 10 15 10 -14 13 14 13 -13 12 16 20"/>
+</g>
+</svg>
