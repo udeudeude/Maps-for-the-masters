@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 090)
+Updated: 2026-12-04 (experiment 091)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges better drawings, not code, commits or stroke count. The existing hourly schedule and expiration are unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot judges visible drawings, not commits, code, or stroke counts. Preserve the existing hourly schedule and expiration.
 
-## Current experiment: 090 | The Hollow Within the Middle Bank
+## Current experiment: 091 | The Resting Fold Without Another Room
 
-**[VIEW EDITABLE SVG](experiments/090-the-hollow-within-the-middle-bank/map.svg)** · [Adversarial evaluation](experiments/090-the-hollow-within-the-middle-bank/EVALUATION.md)
+**[VIEW EDITABLE SVG](experiments/091-the-resting-fold-without-another-room/map.svg)** · [Adversarial evaluation](experiments/091-the-resting-fold-without-another-room/EVALUATION.md) · [Rejected designated ledge](experiments/091-the-resting-fold-without-another-room/rejected-designated-ledge.svg)
 
-**What changed:** Inspected 089's verified exact SVG rendering; read 041/042 source paths and original Dyson Logos cave maps. Drew and rendered a cup-in-the-bank, a no-refuge foil, two fissure-entered rooms, and inked revisions. Retained the simpler off-axis fissure room as an editable whole-map spatial diagnostic, not a finished composition.
+**What changed:** Drew and visually inspected whole-map alternatives that restore the existing natural cavern's generous concave bank instead of excavating another tiny resting room. Revised the roof and bank engraving and tested a deliberately indicated seat against an unmarked natural floor. Retained the no-designated-ledge version as the cleaner spatial diagnostic.
 
-**What failed:** The resting room is a small burrow, not a protected center. A longer approach became a tube; near-wall hatch trials became thick crossed sticks or disconnected scratches. The ink treatments were rejected rather than rationalized. The retained 090 diagram is uninked deliberately.
+**What failed:** The ledge looked like an isolated calligraphic mark, not a protected place; it was rejected. Sparse hatch lines were found to have been pointed *out of* the middle-bank rock and clipped into eyelashes. The revised strokes finally enter the stone and form a darker braid, but are still too evenly spaced and too regular. The broad chamber and sanctuary are still too schematic for a superior complete drawing.
 
-**Dyson Logos lens:** No ink progress over 041; sparse or mechanical engraved stone is worse than well-composed white space. **Christopher Alexander lens:** Entering sideways from a fissure separates rest from sanctuary traffic but does not create a convincing nested resting center. Neither artist personally assessed the work.
+**Dyson Logos lens:** A genuine small improvement in how middle-bank strokes occupy solid rock, but barbed-wire roof and railroad/comb-like lower fields remain well below the cartographic craft of his references. **Christopher Alexander lens:** Omitting the forced niche gives the original chamber stronger wholeness and avoids another dead end, but does not create a sufficiently differentiated, inhabitable center. Neither artist personally assessed the work.
 
-**Comparators:** 041 remains the strongest whole-map composition; 042 remains the branching alternative. Their original SVG source contours were reviewed, but their complete fine engraving was not freshly rendered.
+**Comparators:** 041 remains the strongest whole-map composition; 042 retains the stronger branching. Original source contours of both were re-examined, but their full fine engraving was not freshly rendered. The rendered 090 was inspected. Do not promote 091.
 
-**Next:** Test a resting *condition* within 041's existing natural chamber, not a detached new room. Explore no dedicated resting niche if that is visually stronger. Preserve the incumbents unchanged.
+**Next:** A genuine drawing study of *one* stone/masonry joint at final scale, creating woven and interrupted ink masses instead of regularly spaced hatch ticks; judge it against a real 041 crop and Dyson references. Keep open the possibility that no designated resting niche belongs in this map.
 
 ## Retained comparators
 
@@ -78,3 +78,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [089 | side terrace behind rock headland, two floors not enough to create refuge; unpromoted](experiments/089-the-terrace-behind-the-long-headland/map.svg)
 
 - [090 | off-axis fissure refuge: uninked spatial diagnostic, not promoted](experiments/090-the-hollow-within-the-middle-bank/map.svg)
+
+- [091 | existing chamber reinterpreted without forced ledge; improved stone-directed hatch, still no promotion](experiments/091-the-resting-fold-without-another-room/map.svg)
