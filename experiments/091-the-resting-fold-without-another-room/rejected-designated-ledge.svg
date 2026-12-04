@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1000 650">
+<title>091 | The Resting Fold without Another Room</title>
+<desc>Original editable pen-and-ink cartographic drawing. A natural amphitheatre within the existing two-route cave becomes a resting condition rather than a new dead end. The cove and western sanctuary wall are drawn as a single stone-and-architecture threshold.</desc>
+<rect width="1000" height="650" fill="white"/>
+<defs>
+ <clipPath id="roof"><path d="M24 208 L49 208 64 205 80 207 Q95 199 111 201 L126 198 144 201 Q157 194 173 199 L194 199 209 201 226 204 240 210 254 215 Q270 232 287 232 L303 230 319 227 Q340 218 357 208 L374 199 390 192 403 181 Q421 172 435 164 L449 156 Q463 154 474 160 L493 161 505 170 Q514 181 517 187 L533 191 541 204 558 209 570 216 583 225 596 229 L608 54 24 54 Z"/></clipPath>
+ <clipPath id="bank"><path d="M26 285 L244 285 L287 293 310 303 329 314 350 331 372 355 392 379 416 391 444 400 466 395 487 379 509 350 537 326 565 300 610 291 L618 452 26 463 Z"/></clipPath>
+ <clipPath id="lower"><path d="M26 520 Q77 515 118 516 L152 512 183 514 213 513 248 516 287 519 316 517 348 516 382 518 418 516 455 517 489 514 521 515 553 513 584 514 609 511 L618 607 23 607 Z"/></clipPath>
+</defs>
+
+<g id="rock-strata-edges" stroke="#524f48" stroke-width=".88" fill="none" stroke-linecap="round">
+<path d="M59 196 q28 -8 54 -6 M147 188 q21 -6 43 -2 M273 201 q20 -11 38 -12 M354 190 q24 -13 45 -28 M454 144 q20 -4 33 5 M518 178 q22 4 41 23"/>
+<path d="M313 319 q26 12 46 35 M374 363 q26 29 43 34 M437 414 q31 1 45 -15 M506 378 q28 -34 48 -48 M560 326 q20 -21 41 -21"/>
+</g>
+<g id="ink-roof-west" clip-path="url(#roof)" stroke="#1c1b1a" stroke-width="1.75" fill="none" stroke-linecap="round">
+<path id="ink-roof-west-001" d="M43 204 l9 -11"/>
+<path id="ink-roof-west-002" d="M50 202 l11 -13"/>
+<path id="ink-roof-west-003" d="M57 203 l10 -9"/>
+<path id="ink-roof-west-004" d="M65 200 l12 -13"/>
+<path id="ink-roof-west-005" d="M74 197 l9 -11"/>
+<path id="ink-roof-west-006" d="M81 200 l13 -16"/>
+<path id="ink-roof-west-007" d="M91 199 l10 -12"/>
+<path id="ink-roof-west-008" d="M103 199 l12 -15"/>
+<path id="ink-roof-west-009" d="M115 197 l10 -12"/>
+<path id="ink-roof-west-010" d="M122 199 l11 -15"/>
+<path id="ink-roof-west-011" d="M134 196 l10 -11"/>
+<path id="ink-roof-west-012" d="M145 197 l10 -12"/>
+<path id="ink-roof-west-013" d="M156 193 l11 -12"/>
+<path id="ink-roof-west-014" d="M168 196 l13 -13"/>
+<path id="ink-roof-west-015" d="M180 198 l11 -12"/>
+<path id="ink-roof-west-016" d="M193 198 l9 -9"/>
+<path id="ink-roof-west-017" d="M58 193 l12 7"/>
+<path id="ink-roof-west-018" d="M76 187 l11 10"/>
+<path id="ink-roof-west-019" d="M96 186 l10 9"/>
+<path id="ink-roof-west-020" d="M119 185 l10 10"/>
+<path id="ink-roof-west-021" d="M154 184 l12 9"/>
+<path id="ink-roof-west-022" d="M178 183 l13 11"/>
+</g>
+<g id="ink-roof-turn" clip-path="url(#roof)" stroke="#1c1b1a" stroke-width="1.7" fill="none" stroke-linecap="round">
+<path id="ink-roof-turn-001" d="M243 207 l9 -15"/>
+<path id="ink-roof-turn-002" d="M251 210 l9 -12"/>
+<path id="ink-roof-turn-003" d="M262 217 l10 -14"/>
+<path id="ink-roof-turn-004" d="M271 219 l9 -12"/>
+<path id="ink-roof-turn-005" d="M282 225 l10 -13"/>
+<path id="ink-roof-turn-006" d="M294 224 l13 -15"/>
+<path id="ink-roof-turn-007" d="M306 221 l9 -13"/>
+<path id="ink-roof-turn-008" d="M319 219 l10 -14"/>
+<path id="ink-roof-turn-009" d="M328 214 l10 -13"/>
+<path id="ink-roof-turn-010" d="M340 209 l10 -14"/>
+<path id="ink-roof-turn-011" d="M352 203 l10 -15"/>
+<path id="ink-roof-turn-012" d="M363 197 l8 -13"/>
+<path id="ink-roof-turn-013" d="M376 190 l12 -15"/>
+<path id="ink-roof-turn-014" d="M389 184 l9 -13"/>
+<path id="ink-roof-turn-015" d="M400 176 l12 -16"/>
+<path id="ink-roof-turn-016" d="M412 171 l9 -12"/>
+<path id="ink-roof-turn-017" d="M253 196 l13 13"/>
+<path id="ink-roof-turn-018" d="M274 200 l12 15"/>
+<path id="ink-roof-turn-019" d="M294 205 l12 13"/>
+<path id="ink-roof-turn-020" d="M320 199 l11 12"/>
+<path id="ink-roof-turn-021" d="M345 190 l11 12"/>
+<path id="ink-roof-turn-022" d="M367 181 l12 11"/>
+<path id="ink-roof-turn-023" d="M388 167 l10 13"/>
+</g>
+<g id="ink-roof-east" clip-path="url(#roof)" stroke="#1c1b1a" stroke-width="1.8" fill="none" stroke-linecap="round">
+<path id="ink-roof-east-001" d="M438 156 l8 -12"/>
+<path id="ink-roof-east-002" d="M446 153 l8 -13"/>
+<path id="ink-roof-east-003" d="M455 154 l9 -13"/>
+<path id="ink-roof-east-004" d="M465 157 l11 -14"/>
+<path id="ink-roof-east-005" d="M477 161 l9 -11"/>
+<path id="ink-roof-east-006" d="M486 165 l11 -11"/>
+<path id="ink-roof-east-007" d="M497 172 l9 -12"/>
+<path id="ink-roof-east-008" d="M505 181 l12 -13"/>
+<path id="ink-roof-east-009" d="M518 191 l11 -15"/>
+<path id="ink-roof-east-010" d="M530 194 l12 -14"/>
+<path id="ink-roof-east-011" d="M541 200 l9 -11"/>
+<path id="ink-roof-east-012" d="M551 208 l12 -15"/>
+<path id="ink-roof-east-013" d="M565 215 l12 -12"/>
+<path id="ink-roof-east-014" d="M576 221 l11 -13"/>
+<path id="ink-roof-east-015" d="M585 227 l12 -12"/>
+<path id="ink-roof-east-016" d="M453 142 l12 10"/>
+<path id="ink-roof-east-017" d="M472 148 l14 12"/>
+<path id="ink-roof-east-018" d="M489 157 l12 10"/>
+<path id="ink-roof-east-019" d="M508 167 l11 16"/>
+<path id="ink-roof-east-020" d="M525 178 l11 12"/>
+<path id="ink-roof-east-021" d="M546 189 l10 12"/>
+<path id="ink-roof-east-022" d="M568 201 l12 17"/>
+<path id="ink-roof-east-023" d="M586 212 l10 9"/>
+</g>
+<g id="ink-fissure-wall" clip-path="url(#bank)" stroke="#1c1b1a" stroke-width="1.6" fill="none" stroke-linecap="round">
+<path id="ink-fissure-wall-001" d="M300 301 l9 12"/>
+<path id="ink-fissure-wall-002" d="M309 308 l10 13"/>
+<path id="ink-fissure-wall-003" d="M317 315 l11 13"/>
+<path id="ink-fissure-wall-004" d="M328 319 l11 15"/>
+<path id="ink-fissure-wall-005" d="M338 326 l10 12"/>
+<path id="ink-fissure-wall-006" d="M348 333 l11 14"/>
+<path id="ink-fissure-wall-007" d="M359 344 l10 14"/>
+<path id="ink-fissure-wall-008" d="M369 355 l9 13"/>
+<path id="ink-fissure-wall-009" d="M378 365 l9 13"/>
+<path id="ink-fissure-wall-010" d="M388 374 l10 12"/>
+<path id="ink-fissure-wall-011" d="M398 381 l11 13"/>
+<path id="ink-fissure-wall-012" d="M405 390 l10 14"/>
+<path id="ink-fissure-wall-013" d="M414 394 l9 12"/>
+<path id="ink-fissure-wall-014" d="M312 296 l11 10"/>
+<path id="ink-fissure-wall-015" d="M335 309 l11 11"/>
+<path id="ink-fissure-wall-016" d="M356 322 l11 13"/>
+<path id="ink-fissure-wall-017" d="M376 347 l9 11"/>
+<path id="ink-fissure-wall-018" d="M399 367 l10 12"/>
+<path id="ink-fissure-wall-019" d="M415 380 l11 10"/>
+</g>
+<g id="ink-central-fold" clip-path="url(#bank)" stroke="#1c1b1a" stroke-width="1.65" fill="none" stroke-linecap="round">
+<path id="ink-central-fold-001" d="M426 401 l9 14"/>
+<path id="ink-central-fold-002" d="M435 403 l9 13"/>
+<path id="ink-central-fold-003" d="M446 404 l9 14"/>
+<path id="ink-central-fold-004" d="M457 402 l8 13"/>
+<path id="ink-central-fold-005" d="M466 399 l10 15"/>
+<path id="ink-central-fold-006" d="M477 389 l10 13"/>
+<path id="ink-central-fold-007" d="M487 379 l11 14"/>
+<path id="ink-central-fold-008" d="M497 369 l9 12"/>
+<path id="ink-central-fold-009" d="M506 360 l10 14"/>
+<path id="ink-central-fold-010" d="M517 344 l12 14"/>
+<path id="ink-central-fold-011" d="M528 333 l10 13"/>
+<path id="ink-central-fold-012" d="M539 321 l11 14"/>
+<path id="ink-central-fold-013" d="M550 312 l9 12"/>
+<path id="ink-central-fold-014" d="M557 302 l11 11"/>
+<path id="ink-central-fold-015" d="M428 383 l11 16"/>
+<path id="ink-central-fold-016" d="M449 388 l9 12"/>
+<path id="ink-central-fold-017" d="M468 385 l10 8"/>
+<path id="ink-central-fold-018" d="M489 367 l9 9"/>
+<path id="ink-central-fold-019" d="M510 344 l10 9"/>
+<path id="ink-central-fold-020" d="M533 322 l10 8"/>
+</g>
+<g id="ink-east-wall" clip-path="url(#bank)" stroke="#1c1b1a" stroke-width="1.55" fill="none" stroke-linecap="round">
+<path id="ink-east-wall-001" d="M574 302 l12 14"/>
+<path id="ink-east-wall-002" d="M583 299 l10 14"/>
+<path id="ink-east-wall-003" d="M593 297 l9 13"/>
+<path id="ink-east-wall-004" d="M604 295 l11 14"/>
+<path id="ink-east-wall-005" d="M566 310 l9 11"/>
+<path id="ink-east-wall-006" d="M579 309 l9 14"/>
+<path id="ink-east-wall-007" d="M590 307 l8 11"/>
+<path id="ink-east-wall-008" d="M601 305 l8 11"/>
+<path id="ink-east-wall-009" d="M571 291 l11 10"/>
+<path id="ink-east-wall-010" d="M589 287 l11 11"/>
+<path id="ink-east-wall-011" d="M603 289 l9 9"/>
+</g>
+<g id="ink-lower-ceiling" clip-path="url(#lower)" stroke="#1c1b1a" stroke-width="1.4" fill="none" stroke-linecap="round">
+<path id="ink-lower-ceiling-001" d="M69 519 l8 10"/>
+<path id="ink-lower-ceiling-002" d="M81 519 l8 9"/>
+<path id="ink-lower-ceiling-003" d="M93 517 l6 8"/>
+<path id="ink-lower-ceiling-004" d="M107 515 l9 11"/>
+<path id="ink-lower-ceiling-005" d="M123 515 l8 10"/>
+<path id="ink-lower-ceiling-006" d="M142 515 l8 10"/>
+<path id="ink-lower-ceiling-007" d="M160 515 l9 8"/>
+<path id="ink-lower-ceiling-008" d="M178 513 l9 11"/>
+<path id="ink-lower-ceiling-009" d="M195 513 l9 9"/>
+<path id="ink-lower-ceiling-010" d="M215 514 l9 8"/>
+<path id="ink-lower-ceiling-011" d="M239 516 l8 9"/>
+<path id="ink-lower-ceiling-012" d="M272 518 l8 9"/>
+<path id="ink-lower-ceiling-013" d="M293 519 l9 8"/>
+<path id="ink-lower-ceiling-014" d="M311 516 l8 9"/>
+<path id="ink-lower-ceiling-015" d="M335 516 l9 10"/>
+<path id="ink-lower-ceiling-016" d="M76 507 l8 9"/>
+<path id="ink-lower-ceiling-017" d="M117 504 l8 10"/>
+<path id="ink-lower-ceiling-018" d="M154 503 l8 9"/>
+<path id="ink-lower-ceiling-019" d="M190 502 l8 10"/>
+<path id="ink-lower-ceiling-020" d="M238 503 l8 12"/>
+<path id="ink-lower-ceiling-021" d="M281 505 l8 11"/>
+<path id="ink-lower-ceiling-022" d="M322 503 l8 10"/>
+</g>
+<g id="sheltering-rock-seams" fill="none" stroke="#383630" stroke-linecap="round" stroke-linejoin="round">
+<path d="M255 213 l-5 -9 M280 229 l-3 -7 M307 226 l2 -8 M365 203 l-3 -7 M380 195 l-2 -6 M427 166 l-1 -8 M464 159 l2 -7 M490 162 l4 -9 M520 188 l5 -7 M560 210 l9 -9" stroke-width=".85"/>
+<path d="M319 313 q7 1 13 9 M360 338 q7 4 10 13 M386 371 q6 0 8 6 M419 396 q11 7 19 8 M468 399 q8 -2 13 -10 M504 356 l11 -12 M541 320 l12 -12" stroke-width="1.0"/>
+<path d="M306 305 l7 -6 M328 315 l7 -6 M350 331 l6 -8 M374 357 l7 -8 M398 379 l7 -9 M438 403 l8 -8 M473 391 l6 -7 M508 350 l8 -8 M547 310 l9 -7 M586 292 l6 -7" stroke-width="2"/>
+</g>
+<g id="cross-grain-dark-patches" clip-path="url(#bank)" fill="none" stroke="#191815" stroke-linecap="round" stroke-linejoin="round">
+<!-- Irregularly spaced opposed fracture planes, with dark concentrations on the bend. -->
+<path d="M326 339 l14 -11 M336 346 l11 -8 M345 352 l13 -10 M352 360 l15 -10 M365 372 l16 -14 M375 382 l12 -11 M385 389 l15 -12 M398 397 l10 -13" stroke-width="1.65"/>
+<path d="M411 407 l15 -10 M416 412 l13 -10 M423 414 l15 -12 M430 416 l14 -10 M443 418 l16 -15 M450 417 l18 -16 M462 413 l15 -15 M473 411 l15 -14" stroke-width="2.35"/>
+<path d="M430 420 l17 -15 M442 423 l13 -12 M454 422 l16 -15 M468 416 l14 -12" stroke-width="1.45"/>
+<path d="M491 397 l13 -14 M499 390 l12 -12 M506 381 l14 -13 M516 373 l15 -14 M526 361 l15 -13 M537 348 l14 -12 M549 340 l12 -12 M561 328 l14 -14 M572 321 l15 -13" stroke-width="1.85"/>
+<path d="M533 369 l12 -11 M544 361 l12 -12 M553 353 l15 -11 M563 346 l13 -12 M574 339 l15 -12 M587 331 l12 -12" stroke-width="1.1"/>
+</g>
+<g id="iron-dark-underbite" fill="#24221f" stroke="none" >
+<path d="M419 394 Q438 402 456 397 L464 395 466 398 Q446 407 430 403 Z"/>
+<path d="M582 293 Q592 289 608 290 L608 296 593 296 Z"/>
+</g>
+<g id="rock-fissure-stipples" fill="#171714" stroke="none">
+<path d="M351 361 l2 -3 2 2 -1 4Z M364 376 l3 -4 1 4 -2 3Z M413 428 l2 -3 2 2 -1 4Z M472 419 l4 -3 0 3 -3 2Z M525 376 l2 -5 2 4 -2 3Z M576 328 l3 -3 2 3 -2 3Z"/>
+</g>
+<g id="outlines" fill="none" stroke="#171715" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.65">
+<path id="north-roof" d="M26 208 L49 208 64 205 80 207 Q95 199 111 201 L126 198 144 201 Q157 194 173 199 L194 199 209 201 226 204 240 210 254 215 Q270 232 287 232 L303 230 319 227 Q340 218 357 208 L374 199 390 192 403 181 Q421 172 435 164 L449 156 Q463 154 474 160 L493 161 505 170 Q514 181 517 187 L533 191 541 204 558 209 570 216 583 225 596 229"/>
+<path id="north-bank" d="M26 285 Q70 282 108 286 L145 283 181 285 211 283 242 285"/>
+<path id="fissure-west" d="M242 285 l-4 14 8 11 -3 15 10 11 -4 14 12 13 -3 17 12 13 -2 14 13 14 1 13 11 12"/>
+<path id="fissure-east" d="M287 293 l-2 14 9 10 -2 16 13 11 -3 17 13 14 -3 16 11 14 -1 12 14 17"/>
+<path id="bank-north" d="M287 293 Q307 298 328 313 L350 330 373 354 391 378 Q405 389 419 392 L443 400 Q457 402 468 394 Q484 386 490 374 L513 349 538 324 Q554 307 566 300 L591 292 609 291"/>
+<path id="bank-south" d="M26 453 Q71 449 108 451 L150 448 192 450 225 449 253 451 278 448 301 448 324 445 M339 448 Q363 443 390 445 L424 439 449 442 478 439 508 440 536 442 565 442 608 442"/>
+<path id="lower-roof" d="M27 519 Q70 514 105 516 L135 512 165 514 197 513 225 515 253 519 286 518 316 521 343 516 373 518 408 515 442 518 472 515 504 513 535 516 563 512 583 514 608 510"/>
+</g>
+<g id="resting-condition" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path id="resting-ledge" d="M421 386 L435 379 Q445 379 453 381 Q462 378 475 369" stroke="#2a2824" stroke-width="1.7"/>
+  <path id="ledge-scar" d="M426 392 L440 386 Q448 387 455 388 L469 379" stroke="#7f796e" stroke-width=".85"/>
+  <path id="left-return" d="M420 385 l4 8 M474 369 l-5 10" stroke="#1e1c1b" stroke-width="1.15"/>
+  <path id="natural-shelf-scar" d="M389 345 q12 -5 22 6 M476 355 l10 -9" stroke="#8a8174" stroke-width=".9"/>
+  </g>
+<g id="sanctuary-walls" fill="none" stroke="#171715" stroke-linejoin="round" stroke-width="4.1">
+<path d="M621 230 L621 157 636 143 752 143 769 152 819 152 833 160 900 160 909 183 909 275"/>
+<path d="M621 230 L604 236 603 246 M603 278 L619 298 619 363 609 382 609 430"/>
+<path d="M609 485 L617 502 617 543 629 555 890 556 908 541 908 405"/>
+<path d="M909 275 L932 285 Q955 303 955 339 Q958 375 930 398 L908 405"/>
+<path d="M753 145 L753 205 M753 229 L753 268 748 281 M828 158 L828 214 M828 242 L828 283"/>
+<path d="M619 311 L693 311 705 298 746 298 M778 298 L826 298 845 287 907 287"/>
+<path d="M697 311 L697 371 M697 405 L697 450 720 469 M741 469 L853 469 875 450 875 420 M875 385 L875 299"/>
+<path d="M617 431 L680 431 692 448 692 496 M692 519 L692 554 M775 470 L775 497 M775 521 L775 554 M857 470 L857 553"/>
+</g>
+<g id="rough-jambs" fill="none" stroke="#27251f" stroke-width="1.45" stroke-linejoin="round"><path d="M597 246 l12 0 8 7 M598 278 l12 -2 7 -7 M599 429 l10 3 8 12 M597 484 l11 -2 8 7"/></g>
+<g id="masonry-fine-ink" fill="none" stroke="#79756e" stroke-width=".85"><path d="M638 152 l110 0 M771 162 l48 0 M842 170 l57 0 M631 329 l54 0 M798 311 l35 0 M635 443 l46 0 M714 459 l-2 -42 M751 478 l98 0 M625 518 l0 27 M887 417 l0 127 M774 149 l2 12 M859 171 l-2 9 M642 555 l2 -10 M732 553 l2 -10 M811 554 l-1 -9"/></g>
+<g id="altar" fill="white" stroke="#26251f" stroke-width="1.45"><path d="M797 377 l12 -7 17 7 -1 16 -20 2 Z"/><path d="M803 380 l9 -4 9 4 -1 9 -12 1 Z" fill="none" stroke="#89847b" stroke-width=".85"/></g>
+<g id="floor-signs" fill="none" stroke="#77736a" stroke-linecap="round" stroke-linejoin="round" stroke-width=".95"><path d="M194 260 l10 -2 M294 252 l9 -3 M440 267 l12 -2 M535 287 l9 2 M537 394 l14 0 M175 482 l16 -2 M368 483 l16 0 M548 479 l11 -3"/><path d="M154 253 l6 -4 8 4 -1 8 -9 1 Z M532 376 l6 -5 8 5 -2 8 -8 0 Z M184 490 l8 -3 7 4 -3 8 -9 0 Z"/></g>
+</svg>
