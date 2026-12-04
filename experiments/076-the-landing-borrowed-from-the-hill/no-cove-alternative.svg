@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>076 alternative | The Unappointed Chamber</title>
+<desc>An original editable pen-and-ink design study. The natural chamber needs no purpose-built resting place. Two separate approaches bend toward a sanctuary whose western wall is jointly held by rock.</desc>
+<rect width="1000" height="640" fill="#fff"/>
+<!-- Land and architecture are drawn as edges of positive stone, not filled decorative shapes. -->
+<g id="upper-cliff" fill="none" stroke="#211f1d" stroke-linecap="round" stroke-linejoin="round">
+<path d="M25 208 L44 206 59 208 76 204 Q90 201 104 203 L121 201 142 202 Q161 194 180 200 L199 201 217 205 235 209 Q252 212 265 221 L277 230 Q291 236 305 231 L326 227 Q347 222 366 212 L388 199 407 186 Q426 177 438 162 L453 156 471 159 Q489 161 501 174 L511 185 523 189 Q539 202 553 205 L570 216 584 221 Q603 221 621 226" stroke-width="2.8"/>
+<!-- Rock pressure foliation, set inside the solid, discontinuous rather than parallel with the cliff. -->
+<path d="M260 209 l11 -11 11 3 M316 211 l9 -14 13 4 M354 194 l13 -15 11 5 M398 178 l15 -15 8 5 M479 153 l14 -8 12 11 M528 178 l12 1 8 13 M571 198 l18 4 6 14" stroke="#655e55" stroke-width=".8"/>
+</g>
+<!-- Two channels around the large middle stone. The west seam remains a separate exploratory path. -->
+<g id="circulation-and-thick-middle-stone" fill="none" stroke="#201e1b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M25 288 Q42 286 56 289 L74 286 94 288 114 285 132 287 155 286 176 288 197 286 221 288 244 289 263 296" stroke-width="2.6"/>
+<path id="south-wall-of-main-chamber" d="M302 301 Q325 307 342 323 L361 342 Q377 357 397 365 L413 369 Q437 381 460 383 Q488 384 507 369 Q519 353 535 340 L551 320 Q566 301 582 300 L600 300 616 300" stroke-width="3"/>
+<!-- West approach descends as a crooked fissure, never confusing the two rock walls. -->
+<path d="M263 296 l-9 13 7 13 -2 13 13 17 -2 12 13 17 -2 13 14 19 -2 14 12 16 -1 17 16 18 4 12" stroke-width="2.7"/>
+<path d="M302 301 l-9 13 7 15 -3 15 13 16 -3 15 13 16 -4 15 15 17 -4 15 14 18 3 14" stroke-width="2.8"/>
+<path d="M24 462 L40 458 55 460 Q75 455 92 458 L114 456 135 458 157 455 180 458 197 457 214 458 240 456 261 460 Q283 458 300 457 L326 461" stroke-width="2.6"/>
+<path d="M345 465 L365 463 381 460 396 462 413 457 430 459 451 453 467 456 486 452 507 454 524 456 544 455 562 458 581 461 599 460 615 460" stroke-width="2.6"/>
+<path d="M25 523 L45 521 63 523 Q79 518 99 518 L120 515 140 519 158 514 181 517 202 515 223 517 243 516 263 519 281 519 301 521 320 517 343 520 363 517 381 521 405 517 426 521 445 519 463 522 482 518 502 522 523 516 541 522 561 519 579 516 597 518 615 513" stroke-width="2.6"/>
+<!-- Small scratches, directed by the fractured shoulder, not centered on any object. -->
+<path d="M256 308 l-7 5 4 5 M266 344 l-8 4 5 5 M282 394 l-8 4 6 6 M306 420 l-8 6 4 4 M324 436 l7 3 M346 452 l8 -3" stroke="#81786e" stroke-width=".75"/>
+</g>
+<!-- Roof hatching follows rock faces: several unequal hand-composed overlapping dark fields, not long combs. -->
+<g id="roof-ink-fields" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M251 215 l-5 -9 M257 219 l-8 -13 M264 223 l-9 -15 M270 228 l-10 -12 M278 231 l-10 -13 M285 231 l-9 -12 M292 230 l-5 -11 M301 229 l-4 -11" stroke="#282621" stroke-width="1.15"/>
+<path d="M250 204 l9 11 M262 207 l10 12 M273 204 l12 13 M285 206 l11 13 M295 207 l10 14 M310 208 l8 9" stroke="#211e1b" stroke-width=".78"/>
+<path d="M319 225 l4 -10 M328 223 l2 -13 M337 221 l5 -13 M346 218 l5 -14 M355 216 l7 -18 M366 210 l7 -18 M377 204 l7 -15" stroke="#292723" stroke-width="1.1"/>
+<path d="M316 215 l13 6 M325 205 l15 12 M338 201 l17 11 M355 195 l15 10 M368 187 l16 12 M382 179 l12 12" stroke="#50473d" stroke-width=".77"/>
+<path d="M409 185 l-6 -10 M414 179 l-4 -10 M420 175 l-3 -12 M429 168 l-5 -12 M439 164 l-3 -12 M448 159 l-2 -11 M458 159 l3 -12" stroke="#282420" stroke-width="1.1"/>
+<path d="M401 169 l13 14 M414 162 l13 13 M425 155 l13 14 M438 151 l12 13 M450 145 l12 16 M461 147 l9 12" stroke="#50453b" stroke-width=".76"/>
+<path d="M484 166 l8 -11 M492 170 l9 -14 M501 177 l10 -13 M509 185 l10 -13 M521 190 l8 -14 M529 195 l8 -13 M540 202 l7 -12 M550 206 l6 -11" stroke="#2d2923" stroke-width="1.15"/>
+<path d="M480 153 l12 14 M494 157 l14 14 M505 166 l15 15 M521 174 l14 15 M535 181 l14 14 M548 190 l14 12" stroke="#564c41" stroke-width=".75"/>
+<path d="M572 215 l-1 -10 M581 218 l2 -12 M593 224 l5 -13 M606 224 l4 -15" stroke="#282520" stroke-width="1.1"/>
+<path d="M566 203 l14 13 M582 203 l13 17 M598 206 l11 17" stroke="#4c453d" stroke-width=".73"/>
+</g>
+<!-- Middle and lower face hatching deliberately vary from packed dark bite to a quiet blank area at the resting shelf. -->
+<g id="stone-below-court-ink" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M320 316 l-8 10 M330 318 l-9 11 M341 325 l-10 12 M350 331 l-12 13 M359 339 l-13 12 M368 345 l-11 12 M379 355 l-12 11 M389 361 l-11 11 M401 368 l-9 12" stroke="#2b2822" stroke-width="1.35"/>
+<path d="M314 326 l12 2 M320 338 l15 1 M332 344 l17 3 M347 353 l17 3 M356 361 l16 3 M368 369 l17 4 M383 375 l14 3" stroke="#645d51" stroke-width=".78"/>
+<path d="M415 374 l-4 11 M423 376 l-4 13 M434 382 l-6 13 M442 386 l-7 10 M452 392 l-7 12 M463 394 l-4 11" stroke="#201d1a" stroke-width="1.45"/>
+<path d="M410 382 l12 4 M415 390 l16 3 M425 395 l17 3 M437 401 l17 2 M450 403 l14 2" stroke="#665c50" stroke-width=".72"/>
+<path d="M505 379 l10 9 M510 369 l13 12 M516 356 l14 11 M526 346 l14 9 M535 335 l14 9 M548 320 l12 9 M557 310 l13 6" stroke="#2c2924" stroke-width="1.35"/>
+<path d="M516 380 l10 -13 M528 368 l11 -12 M538 357 l11 -10 M545 344 l13 -12 M558 332 l12 -10 M568 320 l12 -11" stroke="#5d554a" stroke-width=".75"/>
+<path d="M572 301 l-5 12 M582 301 l-5 14 M592 301 l-5 14 M604 299 l-4 16 M612 300 l-3 14" stroke="#211f1a" stroke-width="1.1"/>
+<path d="M565 311 l13 5 M573 316 l14 4 M585 319 l11 3 M596 317 l13 3" stroke="#6d6558" stroke-width=".7"/>
+<path d="M278 303 l10 5 M281 311 l13 6 M290 324 l12 8 M292 337 l14 9 M301 351 l13 9 M305 365 l13 10 M314 380 l11 11 M314 397 l15 10 M325 414 l14 11 M334 434 l13 9" stroke="#2c2924" stroke-width="1.1"/>
+<path d="M286 304 l-6 14 M297 320 l-8 16 M301 344 l-10 14 M310 362 l-10 15 M317 379 l-9 17 M325 400 l-10 14 M332 419 l-9 12" stroke="#655d51" stroke-width=".75"/>
+</g>
+<g id="lower-rock-ink" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M86 522 l-2 10 M95 520 l3 12 M105 520 l5 12 M116 517 l7 10 M128 518 l8 12 M139 519 l9 10 M151 515 l7 12" stroke="#302b24" stroke-width="1"/>
+<path d="M89 529 l12 -4 M103 532 l13 -7 M121 530 l13 -5 M140 532 l13 -6" stroke="#5b5448" stroke-width=".65"/>
+<path d="M325 522 l-5 12 M337 522 l-4 13 M351 521 l2 13 M366 519 l5 14 M380 521 l7 14 M392 517 l8 14" stroke="#2c2924" stroke-width="1"/>
+<path d="M328 531 l15 -5 M340 534 l16 -6 M357 533 l17 -6 M375 534 l15 -4" stroke="#675e53" stroke-width=".7"/>
+<path d="M542 521 l5 12 M553 522 l6 12 M565 519 l8 13 M579 516 l10 13 M594 517 l12 10" stroke="#282621" stroke-width="1.1"/>
+<path d="M548 532 l14 -4 M563 533 l14 -6 M583 530 l12 -5" stroke="#776c5d" stroke-width=".68"/>
+</g>
+<!-- Sanctuary masonry draws its eastward rooms without attempting to imitate cave ink. -->
+<g id="sanctuary-western-wall-and-rooms" fill="none" stroke="#1d1c19" stroke-linejoin="round" stroke-linecap="square">
+<path d="M621 225 L621 157 638 145 750 145 770 155 821 155 832 165 898 165 904 182 904 268" stroke-width="4.4"/>
+<path d="M621 225 Q607 229 604 240 L604 252 M604 281 L612 293 617 304 617 369 607 384 607 429 M607 483 L617 497 617 544 631 555" stroke-width="4.4"/>
+<path d="M904 268 L922 275 Q950 290 950 330 Q954 371 931 392 L905 407 905 547 891 557 631 555" stroke-width="4.4"/>
+<path d="M752 146 L752 201 M752 229 L752 269 744 281 M827 163 L827 210 M827 240 L827 267" stroke-width="4.05"/>
+<path d="M617 309 L689 309 706 298 741 298 M778 298 L828 298 847 289 903 289" stroke-width="4.05"/>
+<path d="M699 309 L699 367 M699 404 L699 448 718 468 M740 468 L854 468 874 448 874 417 M874 384 L874 300" stroke-width="4.05"/>
+<path d="M617 433 L680 433 691 447 691 494 M691 516 L691 554 M773 468 L773 496 M773 523 L773 555 M857 468 L857 556" stroke-width="4.05"/>
+<!-- A returned masonry face bears against the north and south shoulders at a deliberately discontinuous seam. -->
+<path d="M607 231 L614 235 622 233 M598 293 L606 295 616 299 M600 460 L608 463 617 461" stroke-width="1.4"/>
+<path d="M627 159 L627 226 M629 310 L629 357 M625 393 L625 427 M624 505 L624 543" stroke="#979084" stroke-width=".7"/>
+<path d="M635 149 l8 2 M684 148 l1 5 M731 148 l0 5 M755 160 l8 3 M826 171 l8 5 M897 215 l6 1 M902 252 l-6 2 M893 350 l11 3 M896 423 l9 -3 M902 503 l-7 1 M877 555 l-1 -8 M820 557 l0 -10 M752 558 l2 -10 M672 556 l0 -8" stroke="#8a8075" stroke-width=".86"/>
+<path d="M599 241 l10 0 7 7 M600 285 l11 0 5 -7 M602 431 l10 7 M599 483 l13 4" stroke-width="1.4"/>
+</g>
+<!-- Distinguish thresholds from walls with a few precise floor marks, not random stone noise. -->
+<g id="thresholds-and-floor-witness" fill="none" stroke="#8b857c" stroke-linecap="round" stroke-width=".8">
+<path d="M606 250 l10 0 M604 281 l12 -3 M608 433 l11 1 M607 484 l12 -2"/>
+<path d="M351 269 l11 -4 6 3 M388 305 l8 0 M407 292 l10 -3 M528 256 l11 -2 M550 278 l9 3 M560 415 l14 -3 M246 483 l9 -3 M403 479 l8 3 M689 281 l11 -1 M844 324 l13 2"/>
+</g>
+</svg>
