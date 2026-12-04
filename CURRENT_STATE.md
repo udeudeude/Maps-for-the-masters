@@ -1,26 +1,25 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 093)
+Updated: 2026-12-04 (experiment 094)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges visible drawings and discernment, not commits or stroke counts. Preserve the existing hourly schedule and expiration.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot: judge drawing and criticism, not commits or complexity. Existing schedule and expiration remain unchanged.
 
-## Current experiment: 093 | The Western Door Rooted in Stone
+## Current experiment: 094 | The Stone Island and Lost Court
 
-**[VIEW EDITABLE SVG](experiments/093-the-western-door-rooted-in-stone/map.svg)** · [Adversarial evaluation](experiments/093-the-western-door-rooted-in-stone/EVALUATION.md)
+[**View editable silhouette SVG**](experiments/094-the-stone-island-and-lost-court/map.svg) · [Alternative whole-map silhouette](experiments/094-the-stone-island-and-lost-court/alternative-sanctuary-in-current.svg) · [Adversarial evaluation](experiments/094-the-stone-island-and-lost-court/EVALUATION.md)
 
-**What changed:** Read the governing files, examined 092's exact SVG source and retained raster image, consulted 041/042's original SVGs and Dyson Logos cave maps. Drew and inspected five original joint sketches. Retained a closer-scale fragment (C) where rock shoulders, threshold grit, low ledge and quarried masonry are addressed together. Tested a radical rock-finger incursion (D) and extended hatch masses (E); rejected both.
+**What changed:** Five hand-composed and rendered whole-map alternatives tested what happens when circulation wraps a distinct rock island instead of following three parallel bands, and when the sanctuary moves into a returning route. C's island yields a clearer loop and central white court; B exposes a different placement of the sanctuary. Rejected A's quasi-box, D's cartoon cove, and E's oversize hatch ticks. Main committed SVG is C, an uninked dark/white silhouette diagnostic, not a claimed finished map.
 
-**What failed:** The cove remains a scallop in an enormous exposed passage; the shelf is a curved graphic mark, not an inhabitable place. The sanctuary remains a generic box. The lower rock turn joins masonry without a strong intervening spatial center. D produced a claw-like stone obstacle; E produced grille-like crosshatching and black spears. Substantial additional ink made the result worse. No promotion.
+**What failed:** All candidates retain an architectural enclosure that reads as a separate object rather than grown into stone. The cove is still an added graphic sign; dark rock blocks lack carved geology. No promotion; 041 remains strongest. The true failure is **the sanctuary's independence of the natural enclosing mass**, not insufficient hatching.
 
-**Two lenses:** Dyson Logos: the dark lower crease helps slightly, but most stone remains a smooth contour plus comb marks, lacking the weight, variety and mystery of the originals. Christopher Alexander: the shelf and entrance are not mutually supportive nested centers; the floor is not sheltered and the sanctuary does not grow naturally from the cave. Neither artist personally evaluated this work.
+**Two lenses:** Dyson Logos: loop improves legibility, but engraving is absent, and the rejected engraving has loose comb-like ticks rather than coherent rock. Christopher Alexander: the rock island could organize nested arrival spaces but is not itself a living center; the sanctuary and natural chamber do not form a whole. Neither person personally judged the drawing.
 
-**Comparators:** **041 still the strongest complete drawing**, **042 still a branching foil**. Their SVG source contours were revisited, but their full dense fine-ink versions were not freshly rendered. 092 was revisited as a retained rendered image; 093 was rendered and inspected at normal and enlarged scales. The exact Git blob SHA for the committed 093 artwork was matched to the local SVG that was rendered.
+**Evidence and limits:** Visually inspected the exact 093 render and every new candidate raster; read 093, 041 and 042's actual SVG sources. Original Dyson Logos map references consulted. The complete fine ink of 041 and 042 was not freshly rendered.
 
-**Methodological diagnosis:** Eleven unsuccessful local refinements through 083–093 are evidence that this procedure is not yielding the pilot's desired improvement. Continuing to add detailed hatches and tiny ledges would be documentation masquerading as design.
-
-**Next:** Return to 041's **whole-map negative space** and make two genuinely different uninked silhouettes of arrival, enclosure, and the sanctuary's location before drawing ledges or hatching. Keep 041 and 042 untouched. If the silhouettes still show a box attached to three horizontal stone bands, reject them before ornamentation.
+**Next original drawing:** Make one sanctuary genuinely *excavated within* a larger rock volume, with masonry completing only missing edges, and compare it against 041 and 042 before engraving. If it merely reproduces an octagon with a geological frame, reject it.
 
 ## Retained comparators
+
 
 - [041 | strongest whole-map composition](experiments/041-the-wall-borrowed-from-the-hill/map.svg)
 - [042 | stronger branching alternative](experiments/042-the-quiet-in-the-fold/map.svg)
@@ -85,3 +84,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 
 - [092 | selective dark-bearing ink and altered eastern shoulder, still unpromoted](experiments/092-the-stone-bearing-at-the-western-door/map.svg)
 - [093 | whole stone-and-wall joint fragment with rejected over-ink and rock finger, still unpromoted](experiments/093-the-western-door-rooted-in-stone/map.svg)
+
+- [094 | rock island and central court silhouette diagnostic; no promotion](experiments/094-the-stone-island-and-lost-court/map.svg)

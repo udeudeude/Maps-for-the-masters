@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="975" viewBox="0 0 1000 650"><title>094 B | The Sanctuary in the Current</title><desc>Second uninked exploratory whole-map silhouette; sanctuary moved into the central cave, with the circulation continuing beyond it.</desc><rect width="1000" height="650" fill="white"/>
+<!-- Candidate B: The sanctuary is no longer at the end. A returning route wraps its outer stone wall. -->
+<g id="northern-stone" fill="none" stroke="#1b1a18" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M24 180 L51 177 77 182 105 174 132 178 153 172 182 176 214 174 239 180 Q259 196 282 192 L308 197 Q334 195 356 210 L379 217 395 234 Q419 250 437 252 L458 259 Q485 257 501 245 L519 228 536 215 555 205 Q583 192 601 203 L621 212 643 215 663 235 686 242 Q714 249 739 241 L760 235 783 242 Q806 250 821 264 L849 279 878 289 904 293 932 290 970 294"/>
+</g>
+<g id="central-stone-island" fill="none" stroke="#191815" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M24 336 L54 332 86 335 Q114 325 141 333 L164 330 Q195 328 214 342 L231 351 Q257 357 268 371 Q287 392 301 397 L326 412 348 423 Q372 434 394 432 Q416 430 430 415 L450 399 461 385 Q474 374 484 377 Q500 382 511 395 L522 413 Q530 427 528 442 L520 458 Q507 478 485 486 L459 489 Q426 488 407 501 L375 510 Q347 512 318 506 L286 505 257 501 222 497 193 496 162 501 134 499 Q110 505 85 499 L52 507 24 506"/>
+</g>
+<g id="south-banks" fill="none" stroke="#191816" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M24 594 L51 592 74 595 104 587 131 590 159 582 189 585 214 581 239 585 268 577 297 579 326 574 356 569 Q380 565 406 566 L437 556 Q459 548 476 549 L499 557 517 569 Q544 586 570 579 L593 570 612 560 633 559 656 562 680 574 704 571 733 582 Q752 591 775 592 L803 589 829 596 855 588 883 595 914 587 943 594 974 591"/>
+</g>
+<!-- Not an axial rectangle: chapel is a faceted enclosure embraced by two stone banks and with an eastern return path -->
+<g id="central-sanctuary" fill="none" stroke="#161615" stroke-width="4.55" stroke-linejoin="round" stroke-linecap="square">
+ <path d="M567 272 L591 258 622 258 645 247 670 258 686 279 731 295 747 316 V358"/>
+ <path d="M748 404 L745 442 727 461 696 479 665 497 639 491 622 501 595 491 574 470"/>
+ <path d="M557 456 L548 444 542 416"/>
+ <path d="M537 361 L547 342 552 319 567 303 567 272"/>
+ <!-- second wall approaches the turning porch, but does not close it -->
+ <path d="M566 304 L590 317 607 314 627 324"/>
+ <path d="M575 470 L607 451 629 458 652 447 679 452 695 434"/>
+ <path d="M638 260 L643 311 M646 340 L650 382"/>
+ <path d="M574 360 L612 364 M643 382 L708 382"/>
+ <path d="M609 364 L614 418 M614 444 L614 454"/>
+ <path d="M695 296 L687 342 M683 368 L677 384"/>
+</g>
+<!-- An irregular natural returning way north and around the chapel to the right edge. -->
+<g id="eastern-rock-screen" fill="none" stroke="#191816" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M791 333 Q812 328 828 344 L844 360 Q857 365 869 376 L888 391 Q897 401 909 403 L930 395 955 397 974 404"/>
+ <path d="M791 475 L813 486 Q831 493 848 481 L865 476 Q893 466 910 477 L932 487 952 484 973 490"/>
+</g>
+<g id="rock-floor-signs" fill="none" stroke="#8e8880" stroke-width="1.1" stroke-linecap="round"><path d="M95 267 l20 -3 M272 285 l15 4 M388 296 l15 2 M488 302 l13 -4 M825 318 l18 2 M856 435 l10 3 M773 519 l13 -1 M391 535 l17 2 M150 554 l17 -4"/><path d="M496 329 l11 -5 9 6 -4 11 -12 0Z M772 371 l8 -5 7 5 -1 9 -12 -1Z"/></g>
+</svg>

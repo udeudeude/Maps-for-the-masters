@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="975" viewBox="0 0 1000 650"><title>094 C | The Island and Enclosed Court</title><desc>Radical silhouette study with a central island and cut-through court. White circulation wraps the stone; sanctuary borrows a natural baffle and shoulder.</desc><rect width="1000" height="650" fill="white"/>
+<!-- SILHOUETTE EXPERIMENT: stone islands sculpt circulation rather than three continuous horizontal banks. -->
+<g id="bedrock-masses" stroke="#262523" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#383735">
+ <path id="northern-roof" d="M0 0 H1000 V166 L970 175 954 162 931 173 909 169 884 179 Q865 170 843 172 L818 176 Q800 175 780 165 L754 162 738 170 Q711 173 692 162 L671 160 Q654 175 629 181 L607 182 Q585 184 572 202 Q556 209 540 204 L528 194 Q510 186 490 181 L468 181 Q448 188 436 204 L420 218 Q408 233 389 238 L365 231 Q351 225 336 215 L310 204 Q292 200 272 211 L248 218 Q230 208 211 200 L194 184 171 178 Q149 173 128 179 L104 176 84 168 60 176 36 169 0 172 Z"/>
+ <path id="southern-root" d="M0 516 L31 520 55 508 76 511 99 499 117 502 135 496 162 503 Q186 495 203 481 L223 473 Q240 471 255 479 L277 493 Q300 495 322 499 L348 506 366 524 Q391 528 405 527 L432 517 Q458 506 471 498 L489 499 Q509 513 526 513 L541 512 557 517 Q575 525 590 520 L609 510 Q633 499 653 512 L677 519 Q703 522 726 512 L752 509 Q771 500 787 505 L808 511 Q829 513 853 503 L879 496 903 501 926 495 949 501 976 489 1000 493 V650 H0 Z"/>
+ <path id="central-island" d="M204 340 Q200 318 215 301 L230 293 Q242 271 265 268 L288 260 Q312 265 334 260 L361 273 Q381 277 390 299 L413 317 Q429 333 423 351 L436 367 Q437 388 419 400 L402 418 Q383 437 362 439 L337 448 315 442 Q286 449 265 439 L247 428 Q230 410 224 391 L210 373 Q204 359 204 340Z"/>
+ <path id="northeast-baffle" d="M540 204 Q557 205 572 202 L607 182 629 181 Q620 196 628 208 L641 224 661 231 Q674 248 670 264 L650 279 636 299 Q621 301 602 289 Q588 271 565 262 Q553 244 545 230Z"/>
+ <path id="south-returning-shoulder" d="M470 497 Q484 485 494 464 Q503 451 521 447 L547 445 Q561 438 574 422 L594 414 613 419 Q632 427 648 444 L673 458 Q690 473 704 487 L726 512 Q703 522 677 519 L653 512 Q633 499 609 510 L590 520 Q575 525 557 517 L541 512 526 513 L489 499Z"/>
+</g>
+<!-- Masonry replaces two gaps in the living rock boundary and creates a second, inner protected floor. -->
+<g id="sanctuary" fill="none" stroke="#1b1a18" stroke-width="4.1" stroke-linejoin="round" stroke-linecap="square">
+ <path d="M672 271 L690 261 701 243 730 235 757 237 782 225 H836 L853 239 891 241 911 263 V332"/>
+ <path d="M912 368 L916 417 901 438 868 452 842 470 H769 L749 482 719 471 704 456 686 448"/>
+ <path d="M672 271 L655 287 652 313"/>
+ <path d="M647 394 L651 419 665 435 686 448"/>
+ <path d="M712 255 L712 300 731 313 H774"/>
+ <path d="M779 229 V283 M779 312 V357"/>
+ <path d="M850 236 V297 M850 324 V367"/>
+ <path d="M741 363 H787 M814 363 H906"/>
+ <path d="M745 403 L786 409 M818 410 L914 409"/>
+ <path d="M762 412 L759 448 M787 452 L789 468"/>
+ <path d="M858 410 V449"/>
+</g>
+<g id="cove-floor" fill="none" stroke="#77726a" stroke-width="1.2" stroke-linecap="round">
+ <path d="M471 281 Q490 262 507 261 L523 263 Q532 276 528 288 L516 301 Q500 305 488 315"/>
+ <path d="M476 275 q19 -14 32 -13 M505 312 l-8 8 M527 273 l10 -5"/>
+</g>
+<g id="surface-notes" fill="none" stroke="#958f84" stroke-width="1.0" stroke-linecap="round">
+ <path d="M78 268 l11 -5 M173 256 l16 5 M311 217 l12 -1 M456 340 l9 4 M566 371 l16 -4 M938 330 l12 -4 M939 451 l13 1 M96 460 l12 -5 M486 549 l12 -3"/>
+</g>
+</svg>
