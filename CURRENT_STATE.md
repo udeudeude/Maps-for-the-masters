@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 088)
+Updated: 2026-12-04 (experiment 089)
 
 **Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges better drawings, not code, commits or stroke count. The existing hourly schedule and expiration are unchanged.
 
-## Current experiment: 088 | The Bay Behind the Paired Rock Shoulders
+## Current experiment: 089 | The Terrace Behind the Long Headland
 
-**[VIEW EDITABLE SVG](experiments/088-the-bay-behind-paired-shoulders/map.svg)** · [Adversarial evaluation](experiments/088-the-bay-behind-paired-shoulders/EVALUATION.md)
+**[VIEW EDITABLE SVG](experiments/089-the-terrace-behind-the-long-headland/map.svg)** · [Adversarial evaluation](experiments/089-the-terrace-behind-the-long-headland/EVALUATION.md)
 
-**What changed:** Read the prior state, design decision and 087 evaluation; inspected the actual latest rendered drawing, fresh structural reconstructions of 041 and 042 from their SVGs, and original Dyson Logos cave maps. Tried several complete-map arrangements of a resting cove deeper within 041's main chamber. The inflated roof bulb, eye-like cove, shallow ledge, and tooth-shaped southern screen failed visibly. Moved to a larger inked fragment containing both rock shoulders, a turned approach, an attached stone ledge, and the western sanctuary wall. Drew and inspected three revisions. The retained version gives the lower bluff a broader, blunter profile and concentrates short pen cuts at rock folds.
+**What changed:** Read prior state, Decision 0003 and evaluation 088. Fetched and inspected the SVGs for 088, 041 and 042, viewed 088's verified exact render, and revisited original Dyson Logos cave engravings. Drew an alternative northward bulging room, rejected it as a balloon. Drew a longer rock screen dividing a raised side gallery from the lower sanctuary route; then recut its stone nose, redrew a quarried lip as part of the cliff, and revised the crest and headland hatch fields. Rendered and visually inspected outline alternatives and multiple inked revisions. **089 is an original editable whole-composition study, unpromoted.**
 
-**What failed:** The cove is still not an inhabitable sheltered center. Its ledge looks like an ornamental arc, its floor is open to the main route, and the hatching still resembles sparsely laid combs rather than dense geological ink. The wider passage is not fixed by extra strokes. **088 is an unpromoted focused study, not a replacement for 041.**
+**What failed:** The room behind the stone is still a tapering gallery, not a sheltered center. A visually detached, lozenge-like rock screen does not become a convincing enclosing bank when crosshatched. The rise is not clearly established by the steps. The western roof hatching still reads as regular eyelashes. Its simplified sanctuary has weaker wholeness than the geometry in 041.
 
-**Dyson Logos lens:** Some improvement in local stroke scale and location; not a convincing dark stone body, geological variety or exploratory map. **Christopher Alexander lens:** A better-defined bluff and bend, but no sufficiently independent upper place with its own protected floor. Neither artist personally judged the artwork.
+**Dyson Logos lens:** Some denser, interwoven hatching on the central headland, but insufficient integration with the hillside and too little geological intricacy or exploratory mystery. **Christopher Alexander lens:** A useful distinction between a passing route and an upper floor, but neither the upper floor nor its entrance has sufficient positive space, protection or nested centers. Neither artist personally evaluated it.
 
-**Comparators:** 041 remains the strongest whole-map composition. 042 retains the more promising branching. Both were re-inspected as structural renderings rather than full fine-ink drawings.
+**Comparators:** 041 remains the strongest whole-map composition; 042 the more exploratory branching alternative. Their original SVG sources and structural design were checked; their full fine engraving was not freshly rendered.
 
-**Next:** Draw a two-level chamber as **two positive floor spaces**, a lower route continuing to the sanctuary and a higher resting terrace protected behind a broad stone screen. Connect them with a short side-entered stair or rough steps. Begin at whole-map scale in pure outline and reject immediately if the secondary space has no life. Alternative: accept that the map needs no separate rest space.
+**Next:** Reject free-ended rock screens. Instead, excavate a modest asymmetrical refuge directly from the thick middle bank of 041, with a broad back and off-axis entry; judge the two white floor spaces without hatching. Also test no resting niche at all. No new engineering, code infrastructure or metric-driven promotion.
 
 ## Retained comparators
 
@@ -74,3 +74,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [087 | north-shifted western doorway and concentrated hatch fields, but no protected resting center; not promoted](experiments/087-the-ledger-below-the-western-door/map.svg)
 
 - [088 | paired shoulders and a broader bluff: focused design diagnostic, not promoted](experiments/088-the-bay-behind-paired-shoulders/map.svg)
+
+- [089 | side terrace behind rock headland, two floors not enough to create refuge; unpromoted](experiments/089-the-terrace-behind-the-long-headland/map.svg)
