@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="990" viewBox="0 0 960 660"><title>083 A | The buttressed inward court</title><desc>Original hand-composed editable line drawing</desc><rect width="960" height="660" fill="white"/>
+<g id="rock-shape" fill="none" stroke="#191919" stroke-linejoin="round" stroke-linecap="round">
+  <path id="inner-roof-and-sides" d="M548 333 L547 310 536 302 538 275 Q539 257 530 247 L518 237 513 219 490 207 480 196 459 191 441 196 424 192 405 197 384 194 365 201 346 200 326 213 312 226 307 251 Q296 269 299 290 L299 311 303 332 302 350 315 367 335 382" stroke-width="3.5"/>
+  <path id="lower-and-inner-shoulder" d="M335 382 Q356 391 381 389 L409 387 Q431 394 453 388 L475 383 Q486 377 500 376 Q521 374 543 377 L556 388 Q565 396 580 401 L599 402 Q612 406 623 418 L644 424 667 429 685 431 704 433" stroke-width="3.4"/>
+  <path id="upper-lip" d="M548 333 Q562 332 575 339 L588 351 Q602 354 616 345 L633 343 Q653 353 670 364 L683 379 704 396" stroke-width="3.1"/>
+  <path id="rock-exterior-roof" d="M218 171 L235 154 267 151 Q281 138 310 142 L337 132 Q362 128 387 134 L420 126 450 134 480 127 Q506 131 520 144 L549 152 Q572 171 593 192 L611 220 626 229 651 250 666 278" stroke-width="1.5"/>
+  <path id="outer-stone-heel" d="M226 425 L250 446 Q277 465 294 473 L333 482 366 497 405 500 447 508 Q479 507 507 494 L527 495 542 513 566 523 Q588 530 613 518 L635 496 Q646 475 660 467" stroke-width="1.6"/>
+</g>
+<g id="built-western-sanctuary" fill="none" stroke="#191919" stroke-linejoin="miter">
+ <path d="M719 157 L719 304 704 316 704 396 M704 433 L704 573 730 590 926 590" stroke-width="5.6"/>
+ <path d="M730 158 L730 303 715 319 715 398 M715 433 L715 565 736 576 924 576" stroke-width="1.5"/>
+ <path d="M719 157 L924 157 M730 170 L924 170 M719 272 L924 272 M719 508 L924 508" stroke-width="4.5"/>
+ <path d="M715 398 Q743 402 748 428" stroke-width="1.2"/>
+ <path d="M704 396 l-10 -8 M704 433 l-10 8" stroke-width="1"/>
+ <path d="M790 272 L790 342 861 342 861 272 M795 342 L795 390 M855 342 L855 390" stroke-width="2.7"/>
+ <path d="M802 516 L802 578" stroke-width="3"/>
+</g>
+<g id="seats-and-inner-place" fill="none" stroke="#282622" stroke-linejoin="round" stroke-linecap="round">
+ <path id="living-seat-front" d="M332 213 L340 239 Q361 234 380 239 L404 233 434 230 452 194" stroke-width="2.1"/>
+ <path d="M340 239 l-5 9 M434 230 l4 8 M382 238 l-3 7" stroke-width="1.1"/>
+ <path d="M342 247 Q368 242 385 246 L410 239 437 237" stroke="#969087" stroke-width=".8"/>
+ <path d="M323 265 l12 -6 11 4 -4 7 M371 310 l12 -5 7 5 -5 6" stroke="#938d84" stroke-width=".75"/>
+</g>
+</svg>

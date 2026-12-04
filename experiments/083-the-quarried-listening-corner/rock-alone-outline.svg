@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="990" viewBox="0 0 960 660"><title>083 B | Rock alone behind the turn</title><desc>Original hand-composed editable line drawing</desc><rect width="960" height="660" fill="white"/>
+<g id="rock-shape" fill="none" stroke="#191919" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M529 337 L526 312 Q532 290 517 273 L500 262 495 242 478 227 455 230 438 216 414 222 390 215 366 218 350 231 330 232 311 253 308 276 301 299 Q305 325 300 347 L306 371 325 388 348 396 369 403 396 399 420 407 445 401 468 407 486 394 510 389 520 375" stroke-width="3.5"/>
+ <path d="M520 375 L530 399 549 412 570 410 585 394 Q591 380 589 368 L591 350 Q603 341 616 347 L629 361 644 366" stroke-width="3.2"/>
+ <path d="M529 337 Q548 325 566 328 Q580 322 592 310 L605 287" stroke-width="3.1"/>
+ <path d="M202 242 Q225 206 251 191 L276 171 303 165 329 152 362 150 Q386 137 418 149 L443 147 477 159 Q511 162 534 183 L561 198 583 219 601 241 633 263" stroke-width="1.5"/>
+ <path d="M206 424 L244 445 276 464 310 477 350 491 397 494 432 501 467 496 506 496 522 518 554 534 586 536 615 518 629 499 650 473" stroke-width="1.5"/>
+</g>
+<g id="carved-rest" fill="none" stroke="#282622" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M321 255 L343 262 365 257 389 261 409 254 432 254" stroke-width="2"/>
+ <path d="M329 256 l-6 13 M429 255 l10 -15" stroke-width="1.2"/>
+ <path d="M352 272 L385 268 402 270" stroke="#979087" stroke-width=".8"/>
+</g>
+<g id="sanctuary-context" fill="none" stroke="#191919" stroke-linejoin="miter">
+ <path d="M742 150 L742 305 M742 343 L742 542 777 562 920 562" stroke-width="5.5"/>
+ <path d="M754 149 L754 304 M754 344 L754 533 781 548 920 548" stroke-width="1.5"/>
+ <path d="M742 150 L924 150 M742 247 L924 247 M742 474 L924 474" stroke-width="3.8"/>
+</g>
+</svg>

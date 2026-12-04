@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 082)
+Updated: 2026-12-04 (experiment 083)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges visible drawings; the existing hourly schedule and expiration remain unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges better visible drawings, never additional code or commit counts. The existing hourly schedule and expiration remain unchanged.
 
-## Current experiment: 082 | The Inward-Facing Room Beyond the Sill
+## Current experiment: 083 | The Quarried Listening Corner
 
-**[VIEW EDITABLE SVG DRAWING](experiments/082-the-inward-facing-room-beyond-the-sill/map.svg)** · [Adversarial evaluation](experiments/082-the-inward-facing-room-beyond-the-sill/EVALUATION.md) · [Uninked prior](experiments/082-the-inward-facing-room-beyond-the-sill/compact-uninked.svg) · [Rejected competing fold](experiments/082-the-inward-facing-room-beyond-the-sill/rejected-bent-fold.svg)
+**[VIEW RETAINED EDITABLE SVG FRAGMENT](experiments/083-the-quarried-listening-corner/map.svg)** · [Adversarial evaluation](experiments/083-the-quarried-listening-corner/EVALUATION.md) · [Two uninked proposals](experiments/083-the-quarried-listening-corner/wall-assisted-outline.svg) / [independent retreat](experiments/083-the-quarried-listening-corner/rock-alone-outline.svg) · [Rejected stone return](experiments/083-the-quarried-listening-corner/rejected-inner-rock-tongue.svg)
 
-**What changed:** After visually reviewing 081 and reading the design decision/evaluation, drew four distinct shelter silhouettes and rejected gallery, tooth, gourd, and elongated recess failures. Developed the most promising compact tangential-entry shelter against a western sanctuary wall. Rendered and inspected a gridded engraving version, reduced its mechanical crossbars, and rendered and inspected the **exact retained SVG**.
+**What changed:** Drew two original near-square chamber hypotheses with a natural carved seat, one borrowing shelter from the sanctuary wall and one isolated from it. Rendered both before engraving. Developed the wall-assisted version: materially narrowed the connecting approach into a dogleg that meets the masonry doorway, connected the back-wall shelf to the carved rock, removed decorative floating exterior rock outlines, and hand-composed uneven, interwoven short-stroke hatch fields. Inspected the rendered first and revised ink passes. Tested an inner rock spur and rejected its intrusive tooth-like silhouette. Inspected the exact retained SVG at full size.
 
-**What failed:** The chamber is still a ballooned capsule without a genuinely positive resting center. The shallow back-wall line represents a ledge but does not establish an inhabitable seat. Separated clipped hatch fields resemble lattices, and the masonry boundary is visually severed from the geological mass. The best decision was to reject an even denser hatch treatment.
+**What failed:** Despite shortening the chamber, its white center still looks like an overinflated pocket. The bench is more securely joined to the geological wall but still lacks human scale. Ink is now less gridded than 082, yet looks like radial eyelashes along an outline, not substantial stone. The independent shelter hypothesis was geometrically different but perceptually too similar. The inner stone return became a distracting protrusion rather than a protective spatial center.
 
-**Dyson Logos lens:** Some clearer distinction of rock planes, but overly regular grilles and no convincing woven mass. **Christopher Alexander lens:** A smaller inner hollow and an entry turn are more legible, but the room remains an appended graphic, not a nested center with spatial life. Neither artist personally evaluated the work.
+**Dyson Logos lens:** Better attached, legible threshold and some improved short-cut interleaving; weak mass, sparse planar hatching, too much exposed blank stone. **Christopher Alexander lens:** The doorway, returning passage, chamber and carved shelf form a hierarchy, but the large inner void is not positive, inhabited space. Neither artist personally evaluated the work.
 
-**Comparators:** 041 remains the strongest complete map; 042 has stronger branching. Their actual source contours were studied, but their full fine ink was **not freshly rendered** this cycle. **082 is an unpromoted diagnostic.**
+**Comparison:** Opened the exact 082 drawing; extracted the original structural contours and sanctuary wall strokes from 041 and 042 and rendered those reduced previews. This comparison is genuine for spatial structure, not a complete fresh comparison of their fine engraving. Against their whole-map architecture, 083 cannot yet be inserted without damaging the strong dual approaches. **041 remains the strongest complete composition; 042 the stronger branching alternative. 083 is NOT promoted.**
 
-**Next:** Reject the inflated capsule. Design a square-ish sheltered hollow *within* thick rock, with a genuinely excavated seat and a bent entry, comparing a masonry-assisted enclosure against an independent rock retreat. Draw whole-map fit before treating hatching as decoration.
+**Next design move:** Instead of attaching another separate resting capsule, redraw an inhabitable ledge within 041's already existing natural chamber and long rock transition, preserving both approaches. Separately, study one small wedge of crosshatched stone from original Dyson maps, concentrating on overlapping clustered masses rather than radial fringe marks.
 
 ## Retained comparators
 
@@ -66,3 +66,4 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [081 | small-cut rock engraving with rejected whole-context cove; not promoted](experiments/081-gneiss-at-the-listening-turn/map.svg)
 
 - [082 | compact tangential-entry shelter with faceted rock ink, still unpromoted](experiments/082-the-inward-facing-room-beyond-the-sill/map.svg)
+- [083 | a narrower entrance and woven short-cut engraving, but still an inflated resting pocket; not promoted](experiments/083-the-quarried-listening-corner/map.svg)
