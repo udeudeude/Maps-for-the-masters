@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<rect width="1000" height="640" fill="white"/>
+<g fill="none" stroke="#1e1e1c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<!-- The rock almost enters the sanctuary; a pair of independent small masonry wings cradle a natural court. -->
+<path d="M70 206 L95 202 118 206 Q146 197 165 198 L190 190 217 195 235 183 Q255 175 280 181 L308 169 Q325 158 347 156 L370 145 Q385 143 400 156 L416 169 435 174 Q455 184 462 203 L478 216 493 226 Q514 234 534 236"/>
+<path d="M70 291 Q97 285 125 290 L154 285 Q181 292 203 285 L232 289 Q254 297 266 313 Q282 328 297 327 L317 315 Q335 308 353 315 L372 333"/>
+<!-- the inward natural island makes a pinched first entrance and two routes around the stone -->
+<path d="M372 333 L387 324 393 308 413 306 426 289 444 291 457 305 475 310 Q492 318 494 336 L506 351 502 369 486 387 476 406 455 414 436 426 409 422 Q387 434 369 417 L346 403 335 384 349 358 372 333Z"/>
+<path d="M70 479 Q103 478 131 481 L163 475 190 478 Q219 476 244 467 L270 454 Q299 452 316 434 L335 409"/>
+<path d="M70 550 Q109 545 139 550 L171 543 Q208 551 236 546 L266 543 Q292 539 306 522 L324 514 Q345 511 359 501 L379 486 Q404 485 421 496 Q436 510 461 505 L488 502 514 494 532 481 L555 476"/>
+<!-- from the island, a high return wall protects a court with two directions to enter -->
+<path d="M534 236 L558 222 576 219 593 224 L614 238 Q628 253 630 274 L644 292"/>
+<path d="M506 351 Q526 339 549 342 L567 354 Q585 357 598 345 L617 324 644 312"/>
+<path d="M502 369 L524 382 Q536 396 538 414 L552 433 Q568 442 584 435 L599 425 622 425"/>
+<path d="M555 476 Q573 470 585 460 L601 455 622 458"/>
+<!-- two opposed masonry wings, not an appended perfect rectangle -->
+<path d="M558 222 L558 182 577 163 744 163 761 180 761 248 M761 278 L761 318" stroke-width="5.0"/>
+<path d="M761 318 L790 335 810 357 810 420 795 436 769 436" stroke-width="4.6"/>
+<path d="M622 458 L635 468 636 537 656 555 833 555 848 540 848 461 828 446 769 436" stroke-width="5"/>
+<path d="M644 312 L658 298 675 300 688 312 693 324" stroke-width="3.8"/>
+<path d="M622 425 L643 421 654 407 668 403" stroke-width="3.7"/>
+<!-- upper wing -->
+<path d="M629 164 L629 215 M629 248 L629 284 M696 163 L696 213 M696 247 L696 300 M558 248 L588 248 M616 248 L662 248 M696 248 L760 248" stroke-width="3.7"/>
+<!-- southern wing -->
+<path d="M707 437 L707 491 M707 525 L707 554 M782 440 L782 490 M782 521 L782 555 M636 490 L692 490 M723 490 L781 490 M812 490 L848 490" stroke-width="3.7"/>
+</g></svg>
