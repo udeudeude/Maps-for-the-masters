@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="975" viewBox="0 0 1000 650">
+<title>089 | The Terrace Behind the Long Headland</title><rect width="1000" height="650" fill="white"/>
+<defs><clipPath id="rock-above"><path d="M28 222 L51 219 72 215 91 219 111 215 135 218 157 212 179 218 201 213 223 220 247 217 264 206 281 196 298 186 315 178 329 172 349 169 364 174 383 165 399 166 420 171 435 166 453 177 475 182 486 194 505 198 518 215 529 231 541 242 557 251 Q580 271 604 292 L611 45 L28 45 Z"/></clipPath><clipPath id="headland-rock"><path d="M541 242 L531 251 518 258 498 263 Q486 271 474 272 L451 277 Q440 284 427 278 L407 284 391 281 Q373 278 359 289 L349 298 Q345 303 355 309 L377 316 393 322 414 327 Q431 330 444 325 L455 329 478 323 Q495 319 506 302 L521 289 535 274 561 259 Z"/></clipPath><clipPath id="fold-rock"><path d="M28 352 Q75 349 112 351 L140 346 161 351 Q186 345 209 352 L233 348 Q247 354 259 367 L273 387 291 405 Q319 421 345 427 Q366 432 383 438 Q410 450 432 442 Q451 437 465 422 Q480 401 492 379 Q506 357 522 354 L552 351 Q575 348 604 354 L604 455 L28 455 Z"/></clipPath><clipPath id="split-rock"><path d="M239 351 L244 364 240 378 253 391 248 407 267 421 263 434 275 450 272 470 284 483 L321 456 303 444 306 425 291 410 291 392 276 382 278 366 267 354 Z"/></clipPath></defs>
+<g aria-label="west brow, loosening from old cut" clip-path="url(#rock-above)" fill="none" stroke="#211f1c" stroke-width="1.12" stroke-linecap="round"><path d="M49 216 l-8 -12 M65 215 l-10 -16 M75 214 l-6 -9 M95 214 l-11 -14 M108 212 l-6 -12 M123 214 l-11 -18 M140 211 l-6 -12 M153 211 l-12 -15 M166 212 l-7 -16 M179 213 l-7 -13 M193 212 l-9 -18 M207 214 l-8 -13 M223 215 l-10 -17 M236 214 l-5 -15 M251 212 l-9 -15 M268 204 l-13 -19 M279 197 l-6 -18 M296 186 l-14 -14 M310 176 l-8 -16 M327 168 l-15 -15 M346 168 l-8 -17 M361 173 l-14 -11 M372 169 l-8 -16"/></g>
+<g aria-label="crest with crosswoven seams" clip-path="url(#rock-above)" fill="none" stroke="#211f1c" stroke-width="1.12" stroke-linecap="round"><path d="M313 164 l-11 5 M321 155 l-14 7 M338 157 l-17 8 M347 153 l-14 6 M355 159 l-18 7 M367 154 l-13 8 M378 153 l-16 8 M389 151 l-14 9 M404 152 l-10 10 M421 157 l-14 12 M432 154 l-12 13 M443 157 l-17 12 M458 167 l-13 9 M470 171 l-12 9 M481 181 l-14 11 M493 193 l-14 11 M506 205 l-13 12 M520 219 l-15 9 M534 236 l-16 9 M342 151 l13 13 M359 148 l12 15 M378 142 l13 19 M400 140 l12 19 M421 144 l11 19 M446 153 l9 17 M463 157 l10 17 M484 173 l10 18 M507 201 l8 18 M524 220 l11 20"/></g>
+<g aria-label="long throat southern face" clip-path="url(#headland-rock)" fill="none" stroke="#211f1c" stroke-width="1.12" stroke-linecap="round"><path d="M354 295 l7 -8 M361 303 l15 -14 M370 313 l13 -20 M378 315 l12 -20 M391 320 l16 -24 M401 321 l12 -17 M412 322 l9 -13 M427 323 l13 -18 M440 326 l13 -19 M453 324 l10 -14 M466 320 l11 -17 M478 316 l11 -17 M493 311 l9 -15 M505 302 l8 -16 M519 289 l9 -15 M535 272 l10 -14 M372 302 l13 15 M383 297 l14 18 M395 295 l13 19 M408 302 l16 17 M423 301 l13 16 M437 310 l12 15 M454 305 l14 14 M472 296 l13 15 M489 289 l13 12 M505 276 l13 14 M521 264 l13 11"/></g>
+<g aria-label="screen hidden undercuts" clip-path="url(#headland-rock)" fill="none" stroke="#211f1c" stroke-width="1.12" stroke-linecap="round"><path d="M375 317 l9 5 M386 313 l12 7 M400 312 l14 10 M414 315 l10 9 M430 316 l12 13 M447 316 l13 10 M463 311 l11 11 M483 303 l10 10 M497 298 l9 10 M510 283 l10 12 M523 273 l9 9 M387 286 l-11 8 M404 284 l-13 12 M422 288 l-10 13 M443 287 l-13 13 M457 288 l-10 14 M476 278 l-9 15 M492 272 l-11 16 M512 261 l-12 15 M527 250 l-10 16"/></g>
+<g aria-label="lower chamber hard fold" clip-path="url(#fold-rock)" fill="none" stroke="#211f1c" stroke-width="1.12" stroke-linecap="round"><path d="M296 405 l-13 14 M306 415 l-14 17 M318 422 l-10 15 M331 428 l-9 15 M347 431 l-11 18 M362 437 l-7 14 M378 436 l-10 17 M391 441 l-9 17 M412 447 l-9 16 M430 440 l-8 19 M446 437 l-9 15 M459 425 l-10 15 M475 408 l-12 16 M486 391 l-13 10 M506 368 l-15 13 M519 355 l-10 10 M298 420 l15 12 M312 433 l17 13 M333 439 l14 13 M351 445 l13 12 M379 447 l13 9 M412 455 l12 8 M454 426 l12 11 M472 409 l13 8"/></g>
+<g aria-label="lower fissure hinge" clip-path="url(#split-rock)" fill="none" stroke="#211f1c" stroke-width="1.12" stroke-linecap="round"><path d="M247 366 l-13 4 M251 381 l-12 3 M260 390 l-15 6 M256 408 l-12 8 M269 416 l-13 6 M272 436 l-16 9 M275 452 l-10 8 M286 470 l-8 11 M272 361 l13 -7 M278 377 l14 -6 M294 399 l14 -7 M298 413 l13 -6 M307 430 l14 -8 M305 444 l12 -7 M317 456 l15 -5"/></g>
+<g aria-label="sanctuary masonry near the stone joint"  fill="none" stroke="#211f1c" stroke-width="1.12" stroke-linecap="round"><path d="M638 200 l6 -7 M649 175 l-6 11 M683 174 l-2 7 M718 177 l1 7 M753 177 l2 7 M790 190 l-5 5 M835 185 l-2 7 M867 187 l-1 6 M897 186 l0 8 M624 276 l10 -2 M628 338 l11 1 M625 412 l9 0 M619 457 l11 3 M640 563 l2 -8 M682 560 l0 -7 M748 563 l-1 -8 M794 561 l-3 -8 M847 562 l-1 -9 M899 562 l-3 -9"/></g>
+<g fill="#1b1b19" stroke="none">
+<path d="M354 302 Q376 313 400 316 L394 320 Q375 316 356 309 Z"/>
+<path d="M421 327 Q460 332 485 317 Q459 336 440 330 Z"/>
+<path d="M501 285 Q527 258 540 245 L540 253 Q522 280 507 289 Z"/>
+<path d="M282 405 Q308 425 341 428 L336 432 Q311 427 289 413 Z"/>
+<path d="M432 443 Q473 428 488 389 Q481 415 450 440 Z"/>
+</g>
+<g stroke="#817d72" fill="none" stroke-width=".7" stroke-linecap="round">
+<path d="M390 304 l10 4 M421 319 l13 5 M448 317 l8 -4 M473 312 l12 -11 M502 278 l8 -8 M301 419 l9 6 M370 443 l13 4 M456 428 l8 -8"/>
+</g>
+<g id="upper-rock-lip" stroke="#201e1c" fill="none" stroke-width="1.15" stroke-linecap="round" clip-path="url(#rock-above)">
+<path d="M298 181 l-9 -3 M305 177 l-9 -6 M315 173 l-6 -10 M324 169 l-7 -9 M335 168 l-10 -7 M349 167 l-8 -8 M365 169 l-8 -9 M380 161 l-7 -10 M393 164 l-7 -9 M405 169 l-6 -14 M417 166 l-4 -10 M433 164 l-7 -12 M449 173 l-6 -13 M461 177 l-4 -9 M474 183 l-6 -14 M481 187 l-10 -7 M494 197 l-8 -13 M505 206 l-9 -10"/>
+<path d="M294 171 l15 4 M311 159 l15 8 M332 154 l13 8 M349 150 l16 9 M365 147 l16 13 M383 149 l17 12 M401 155 l13 10 M419 157 l12 11 M440 160 l14 13 M460 172 l13 12 M477 180 l12 15 M500 197 l12 10"/>
+<path d="M309 169 l10 -4 M334 166 l14 -8 M352 170 l17 -11 M373 169 l17 -12 M395 172 l14 -11 M414 170 l15 -7 M438 179 l13 -9 M453 187 l16 -8 M481 201 l11 -8"/>
+</g>
+<g id="terrace-hinge-engraving" stroke="#282621" fill="none" stroke-linecap="round" clip-path="url(#rock-above)">
+<path stroke-width="1.3" d="M342 184 l5 10 M352 182 l8 15 M366 186 l7 13 M378 189 l9 16 M394 191 l8 14 M408 189 l7 11 M422 186 l6 12 M438 185 l3 10 M447 177 l7 12"/>
+<path stroke-width=".8" d="M340 187 l13 -2 M350 192 l16 -4 M368 195 l13 -5 M381 198 l16 -4 M397 197 l14 -5 M417 195 l17 -4 M435 188 l13 -6"/>
+</g>
+<g id="headland-close-ink" stroke="#201e1b" fill="none" stroke-linecap="round" clip-path="url(#headland-rock)">
+<path stroke-width="1.35" d="M358 301 l16 12 M370 289 l13 14 M385 284 l12 13 M397 287 l12 14 M407 290 l13 15 M424 288 l13 15 M443 281 l12 15 M456 279 l12 13 M469 279 l15 12 M482 270 l13 14 M501 267 l13 13 M516 257 l10 16 M530 249 l11 16"/>
+<path stroke-width="1.05" d="M370 315 l14 -12 M385 318 l15 -16 M402 323 l13 -16 M416 327 l17 -16 M434 324 l14 -17 M451 327 l13 -16 M463 322 l17 -16 M482 320 l13 -18 M499 302 l13 -18 M517 285 l14 -15 M532 270 l12 -9"/>
+<path stroke-width=".95" d="M366 299 l10 8 M383 303 l15 9 M402 310 l13 12 M420 313 l9 11 M443 311 l11 12 M462 305 l12 11 M479 295 l11 13 M491 288 l11 11 M504 281 l11 7 M526 267 l11 8"/>
+</g>
+<g fill="none" stroke="#171715" stroke-linejoin="round" stroke-linecap="round">
+<!-- west roof contour, continuous hillside that frames a high side path -->
+<path stroke-width="2.7" d="M28 222 L51 219 72 215 91 219 111 215 135 218 157 212 179 218 201 213 223 220 247 217 264 206 281 196 298 186 315 178 329 172 349 169 364 174 383 165 399 166 420 171 435 166 453 177 475 182 486 194 505 198 518 215 529 231 541 242 557 251 Q580 271 604 292"/>
+<!-- The broad stone headland is attached to the upper wall at its right root. It shelters rather than merely decorates the terrace. -->
+<path stroke-width="2.9" d="M541 242 L531 251 518 258 498 263 Q486 271 474 272 L451 277 Q440 284 427 278 L407 284 391 281 Q373 278 359 289 L349 298 Q345 303 355 309 L377 316 393 322 414 327 Q431 330 444 325 L455 329 478 323 Q495 319 506 302 L521 289 535 274 561 259"/>
+<!-- a walking upper level, not the rail of a bench: a slight cut into the hillside -->
+<path stroke="#89837a" stroke-width="1.0" d="M358 258 Q381 247 401 248 L425 245 Q448 247 465 236 L488 235 505 227"/>
+<path stroke="#25231f" stroke-width="1.65" d="M329 172 Q334 185 349 197 L366 202 Q388 208 409 202 Q430 204 451 192 L475 182"/>
+<path stroke="#777269" stroke-width="0.95" d="M345 185 l17 12 M370 191 l23 6 M405 190 l21 3 M433 186 l11 1"/>
+<!-- steps entered obliquely from the passing floor, then turning east on the upper shelf -->
+<path stroke-width="1.7" d="M314 295 l22 -8 M319 286 l24 -7 M325 277 l25 -6"/>
+<path stroke="#77736a" stroke-width="1.0" d="M308 304 l18 -6 M333 269 l22 -6"/>
+<!-- open lower floor main route -->
+<path stroke-width="2.7" d="M28 352 Q75 349 112 351 L140 346 161 351 Q186 345 209 352 L233 348 Q247 354 259 367 L273 387 291 405 Q319 421 345 427 Q366 432 383 438 Q410 450 432 442 Q451 437 465 422 Q480 401 492 379 Q506 357 522 354 L552 351 Q575 348 604 354"/>
+<!-- the lower route and crooked split -->
+<path stroke-width="2.6" d="M28 518 Q86 511 125 511 L169 509 196 516 219 516 245 511 Q263 495 283 483 L304 463 321 456 Q343 453 366 461 Q392 468 416 472 L456 475 481 471 Q503 468 533 473 L604 469"/>
+<path stroke-width="2.5" d="M239 351 L244 364 240 378 253 391 248 407 267 421 263 434 275 450 272 470 284 483"/>
+<path stroke-width="2.5" d="M267 354 L278 366 276 382 291 392 291 410 306 425 303 444 321 456"/>
+<!-- western sanctuary masonry with 2 entries and nested wings -->
+<g stroke-width="5" stroke-linejoin="miter">
+<path d="M624 289 L624 182 L641 170 765 170 779 182 923 182 M624 367 L624 442 611 459 611 486 M611 519 L611 562 L928 562"/>
+<path d="M767 172 L767 227 M767 256 L767 289 M778 182 L778 240 M778 266 L778 289"/>
+<path d="M624 377 L697 377 708 390 708 445 M708 473 L708 561"/>
+<path d="M708 410 L766 410 M791 410 L924 410 M845 410 L845 563"/>
+<path d="M624 303 L699 303 M727 303 L925 303 M924 182 L924 563"/>
+</g>
+<path stroke-width="2.0" d="M623 289 l-17 10 15 10 -14 13 14 13 -13 12 16 20"/>
+</g>
+<g aria-label="floor chips and traces" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#625e56" stroke-width="1.0"><path d="M412 218 l9 -4 5 2 1 5 -9 4 Z M466 211 l5 -3 6 4 -2 5 -8 -1 Z"/><path d="M389 228 l13 -2 M450 222 l12 -1 M375 251 l9 -3 M492 242 l11 1"/></g>
+<g stroke="#98938a" stroke-width=".85"><path d="M85 288 l12 -1 M183 294 l17 2 M333 355 l9 -3 M397 377 l15 -4 M527 331 l11 -2 M562 316 l12 1 M543 393 l17 2 M175 481 l13 -3"/></g>
+<g stroke="#2b2a26" stroke-width="1.15"><path d="M464 370 l6 -4 7 3 -2 7 -8 1 Z M545 412 l5 -3 8 4 -3 7 -8 -1 Z M214 314 l5 -2 5 5 -4 5 -6 -2 Z M563 295 l4 -3 5 2 -1 5 -5 1 Z"/></g>
+<g stroke="#55534b" stroke-width=".85"><path d="M605 385 l-9 2 M678 354 l15 -2 M780 339 l13 1 M834 366 l11 -3 M807 525 l16 0"/></g>
+</g>
+<g stroke="#807b72" stroke-width=".85" fill="none" stroke-linejoin="round"><path d="M632 191 l12 -10 111 0 M788 190 l126 0 M633 385 l59 0 M635 454 l52 0 M723 416 l38 0 M801 417 l37 0 M851 420 l0 136 M617 525 l0 31 M904 313 l0 89"/></g></svg>
