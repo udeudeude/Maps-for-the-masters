@@ -2,21 +2,21 @@
 
 Updated: 2026-12-03
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot evaluates the quality of actual drawings, not activity counts. Existing hourly schedule and expiration unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot evaluates the quality of drawings, not output counts. Existing hourly schedule and expiration unchanged.
 
-## Current experiment: 072 | The Deep Shoulder and the Quarried Seat
+## Current experiment: 073 | The Quarried Embrace
 
-**[VIEW CURRENT EDITABLE SVG DRAWING](experiments/072-the-deep-shoulder-and-quarried-seat/map.svg)** · [Uninked court](experiments/072-the-deep-shoulder-and-quarried-seat/outline.svg) · [Adversarial evaluation](experiments/072-the-deep-shoulder-and-quarried-seat/EVALUATION.md)
+**[VIEW CURRENT EDITABLE SVG FRAGMENT](experiments/073-the-quarried-embrace/map.svg)** · [Rejected turning-route composition](experiments/073-the-quarried-embrace/rejected-place-in-the-turn.svg) · [Adversarial evaluation](experiments/073-the-quarried-embrace/EVALUATION.md)
 
-**What changed:** Five original drawn and rendered candidates led from a shallow, nearly toothless side court to an angular excavation behind a blind stone nose. The critical discovery was that the previous southern edge also seemed to be the lower gallery's boundary, denying the court a convincing supporting rock mass. 072 establishes an **independently bounded, thick southern shoulder** between court and lower approach, lengthens the bench into the bank, places a small spring near its center, and retains the sanctuary's continuous western masonry with no false third doorway. The two approaches remain independent.
+**What changed:** Drew and actually inspected two court revisions, including a full-context silhouette and an enlarged, more carefully worked stone-and-masonry fragment. Eliminated 072's eye-like spring. The seat now has an identifiable cut top, front face, and returns; the entry makes a better turn behind the blind stone nose. Distinct upper and lower sanctuary approaches remain represented. Experimented with deliberately localized overlapping hatch fields rather than adding a uniform pattern. Preserved an original radically different alternative that makes the court part of a turning passage; rejected it after visually seeing a huge exposed V-shaped amphitheater.
 
-**What failed:** A full crossed hatch ribbon resembled wicker fencing; it was replaced by broken, weighted ink fields. The retained black facets can still look like glued-on paper and the short hatching remains schematic. The spring mark resembles an eye; the bench remains slot-like rather than habitable. The court is structurally clearer but still too appended. **No promotion over 041.**
+**What failed:** The retained fragment's hatch fields still make fences and crosses rather than geological mass. The seat reads as a raised counter, not a deeply excavated, genuinely sheltering place. The white court remains too large relative to its apparent centers. The enlarged fragment cannot demonstrate improvement in whole-map composition. **No promotion over 041**, and no claim either artist personally evaluated the work.
 
-**Dyson Logos lens:** Better distinction between void and stone; still insufficient integrated geological engraving, weight, and varied craft. **Christopher Alexander lens:** A more substantial southern rock bank and better threshold yield a clearer nested court, but the enclosed place has too little independent spatial life, and the sanctuary still dominates. Neither artist personally evaluated the work.
+**Dyson Logos lens:** Better view of the screen, masonry, and cut ledge, but engraving still feels conspicuously schematic compared with his originals. **Christopher Alexander lens:** The place has a slightly more substantial ledge, yet seat, wall, and roof do not form a single inhabitable center. A radically different turning-route idea lost all shelter. Neither artist judged the work.
 
-**Comparators:** Visually inspected the actual retained 071 raster and fresh structural renderings extracted from the actual 041/042 SVG files, **not their complete fine ink**; also studied original Dyson Logos cave maps. **041 remains whole-map incumbent; 042 remains branching foil.** The committed 072 SVG Git blob `64484c1449da35e3c44bac8e7b0e0c6cc460feb8` matches the exact locally rendered and inspected drawing.
+**Comparators:** Read the actual SVG source and inspected structural renderings from 041 and 042's authentic major contour paths; their complete fine ink was **not** re-rendered. Also consulted original Dyson Logos cave maps. **041 remains strongest complete map; 042 remains branching foil.** Git blob d686aca537f28c9ee021b4cfb0f1e74d09d76926 matches the exact 073 SVG locally rendered and inspected at 1600 by 1040.
 
-**Next:** Work at enlarged fragment scale. Redraw seat, spring (including a no-spring alternative), entry turn, overhang and masonry as a single inhabitable place. Challenge the entire side-court hypothesis if it still feels annexed. Do not accumulate another corrective hatch layer.
+**Next:** Draw the rock/bench/returned sanctuary wall at closer scale with **solid stone first**. Compare a truly recessed, roof-protected seat against a corner made jointly by natural rock and masonry. Reject the one with weaker negative space before any decorative ink; then engrave one compact, credible hatch field. No simulations, geometry engines or new test suites.
 
 ## Retained comparators
 
@@ -48,3 +48,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [071 | threshold between opposing shoulders; short ink remains eyelash-like; unpromoted](experiments/071-the-threshold-behind-the-folded-nose/map.svg)
 
 - [072 | deep southern shoulder and quarried seat; still diagnostic, not promoted](experiments/072-the-deep-shoulder-and-quarried-seat/map.svg)
+
+- [073 | enlarged quarried embrace fragment and rejected turn experiment, not promoted](experiments/073-the-quarried-embrace/map.svg)
