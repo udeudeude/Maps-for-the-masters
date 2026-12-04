@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1020" viewBox="0 0 940 600">
+<title>074 — Whole-context companion</title>
+<desc>Original editable close-scale study: a dogleg entrance into an enclosed natural chamber, a deeply excavated straight-backed stone sitting ledge, and a masonry return forming the third face of shelter. All contours and hatch fields individually editable.</desc>
+<rect width="940" height="600" fill="white"/>
+<g id="upper-stone-and-headland" fill="none" stroke="#22211e" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 92 L47 89 79 95 111 89 143 94 172 85 204 88 230 83 257 88 287 83 319 87 351 81 380 87 405 83 433 90 460 86 493 96 519 94 545 103 579 101 611 112 634 110 666 120 702 122 736 127 763 133 793 131 826 140" stroke-width="2.55"/>
+<path d="M12 218 L48 215 79 220 112 211 144 216 173 209 201 219 232 211 259 218 289 214 309 230 322 251 340 265 351 286 367 294 378 315 383 335" stroke-width="3.1"/>
+<path d="M383 335 L409 328 430 331 449 314 454 291 468 272 487 268 505 278 510 297 506 313 515 330 535 338 554 329 565 309 587 299 609 302 629 317 640 337 663 341 681 333 699 337 715 351 733 360 745 375 769 382 790 384 810 397 826 391" stroke-width="3.65"/>
+</g>
+<g id="southern-rock-and-entrance" fill="none" stroke="#22211e" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 407 L48 405 82 411 116 403 146 410 175 406 203 411 232 403 258 409 285 403 308 414 332 417 352 428 375 437 397 445 419 458 439 456 460 461 480 465 503 464 517 456" stroke-width="3.1"/>
+<path d="M517 456 L539 453 549 463 550 489 564 511 584 527 613 536 650 535 680 527 702 510 718 487 725 460 746 454 766 466 787 459 826 472" stroke-width="3.9"/>
+<path d="M549 463 L565 472 581 480 690 480 708 471 725 460" stroke-width="2.45"/>
+<path d="M565 472 L570 498 585 510 633 512 675 508 705 493 708 471" stroke-width="1.55" stroke="#716b60"/>
+<path d="M592 485 l29 -1 M644 484 l27 -1 M594 503 l22 2 M670 501 l17 -7" stroke-width=".95" stroke="#a19a8d"/>
+<path d="M12 544 L47 539 83 547 114 540 149 552 182 546 215 551 246 544 273 552 305 548 335 553 368 548 398 557 432 554 463 560 489 557 516 568 543 564 573 575 605 570 637 579 671 570 699 565 727 566 750 553 782 550 807 539 826 537" stroke-width="2.8"/>
+</g>
+<g id="sanctuary-return" fill="none" stroke="#1d1c1a" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M826 140 L826 394 826 472 807 485 807 537 826 537 826 585" stroke-width="5.6"/>
+<path d="M826 240 L894 240 M921 240 L938 240 M826 355 L889 355 M918 355 L938 355 M826 528 L881 528 M912 528 L938 528" stroke-width="4.5"/>
+<path d="M895 240 L895 287 M895 316 L895 355 M897 355 L897 412 M897 442 L897 528" stroke-width="4.1"/>
+</g>
+<g id="masonry-surface-lines" fill="none" stroke="#968f83" stroke-width="1.0" stroke-linecap="round">
+<path d="M837 151 L837 228 M837 250 L837 347 M837 366 L837 463 M837 548 L837 571 M814 489 l12 4 M815 519 l12 3"/>
+</g>
+<g id="entrance-rock-engraving" fill="none" stroke="#292722" stroke-linecap="round">
+<path d="M317 248 l18 -23 M329 260 l22 -25 M344 277 l21 -24 M360 290 l23 -23 M372 305 l20 -26" stroke-width="1.9"/>
+<path d="M321 231 l18 15 M339 234 l17 20 M359 250 l16 21 M378 273 l14 21" stroke-width=".92"/>
+<path d="M399 331 l-9 -23 M412 326 l-4 -26 M431 327 l5 -29 M450 308 l8 -24 M468 276 l12 -21" stroke-width="2.15"/>
+<path d="M390 307 l19 14 M406 298 l18 20 M426 298 l15 18 M447 281 l16 16" stroke-width=".95"/>
+<path d="M506 295 l17 -16 M509 315 l22 -16 M515 332 l20 -16" stroke-width="1.6"/>
+</g>
+<g id="headland-engraving" fill="none" stroke="#25241f" stroke-linecap="round">
+<path d="M575 306 l-12 -26 M586 299 l-5 -27 M599 301 l3 -29 M611 304 l12 -27 M625 318 l17 -22 M638 337 l23 -22" stroke-width="2.15"/>
+<path d="M565 280 l22 15 M580 271 l21 20 M600 273 l21 22 M620 285 l17 24" stroke-width="1.0"/>
+<path d="M656 340 l7 -21 M670 340 l13 -24 M683 334 l17 -22 M699 338 l21 -19" stroke-width="1.9"/>
+<path d="M677 317 l14 17 M697 313 l13 18 M713 325 l11 17" stroke-width=".9"/>
+<path d="M741 369 l17 -21 M756 377 l21 -25 M770 382 l24 -21 M791 384 l17 -17 M808 396 l18 -14" stroke-width="1.7"/>
+<path d="M752 349 l15 21 M773 355 l13 19 M794 365 l12 20" stroke-width=".88"/>
+</g>
+<g id="ledge-undercut-and-stone-hatching" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M587 513 Q618 523 647 519 L676 512 691 505 680 520 651 531 615 532 591 524 Z" fill="#292722" stroke="none"/>
+<path d="M538 504 l-14 18 M548 515 l-20 20 M558 527 l-13 16 M571 537 l-12 19 M583 538 l-10 17 M590 546 l-5 15" stroke="#282621" stroke-width="2.05"/>
+<path d="M531 526 l19 5 M540 539 l18 7 M550 553 l20 6 M570 561 l13 3" stroke="#4a453e" stroke-width="1"/>
+<path d="M609 542 l-7 23 M619 541 l-5 28 M633 541 l2 24 M645 541 l7 19 M659 537 l12 21" stroke="#282621" stroke-width="1.8"/>
+<path d="M604 556 l17 -9 M608 570 l23 -14 M629 565 l18 -13 M643 566 l18 -13" stroke="#4c473f" stroke-width=".95"/>
+<path d="M685 526 l16 20 M699 515 l18 18 M710 498 l21 15 M723 482 l22 13" stroke="#282621" stroke-width="2"/>
+<path d="M680 547 l20 -11 M694 551 l20 -15 M710 543 l18 -17" stroke="#4d473f" stroke-width="1.05"/>
+<path d="M547 548 l-8 8 18 5 8 -10 M619 557 l-8 8 21 5 9 -13 M690 548 l-5 10 20 -2 8 -11" fill="#282621" stroke="none"/>
+</g>
+<g id="lower-bank-engraving" fill="none" stroke="#3b3832" stroke-linecap="round">
+<path d="M112 543 l7 19 M123 545 l11 19 M133 549 l14 15 M145 550 l12 16 M269 551 l-7 17 M280 552 l-3 20 M290 551 l4 18 M301 550 l8 19" stroke-width="1.35"/>
+<path d="M441 557 l-8 22 M453 556 l-3 20 M466 560 l2 19 M479 557 l7 22 M493 561 l10 17" stroke-width="1.55"/>
+<path d="M763 553 l8 18 M774 552 l12 18 M785 548 l16 18" stroke-width="1.35"/>
+</g>
+<g id="floor-notes" fill="none" stroke="#aaa398" stroke-width=".85" stroke-linecap="round">
+<path d="M471 412 l13 -3 M489 421 l9 1 M552 423 l13 -3 M619 441 l10 1 M745 431 l16 -3 M394 408 l9 3 M699 405 l11 -2"/>
+</g>
+</svg>

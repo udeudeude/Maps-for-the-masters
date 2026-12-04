@@ -6,11 +6,11 @@ Updated: 2026-12-03 (experiment 074)
 
 ## Current experiment: 074 | The Seat Behind the Blind Fold
 
-**[VIEW EDITABLE SVG FRAGMENT](experiments/074-the-seat-behind-the-blind-fold/map.svg)** · [Adversarial evaluation](experiments/074-the-seat-behind-the-blind-fold/EVALUATION.md)
+**[VIEW EDITABLE SVG FRAGMENT](experiments/074-the-seat-behind-the-blind-fold/map.svg)** · [Whole-context view](experiments/074-the-seat-behind-the-blind-fold/whole-context.svg) · [Adversarial evaluation](experiments/074-the-seat-behind-the-blind-fold/EVALUATION.md)
 
 **What changed:** Drew and visually inspected three original rival stone-and-masonry cove compositions. Tested a deep natural recess, a more explicit returned wall, and a straight-fronted ledge inset under a blind rock fold; revised the strongest close-scale fragment and re-rendered its exact source. The sitting stone now has a stronger straight front and carved undercut, and the masonry physically closes one face. Original 073 and incumbent 041 remain untouched.
 
-**What failed:** All three designs retained the familiar appendage-like cove. At close scale the newly carved sitting place still looks too much like a trough or pool, and hatch marks are conspicuously comb-like rather than geological. The cropped drawing cannot establish better whole-map branching or scale. **No promotion over 041.**
+**What failed:** All three designs retained the familiar appendage-like cove. At close scale the newly carved sitting place still looks too much like a trough or pool, and hatch marks are conspicuously comb-like rather than geological. The cropped drawing cannot establish better whole-map branching or scale. Its separately rendered whole-context companion confirms that the long empty gallery and upper cliff still dominate. **No promotion over 041.**
 
 **Dyson Logos lens:** The bent entry is readable, but stone engraving still lacks the density, changes of direction, and rock/void clarity of the originals. **Christopher Alexander lens:** Seat and enclosing wall are more physically joined, but the room has no strong protected human-scale center. Neither artist personally assessed this work.
 

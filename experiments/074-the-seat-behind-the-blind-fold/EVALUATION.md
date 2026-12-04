@@ -1,6 +1,6 @@
 # 074 | The Seat Behind the Blind Fold
 
-[View editable close-scale SVG](map.svg) · [041 incumbent](../041-the-wall-borrowed-from-the-hill/map.svg) · [042 branching comparator](../042-the-quiet-in-the-fold/map.svg)
+[View editable close-scale SVG](map.svg) · [Whole-context companion](whole-context.svg) · [041 incumbent](../041-the-wall-borrowed-from-the-hill/map.svg) · [042 branching comparator](../042-the-quiet-in-the-fold/map.svg)
 
 **Decision: retain as an unsuccessful but revealing fragment. Do NOT promote over 041.** This is an architectural and ink study, not a claim of better whole-map design.
 
@@ -8,7 +8,7 @@
 
 Read [CURRENT_STATE](../../CURRENT_STATE.md), [decision 0003](../../decisions/0003-design-not-engineering.md), and 073's evaluation before drawing. Inspected the exact 073 rendering and its actual SVG source, and compared original 041 and 042 primary path structures, without a new complete fine-ink rendering of either. Examined original Dyson Logos artwork: [The Hive in Carver's Cave](https://dysonlogos.blog/2012/01/06/friday-map-the-hive-in-carvers-cave/), [Index Card Dungeon: Caves 1](https://dysonlogos.blog/2023/09/25/index-card-dungeon-caves-1/), and [The Travellers Caves](https://dysonlogos.blog/2018/09/20/the-travellers-caves/). Neither artist personally evaluated our work.
 
-I drew and rendered **A: excavated natural niche**; it created a more substantial hollow but looked like a pool. **B: masonry corner** narrowed the cove and returned the wall, but its entrance lost much of its mystery, and the niche still read as a shallow well. **C: blind fold**, the retained source, makes the ledge front straighter, the stone undercut darker, and the sanctuary return physically joined to it. I enlarged and redrew C's seat and hatch fields and inspected the exact resulting close crop. The close crop is intentionally a study: it cannot prove successful whole-map organization or both approaches on its own. Rendered the final source at 1600 by 945, re-rendered after comment stripping, and verified identical pixels.
+I drew and rendered **A: excavated natural niche**; it created a more substantial hollow but looked like a pool. **B: masonry corner** narrowed the cove and returned the wall, but its entrance lost much of its mystery, and the niche still read as a shallow well. **C: blind fold**, the retained source, makes the ledge front straighter, the stone undercut darker, and the sanctuary return physically joined to it. I enlarged and redrew C's seat and hatch fields and inspected the exact resulting close crop. The close crop is intentionally a study: it cannot prove successful whole-map organization or both approaches on its own. Reopened the full viewBox as a **whole-context companion** and actually inspected it: the inflated horizontal corridor and blank northern mass remain compositionally dominant, so no world-scale advance was established. Rendered the final source at 1600 by 945, re-rendered after comment stripping, and verified identical pixels.
 
 ## Dyson Logos: ink, geological craft, exploration
 
