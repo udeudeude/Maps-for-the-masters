@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-03
+Updated: 2026-12-03 (experiment 074)
 
 **Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot evaluates the quality of drawings, not output counts. Existing hourly schedule and expiration unchanged.
 
-## Current experiment: 073 | The Quarried Embrace
+## Current experiment: 074 | The Seat Behind the Blind Fold
 
-**[VIEW CURRENT EDITABLE SVG FRAGMENT](experiments/073-the-quarried-embrace/map.svg)** · [Rejected turning-route composition](experiments/073-the-quarried-embrace/rejected-place-in-the-turn.svg) · [Adversarial evaluation](experiments/073-the-quarried-embrace/EVALUATION.md)
+**[VIEW EDITABLE SVG FRAGMENT](experiments/074-the-seat-behind-the-blind-fold/map.svg)** · [Adversarial evaluation](experiments/074-the-seat-behind-the-blind-fold/EVALUATION.md)
 
-**What changed:** Drew and actually inspected two court revisions, including a full-context silhouette and an enlarged, more carefully worked stone-and-masonry fragment. Eliminated 072's eye-like spring. The seat now has an identifiable cut top, front face, and returns; the entry makes a better turn behind the blind stone nose. Distinct upper and lower sanctuary approaches remain represented. Experimented with deliberately localized overlapping hatch fields rather than adding a uniform pattern. Preserved an original radically different alternative that makes the court part of a turning passage; rejected it after visually seeing a huge exposed V-shaped amphitheater.
+**What changed:** Drew and visually inspected three original rival stone-and-masonry cove compositions. Tested a deep natural recess, a more explicit returned wall, and a straight-fronted ledge inset under a blind rock fold; revised the strongest close-scale fragment and re-rendered its exact source. The sitting stone now has a stronger straight front and carved undercut, and the masonry physically closes one face. Original 073 and incumbent 041 remain untouched.
 
-**What failed:** The retained fragment's hatch fields still make fences and crosses rather than geological mass. The seat reads as a raised counter, not a deeply excavated, genuinely sheltering place. The white court remains too large relative to its apparent centers. The enlarged fragment cannot demonstrate improvement in whole-map composition. **No promotion over 041**, and no claim either artist personally evaluated the work.
+**What failed:** All three designs retained the familiar appendage-like cove. At close scale the newly carved sitting place still looks too much like a trough or pool, and hatch marks are conspicuously comb-like rather than geological. The cropped drawing cannot establish better whole-map branching or scale. **No promotion over 041.**
 
-**Dyson Logos lens:** Better view of the screen, masonry, and cut ledge, but engraving still feels conspicuously schematic compared with his originals. **Christopher Alexander lens:** The place has a slightly more substantial ledge, yet seat, wall, and roof do not form a single inhabitable center. A radically different turning-route idea lost all shelter. Neither artist judged the work.
+**Dyson Logos lens:** The bent entry is readable, but stone engraving still lacks the density, changes of direction, and rock/void clarity of the originals. **Christopher Alexander lens:** Seat and enclosing wall are more physically joined, but the room has no strong protected human-scale center. Neither artist personally assessed this work.
 
-**Comparators:** Read the actual SVG source and inspected structural renderings from 041 and 042's authentic major contour paths; their complete fine ink was **not** re-rendered. Also consulted original Dyson Logos cave maps. **041 remains strongest complete map; 042 remains branching foil.** Git blob d686aca537f28c9ee021b4cfb0f1e74d09d76926 matches the exact 073 SVG locally rendered and inspected at 1600 by 1040.
+**Comparators:** Checked source geometry of 041 and 042 and their established contour relationships, but their complete fine ink was not freshly rendered. **041 remains strongest whole-map composition; 042 remains branching comparator.** Examined original Dyson Logos cave drawings. The retained close-up is an honest diagnostic, not a whole-map successor.
 
-**Next:** Draw the rock/bench/returned sanctuary wall at closer scale with **solid stone first**. Compare a truly recessed, roof-protected seat against a corner made jointly by natural rock and masonry. Reject the one with weaker negative space before any decorative ink; then engrave one compact, credible hatch field. No simulations, geometry engines or new test suites.
+**Next:** Stop repairing the U-shaped cove. Try a *small, distinctly rectangular shelter carved within the thick natural-stone/masonry joint*, approached by a genuinely narrow bent entrance, with the bench integral to one side. Begin with solid and void, judge its human scale before any ink; be prepared to remove the cove altogether if another appendage results.
 
 ## Retained comparators
 
@@ -50,3 +50,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [072 | deep southern shoulder and quarried seat; still diagnostic, not promoted](experiments/072-the-deep-shoulder-and-quarried-seat/map.svg)
 
 - [073 | enlarged quarried embrace fragment and rejected turn experiment, not promoted](experiments/073-the-quarried-embrace/map.svg)
+
+- [074 | close-scale carved seat and masonry return; trough-like failure, not promoted](experiments/074-the-seat-behind-the-blind-fold/map.svg)
