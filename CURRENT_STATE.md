@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-03 (experiment 074)
+Updated: 2026-12-03 (experiment 075)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot evaluates the quality of drawings, not output counts. Existing hourly schedule and expiration unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot judges drawings, not activity. Existing hourly schedule and expiration unchanged.
 
-## Current experiment: 074 | The Seat Behind the Blind Fold
+## Current experiment: 075 | The Room Within the Stone Joint
 
-**[VIEW EDITABLE SVG FRAGMENT](experiments/074-the-seat-behind-the-blind-fold/map.svg)** · [Whole-context view](experiments/074-the-seat-behind-the-blind-fold/whole-context.svg) · [Adversarial evaluation](experiments/074-the-seat-behind-the-blind-fold/EVALUATION.md)
+**[VIEW EDITABLE SVG FRAGMENT](experiments/075-the-room-within-the-stone-joint/map.svg)** · [Whole-context view](experiments/075-the-room-within-the-stone-joint/whole-context.svg) · [Adversarial evaluation](experiments/075-the-room-within-the-stone-joint/EVALUATION.md)
 
-**What changed:** Drew and visually inspected three original rival stone-and-masonry cove compositions. Tested a deep natural recess, a more explicit returned wall, and a straight-fronted ledge inset under a blind rock fold; revised the strongest close-scale fragment and re-rendered its exact source. The sitting stone now has a stronger straight front and carved undercut, and the masonry physically closes one face. Original 073 and incumbent 041 remain untouched.
+**What changed:** Designed and actually inspected several nearly rectangular stone-cell alternatives, as well as two different ink treatments. Instead of letting the cove wall double as the main corridor edge (the serious defect of 074), the retained drawing separates the chamber's floor from the outer gallery with visibly thick stone. A narrow turned entrance and a shallow seat along the north wall remain connected to the sanctuary's western masonry.
 
-**What failed:** All three designs retained the familiar appendage-like cove. At close scale the newly carved sitting place still looks too much like a trough or pool, and hatch marks are conspicuously comb-like rather than geological. The cropped drawing cannot establish better whole-map branching or scale. Its separately rendered whole-context companion confirms that the long empty gallery and upper cliff still dominate. **No promotion over 041.**
+**What failed:** The room still reads as an inserted box or altar chamber; the hatching becomes fences, grills and crosses. The black-shadow alternative looked like arbitrary objects in a strip and was rejected. The whole-context view remains compositionally weaker than 041. No promotion.
 
-**Dyson Logos lens:** The bent entry is readable, but stone engraving still lacks the density, changes of direction, and rock/void clarity of the originals. **Christopher Alexander lens:** Seat and enclosing wall are more physically joined, but the room has no strong protected human-scale center. Neither artist personally assessed this work.
+**Dyson Logos lens:** some improvement in the rock/void distinction, not the geological ink craft. **Christopher Alexander lens:** a stronger threshold and enclosing stone, but no convincing center within the whole. Neither artist personally assessed the work.
 
-**Comparators:** Checked source geometry of 041 and 042 and their established contour relationships, but their complete fine ink was not freshly rendered. **041 remains strongest whole-map composition; 042 remains branching comparator.** Examined original Dyson Logos cave drawings. The retained close-up is an honest diagnostic, not a whole-map successor.
+**Comparators:** Freshly rendered and inspected structure-only extracts from the actual 041/042 drawings, plus 074's exact close and whole source. Full fine ink for 041/042 was not freshly rendered. **041 remains the strongest complete composition, 042 the branching foil.**
 
-**Next:** Stop repairing the U-shaped cove. Try a *small, distinctly rectangular shelter carved within the thick natural-stone/masonry joint*, approached by a genuinely narrow bent entrance, with the bench integral to one side. Begin with solid and void, judge its human scale before any ink; be prepared to remove the cove altogether if another appendage results.
+**Next:** Break the 065–075 lineage. Return to 041's broad chamber and test, in uninked whole-map drawings, both an integrated sheltered place and **no special cove at all**. Only then reconsider ink. If both fail, the experiment is evidence that the premise needs replacing, not a mandate for more paths.
 
 ## Retained comparators
 
@@ -52,3 +52,6 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [073 | enlarged quarried embrace fragment and rejected turn experiment, not promoted](experiments/073-the-quarried-embrace/map.svg)
 
 - [074 | close-scale carved seat and masonry return; trough-like failure, not promoted](experiments/074-the-seat-behind-the-blind-fold/map.svg)
+
+
+- [075 | small room genuinely inside the stone joint, still an unsuccessful fragment](experiments/075-the-room-within-the-stone-joint/map.svg)
