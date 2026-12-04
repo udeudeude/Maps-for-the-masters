@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 700 500">
+<title>079 | A Court of Returning Stone | ink study, candidate one</title>
+<desc>An enlarged original fragment: a protected rock resting court with a bent entry at the returning western wall of a masonry sanctuary.</desc>
+<rect width="700" height="500" fill="white"/>
+<defs>
+ <clipPath id="roof-stone"><path d="M48 232 L76 222 94 221 112 215 133 221 154 211 173 214 195 204 212 194 234 199 253 182 275 178 294 174 312 163 323 179 318 201 324 220 333 235 327 254 343 271 357 280 Q365 285 372 277 L370 262 360 249 356 228 364 210 365 191 379 184 395 173 410 165 425 174 440 166 464 180 L476 38 41 38 Z"/></clipPath>
+ <clipPath id="bank-stone"><path d="M48 441 L80 438 98 445 117 439 140 434 161 431 183 426 205 426 223 416 245 407 260 395 279 389 295 374 309 362 320 352 337 339 345 326 L408 490 39 490 Z"/></clipPath>
+</defs>
+<!-- Hatching is made in separated, deliberately varied planes of stone. Each group remains editable. -->
+<g id="upper-rock-engraving" clip-path="url(#roof-stone)" fill="none" stroke-linecap="round">
+ <g stroke="#24211d" stroke-width="1.08">
+ <path d="M51 223 l10 -11 M57 229 l10 -12 M63 224 l9 -14 M69 226 l12 -14 M77 222 l10 -12 M88 225 l10 -13 M95 215 l8 -12 M103 218 l11 -15 M113 214 l10 -13 M119 218 l12 -17"/>
+ <path d="M138 221 l10 -16 M145 216 l10 -14 M151 213 l13 -14 M161 211 l10 -14 M168 215 l11 -16 M177 210 l10 -15 M184 208 l11 -17 M194 204 l9 -16 M204 205 l10 -16 M215 195 l11 -16"/>
+ <path d="M230 201 l9 -16 M239 197 l12 -18 M250 187 l11 -17 M258 186 l10 -15 M271 181 l12 -16 M283 179 l11 -17 M291 177 l10 -17 M304 170 l9 -17 M314 166 l8 -15"/>
+ </g>
+ <g stroke="#302b25" stroke-width=".95">
+ <path d="M53 206 l12 10 M64 202 l14 10 M74 207 l13 10 M82 202 l12 10 M95 200 l12 9 M107 195 l14 11 M117 195 l15 9"/>
+ <path d="M137 190 l11 13 M148 189 l14 11 M160 193 l15 12 M173 184 l13 11 M186 182 l14 13 M199 177 l14 9 M212 173 l15 11"/>
+ <path d="M229 175 l13 13 M241 168 l15 11 M258 165 l13 9 M271 158 l15 11 M287 156 l15 10 M300 151 l14 12"/>
+ </g>
+ <g stroke="#131311" stroke-width="1.6">
+ <path d="M60 227 l12 -14 M114 218 l11 -15 M158 216 l12 -16 M212 197 l12 -15 M254 181 l10 -12 M291 172 l10 -16"/>
+ <path d="M72 205 l14 11 M174 195 l16 11 M241 182 l13 9 M305 156 l12 11"/>
+ </g>
+ <g stroke="#6e665e" stroke-width=".65">
+ <path d="M87 208 l5 -7 M125 208 l9 -11 M195 196 l8 -9 M220 188 l7 -7 M266 177 l7 -9 M296 166 l7 -9"/>
+ </g>
+ <!-- Compressed ink around the blind rock nose, changing hatch direction as the face folds. -->
+ <g stroke="#24211e" stroke-width="1.13">
+ <path d="M320 176 l9 9 M322 187 l11 10 M318 197 l12 10 M325 207 l12 9 M331 214 l13 9 M334 227 l12 11 M331 238 l14 10 M335 250 l14 10 M344 264 l12 9 M352 270 l9 9"/>
+ <path d="M334 178 l-8 15 M344 181 l-9 17 M350 187 l-9 16 M351 197 l-9 18 M352 207 l-11 19 M356 216 l-9 18 M354 227 l-8 18 M359 238 l-11 17 M364 250 l-10 16"/>
+ <path d="M322 206 l12 -8 M330 215 l12 -9 M334 228 l12 -8 M329 243 l15 -11 M340 253 l12 -8 M342 269 l11 -8"/>
+ <path d="M348 184 l11 8 M345 195 l11 9 M348 205 l12 8 M344 214 l13 9 M348 227 l11 8 M346 242 l12 9 M351 255 l12 8"/>
+ <path d="M326 186 l7 -12 M336 194 l8 -14 M340 205 l8 -14 M341 224 l7 -14 M344 237 l8 -14 M350 252 l8 -14"/>
+ </g>
+ <g stroke="#171612" stroke-width="1.67">
+ <path d="M322 196 l11 10 M332 231 l13 10 M345 257 l12 9 M360 273 l7 7 M348 217 l8 9"/>
+ <path d="M337 205 l9 -14 M343 242 l10 -15 M350 261 l7 -10"/>
+ </g>
+ <g stroke="#544d45" stroke-width=".8">
+ <path d="M325 188 l7 -7 M338 212 l5 -10 M330 233 l7 -9 M351 246 l8 -6 M352 267 l7 -5"/>
+ </g>
+ <!-- The northern folded roof over the seating ledge. -->
+ <g stroke="#28241f" stroke-width=".97">
+ <path d="M380 178 l-6 -14 M388 173 l-7 -14 M396 175 l-6 -15 M405 166 l-6 -13 M414 166 l-6 -17 M426 176 l-7 -16 M438 169 l-7 -16 M449 173 l-6 -14 M458 182 l-6 -14"/>
+ <path d="M372 161 l13 10 M384 155 l14 11 M396 149 l14 12 M409 150 l15 11 M421 147 l14 12 M434 152 l15 10 M447 158 l13 10"/>
+ <path d="M382 160 l8 -13 M403 155 l8 -14 M416 158 l8 -13 M441 162 l8 -12"/>
+ </g>
+ <g stroke="#171611" stroke-width="1.6"><path d="M390 172 l-6 -15 M416 165 l-7 -16 M445 173 l-7 -15 M400 150 l13 12"/></g>
+</g>
+<g id="southern-bank-engraving" clip-path="url(#bank-stone)" fill="none" stroke-linecap="round">
+ <g stroke="#2d2822" stroke-width="1.08">
+ <path d="M55 442 l9 15 M62 436 l9 16 M76 440 l9 15 M85 433 l10 17 M99 445 l9 15 M109 438 l10 17 M120 438 l10 17 M133 437 l9 16 M145 434 l10 16 M159 430 l12 18"/>
+ <path d="M174 430 l11 16 M184 424 l10 17 M196 426 l10 16 M208 424 l12 17 M221 414 l11 17 M235 410 l11 15 M245 407 l9 17 M255 399 l9 17 M266 394 l10 17"/>
+ <path d="M279 388 l11 17 M287 382 l10 17 M297 373 l11 17 M305 366 l11 17 M314 359 l11 16 M324 350 l12 17 M334 340 l11 17"/>
+ <path d="M63 452 l-11 10 M76 453 l-10 12 M91 450 l-11 15 M105 456 l-12 14 M119 451 l-11 15 M137 449 l-13 15 M152 445 l-13 17 M169 445 l-11 16"/>
+ <path d="M186 442 l-13 16 M202 438 l-13 17 M222 430 l-13 17 M234 423 l-12 19 M250 422 l-13 18 M266 414 l-11 20 M284 404 l-13 20 M299 397 l-13 20 M316 380 l-13 19 M333 362 l-13 19"/>
+ <path d="M69 465 l13 -8 M114 469 l14 -10 M173 457 l13 -8 M217 440 l13 -8 M266 426 l12 -11 M302 405 l12 -11"/>
+ </g>
+ <g stroke="#181612" stroke-width="1.63"><path d="M92 449 l12 16 M154 435 l11 17 M214 421 l12 18 M276 393 l11 17 M321 356 l11 17 M232 427 l-13 16 M292 389 l-14 18"/></g>
+ <g stroke="#71695d" stroke-width=".68"><path d="M120 445 l13 10 M186 439 l12 11 M250 417 l11 14 M300 387 l11 11"/></g>
+</g>
+<!-- Incidental rock fractures and partly erased chisel scars; these avoid cluttering the resting court. -->
+<g id="stone-cracks-and-floor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke="#8a8175" stroke-width=".7">
+ <path d="M375 212 l-5 9 M386 236 l-7 8 M388 271 l-5 7 M452 235 l5 -6 M447 286 l-7 3"/>
+ <path d="M407 223 l9 -3 M422 247 l9 2 M397 283 l6 -2 M432 291 l8 -3 M460 293 l-5 -4"/>
+ <path d="M375 300 l7 5 M383 321 l9 -2 M431 326 l10 0 M417 280 l-7 4"/>
+ </g>
+ <g fill="#665f54" stroke="none"><circle cx="394" cy="270" r=".65"/><circle cx="390" cy="267" r=".55"/><circle cx="436" cy="269" r=".45"/><circle cx="406" cy="295" r=".65"/><circle cx="441" cy="287" r=".58"/></g>
+</g>
+
+<g id="stone-edges" fill="none" stroke="#211f1b" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<path d="M48 232 L76 222 94 221 112 215 133 221 154 211 173 214 195 204 212 194 234 199 253 182 275 178 294 174 312 163 323 179 318 201 324 220 333 235 327 254 343 271 357 280 Q365 285 372 277 L370 262 360 249 356 228 364 210 365 191 379 184 395 173 410 165 425 174 440 166 464 180"/>
+<path d="M48 441 L80 438 98 445 117 439 140 434 161 431 183 426 205 426 223 416 245 407 260 395 279 389 295 374 309 362 320 352 337 339 345 326"/>
+</g>
+<g id="sanctuary-wall" fill="none" stroke="#1d1c19" stroke-width="3.45" stroke-linecap="square" stroke-linejoin="round">
+<path d="M465 180 L465 147 482 131 610 131 632 150 632 208 657 208 674 225 674 416 652 435 483 435 466 418 466 383"/>
+<path d="M466 341 L466 305 399 305"/>
+<path d="M465 180 L465 305"/>
+<path d="M522 132 L522 180 M522 205 L522 244 M582 132 L582 180 M582 204 L582 245" stroke-width="2.6"/>
+<path d="M465 258 L517 258 M542 258 L608 258 M632 258 L674 258" stroke-width="2.6"/>
+<path d="M611 258 L611 312 M611 341 L611 382 592 399 563 399" stroke-width="2.6"/>
+<path d="M541 399 L467 399 M538 400 L538 435 M626 399 L626 435" stroke-width="2.6"/>
+</g>
+<g id="quarried-resting-ledge" fill="none" stroke="#453d33" stroke-linejoin="round" stroke-linecap="round">
+<path d="M395 173 L401 186 415 190 447 190 453 179" stroke-width="1.5"/>
+<path d="M415 190 L417 198 443 198 447 190" stroke-width="1.1"/>
+</g>
+</svg>

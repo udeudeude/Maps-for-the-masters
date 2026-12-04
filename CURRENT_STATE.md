@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 078)
+Updated: 2026-12-04 (experiment 079)
 
 **Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges visible drawings. The existing hourly cadence and expiration remain unchanged.
 
-## Current experiment: 078 | The Stone Tongue and Two Wings
+## Current experiment: 079 | A Court of Returning Stone
 
-**[VIEW EDITABLE SVG ARTWORK](experiments/078-the-stone-tongue-and-two-wings/map.svg)** · [Adversarial evaluation](experiments/078-the-stone-tongue-and-two-wings/EVALUATION.md) · [Uninked split-wing comparison](experiments/078-the-stone-tongue-and-two-wings/uninked-split-wings.svg)
+**[VIEW EDITABLE SVG ARTWORK](experiments/079-a-court-of-returning-stone/map.svg)** · [Adversarial evaluation](experiments/079-a-court-of-returning-stone/EVALUATION.md) · [Uninked silhouette](experiments/079-a-court-of-returning-stone/outline.svg)
 
-**What changed:** Instead of polishing the unsuccessful 077 cove again, hand-composed and rendered five genuinely different whole-map silhouettes. Rejected a diagonal sanctuary, isolated rock island, and multi-pipe junction. Drew and rejected a traditional island-and-rectangular-sanctuary composition even after inking. The more interesting alternative splits the sanctuary into north and south wings and allows a substantial natural stone tongue to divide two approaches. The final retained 078 is an original editable ink drawing, inspected at its exact 1600 × 1024 rendering, with its local Git object matching the committed file. A pre-ink silhouette is preserved.
+**What changed:** Read the current state, design decision and 078 evaluation; opened 078's actual retained image and SVG and reviewed the source of 041/042 and original Dyson Logos cave maps. Rendered and rejected two whole-map silhouettes, then drew three enlarged courtyard-and-masonry arrangements. Replaced a disembodied rock-divider line with an actually enclosed hooked rock shoulder; the entrance now turns through a narrow opening behind the hook and beside a thick returned sanctuary wall. Engraved a retained original editable fragment and visually inspected its exact rendering. Retained the uninked study as a comparator.
 
-**What failed:** The first inked split-wing version's shelf was a floating diamond-like slab, not a place. Removed it. The final drawing has a better distinction of rock masses but still cannot show a protected, inhabitable resting center. The court is circulation, not a formed place. The hatching still reads as edge combs and isolated lattices. No promotion over 041.
+**What failed:** Closer framing and a real rock shoulder are only local corrections. The court still feels more like an empty circulation diagram than a desirable resting place. The quarry ledge looks trough-like. The architectural block still dominates. The ink is still mostly regular short fringes. A second, darker ink treatment made isolated grids and was rejected. Neither stronger novelty nor additional marks earned promotion.
 
-**Dyson Logos lens:** Two routes and a distinguishable solid stone tongue offer more exploration, but unconvincing carved geology and weak ink accumulation. **Christopher Alexander lens:** Split wings, island, and stone tongue suggest nested thresholds, but the main middle is too open and uncomposed to have spatial life. Neither artist personally judged the work.
+**Dyson Logos lens:** modest improvement in edge scale, insufficient woven geological ink and mystery. **Christopher Alexander lens:** stronger bent threshold, still no persuasive enclosed spatial center. Neither artist personally assessed the work.
 
-**Comparators:** Visually inspected 077's exact prior rendering and original SVG. Read the actual 041 and 042 source and freshly rendered structural extracts of their paths, **not their complete fine ink**. Examined original Logos maps *The Travellers Caves* and *The Hive in Carver's Cave*. **041 remains the whole-map incumbent; 042 remains the stronger branching comparator.** Neither was overwritten.
+**Comparators:** 041 remains the whole-map incumbent; 042 retains branching superiority. Their original SVG sources were reviewed, not freshly rendered at complete fine-ink fidelity in this run. Prior original work was preserved. **079 is a diagnostic enlarged fragment, not a promoted map.**
 
-**Next:** Large-scale empty-space study: let a heavy returning masonry wall and opposing rock shoulder form a genuinely sheltered **small human-scale resting court**, entered through a bent threshold. Do not add a bench as an accessory. Try the opposite radical hypothesis too: no dedicated rest court; seek an inhabitable center in the branching junction itself. Judge silhouettes before ink and reject a merely widened path.
+**Next:** Make an inhabitable court as a small independent white shape, without the rectangular sanctuary or a bench object. Form the wall and rock around that shape only after it has its own center. In parallel, practice one genuine densely integrated rock-ink field from observation rather than extra crossing strokes.
 
 ## Retained comparators
 
@@ -60,3 +60,4 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [077 | sanctuary joint and short-stroke engraving; negative spatial diagnostic, no promotion](experiments/077-the-court-behind-the-broken-lip/map.svg)
 
 - [078 | split-wing sanctuary and solid tongue, original whole-map exploratory ink study; no promotion](experiments/078-the-stone-tongue-and-two-wings/map.svg)
+- [079 | solid hooked shoulder and returned masonry wall; a local diagnostic, no promotion](experiments/079-a-court-of-returning-stone/map.svg)

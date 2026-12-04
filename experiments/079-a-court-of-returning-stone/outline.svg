@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 700 500">
+<title>079 | A Court of Returning Stone | close spatial study F</title>
+<desc>An enlarged original fragment: a protected rock resting court with a bent entry at the returning western wall of a masonry sanctuary.</desc>
+<rect width="700" height="500" fill="white"/>
+<g id="stone-edges" fill="none" stroke="#211f1b" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<path d="M48 232 L76 222 94 221 112 215 133 221 154 211 173 214 195 204 212 194 234 199 253 182 275 178 294 174 312 163 323 179 318 201 324 220 333 235 327 254 343 271 357 280 Q365 285 372 277 L370 262 360 249 356 228 364 210 365 191 379 184 395 173 410 165 425 174 440 166 464 180"/>
+<path d="M48 441 L80 438 98 445 117 439 140 434 161 431 183 426 205 426 223 416 245 407 260 395 279 389 295 374 309 362 320 352 337 339 345 326"/>
+</g>
+<g id="sanctuary-wall" fill="none" stroke="#1d1c19" stroke-width="3.45" stroke-linecap="square" stroke-linejoin="round">
+<path d="M465 180 L465 147 482 131 610 131 632 150 632 208 657 208 674 225 674 416 652 435 483 435 466 418 466 383"/>
+<path d="M466 341 L466 305 399 305"/>
+<path d="M465 180 L465 305"/>
+<path d="M522 132 L522 180 M522 205 L522 244 M582 132 L582 180 M582 204 L582 245" stroke-width="2.6"/>
+<path d="M465 258 L517 258 M542 258 L608 258 M632 258 L674 258" stroke-width="2.6"/>
+<path d="M611 258 L611 312 M611 341 L611 382 592 399 563 399" stroke-width="2.6"/>
+<path d="M541 399 L467 399 M538 400 L538 435 M626 399 L626 435" stroke-width="2.6"/>
+</g>
+<g id="quarried-resting-ledge" fill="none" stroke="#453d33" stroke-linejoin="round" stroke-linecap="round">
+<path d="M395 173 L401 186 415 190 447 190 453 179" stroke-width="1.5"/>
+<path d="M415 190 L417 198 443 198 447 190" stroke-width="1.1"/>
+</g>
+</svg>
