@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1008" viewBox="0 0 1100 720">
+<title>072 | The Deep Shoulder and the Quarried Seat</title>
+<desc>Original editable architectural cave drawing. The cove is excavated as a faceted chamber from solid stone, entered obliquely between rock jaws, with an inset bench in the southern bank. The sanctuary's western masonry closes the far end of the court, without a third door.</desc>
+<rect width="1100" height="720" fill="#fff"/>
+<!-- Routes and cliffs: each contour is a separate editable line. -->
+<g id="outer-rock-contours" fill="none" stroke="#24221f" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+<path d="M24 246 Q56 238 77 245 L101 238 132 241 154 233 187 239 211 234 238 240 271 234 294 231 Q327 228 343 216 L372 220 385 208 405 211 Q419 194 442 198 L465 204 478 198 502 207 527 211 551 219 568 222 591 234 607 228 634 240 661 249 680 252 708 260 743 268"/>
+<path d="M24 326 L68 319 98 327 134 319 162 324 194 316 224 320 251 314"/>
+<path d="M251 314 L267 330 276 350 270 365 291 381 284 402 304 419 299 437 319 457 326 473 347 493 367 497"/>
+<path d="M346 318 L342 341 358 359 349 379 363 397 353 419 372 441 368 460 386 477 401 478"/>
+<path d="M346 318 Q384 308 409 315 L438 320 467 331 481 345 483 368 475 389 468 410 486 426 509 445"/>
+<path d="M618 314 L655 314 682 322 705 324 744 331"/>
+<!-- upper edge of court, cut sharply from solid stone and tied into sanctuary masonry -->
+<path d="M509 445 L538 423 553 398 557 365 578 345 605 337 635 342 660 356 679 380 697 391 714 387 733 376 746 379"/>
+<!-- south edge of court, enclosing shoulder rooted into the lower gallery and the masonry -->
+<path d="M499 481 L511 499 536 512 565 520 596 513 623 522 655 517 676 521 705 506 729 502 746 506"/>
+<path d="M24 567 L61 565 91 573 120 564 155 570 187 566 224 570 255 568 282 577 Q306 585 332 578 L357 566 384 557 410 537 457 503 499 481"/>
+<path d="M24 591 L59 588 93 596 121 590 155 597 187 591 224 599 254 594 280 600 319 599 353 602 387 599 418 599 448 604 484 601 517 605 550 599 582 598 611 593 643 589 668 580 693 568 721 552 746 540"/>
+<path d="M24 635 Q52 628 75 635 L104 626 142 634 174 627 204 633 236 627 271 633 302 628 338 636 374 629 412 636 449 628 485 634 522 627 559 634 595 628 630 635 670 627 708 635 744 633"/>
+</g>
+<!-- Individually readable masonry: west wall also bounds the court at its far end -->
+<g id="sanctuary-walls" stroke="#1b1a18" fill="none" stroke-width="5" stroke-linecap="square" stroke-linejoin="round">
+<path d="M746 268 L746 196 765 182 865 182 883 194 965 194 981 208 1041 208 1060 230 1060 621 1043 639 768 639 746 619"/>
+<path d="M746 332 L746 540 M746 634 L746 619"/>
+<path d="M866 182 L866 244 M866 282 L866 330 M981 208 L981 260 M981 299 L981 331"/>
+<path d="M746 331 L814 331 M852 331 L934 331 M972 331 L1060 331"/>
+<path d="M746 450 L845 450 M883 450 L988 450 M1024 450 L1060 450"/>
+<path d="M746 540 L835 540 M871 540 L965 540 M1005 540 L1060 540"/>
+<path d="M873 450 L873 499 M873 523 L873 540 M990 450 L990 485 M990 517 L990 540"/>
+</g>
+<!-- A north bank fracture and a long southern seat actually cut into stone. -->
+<g id="stone-bench" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M559 515 L567 533 667 533 679 519" stroke="#37342e" stroke-width="1.65"/>
+<path d="M580 526 L613 525 M632 526 L654 525" stroke="#8f8981" stroke-width=".8"/>
+<path d="M574 547 l-2 8 M616 546 l1 8 M664 547 l4 8" stroke="#7b736a" stroke-width=".9"/>
+<path d="M579 350 L582 376 601 386 621 390 654 380" stroke="#9a9389" stroke-width="1.05"/>
+<path d="M597 342 L603 366 M631 344 l-3 25" stroke="#ada69d" stroke-width=".8"/>
+</g>
+<!-- Ink is buried in four stone masses, never painted on traversable floor. -->
+<g id="roof-engraving" fill="none" stroke="#24231f" stroke-linecap="round" stroke-linejoin="round">
+<path d="M348 216 l12 -23 10 3 -10 21 Z" fill="#24231f" stroke="none"/>
+<path d="M338 209 l9 -12 M345 212 l12 -20 M362 214 l12 -21 M374 216 l12 -14 M386 210 l8 -18" stroke-width="1.8"/>
+<path d="M336 196 l20 18 M355 190 l19 23 M367 190 l17 18" stroke-width="1"/>
+<path d="M442 202 l-12 -17 M449 201 l-9 -18 M461 202 l-9 -17 M475 200 l-6 -14 M488 201 l-8 -11" stroke-width="1.55"/>
+<path d="M433 189 l12 10 M451 185 l12 15 M466 183 l12 17" stroke-width=".95"/>
+<path d="M599 233 l13 -15 M607 232 l12 -16 M618 238 l10 -14 M633 240 l12 -16 M651 247 l13 -13" stroke-width="1.7"/>
+<path d="M610 218 l10 18 M621 216 l12 22 M639 223 l12 21" stroke-width=".9"/>
+</g>
+<!-- The blind rock nose: a dark solid object, not a row of contour eyelashes. -->
+<g id="blind-nose" fill="none" stroke="#24231f" stroke-linecap="round" stroke-linejoin="round">
+<path d="M405 315 L437 319 457 331 474 345 481 360 481 376 468 398 469 408 487 428 509 445 495 440 475 432 456 414 464 394 472 374 469 350 450 333 425 321 Z" fill="#24231f" stroke="none"/>
+<path d="M383 317 l10 14 M393 316 l13 18 M405 319 l11 23 M415 323 l9 22 M426 329 l10 24 M437 337 l9 22" stroke-width="1.6"/>
+<path d="M388 334 l14 -7 M398 344 l18 -12 M408 356 l17 -12 M416 363 l16 -10" stroke-width="1.2"/>
+<path d="M464 389 l-15 19 M459 403 l-18 22 M468 414 l-15 20 M479 430 l-12 17" stroke-width="1.7"/>
+<path d="M441 411 l17 9 M450 424 l15 10" stroke-width="1"/>
+<path d="M479 356 l10 -16 M481 371 l14 -22 M481 384 l18 -18" stroke-width=".9"/>
+</g>
+<!-- The upper lintel of the court sits between the traverse and the excavated room. -->
+<g id="cove-lintel" fill="none" stroke="#24231f" stroke-linecap="round">
+<path d="M574 347 L588 334 605 326 626 332 635 342 618 337 603 341 588 340 Z" fill="#24231f" stroke="none"/>
+<path d="M559 364 l-8 -20 M568 351 l-8 -24 M582 342 l-6 -20 M595 336 l-3 -18 M607 333 l-4 -17 M618 338 l1 -17" stroke-width="1.6"/>
+<path d="M554 345 l13 -12 M566 348 l18 -18 M581 342 l15 -13" stroke-width="1"/>
+<path d="M643 346 l7 -18 M657 353 l8 -19 M669 368 l10 -21 M681 381 l13 -21 M696 389 l18 -24" stroke-width="1.6"/>
+<path d="M637 331 l13 19 M651 330 l13 25 M670 340 l15 32" stroke-width="1"/>
+<path d="M722 384 l13 -29 M731 378 l11 -24" stroke-width="1.35"/>
+<path d="M716 388 L730 378 746 380 746 392 732 388 Z" fill="#24231f" stroke="none"/>
+</g>
+<!-- The newly thickened southern shoulder, with a continuous black mass and three distinct hatch rhythms. -->
+<g id="southern-rock-engraving" fill="none" stroke="#2b2925" stroke-linecap="round" stroke-linejoin="round">
+<!-- A few restrained cuts in the distant dividing stone; not a mechanically repeated border. -->
+<path d="M67 568 l8 15 M77 570 l6 12 M86 576 l6 11 M96 574 l10 13" stroke-width="1.2"/>
+<path d="M80 586 l11 -10 M91 589 l10 -11" stroke-width=".75"/>
+<path d="M206 575 l8 13 M213 574 l9 15 M224 579 l9 13 M233 578 l9 12" stroke-width="1.15"/>
+<path d="M213 592 l11 -12 M227 595 l9 -11" stroke-width=".8"/>
+<path d="M306 583 l10 15 M315 583 l12 15 M327 585 l9 13" stroke-width="1.2"/>
+<!-- Broken structural striae, aligned to the widening lower shoulder rather than tiled across it. -->
+<path d="M378 568 L388 584 M388 557 L401 581 M398 546 L413 576 M411 539 L427 573 M421 532 L440 573" stroke-width="1.5"/>
+<path d="M376 594 L389 573 M385 596 L402 564 M398 596 L414 555 M413 597 L430 564" stroke-width=".9"/>
+<path d="M434 518 L450 500 467 486 481 486 466 512 448 540 440 539 Z" fill="#2b2925" stroke="none"/>
+<path d="M445 540 l-8 21 M452 534 l-8 29 M460 527 l-6 28 M472 516 l-8 27" stroke-width="1.5"/>
+<path d="M468 559 l18 -29 M478 569 l19 -35 M488 572 l16 -33 M497 580 l15 -33" stroke-width="1.1"/>
+<!-- Fine dense engraving above the fissured seat, with falloff at its edges. -->
+<path d="M515 524 L530 557 M522 530 L535 562 M533 535 L542 570 M544 542 L554 572 M556 550 L565 576 M570 553 L576 575" stroke-width="1.6"/>
+<path d="M517 555 L529 539 M527 562 L541 545 M537 568 L549 553 M547 576 L557 561" stroke-width=".9"/>
+<path d="M558 553 L571 573 M570 556 L581 578 M582 560 L594 583 M592 559 L604 584 M603 561 L613 584" stroke-width="1.4"/>
+<path d="M576 584 L587 566 M586 586 L598 569 M597 589 L610 573 M608 587 L619 572" stroke-width=".85"/>
+<path d="M617 562 L632 581 M628 558 L645 577 M638 555 L656 574 M650 554 L666 568" stroke-width="1.4"/>
+<path d="M626 584 L637 569 M639 582 L651 568 M652 575 L661 560" stroke-width=".85"/>
+<path d="M575 547 L599 551 623 553 646 550 669 545 667 557 641 565 618 564 590 561 Z" fill="#2b2925" stroke="none"/>
+<path d="M582 554 L598 553 M613 558 L624 557 M636 558 L652 553" stroke="white" stroke-width=".7"/>
+<!-- Three converging clefts fasten the stone to the sanctuary's masonry. -->
+<path d="M681 527 l9 19 M693 514 l12 25 M707 509 l13 26 M720 505 l10 21" stroke-width="1.55"/>
+<path d="M679 556 l14 -20 M695 548 l15 -22 M710 542 l13 -21" stroke-width=".95"/>
+</g>
+
+<!-- Water occupies a small hollow in front of the carved sitting stone, not another room. -->
+<g id="spring" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M606 445 Q618 437 634 442 L648 452 640 464 Q624 471 608 466 L598 455 Z" stroke="#4b4943" stroke-width="1.4"/>
+<path d="M609 453 Q622 445 637 452 M615 462 Q630 465 641 458" stroke="#88847d" stroke-width=".85"/>
+<path d="M605 442 l-4 -7 M649 449 l7 -5 M627 470 l1 7" stroke="#88847d" stroke-width=".9"/>
+</g>
+<!-- Light inspection marks in navigable stone and in masonry. -->
+<g id="fine-detail" stroke="#8c857c" fill="none" stroke-width=".85" stroke-linecap="round">
+<path d="M75 342 l14 0 M189 335 l16 -3 M327 381 l10 6 M384 474 l10 -5 M461 459 l8 -8 M517 464 l12 -4 M562 478 l9 3 M697 473 l8 -2"/>
+<path d="M764 197 l15 -7 82 0 M887 202 l72 0 M988 216 l47 0 M1051 232 l0 85 M1051 562 l0 54 -13 14 -245 0"/>
+<path d="M765 368 l14 0 M782 372 l14 -1 M999 356 l15 0 M776 569 l15 -2 M1000 601 l19 1"/>
+</g>
+</svg>
