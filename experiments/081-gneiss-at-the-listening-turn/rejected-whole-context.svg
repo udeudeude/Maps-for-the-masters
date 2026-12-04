@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1000" viewBox="0 0 1050 700">
+<title>081 - The Room Behind Two Shoulders: spatial silhouette</title>
+<desc>Original hand-composed fragment drawn in editable paths. The sheltered hollow is cut into living stone above an approach to an irregular masonry sanctuary.</desc>
+<rect width="1050" height="700" fill="white"/>
+<!-- Entire enclosing upper stone is ONE connected mass; the nose creates an inward-bent nested cove. -->
+<path d="M48 46 H770 L770 270 737 276 710 286 685 285 670 300 643 307 608 302 582 295 556 295 527 301 511 311 491 335 481 353 465 369 447 366 432 352 426 333 437 314 441 290 437 278 422 256 406 250 383 242 362 246 345 258 332 273 324 295 324 314 333 336 337 357 323 371 307 374 287 362 269 350 242 343 219 342 192 334 166 331 145 335 112 330 78 335 48 327 Z" fill="#faf9f6" stroke="none" id="upper-rock"/>
+<!-- Exterior southern rock sweeps toward the masonry lower return. -->
+<path d="M48 565 L83 563 109 557 132 562 162 557 196 556 225 548 258 540 284 528 315 516 337 518 358 514 387 500 414 490 442 493 464 502 490 504 512 515 540 519 563 515 588 503 609 489 620 472 630 464 652 459 674 466 694 478 724 488 738 506 751 523 751 668 48 668 Z" fill="#faf9f6" id="lower-rock"/>
+<!-- Sanctuary is not an independent box. Its western wall folds toward the approaches. -->
+<g stroke="#181714" fill="none" stroke-linejoin="round" stroke-linecap="square" id="western-masonry">
+<path d="M710 285 L744 285 744 217 764 197 917 197 941 221 941 319 964 342 964 466 935 494 935 594 907 624 760 624 733 596 733 523 706 497 704 452" stroke-width="4.2"/>
+<path d="M704 407 L704 386 M704 342 L704 285" stroke-width="4.2"/>
+<path d="M744 285 L793 285 M818 285 L882 285 M906 285 L941 285" stroke-width="3"/>
+<path d="M794 197 L794 243 M867 197 L867 247 M941 367 L897 367 M870 367 L818 367" stroke-width="3"/>
+<path d="M935 494 L855 494 M824 494 L783 494 M733 523 L783 523" stroke-width="3"/>
+<path d="M812 494 L812 541 M812 564 L812 624 M866 494 L866 550 M866 577 L866 624" stroke-width="2.9"/>
+<path d="M744 309 L762 309 M744 327 L758 327 M744 347 L759 347" stroke-width="1.3"/>
+</g>
+<!-- Distinct rock walls, chiseled but not geometric railings. -->
+<g stroke="#181714" stroke-linecap="round" stroke-linejoin="round" fill="none" id="rock-scarps">
+<path d="M48 327 L78 335 112 330 145 335 166 331 192 334 219 342 242 343 269 350 287 362 307 374 Q320 382 337 357 Q336 338 333 336 L324 314 324 295 332 273 Q339 260 345 258 L362 246 383 242 406 250 422 256 Q437 273 441 290 L437 314 Q424 334 432 352 L447 366 Q461 376 481 353 L491 335 511 311 527 301 556 295 582 295 608 302 643 307 670 300 685 285 710 286 737 276 770 270" stroke-width="3"/>
+<path d="M48 565 L83 563 109 557 132 562 162 557 196 556 225 548 258 540 284 528 315 516 337 518 358 514 387 500 414 490 442 493 464 502 490 504 512 515 540 519 563 515 588 503 609 489 620 472 630 464 652 459 674 466 694 478 724 488 738 506 751 523" stroke-width="3"/>
+<!-- a fine, interrupted stratification trace inside the stone where the recess rounds in -->
+<path d="M275 329 Q296 325 306 299 L310 282 M354 232 Q389 218 414 232 M451 290 Q455 319 472 324 M503 288 Q535 277 558 283" stroke="#6c685e" stroke-width="1.05"/>
+<path d="M360 470 Q391 462 426 474 M566 536 Q601 523 627 501" stroke="#716b61" stroke-width=".9"/>
+</g>
+<!-- An inhabitable ledge carved as a widening of the rock floor, not a freestanding rectangle -->
+<g id="sitting-rock" stroke="#49453d" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M348 258 Q362 264 378 267 L401 269 419 276" stroke-width="1.6"/>
+<path d="M355 265 Q368 278 385 279 L401 280 412 282" stroke-width="1.1"/>
+<path d="M366 280 l-4 7 M398 280 l3 6" stroke-width=".9"/>
+</g>
+</svg>
