@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="975" viewBox="0 0 1000 650">
+<title>093 | The west door rooted in stone</title>
+<desc>A focused original editable cartographic fragment. The rock shoulders and quarry-built western sanctuary walls are drawn together at an oblique entrance, with chiseled seating incorporated into the sheltering limestone fold.</desc>
+<rect width="1000" height="650" fill="white"/>
+<defs>
+<clipPath id="roof"><path d="M20 265 L46 261 74 265 99 259 Q128 266 151 258 L178 255 Q196 251 217 241 C237 231 242 210 259 199 L272 183 Q284 168 300 168 L322 155 Q342 150 357 163 L374 164 Q389 172 391 191 L397 202 Q392 221 404 228 L420 229 Q437 243 446 261 L459 269 Q481 282 503 285 L523 293 Q546 292 565 307 L586 307 602 297 L622 295 L633 294 638 33 20 33Z"/></clipPath>
+<clipPath id="bank"><path d="M20 488 Q65 480 110 485 L159 484 Q192 492 225 494 L253 499 Q279 506 306 501 L336 489 Q359 481 372 468 L392 445 411 427 Q432 412 451 404 L475 383 Q501 372 526 374 L557 361 580 358 604 363 628 371 641 378 644 620 20 620Z"/></clipPath>
+</defs>
+<!-- The contours are primary. Lithic and masonry edges are authored as independent editable paths. -->
+<g id="roof-edge" fill="none" stroke="#181715" stroke-linejoin="round" stroke-linecap="round">
+<path stroke-width="3.25" d="M20 265 L46 261 74 265 99 259 Q128 266 151 258 L178 255 Q196 251 217 241 C237 231 242 210 259 199 L272 183 Q284 168 300 168 L322 155 Q342 150 357 163 L374 164 Q389 172 391 191 L397 202 Q392 221 404 228 L420 229 Q437 243 446 261 L459 269 Q481 282 503 285 L523 293 Q546 292 565 307 L586 307 602 297 L622 295 L633 294"/>
+<path stroke="#746d61" stroke-width="1.1" d="M205 238 q35 -19 43 -43 M267 174 q24 -25 53 -25 M352 150 q22 -2 35 18 M393 189 q0 17 11 27 M443 244 q14 22 38 27 M548 294 q18 0 33 8"/>
+</g>
+<g id="bank-edge" fill="none" stroke="#181715" stroke-linejoin="round" stroke-linecap="round">
+<path stroke-width="3.3" d="M20 488 Q65 480 110 485 L159 484 Q192 492 225 494 L253 499 Q279 506 306 501 L336 489 Q359 481 372 468 L392 445 411 427 Q432 412 451 404 L475 383 Q501 372 526 374 L557 361 580 358 604 363 628 371 641 378"/>
+<path stroke="#746d61" stroke-width="1" d="M206 499 q24 6 47 10 M278 515 q25 2 49 -10 M339 501 q25 -14 38 -30 M418 439 q17 -19 36 -25 M480 399 q18 -19 43 -18 M554 373 q21 -8 40 -5"/>
+</g>
+<!-- Three geological fields, broken by exposed pale bedding. These are not repeat-pattern stamps. -->
+<g id="roof-ink" clip-path="url(#roof)" fill="none" stroke="#1a1917" stroke-linecap="round" stroke-linejoin="round">
+<g id="west-roof-course" stroke-width="1.65"><path d="M30 263 l11 -13 M40 260 l14 -19 M57 263 l14 -14 M66 261 l14 -21 M82 260 l9 -15 M95 258 l14 -17 M111 261 l13 -16 M126 259 l9 -14 M140 257 l12 -17 M155 254 l10 -16 M171 257 l14 -17 M188 252 l11 -13 M199 248 l15 -17 M216 244 l11 -18"/><path d="M42 245 l14 12 M70 243 l12 14 M103 241 l14 16 M137 243 l10 13 M170 240 l14 12 M205 224 l13 12"/></g>
+<g id="inclined-limestone" stroke-width="1.75"><path d="M236 226 l-2 -22 M243 217 l3 -29 M250 206 l8 -28 M262 192 l9 -26 M277 180 l9 -27 M292 171 l8 -25 M309 165 l8 -31 M325 157 l13 -24 M344 157 l17 -22 M360 162 l16 -19 M375 170 l15 -15 M389 184 l13 -15"/><path d="M239 198 l13 19 M261 165 l13 16 M290 147 l15 23 M322 137 l13 19 M357 138 l12 22 M381 153 l9 15"/></g>
+<g id="sheared-fold" stroke-width="1.6"><path d="M394 193 l18 -17 M392 205 l18 -13 M399 217 l21 -18 M404 227 l24 -16 M416 231 l21 -18 M429 243 l22 -21 M439 252 l21 -16 M450 264 l18 -18 M462 269 l17 -13 M472 274 l17 -13 M482 280 l16 -12 M497 285 l16 -16 M508 288 l16 -12 M523 291 l17 -17 M537 298 l17 -13 M549 303 l13 -13 M566 307 l16 -13"/><path d="M395 178 l17 18 M401 197 l18 14 M420 208 l16 20 M442 227 l15 16 M463 251 l16 16 M488 258 l12 17 M514 268 l13 17 M548 278 l12 19"/></g>
+<g id="shoulder-root-at-wall" stroke-width="1.95"><path d="M582 307 l12 -19 M592 303 l11 -20 M602 298 l8 -18 M611 294 l10 -15 M619 294 l13 -14"/><path d="M590 287 l13 17 M606 281 l13 16"/></g>
+</g>
+<g id="roof-dark-seams" fill="#1b1918"><path d="M390 185 Q404 197 404 220 L392 210 Z"/><path d="M417 227 q16 8 26 28 l-18 -8Z"/><path d="M473 275 l16 -9 13 15 -17 2Z"/><path d="M544 294 l24 -8 9 21 -24 -4Z"/><path d="M606 289 l25 -11 7 15 -28 12Z"/></g>
+<g id="bedding-cuts-north" fill="none" stroke="#625e56" stroke-width=".85" stroke-linecap="round"><path d="M107 236 q30 -5 61 -9 M214 222 l24 -30 M278 158 q32 -28 58 -25 M365 150 q17 8 20 27 M413 194 q29 18 34 44 M467 256 q20 11 39 13 M509 271 q28 9 42 19"/><path d="M260 161 l7 -10 M299 141 l17 -11 M418 216 l10 5"/></g>
+<g id="bank-ink" clip-path="url(#bank)" fill="none" stroke="#1c1b19" stroke-linecap="round" stroke-linejoin="round">
+<g id="bank-western-loose" stroke-width="1.65"><path d="M34 486 l14 20 M46 484 l13 17 M64 483 l8 14 M78 482 l16 18 M99 483 l12 20 M118 486 l11 17 M139 484 l16 20 M155 486 l9 17 M177 488 l13 19 M196 489 l15 22 M218 492 l14 22 M238 496 l11 19 M260 501 l13 17"/><path d="M54 499 l12 -8 M97 500 l15 -8 M149 506 l15 -10 M201 510 l14 -8 M246 515 l15 -10"/></g>
+<g id="bank-folding-dark" stroke-width="1.75"><path d="M290 500 l-2 24 M304 500 l-7 24 M319 497 l-11 26 M332 491 l-10 27 M346 485 l-8 22 M356 476 l-10 29 M369 468 l-13 30 M379 458 l-10 29 M390 446 l-12 31 M405 432 l-7 26 M414 425 l-5 23"/><path d="M302 516 l18 10 M322 510 l18 13 M341 503 l15 10 M362 486 l14 14 M385 466 l12 10"/></g>
+<g id="bank-cusp" stroke-width="1.55"><path d="M430 414 l-8 22 M440 407 l-3 28 M452 402 l-2 25 M465 389 l5 26 M479 383 l8 29 M496 377 l9 29 M510 375 l11 30 M523 373 l10 25 M540 369 l12 27 M560 359 l15 27 M577 361 l13 25 M592 361 l13 29 M609 365 l10 26"/><path d="M423 434 l18 -9 M443 429 l24 -13 M472 415 l21 -12 M504 410 l18 -10 M533 399 l22 -12 M568 386 l21 -10"/></g>
+</g>
+<g id="bank-dark-seams" fill="#1a1918"><path d="M280 500 q36 10 65 -12 l-19 22 -32 10Z"/><path d="M355 474 q33 -14 52 -44 l-11 27 -31 25Z"/><path d="M471 384 q28 -19 57 -10 l-29 10 -17 14Z"/><path d="M584 361 l26 -3 22 17 -26 -7Z"/></g>
+<!-- A ledge is excavated into the rock fold, not attached as a bench-shaped object. -->
+<g id="stone-shelf" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="#24231f" stroke-width="2.15" d="M285 222 q20 -15 42 -11 q22 3 32 22 l14 9"/><path stroke="#6e695f" stroke-width="1.1" d="M291 216 q21 -18 39 -11 M300 230 q29 -11 51 8 M356 237 l8 13"/><path stroke="#302d27" stroke-width="1.0" d="M298 211 l-5 -9 M312 208 l-3 -11 M330 210 l3 -11 M347 221 l9 -7"/></g>
+<!-- Masonry courses are embedded in the bedrock at different levels, not pasted into a smooth channel. -->
+<g id="quarried-sanctuary" fill="none" stroke="#181716" stroke-linejoin="round" stroke-linecap="square">
+<path id="upper-wall" stroke-width="4.5" d="M628 294 l10 -4 0 -28 12 -12 V144 l16 -16 H837 l23 12 H977"/>
+<path id="lower-wall" stroke-width="4.5" d="M641 378 l10 6 -1 28 15 15 V560 L682 572 H977"/>
+<path id="outer-east" stroke-width="4.5" d="M977 140 V572"/>
+<path id="upper-return" stroke-width="4.4" d="M650 250 H720 V307"/>
+<path id="lower-return" stroke-width="4.4" d="M665 427 H723 V482"/>
+<path id="middle-step" stroke-width="3.4" d="M720 307 h48 l15 -15 H868 M722 482 H770 V435 M846 374 V502"/>
+<path id="inner-room" stroke-width="3.9" d="M860 140 V221 M860 282 V355 M770 128 V200 M770 252 V309 M860 511 V572"/>
+</g>
+<g id="stone-and-wall-bearing" fill="none" stroke="#302d29" stroke-linecap="round"><path stroke-width="2" d="M611 292 l12 -11 11 11 M615 367 l10 -9 16 7 M641 307 l-9 8 12 9 M638 348 l8 6 -9 9"/><path stroke-width="1" d="M634 327 l14 -1 M648 376 l13 9 M665 144 h155 M686 559 h275"/></g>
+<g id="masonry-joints" stroke="#a09c92" stroke-width="1" fill="none"><path d="M690 128 v17 M748 128 v18 M818 128 v19 M903 140 v16 M946 140 v15 M977 208 h-12 M977 281 h-13 M977 351 h-11 M977 432 h-14 M977 511 h-15 M714 572 v-12 M775 572 v-13 M834 572 v-11 M900 572 v-12 M947 572 v-10"/></g>
+<g id="threshold-grit" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#454039"><path stroke-width="1.45" d="M548 323 q21 -9 41 -5 M563 343 q22 9 42 4 M588 317 l-1 24 17 3 M614 322 l-3 22"/><path stroke-width=".9" d="M580 329 l11 2 M606 344 l7 4 M558 345 l12 -1 M534 320 l10 -5"/></g>
+<g id="floor-quiet" fill="none" stroke="#8f887f" stroke-width="1" stroke-linecap="round"><path d="M118 365 l15 -3 M222 328 l13 -4 M405 338 l13 0 M468 351 l11 3 M692 365 l13 -2 M807 407 l13 -1 M900 508 l11 -2"/><path d="M212 343 l8 -7 11 5 -1 10 -13 0Z M459 343 l7 -5 9 6 -4 8 -9 -1Z"/></g>
+</svg>
