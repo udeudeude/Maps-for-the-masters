@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 079)
+Updated: 2026-12-04 (experiment 080)
 
 **Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges visible drawings. The existing hourly cadence and expiration remain unchanged.
 
-## Current experiment: 079 | A Court of Returning Stone
+## Current experiment: 080 | Stone Face in Three Directions
 
-**[VIEW EDITABLE SVG ARTWORK](experiments/079-a-court-of-returning-stone/map.svg)** · [Adversarial evaluation](experiments/079-a-court-of-returning-stone/EVALUATION.md) · [Uninked silhouette](experiments/079-a-court-of-returning-stone/outline.svg)
+**[VIEW EDITABLE SVG ARTWORK](experiments/080-stone-face-in-three-directions/map.svg)** · [Adversarial evaluation](experiments/080-stone-face-in-three-directions/EVALUATION.md) · [Rejected court silhouette](experiments/080-stone-face-in-three-directions/rejected-court-outline.svg)
 
-**What changed:** Read the current state, design decision and 078 evaluation; opened 078's actual retained image and SVG and reviewed the source of 041/042 and original Dyson Logos cave maps. Rendered and rejected two whole-map silhouettes, then drew three enlarged courtyard-and-masonry arrangements. Replaced a disembodied rock-divider line with an actually enclosed hooked rock shoulder; the entrance now turns through a narrow opening behind the hook and beside a thick returned sanctuary wall. Engraved a retained original editable fragment and visually inspected its exact rendering. Retained the uninked study as a comparator.
+**What changed:** Read the governing files, opened the actual latest rendered drawing, revisited sources and Dyson Logos originals. Drew and rendered three alternate resting-void arrangements, then an independent original stone-engraving study with differently angled fields and a concentrated fold. Rendered and visually inspected it at two framings; saved the close crop and rejected a flat-black undercut variant. The drawing was used to identify a specific ink failure, not to inflate stroke counts.
 
-**What failed:** Closer framing and a real rock shoulder are only local corrections. The court still feels more like an empty circulation diagram than a desirable resting place. The quarry ledge looks trough-like. The architectural block still dominates. The ink is still mostly regular short fringes. A second, darker ink treatment made isolated grids and was rejected. Neither stronger novelty nor additional marks earned promotion.
+**What failed:** All tested rooms still became passage enlargements or appended bulbs. Long, nearly parallel hatching still suggests grilles and carpenter's lines rather than geological engraving. A black-shadow alternative looked like paper pasted along the edge. This experiment is not an improved whole-map composition.
 
-**Dyson Logos lens:** modest improvement in edge scale, insufficient woven geological ink and mystery. **Christopher Alexander lens:** stronger bent threshold, still no persuasive enclosed spatial center. Neither artist personally assessed the work.
+**Dyson Logos lens:** clearer deliberate changes of stroke direction than 079, but no convincing braided dark rock. **Christopher Alexander lens:** no success at nesting inhabitable centers; the retained ink fragment has no architecture to credit. Neither artist personally judged the work.
 
-**Comparators:** 041 remains the whole-map incumbent; 042 retains branching superiority. Their original SVG sources were reviewed, not freshly rendered at complete fine-ink fidelity in this run. Prior original work was preserved. **079 is a diagnostic enlarged fragment, not a promoted map.**
+**Comparators:** 041 remains the strongest complete map; 042 retains stronger branching. Their SVG source contours were inspected; complete fine ink was not freshly rendered. Preserve both. **080 is a rock-only craft diagnostic, not a promoted map.**
 
-**Next:** Make an inhabitable court as a small independent white shape, without the rectangular sanctuary or a bench object. Form the wall and rock around that shape only after it has its own center. In parallel, practice one genuine densely integrated rock-ink field from observation rather than extra crossing strokes.
+**Next:** In a much smaller rock corner, practice short, dense, nonuniform woven cuts with controlled clear seams, and inspect the resulting engraving. In parallel compose two nested resting voids independently, before attaching a sanctuary or bench.
 
 ## Retained comparators
 
@@ -61,3 +61,4 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 
 - [078 | split-wing sanctuary and solid tongue, original whole-map exploratory ink study; no promotion](experiments/078-the-stone-tongue-and-two-wings/map.svg)
 - [079 | solid hooked shoulder and returned masonry wall; a local diagnostic, no promotion](experiments/079-a-court-of-returning-stone/map.svg)
+- [080 | independent stone-fold engraving study; unsuccessful, not promoted](experiments/080-stone-face-in-three-directions/map.svg)

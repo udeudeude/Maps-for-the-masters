@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1000 700"><title>080 | Quiet ledge cut into the stone, contour only</title><rect width="1000" height="700" fill="white"/>
+<g stroke="#181713" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- West approach passes between two irregular stone banks. North brow plunges toward entry, sheltering the chamber behind it. -->
+<path stroke-width="3.3" d="M48 313 L93 309 130 301 168 305 191 293 225 297 257 294 Q283 295 300 308 L320 327 Q337 331 352 349 L377 352 Q397 361 416 376 L428 398 Q440 411 454 411 L466 409"/>
+<!-- The inner room turns away from the approach and settles behind north rock. -->
+<path stroke-width="3.4" d="M489 394 L490 364 Q500 341 522 332 L540 327 543 295 Q544 269 565 257 L589 258 601 239 623 235 646 240 666 226 689 229 708 241 733 234 751 247 774 252 790 270 801 292 795 310 808 325 804 345 Q794 359 779 361 L764 377 Q747 389 725 385 L699 397 Q673 404 655 396 L633 404 Q613 400 602 389 L582 394 Q559 394 541 408 L516 421"/>
+<!-- A southern buttress makes an actual second turn, not merely an unfounded interior line. -->
+<path stroke-width="3.4" d="M48 479 L91 474 127 482 152 476 184 481 223 471 265 463 290 457 Q312 447 336 443 L357 424 379 423 Q402 426 421 438 L439 449 Q454 456 474 448 L494 434 516 421"/>
+<!-- Interior secondary contour forms the long inward shelf as a cut of the northern wall, open on the court side. -->
+<path stroke="#5d584f" stroke-width="1.3" d="M590 279 Q619 275 650 272 L675 261 707 268 743 269"/>
+</g></svg>

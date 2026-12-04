@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="660" viewBox="20 165 800 330">
+<title>080 | Stone Face in Three Directions</title>
+<desc>Original large-scale ink-study of an overhanging cave shoulder. Every path is editable: broken contour, woven clusters of changing-angle rock hatching, dark knots, fractured seams, and left intentionally unmarked rock. This is a rock study, not a whole-map promotion.</desc>
+<rect width="900" height="600" fill="white"/>
+<defs><clipPath id="bedrock"><path d="M0 0H900V600H790 L779 379 763 361 742 348 723 355 706 372 685 377 663 366 649 346 634 331 613 318 587 318 574 327 550 345 539 358 521 370 507 364 495 350 478 335 459 322 438 306 414 294 389 302 369 295 344 306 327 302 306 316 284 309 263 324 238 324 215 334 191 335 174 352 147 347 132 359 105 354 80 369 52 369 H0Z"/></clipPath></defs>
+<g id="hatching" clip-path="url(#bedrock)" fill="none" stroke-linecap="round">
+ <!-- Western slab: two near-parallel layers, with intentionally broken clear seams. -->
+ <g stroke="#282522" stroke-width="1.3">
+ <path d="M56 361l20 -31 M64 366l24 -36 M75 360l24 -37 M87 355l21 -34 M98 353l19 -30 M109 347l18 -30 M121 353l19 -32 M137 349l23 -38 M153 346l21 -36 M168 346l23 -36 M181 333l20 -36 M193 331l22 -36 M207 324l23 -34 M221 321l20 -36 M240 319l24 -39"/>
+ <path d="M48 327l23 19 M63 319l23 20 M81 313l22 19 M100 313l21 19 M116 302l25 21 M134 303l23 20 M152 297l25 21 M170 288l26 21 M191 283l23 20 M211 278l25 23 M231 272l28 24"/>
+ <path d="M57 312l18 -27 M68 303l20 -28 M83 301l20 -30 M99 294l20 -32 M115 289l21 -30 M133 281l19 -27 M153 283l17 -32 M169 273l19 -30 M187 271l20 -30 M207 265l19 -30"/>
+ </g>
+ <g stroke="#1a1916" stroke-width="2">
+ <path d="M87 355l22 -34 M141 347l23 -38 M201 329l23 -36 M71 318l23 21 M150 298l25 21 M213 273l26 21"/>
+ </g>
+ <!-- The folded crag: narrower marks, interrupted horizontal strata, changing grain. -->
+ <g stroke="#26231f" stroke-width="1.2">
+ <path d="M250 316l28 -29 M260 309l26 -27 M272 311l27 -30 M284 302l30 -29 M298 307l24 -29 M311 297l27 -32 M323 296l28 -30 M338 301l25 -31 M351 298l27 -34 M366 289l27 -29 M380 296l28 -31 M394 290l30 -29 M409 285l32 -28"/>
+ <path d="M251 274l33 23 M264 262l35 26 M282 263l34 25 M299 250l38 30 M317 254l32 25 M333 243l35 32 M352 239l35 28 M370 242l34 27 M386 234l38 26 M405 233l34 27 M424 235l33 27"/>
+ <path d="M255 248l28 -15 M271 242l29 -14 M290 240l28 -13 M311 228l29 -14 M335 231l30 -15 M358 224l28 -14 M377 218l34 -17 M402 214l28 -12"/>
+ <path d="M254 229l20 23 M272 225l21 22 M294 218l22 23 M313 209l21 23 M335 207l23 23 M358 203l22 22 M379 198l25 25 M404 192l24 25"/>
+ </g>
+ <g stroke="#1b1916" stroke-width="1.95">
+ <path d="M270 299l29 -29 M322 295l27 -29 M379 293l29 -30 M276 261l37 29 M340 245l39 30 M408 227l36 34"/>
+ </g>
+ <!-- The heavy nose: three ink directions converge into a small dark, irregular knot. -->
+ <g stroke="#221f1b" stroke-width="1.34">
+ <path d="M430 284l31 -25 M442 295l32 -28 M452 307l35 -30 M462 319l33 -30 M473 332l36 -31 M481 338l38 -32 M490 349l35 -30 M501 358l37 -31 M512 369l39 -31 M527 361l35 -32 M538 348l34 -31"/>
+ <path d="M429 256l29 30 M443 250l32 33 M454 248l33 34 M464 254l32 34 M475 260l32 34 M485 268l34 33 M496 273l34 34 M508 277l35 36 M518 286l35 32 M531 290l35 32 M542 302l37 27"/>
+ <path d="M437 240l32 17 M451 236l32 19 M466 236l33 20 M481 240l35 20 M495 244l37 23 M506 250l36 25 M521 256l33 25 M535 265l34 23"/>
+ <path d="M451 229l29 32 M469 218l33 34 M483 219l34 35 M504 223l33 35 M522 222l34 37 M539 232l33 37"/>
+ </g>
+ <g stroke="#151412" stroke-width="2.1">
+ <path d="M446 293l33 -27 M480 334l36 -31 M508 356l38 -32 M448 249l36 37 M489 263l37 37 M525 286l40 37"/>
+ </g>
+ <!-- Eastern upright strata open out into broad negative intervals, avoiding an even wallpaper texture. -->
+ <g stroke="#292622" stroke-width="1.35">
+ <path d="M566 327l-13 -35 M580 320l-14 -35 M593 317l-16 -33 M608 313l-13 -31 M621 322l-15 -35 M638 325l-17 -34 M650 343l-16 -35 M659 358l-12 -33 M673 366l-14 -32 M690 367l-15 -33 M705 366l-13 -32 M720 350l-14 -31 M736 344l-13 -29 M752 358l-14 -31 M768 370l-16 -31 M779 389l-16 -31"/>
+ <path d="M550 281l30 21 M565 269l29 22 M583 259l29 23 M600 255l28 25 M619 258l28 26 M636 265l27 25 M649 274l28 25 M668 283l27 23 M685 293l28 25 M703 292l29 25 M718 302l28 23 M739 312l28 22"/>
+ <path d="M554 266l18 -27 M574 255l19 -29 M595 246l19 -29 M614 250l20 -29 M637 252l21 -27 M658 268l19 -29 M676 277l19 -28 M700 290l20 -29 M723 290l21 -30 M745 309l20 -29 M765 328l21 -30"/>
+ </g>
+ <g stroke="#181714" stroke-width="1.85"><path d="M576 317l-14 -32 M621 320l-17 -35 M671 363l-14 -31 M751 351l-14 -28 M586 260l28 24 M698 289l30 26"/></g>
+ <g stroke="#6b655a" stroke-width=".75"><path d="M82 300l21 -28 M189 249l20 -26 M287 247l24 -14 M357 225l26 -13 M464 228l29 28 M540 253l33 25 M648 231l20 -23 M710 307l28 23"/></g>
+</g>
+<!-- Scarp contour comes last. A few open thin fissures describe thickness without fake three-dimensional modelling. -->
+<g id="rock-outline" stroke="#161512" stroke-width="3.25" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path d="M52 369 L80 369 105 354 132 359 147 347 174 352 191 335 215 334 238 324 263 324 284 309 306 316 327 302 344 306 369 295 389 302 414 294 438 306 459 322 478 335 495 350 507 364 Q521 370 539 358 L550 345 574 327 587 318 613 318 634 331 649 346 663 366 Q679 379 685 377 L706 372 723 355 742 348 763 361 779 379"/>
+</g>
+<g id="subtle-fractures" fill="none" stroke-linecap="round" stroke="#635e55" stroke-width=".87">
+<path d="M174 268l36 9 M214 253l23 6 M319 231l15 -14 M374 180l39 27 M457 205l12 8 M501 191l36 19 M564 214l35 12 M655 198l27 -11 M719 270l37 6"/>
+</g>
+</svg>
