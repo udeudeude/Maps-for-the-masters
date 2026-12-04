@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 081)
+Updated: 2026-12-04 (experiment 082)
 
 **Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges visible drawings; the existing hourly schedule and expiration remain unchanged.
 
-## Current experiment: 081 | Gneiss at the Listening Turn
+## Current experiment: 082 | The Inward-Facing Room Beyond the Sill
 
-**[VIEW EDITABLE SVG DRAWING](experiments/081-gneiss-at-the-listening-turn/map.svg)** · [Adversarial evaluation](experiments/081-gneiss-at-the-listening-turn/EVALUATION.md) · [Rejected whole-context design](experiments/081-gneiss-at-the-listening-turn/rejected-whole-context.svg)
+**[VIEW EDITABLE SVG DRAWING](experiments/082-the-inward-facing-room-beyond-the-sill/map.svg)** · [Adversarial evaluation](experiments/082-the-inward-facing-room-beyond-the-sill/EVALUATION.md) · [Uninked prior](experiments/082-the-inward-facing-room-beyond-the-sill/compact-uninked.svg) · [Rejected competing fold](experiments/082-the-inward-facing-room-beyond-the-sill/rejected-bent-fold.svg)
 
-**What changed:** Inspected 080's actual rendered ink; compared structural source contours in 041/042 and Dyson Logos originals. Drew, rendered and rejected a whole-context sanctuary-and-cove silhouette. Drew, rendered, critiqued and pared back an original close-scale engraving study with separated short-cut mineral fields. The final linked artwork is the exact retained SVG actually rendered and inspected.
+**What changed:** After visually reviewing 081 and reading the design decision/evaluation, drew four distinct shelter silhouettes and rejected gallery, tooth, gourd, and elongated recess failures. Developed the most promising compact tangential-entry shelter against a western sanctuary wall. Rendered and inspected a gridded engraving version, reduced its mechanical crossbars, and rendered and inspected the **exact retained SVG**.
 
-**What failed:** The underlying cove outline remains a bulbous tooth with two pointed shoulders rather than positive inhabitable space. The rejected whole context made the masonry dominate and its bench look like a trough. In the retained crop, hatches are smaller and more interleaved than 080 but still read as isolated marks rather than strongly woven geological mass. No convincing whole-map advance.
+**What failed:** The chamber is still a ballooned capsule without a genuinely positive resting center. The shallow back-wall line represents a ledge but does not establish an inhabitable seat. Separated clipped hatch fields resemble lattices, and the masonry boundary is visually severed from the geological mass. The best decision was to reject an even denser hatch treatment.
 
-**Dyson Logos lens:** some better local cut scale, still insufficiently integrated and expressive ink. **Christopher Alexander lens:** no nested resting center or satisfactory threshold. Neither artist personally evaluated anything.
+**Dyson Logos lens:** Some clearer distinction of rock planes, but overly regular grilles and no convincing woven mass. **Christopher Alexander lens:** A smaller inner hollow and an entry turn are more legible, but the room remains an appended graphic, not a nested center with spatial life. Neither artist personally evaluated the work.
 
-**Comparators:** 041 remains the strongest complete composition; 042 retains stronger branching. Their full fine ink was **not freshly rendered** for this cycle. **081 is an unpromoted local engraving diagnostic**, with the failed whole-context alternative preserved.
+**Comparators:** 041 remains the strongest complete map; 042 has stronger branching. Their actual source contours were studied, but their full fine ink was **not freshly rendered** this cycle. **082 is an unpromoted diagnostic.**
 
-**Next:** Draw two truly different tangentially entered shelters, prioritizing the white inhabitable area and the actual rock thickness. Neither an inserted bench nor a rectangular sanctuary should be drawn until the space is compelling. Reject another appended bulb rather than polishing its hatching.
+**Next:** Reject the inflated capsule. Design a square-ish sheltered hollow *within* thick rock, with a genuinely excavated seat and a bent entry, comparing a masonry-assisted enclosure against an independent rock retreat. Draw whole-map fit before treating hatching as decoration.
 
 ## Retained comparators
 
@@ -64,3 +64,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [080 | independent stone-fold engraving study; unsuccessful, not promoted](experiments/080-stone-face-in-three-directions/map.svg)
 
 - [081 | small-cut rock engraving with rejected whole-context cove; not promoted](experiments/081-gneiss-at-the-listening-turn/map.svg)
+
+- [082 | compact tangential-entry shelter with faceted rock ink, still unpromoted](experiments/082-the-inward-facing-room-beyond-the-sill/map.svg)

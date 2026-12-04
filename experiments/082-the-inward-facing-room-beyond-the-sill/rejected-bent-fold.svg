@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1020" viewBox="0 0 1100 680"><title>082 - The Shelter and the Return</title><desc>Original editable hand-directed cartographic study.</desc><rect width="1100" height="680" fill="white"/><g fill="none" stroke="#201e1a" stroke-linejoin="round" stroke-linecap="round">
+<path id="north-scarp" d="M60 280 L96 278 120 285 148 277 175 283 207 278 233 281 Q257 271 280 273 L319 267 347 274 371 264 395 269 Q412 262 432 263 L459 255 Q478 252 488 267 Q502 287 491 303 L478 331 Q476 345 484 354 L495 366 Q506 373 524 373 L551 365 Q572 361 584 343 L595 315 Q606 295 624 286 L658 277 Q679 281 703 298 L728 321 Q742 338 757 339 L783 331" stroke-width="3.1"/>
+<path id="lower-bank" d="M60 521 L93 522 128 517 164 520 192 512 224 515 254 509 287 513 315 509 Q349 506 366 495 L394 488 Q416 475 428 455 L440 431 Q449 413 466 409 L497 409 Q520 413 538 429 L553 444 Q568 449 590 445 L617 432 Q635 420 652 419 L678 416 Q703 419 716 408 L732 395 752 394 Q772 402 786 397" stroke-width="3.2"/>
+<!-- inner folded side room edges, the spatial center is narrower and deeper -->
+<path id="return-buttress" d="M433 434 Q415 417 406 393 L405 367 Q413 343 437 337 L464 333" stroke-width="2.3"/>
+<path id="cut-seat" d="M608 299 Q633 304 655 293 L679 296 Q703 307 719 321" stroke-width="1.5"/>
+<path d="M616 306 Q648 310 669 302" stroke-width=".8" stroke="#777167"/>
+<path id="western-sanctuary" d="M822 190 L822 275 809 292 809 355 M809 396 L809 455 833 470 833 581" stroke-width="5.4"/>
+<path d="M822 190 L848 180 1036 180 1054 207 1054 367 M1054 422 L1054 568 1038 585 833 585" stroke-width="5.4"/>
+<path d="M823 329 L890 329 M923 329 L1054 329 M940 182 L940 261 M940 292 L940 328 M833 483 L907 483 M935 483 L1053 483 M935 484 L935 585" stroke-width="3.7"/>
+<path d="M806 356 l11 -6 9 8 M807 394 l11 6 9 -8" stroke-width="1.5"/>
+</g></svg>

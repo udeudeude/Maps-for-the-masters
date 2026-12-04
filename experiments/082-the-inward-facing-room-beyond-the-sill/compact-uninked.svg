@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1530" height="1170" viewBox="0 0 850 650"><title>082 | The Inward-Facing Room Beyond the Sill</title><desc>Original editable architectural sketch: a quiet lateral rock chamber nested behind the threshold shoulder and western wall.</desc><rect width="850" height="650" fill="white"/><g fill="none" stroke="#171714" stroke-linecap="round" stroke-linejoin="round">
+<!-- The compound wall is one continuous boundary with a recess within a recess. -->
+<path id="north-rock-wall" d="M290 301 Q302 278 326 266 L357 259 Q379 239 395 234 Q415 233 439 242 L463 239 Q486 243 496 261 L505 285 Q512 308 534 313 Q555 317 572 304 L593 293 Q612 295 631 310 L654 321 Q672 334 691 326 L706 322" stroke-width="3.1"/>
+<path id="west-and-south-rock-wall" d="M290 301 Q275 329 279 355 L282 388 Q283 412 300 429 L326 451 Q351 468 379 472 L406 467 Q433 469 455 460 L473 452 Q488 437 497 420 Q511 401 527 394 L549 395 Q569 398 588 405 Q603 414 620 419 L642 416" stroke-width="3.2"/>
+<!-- solid stone end of the south shoulder; the threshold turns at its nose -->
+<path id="south-entry-turn" d="M642 416 Q657 404 670 402 L690 408 Q707 420 740 424" stroke-width="3"/>
+<!-- The northern outer rock overhang directs the approach alongside the inner chamber -->
+<path d="M705 323 Q721 325 740 305" stroke-width="3"/>
+<!-- Building grows against the stone, crossing only a short stretch. -->
+<path id="west-sanctuary-return" d="M754 152 L754 260 740 274 740 305 M740 348 L740 373 M740 424 L740 510 773 529" stroke-width="5.5"/>
+<path id="masonry-cropped-context" d="M755 152 L776 138 824 138 M773 529 L825 529 M754 226 L826 226 M741 467 L826 467" stroke-width="4"/>
+<!-- Paired jamb cuts, small and quiet -->
+<path d="M739 348 l-7 -9 12 -8 M740 373 l-11 9 11 9 M738 424 l-10 -7 13 -8" stroke-width="1.3"/>
+</g></svg>
