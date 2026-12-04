@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-03 (experiment 076)
+Updated: 2026-12-04 (experiment 077)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges the drawings, not activity. Existing hourly schedule and expiration unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges visible drawings; the existing hourly schedule and expiration are unchanged.
 
-## Current experiment: 076 | The Landing Borrowed from the Hill
+## Current experiment: 077 | The Court Behind the Broken Lip
 
-**[VIEW EDITABLE FULL SVG](experiments/076-the-landing-borrowed-from-the-hill/map.svg)** · [No-cove whole-map control](experiments/076-the-landing-borrowed-from-the-hill/no-cove-alternative.svg) · [Rejected descending fold](experiments/076-the-landing-borrowed-from-the-hill/rejected-rock-fold.svg) · [Adversarial evaluation](experiments/076-the-landing-borrowed-from-the-hill/EVALUATION.md)
+**[VIEW EDITABLE SVG ARTWORK](experiments/077-the-court-behind-the-broken-lip/map.svg)** · [Adversarial evaluation](experiments/077-the-court-behind-the-broken-lip/EVALUATION.md) · [076 predecessor](experiments/076-the-landing-borrowed-from-the-hill/map.svg)
 
-**What changed:** Broke from the 065–075 appended side-cell sequence. Drew three full-map alternatives rooted in 041: a natural chamber without any dedicated cove; a resting shelf carved into the existing middle chamber, with connected rock shoulder and masonry return; and a much deeper northern rock fold creating an eastern pocket. Rendered and visually compared them. Also tested much denser engraving and revised the retained shelf at enlarged scale after its rock shoulder was visibly disconnected.
+**What changed:** Drew two new whole-map void hypotheses and inspected both. The north-fold variant retained a long corridor and separate rectangular sanctuary. The counterfold variant produced a double-wave silhouette, not a sheltered chamber. Then drew, rendered, and revised three enlarged studies of the natural-to-masonry corner. The retained 077 SVG develops a shared rock shoulder, narrow entry turn, western sanctuary return, incised seat, and much shorter engraved marks. Its Git blob matches the SVG rendered and inspected.
 
-**What failed:** Neither the unappointed chamber nor the integrated shelf forms a genuinely alive resting place. The shelf remains a canoe-like glyph on the south wall. The radical rock fold looked like a dangling claw and made a cramped secondary pocket. Added dense crosshatching produced rectangular lattices, not geological mass. The whole sanctuary remains over-dominant. All versions **inferior to 041 as finished compositions**; no promotion.
+**What failed:** Neither whole-map silhouette exceeded 041 or formed a protected nested resting center. Even in the close-scale drawing the court remains a passage widening; the apparent ledge is still a trough. Engraving went from long nails to ladders, then shorter scratch clusters that remain too separate and regular. No promotion.
 
-**Dyson Logos lens:** Better open legibility than the cell lineage, but still smooth roof silhouettes and sparse comb-like hatching. **Christopher Alexander lens:** Returning the question to the main chamber is sounder than an annex; however the shelf is an object rather than a protected nested center. Neither artist personally evaluated the work.
+**Dyson Logos lens:** Better scale of engraving than in the second draft, still weak geological darkness and exploratory promise. **Christopher Alexander lens:** A threshold without a compelling enclosed center; a bench inserted into a void that does not shelter it. Neither artist personally judged the work.
 
-**Comparators:** Inspected 075's exact rendered fragment; fresh **structure-only** renders of 041 and 042 and their actual source shapes (not their complete original fine ink); original Logos maps *Hive in Carver's Cave*, *Travellers Caves*, and *Index Card Dungeon: Caves 1*. **041 stays the strongest whole-map drawing; 042 stays the better branching foil.** The experiment 076 SVG's committed blob matches the exact drawing rendered and inspected.
+**Comparators:** Opened actual 076 SVG and exact previously inspected render; examined 041 and 042 source contours and original Dyson Logos *Travellers Caves* and *Hive in Carver's Cave*. Full fine-ink renders of 041/042 were not freshly inspected. **041 stays the strongest whole-map drawing; 042 stays the branching foil.** Both remain untouched.
 
-**Next:** Stop placing a seat within an already decided outline. Draw two **new whole-map void-and-stone compositions** in which a protected resting place is formed by an inside turn jointly bounded by rock and sanctuary masonry, before drawing any bench. Reconsider the too-regular sanctuary silhouette. In parallel, test one genuinely localized, dense, irregular ink wedge at the natural/built joint, not a pattern of extra lines. Judge directly against 041; do not automatically promote.
+**Next:** Stop elongating the U-shaped cove or changing the hatching to repair it. Draw **three genuinely different whole-map void-and-stone silhouettes**: diagonal sanctuary at a rock court, masonry wing wrapping a natural island, and resting as a branching junction. Do not add a bench or engraving until the shelter is a spatial fact. Compare the winner directly with 041; reject drawings that merely multiply curves.
 
 ## Retained comparators
 
@@ -57,3 +57,4 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [075 | small room genuinely inside the stone joint, still an unsuccessful fragment](experiments/075-the-room-within-the-stone-joint/map.svg)
 
 - [076 | whole-composition no-cove and integrated-ledge alternatives; radical fold rejected, no promotion](experiments/076-the-landing-borrowed-from-the-hill/map.svg)
+- [077 | sanctuary joint and short-stroke engraving; negative spatial diagnostic, no promotion](experiments/077-the-court-behind-the-broken-lip/map.svg)
