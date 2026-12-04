@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1000" viewBox="225 214 400 267">
+<title>081 | Gneiss at the Listening Turn | rock corner study</title>
+<desc>Original editable fragment: two asymmetric shoulders enclosing a recess. Intentionally small, dense woven cut fields separated by clear geological seams. Not a promoted whole-map composition.</desc>
+<rect x="200" y="190" width="470" height="300" fill="white"/>
+<defs><clipPath id="upper-bedrock"><path d="M40 37 H770 L770 366 743 366 721 370 701 363 678 372 649 369 627 358 603 352 578 354 559 346 538 340 515 345 497 368 479 374 468 366 462 351 470 337 474 316 463 295 440 282 415 278 391 288 372 302 357 329 353 354 359 379 350 398 339 396 328 380 317 354 304 339 284 333 268 341 253 362 229 373 199 383 168 380 137 389 107 385 72 391 40 388Z"/></clipPath></defs>
+<!-- Second engraving pass, drawn at close scale after examining the first rendering. Not a repeated fill pattern: five unequal dense mineral knots, separated by white seams. -->
+<g id="micro-engraving-revision" clip-path="url(#upper-bedrock)" fill="none" stroke-linecap="round">
+ <g id="knot-at-first-shoulder" stroke="#1e1d19" stroke-width=".84">
+  <path d="M297 339l4 5 M301 338l5 7 M305 341l5 6 M307 348l4 5 M310 353l5 6 M312 359l6 6 M314 367l6 5 M317 374l4 6 M319 381l5 7 M322 386l5 7 M325 389l4 7 M329 392l5 5 M335 391l5 -8 M340 392l5 -7"/>
+  <path d="M300 347l5 -5 M304 354l6 -5 M307 361l6 -6 M312 370l5 -6 M315 376l6 -6 M319 383l5 -6 M325 388l5 -6 M332 389l5 -8 M338 382l6 -6 M341 375l6 -6"/>
+  <path d="M304 336l5 3 M313 340l5 5 M318 344l5 5 M323 351l5 4 M326 358l5 5 M331 364l4 3 M335 372l5 5 M337 378l6 4"/>
+  <path d="M310 346l2 -5 M315 355l3 -6 M320 361l2 -5 M324 368l3 -5 M329 374l3 -7 M334 384l3 -6"/>
+ </g>
+ <g id="inner-roof-plait-a" stroke="#292721" stroke-width=".78">
+  <path d="M361 302l5 -7 M365 298l5 -6 M369 294l6 -7 M375 291l6 -6 M380 287l5 -7 M385 284l5 -6 M391 281l4 -6 M397 278l5 -6 M404 277l4 -7 M409 276l5 -6 M414 273l5 -5 M419 272l5 -6 M424 272l5 -7 M430 273l4 -7 M435 277l5 -6 M440 280l5 -7 M445 283l5 -6 M451 289l5 -7 M455 294l5 -6"/>
+  <path d="M363 286l6 4 M367 280l6 5 M374 277l6 4 M380 273l6 5 M387 269l6 5 M392 267l6 4 M401 264l6 4 M407 260l7 5 M415 259l7 5 M421 260l6 5 M429 261l6 4 M436 264l6 5 M442 267l6 6 M449 272l6 5 M455 277l5 5 M462 281l5 6"/>
+  <path d="M368 302l3 -5 M373 300l4 -5 M378 294l3 -5 M384 292l5 -5 M390 291l4 -5 M396 287l4 -4 M402 286l5 -5 M409 284l4 -4 M416 283l4 -4 M423 282l3 -4 M430 286l3 -5 M439 288l4 -5 M448 292l3 -4 M456 300l4 -4"/>
+ </g>
+ <g id="interleaved-roof-dark" stroke="#141412" stroke-width=".91">
+  <path d="M370 291l5 -6 M378 283l5 -6 M387 277l4 -5 M397 274l5 -5 M411 269l4 -4 M419 270l5 -6 M430 275l5 -6 M445 280l5 -6 M454 291l5 -7"/>
+  <path d="M374 280l6 5 M383 272l6 4 M394 267l5 5 M405 264l6 5 M418 259l6 5 M434 262l6 5 M446 271l6 5 M460 285l6 5"/>
+ </g>
+ <!-- Lighter, transverse fissure cuts: these never erase the narrow blank seam across the roof. -->
+ <g id="layered-roof-shale" stroke="#565149" stroke-width=".58">
+  <path d="M373 263l4 -4 M378 259l4 -4 M383 255l4 -3 M391 251l4 -4 M398 248l4 -3 M406 244l5 -4 M414 244l4 -4 M421 244l4 -4 M430 246l4 -4 M437 246l4 -4 M445 250l4 -4 M452 256l4 -4"/>
+  <path d="M378 264l3 3 M384 261l3 3 M392 257l4 3 M399 252l4 4 M406 251l4 4 M415 250l4 3 M423 253l3 3 M431 255l4 3 M441 256l4 3 M451 261l4 3"/>
+ </g>
+ <g id="second-shoulder-fissure" stroke="#1f1d1a" stroke-width=".9">
+  <path d="M461 301l5 5 M467 309l5 6 M471 317l5 7 M471 325l5 7 M467 335l5 6 M465 343l5 7 M467 352l6 5 M471 360l5 7 M477 367l6 5 M484 369l6 -4 M491 365l6 -7 M496 358l6 -5 M504 349l6 -7"/>
+  <path d="M465 310l5 -5 M469 320l6 -6 M470 330l6 -5 M468 339l7 -5 M469 348l6 -5 M472 357l7 -7 M478 363l6 -7 M484 363l6 -6 M493 353l7 -6 M501 343l7 -6"/>
+  <path d="M468 299l6 4 M475 303l5 5 M478 313l6 4 M480 323l6 5 M482 332l6 5 M484 342l6 5 M488 351l6 4 M498 338l6 4 M507 333l6 4"/>
+  <path d="M476 311l3 -4 M482 318l3 -5 M487 324l2 -5 M490 333l3 -4 M492 340l4 -4 M496 348l3 -5"/>
+ </g>
+ <g id="second-shoulder-minor" stroke="#5b554a" stroke-width=".65">
+  <path d="M457 291l4 3 M461 297l4 4 M481 298l4 4 M486 309l4 3 M493 314l3 4 M503 324l4 4 M517 322l4 4 M524 325l5 3"/>
+ </g>
+</g>
+
+<g id="micro-side-engraving" clip-path="url(#upper-bedrock)" fill="none" stroke-linecap="round">
+ <!-- Splintered left headland: the longest cuts are deliberately broken by transverse chips. -->
+ <g id="west-headland-splinters" stroke="#25231e" stroke-width=".91">
+  <path d="M235 366l5 -6 M240 362l5 -6 M247 359l5 -7 M252 354l5 -6 M258 348l5 -6 M263 343l5 -7 M269 337l4 -7 M275 332l5 -6 M282 329l4 -6 M290 331l4 -7 M297 334l5 -5"/>
+  <path d="M235 350l5 4 M241 345l4 4 M247 340l5 5 M253 334l5 4 M259 329l5 5 M266 324l6 4 M273 322l5 5 M280 318l5 5 M288 320l6 4 M296 322l6 5"/>
+  <path d="M242 355l4 3 M249 350l3 4 M256 343l4 3 M263 337l4 3 M269 334l4 3 M278 330l4 3 M285 329l3 3 M294 330l4 3"/>
+  <path d="M245 329l4 -4 M252 326l4 -5 M261 317l4 -4 M271 312l4 -5 M281 311l3 -4 M293 310l4 -5 M301 313l4 -5"/>
+ </g>
+ <g id="west-black-chips" stroke="#11110f" stroke-width="1.25">
+  <path d="M245 354l5 -6 M260 344l4 -6 M275 335l5 -6 M291 332l4 -6 M258 334l5 4 M276 321l5 4 M295 321l4 5"/>
+ </g>
+ <!-- On the far side, the grain does not radiate continuously: distinct islands with blank strata between them. -->
+ <g id="east-shadow-islands" stroke="#2d2a24" stroke-width=".87">
+  <path d="M517 337l5 5 M523 334l5 5 M528 334l5 6 M535 333l4 5 M540 335l5 4 M547 339l5 5 M551 340l6 5 M557 342l4 5 M563 345l5 5 M570 349l5 4"/>
+  <path d="M524 326l5 -5 M532 326l5 -5 M539 328l5 -6 M547 331l5 -6 M553 333l5 -5 M560 335l5 -5 M569 337l5 -6 M576 339l4 -6"/>
+  <path d="M526 317l5 4 M535 314l5 5 M544 316l5 4 M552 320l4 4 M559 324l5 4 M566 324l6 5 M574 327l6 5 M581 329l5 4"/>
+  <path d="M586 339l6 5 M592 341l5 5 M598 344l5 5 M605 344l5 6 M613 345l5 6 M620 347l5 7 M628 353l5 6 M636 356l5 5"/>
+  <path d="M591 330l5 -6 M599 333l5 -6 M607 333l5 -6 M615 338l5 -5 M624 341l5 -6 M633 341l4 -6 M640 345l5 -5"/>
+ </g>
+ <g id="east-mineral-clips" stroke="#151412" stroke-width="1.3">
+  <path d="M538 339l5 5 M565 347l5 5 M600 349l5 5 M628 356l5 4 M548 331l5 -6 M573 335l5 -6 M616 343l5 -5"/>
+ </g>
+ <g id="east-tiny-striations" stroke="#5f5a50" stroke-width=".65">
+  <path d="M520 314l5 2 M531 309l4 3 M545 306l4 4 M555 311l4 3 M567 315l4 3 M580 314l4 3 M599 323l5 3 M617 323l4 3 M640 332l4 3"/>
+ </g>
+</g>
+
+
+<g id="cave-edge" stroke="#191815" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" fill="none"><path id="north-scarp" d="M40 388 L72 391 107 385 137 389 168 380 199 383 229 373 253 362 268 341 284 333 304 339 Q320 350 328 380 L339 396 Q348 405 359 379 Q355 367 353 354 L357 329 372 302 391 288 415 278 Q438 280 463 295 Q479 311 470 337 Q457 358 468 366 Q481 386 497 368 L515 345 538 340 559 346 578 354 603 352 627 358 649 369 678 372 701 363 721 370 743 366" stroke-width="2.2"/></g>
+</svg>
