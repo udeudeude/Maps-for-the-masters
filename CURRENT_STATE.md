@@ -1,24 +1,24 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 108)
+Updated: 2026-12-05 (experiment 109)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges visible artwork and adversarial criticism, not file counts or strokes. The existing hourly schedule and its expiration remain unchanged.
+**Governing rule: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot measures visible drawings and adversarial criticism, not mechanical artifacts. Existing hourly schedule and expiration unchanged.
 
-## Current experiment: 108 | The Sill in the Stone Knuckle
+## Current experiment: 109 | The Screen and the Landing
 
-[**Direct editable SVG drawing**](experiments/108-the-sill-in-the-stone-knuckle/map.svg) · [Whole-map site relationship](experiments/108-the-sill-in-the-stone-knuckle/site-relationship.svg) · [Adversarial evaluation](experiments/108-the-sill-in-the-stone-knuckle/EVALUATION.md)
+[**Exact editable SVG drawing**](experiments/109-the-screen-and-the-landing/map.svg) · [Uninked study](experiments/109-the-screen-and-the-landing/uninked.svg) · [Adversarial evaluation](experiments/109-the-screen-and-the-landing/EVALUATION.md)
 
-**What changed:** Six original sketches were rendered and visually inspected, first at whole-map scale (A and B, rejected) then at the actual western threshold geometry inherited from 041 (C through F). The cove is now **cut into the middle stone shoulder adjacent to the western sanctuary wall**, with an offset mouth between rock nose and a masonry return; a small carved sill lies at its sheltered back. The engraved version uses separately editable short hatch fields, interrupted crossings and sparse bedding lines. The exact published SVG's Git blob was checked against the locally inspected SVG without its terminal newline. A second, deliberately **uninked** whole-map relationship sketch was rendered and saved.
+**What changed:** Reworked the whole western arrival against the sanctuary's bent west wall instead of adding another detached rounded chamber. The retained experiment tries a short low screen rooted in the southern stone shoulder, a path turning around its free end, and a resting ledge beside the west gateway. Drew, rendered and inspected successive A–F studies, including an intentionally different central rock-island composition (rejected), uninked and inked versions, and an enlarged examination. The exact GitHub SVG was rendered and its blob verified against the inspected drawing.
 
-**What failed:** At full scale A and B added long blank western funnels and malformed rock noses. D's engraving became scaffold-like; F improves the stroke scale but still has exposed little hash marks rather than convincingly dark stone. The resting place resembles a hanging cup, not an inviting protected center. The full-map sketch confirms that the northern bowl remains empty, the cove is disproportionally minor, and the east sanctuary still dwarfs its western arrival. **Do not promote 108 above 041.**
+**What failed:** The huge upper white room is still a funnel without a defined center. The stone island became a detached egg; the screen is visually just a diagonal mark; the resting ledge occupies too small a corner to be a place. The new hatching repeats isolated crossed slats and long eyelashes. The cropped view makes this deficiency more conspicuous, not less. **Do not promote 109 above 041, or even treat it as an established improvement on 108.**
 
-**Dyson Logos lens:** White routes remain clear, but ink lacks woven stone mass, geological specificity and exploratory incidents. **Christopher Alexander lens:** Rock and masonry create an offset threshold but fail to form three mutually strengthening centers (arrival, rest and sanctuary). Neither personally judged the work.
+**Dyson Logos lens:** inadequate density, material specificity, hand-composed crossings and exploratory incidents. **Christopher Alexander lens:** no persuasive nested resting, arrival and sanctuary centers, despite a possibly valuable rock-rooted route split. Neither personally judged the work.
 
-**Comparisons:** 041 remains the best whole-map drawing; 042 retains better branching. Both original SVG sources and evaluations were examined, and 041's principal contours were rendered in a fresh uninked reconstruction, but **the full original 041 and 042 fine engraving was not freshly rendered**. Original Dyson Logos cave maps were examined as visual references.
+**Comparators:** 041 remains the strongest whole-map drawing; 042 retains better branching. Latest 108 engraved drawing was actually inspected. 041 and 042's original vector sources and evaluations were read, but their full fine engraving was not freshly rendered. Compared original Dyson Logos works including *The Travellers Caves* and *The Cold Caves*. 041 remains untouched.
 
-**Next artistic move:** Do not add another cove onto an existing boundary. Draw a broad **angled western arrival landing** first, so resting shelf, stone shoulders, entrance turn and masonry are all consequences of the *same positive place*. Work at whole-map scale uninked before engraving, then at close scale. Reject any version whose landing does not strengthen the relationship of approaches to sanctuary. Preserve 041 untouched.
+**Next artistic move:** Change scale and basic shape of the *positive floor*. Redraw the broad western arrival landing and sanctuary west wall together, making the resting space large enough to have a protected back and an actual entry turn. Test the silhouette uninked at whole-map size and close scale. If the place is not real before ink, reject it; do not keep adding cove marks or decorative hatching.
 
-**Pilot signal:** Better local control than the earliest trough studies, but no visually persuasive improvement on 041. The process still risks spending many iterations polishing an unsuccessful spatial hypothesis. No geometry engines, hydraulic models, numerical optimization or new test suites.
+**Pilot signal:** Many experiments have improved local hypotheses but none has convincingly exceeded 041. This is negative evidence about the method of repetitive small-cove revisions. No geometry engines, hydraulic models, numerical optimization, or new test suites.
 
 ## Retained comparators
 
@@ -108,3 +108,6 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 
 - [106 | angled crossing and attempted stone/masonry joint, unpromoted](experiments/106-the-crossing-before-the-bent-gate/map.svg)
 - [107 | western rock-rooted return and sheltered trough study; still no promotion](experiments/107-the-sill-behind-the-return/map.svg)
+
+- [108 | stone-knuckle inset, no promotion](experiments/108-the-sill-in-the-stone-knuckle/map.svg)
+- [109 | rock-rooted screen, failed large arrival, no promotion](experiments/109-the-screen-and-the-landing/map.svg)
