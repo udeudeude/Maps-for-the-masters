@@ -1,24 +1,24 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 109)
+Updated: 2026-12-05 (experiment 110)
 
-**Governing rule: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot measures visible drawings and adversarial criticism, not mechanical artifacts. Existing hourly schedule and expiration unchanged.
+**Governing rule: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot evaluates visual and architectural quality. Keep existing hourly schedule and expiration unchanged.
 
-## Current experiment: 109 | The Screen and the Landing
+## Current experiment: 110 | The Ledge That Is a Landing
 
-[**Exact editable SVG drawing**](experiments/109-the-screen-and-the-landing/map.svg) · [Uninked study](experiments/109-the-screen-and-the-landing/uninked.svg) · [Adversarial evaluation](experiments/109-the-screen-and-the-landing/EVALUATION.md)
+[**Exact editable SVG artwork**](experiments/110-the-ledge-that-is-a-landing/map.svg) · [Adversarial evaluation](experiments/110-the-ledge-that-is-a-landing/EVALUATION.md)
 
-**What changed:** Reworked the whole western arrival against the sanctuary's bent west wall instead of adding another detached rounded chamber. The retained experiment tries a short low screen rooted in the southern stone shoulder, a path turning around its free end, and a resting ledge beside the west gateway. Drew, rendered and inspected successive A–F studies, including an intentionally different central rock-island composition (rejected), uninked and inked versions, and an enlarged examination. The exact GitHub SVG was rendered and its blob verified against the inspected drawing.
+**What changed:** Instead of making another small isolated seat, I worked on the western sanctuary's arrival as a substantial quarried resting terrace. Five rendered and inspected original drawings explored a whole-map angled landing, a deeper roof pocket, and finally a close-scale, faceted terrace, rock-rooted lower return, and side-entry gateway. The retained editable SVG was rendered and inspected at its exact published source hash.
 
-**What failed:** The huge upper white room is still a funnel without a defined center. The stone island became a detached egg; the screen is visually just a diagonal mark; the resting ledge occupies too small a corner to be a place. The new hatching repeats isolated crossed slats and long eyelashes. The cropped view makes this deficiency more conspicuous, not less. **Do not promote 109 above 041, or even treat it as an established improvement on 108.**
+**What failed:** The whole-map trials made either a roof cap or a dangling eyebrow. Even in the retained close study, the stacked contour lines resemble a floating roof or suspended shelf. The stone shoulders and masonry do not create a genuine protective enclosure. Hatching remains thin, comb-like and weakly responsive to the rock. **No promotion.** Neither Dyson Logos nor Christopher Alexander personally judged the drawing.
 
-**Dyson Logos lens:** inadequate density, material specificity, hand-composed crossings and exploratory incidents. **Christopher Alexander lens:** no persuasive nested resting, arrival and sanctuary centers, despite a possibly valuable rock-rooted route split. Neither personally judged the work.
+**Dyson Logos lens:** legible route, still crude and repetitive ink; insufficient material density and exploratory incident relative to his original cave maps. **Christopher Alexander lens:** a more generous resting hypothesis, but no real nested center or consequential threshold. 041 still has the strongest overall composition; 042 offers richer branching.
 
-**Comparators:** 041 remains the strongest whole-map drawing; 042 retains better branching. Latest 108 engraved drawing was actually inspected. 041 and 042's original vector sources and evaluations were read, but their full fine engraving was not freshly rendered. Compared original Dyson Logos works including *The Travellers Caves* and *The Cold Caves*. 041 remains untouched.
+**Evidence limitation:** 109, 041 and 042 original vector sources and their existing evaluations were revisited; the latest predecessors' exact complete engravings were not freshly rasterized this session. The new 110 drawing *was* repeatedly rendered, inspected and source-hash-verified.
 
-**Next artistic move:** Change scale and basic shape of the *positive floor*. Redraw the broad western arrival landing and sanctuary west wall together, making the resting space large enough to have a protected back and an actual entry turn. Test the silhouette uninked at whole-map size and close scale. If the place is not real before ink, reject it; do not keep adding cove marks or decorative hatching.
+**Next artistic move:** Discard parallel concentric terrace strokes. Compose one visually continuous **concave boundary** formed jointly by quarried sitting floor, southern rock shoulder and the sanctuary west wall; carve the resting platform into the *wall thickness* as a radical alternative. Judge uninked positive space and the turn before any hatching. Resist recording another same-shaped experiment unless it has a discernibly better place.
 
-**Pilot signal:** Many experiments have improved local hypotheses but none has convincingly exceeded 041. This is negative evidence about the method of repetitive small-cove revisions. No geometry engines, hydraulic models, numerical optimization, or new test suites.
+**Pilot signal:** The recurring miniature cove/ledge studies still have not produced a better complete drawing than 041. Repeated work should not be mistaken for progress.
 
 ## Retained comparators
 
@@ -110,4 +110,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [107 | western rock-rooted return and sheltered trough study; still no promotion](experiments/107-the-sill-behind-the-return/map.svg)
 
 - [108 | stone-knuckle inset, no promotion](experiments/108-the-sill-in-the-stone-knuckle/map.svg)
-- [109 | rock-rooted screen, failed large arrival, no promotion](experiments/109-the-screen-and-the-landing/map.svg)
+- [109 | rock-rooted screen, failed large arrival, no promotion](experiments/109-the-screen-and-the-landing/map.svg)\n- [110 | faceted terrace fragment, still unpromoted](experiments/110-the-ledge-that-is-a-landing/map.svg)
+
