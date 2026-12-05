@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1150" viewBox="330 175 475 365">
+<title>108 F | The Sill in the Stone Knuckle</title>
+<desc>The western sanctuary threshold and the recess are drawn together within the 041 spatial arrangement.</desc>
+<rect x="330" y="175" width="475" height="365" fill="white"/>
+<g id="rock-limits" fill="none" stroke="#1b1a18" stroke-linejoin="round" stroke-linecap="round">
+<path stroke-width="2.6" d="M330 221 L347 214 360 211 377 202 390 193 402 188 416 180 432 171 449 160 464 158 474 161 492 162 505 172 517 190 532 194 540 203 558 208 567 215 581 226 598 232 617 231" />
+<path stroke-width="2.5" d="M330 306 L347 311 361 322 377 335 392 350 409 363 422 379 441 390 456 401 477 401 492 390 505 376 517 361 519 347 515 338 522 323 536 318 547 317 559 325 555 341 545 354 547 371 561 386 580 391 597 383 608 369 615 352 618 335" />
+<path stroke-width="2.5" d="M330 444 L351 445 370 441 388 443 403 436 420 438 433 432 452 434 469 430 485 435 503 432 524 438 546 435 562 439 578 439 595 442 614 444" />
+<path stroke-width="2.45" d="M330 520 L349 518 368 520 386 517 402 515 421 515 438 511 456 518 474 515 491 519 509 514 525 515 542 513 556 517 574 510 590 514 606 510"/>
+</g>
+<g id="quarried-bench" fill="none" stroke="#25231f" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="1.65" d="M556 387 L568 391 580 392 591 389 600 382"/>
+<path stroke-width="1.1" d="M560 383 L570 385 582 386 591 383"/>
+<path stroke-width=".85" d="M559 390 l-2 6 M578 392 l1 6 M594 388 l3 5"/>
+</g>
+<g id="masonry-at-junction" fill="none" stroke="#191818" stroke-width="3.4" stroke-linejoin="miter" stroke-linecap="square">
+<path d="M624 230 L627 191 639 178 704 177 728 189 776 190"/>
+<path d="M624 230 L618 243 617 259"/>
+<path d="M618 284 L623 292 625 305 625 384"/>
+<path d="M625 414 L624 437 618 445 620 467"/>
+<path d="M618 497 L626 510 628 539"/>
+<path d="M625 314 L606 309 590 308 577 305 563 303 550 301" stroke-width="3.1"/>
+<path d="M642 308 L685 308 699 296 748 296" stroke-width="3.4"/>
+<path d="M685 310 L685 360 M685 391 L687 430"/>
+<path d="M704 463 L748 463 771 445 771 423"/>
+<path d="M624 433 L667 433 678 446 679 481"/>
+</g>
+<g id="material-inner-face" stroke="#807b72" stroke-width=".9" fill="none" stroke-linejoin="round">
+<path d="M631 314 L607 315 587 314 567 309"/>
+<path d="M630 384 L631 336 M630 418 L630 435"/>
+<path d="M634 226 L633 202 643 189 703 186"/>
+<path d="M630 435 L670 438 686 449"/>
+</g>
+<!-- A few orientation details, not replacement for spatial enclosure. -->
+<g id="court-particulars" stroke="#34312d" fill="none" stroke-width="1.3" stroke-linejoin="round">
+<path d="M730 356 l12 -9 18 4 7 13 -9 16 -17 3 -12 -11 Z"/>
+<path d="M737 357 l9 -5 10 3 4 10 -5 12 -12 0 -9 -8 Z" stroke="#7a766e" stroke-width=".95"/>
+<path d="M702 337 l13 -8 10 7 -3 13 -15 2 Z M725 426 l15 -6 11 8 -6 11 -17 -1 Z" stroke="#746f68" stroke-width="1"/>
+</g>
+
+<!-- Short strokes gather at particular pressure points of stone; long seams are deliberately rare. -->
+<g id="stone-grain-west" fill="none" stroke="#242320" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="1.15" d="M342 318 l-4 6 M349 322 l-6 8 M355 329 l-7 11 M362 336 l-6 10"/>
+<path stroke-width=".8" d="M352 327 l-10 -1 M359 338 l-10 -4 M366 342 l-9 -5 M373 350 l-10 -5"/>
+<path stroke-width="1.1" d="M374 352 l-8 10 M382 357 l-7 11 M392 364 l-8 13 M401 373 l-7 10"/>
+<path stroke-width=".9" d="M370 357 l8 4 M379 369 l9 5 M390 377 l8 3 M399 382 l9 6"/>
+<path stroke-width=".75" d="M359 344 l-4 5 M364 349 l-5 7 M374 361 l-4 7 M382 374 l-6 7"/>
+<path stroke-width="1.4" d="M345 328 l-5 7 M349 335 l-5 8 M352 340 l-4 8"/>
+<path stroke-width=".75" d="M367 359 l-7 2 M371 366 l-9 0 M390 384 l-8 -1 M407 390 l-6 -3"/>
+<path stroke-width="1" d="M416 388 l-9 9 M422 394 l-7 11 M432 402 l-8 10 M441 405 l-6 9"/>
+<path stroke-width=".8" d="M415 398 l7 4 M428 411 l6 3 M442 416 l9 1"/>
+</g>
+<g id="weathered-western-rock-face" fill="none" stroke="#272521" stroke-linecap="round">
+<path stroke-width="1.1" d="M339 427 l-6 6 M346 431 l-6 7 M356 428 l-4 7 M370 430 l-6 7"/>
+<path stroke-width=".9" d="M346 422 l8 3 M355 425 l7 2 M374 430 l10 2 M391 433 l8 -2"/>
+<path stroke-width="1.4" d="M340 420 l-5 7 M343 424 l-5 8 M347 427 l-3 7"/>
+<path stroke-width=".85" d="M381 421 l-6 7 M390 420 l-4 8 M404 420 l-5 7"/>
+<path stroke-width=".9" d="M395 425 l8 -3 M403 429 l10 -5 M420 424 l8 -3"/>
+<path stroke-width="1.2" d="M427 423 l-6 8 M435 421 l-6 8 M449 420 l-4 7"/>
+<path stroke-width=".8" d="M435 426 l7 3 M448 427 l8 1 M461 424 l8 -3"/>
+<path stroke-width=".65" d="M371 436 l8 -4 M377 438 l8 -3 M396 436 l8 -3"/>
+</g>
+<g id="ascending-bedding-at-the-west-cove" fill="none" stroke="#282622" stroke-linecap="round">
+<path stroke-width="1.05" d="M459 413 l-2 7 M467 411 l-3 9 M474 405 l-4 10 M481 399 l-4 10"/>
+<path stroke-width=".8" d="M468 416 l6 3 M478 410 l8 3 M485 401 l7 3 M492 393 l7 5"/>
+<path stroke-width="1.25" d="M491 391 l-5 11 M499 383 l-5 12 M506 375 l-4 13 M514 366 l-4 13"/>
+<path stroke-width=".85" d="M496 391 l10 4 M500 383 l10 6 M512 378 l7 8 M519 367 l6 9"/>
+<path stroke-width="1" d="M513 380 l-4 10 M519 391 l-3 8 M525 399 l-5 7 M532 406 l-3 9"/>
+<path stroke-width=".72" d="M512 395 l9 5 M520 408 l11 5 M527 417 l10 3 M538 424 l10 1"/>
+<path stroke-width="1.45" d="M500 404 l-3 8 M504 406 l-3 10 M507 407 l-2 9"/>
+<path stroke-width=".75" d="M484 419 l5 -6 M490 422 l6 -6 M506 422 l7 -8"/>
+</g>
+<g id="crushed-slate-at-the-screen-shoulder" fill="none" stroke="#1d1c19" stroke-linecap="round">
+<path stroke-width="1.15" d="M526 337 l-5 7 M531 333 l-6 9 M539 329 l-5 12 M541 337 l-4 8"/>
+<path stroke-width=".75" d="M521 347 l7 2 M526 352 l9 3 M520 359 l8 5 M535 362 l9 3"/>
+<path stroke-width="1.25" d="M531 371 l-5 10 M534 376 l-4 9 M541 381 l-4 10 M546 389 l-3 9"/>
+<path stroke-width=".9" d="M521 378 l8 5 M526 386 l10 5 M535 394 l11 6 M544 400 l9 4"/>
+<path stroke-width=".75" d="M526 369 l7 -1 M532 378 l7 0 M535 386 l8 2 M538 397 l8 4"/>
+<path stroke-width="1.6" d="M540 404 l-5 11 M544 407 l-4 10 M547 410 l-3 9"/>
+</g>
+<g id="ledge-bearing-undercliff" fill="none" stroke="#252420" stroke-linecap="round">
+<path stroke-width="1.25" d="M558 407 l-6 10 M563 410 l-5 10 M568 411 l-5 13 M578 413 l-7 12"/>
+<path stroke-width=".8" d="M553 416 l7 3 M558 424 l9 3 M568 427 l9 2 M579 430 l9 -3"/>
+<path stroke-width="1.05" d="M590 409 l-4 12 M596 407 l-5 12 M601 402 l-5 12 M608 392 l-5 10"/>
+<path stroke-width=".7" d="M587 418 l9 4 M595 416 l8 1 M601 412 l8 1 M609 405 l6 3"/>
+<path stroke-width="1.3" d="M582 428 l-5 6 M590 429 l-4 7 M598 424 l-3 8 M608 419 l-5 10"/>
+<path stroke-width=".82" d="M578 420 l5 -5 M585 416 l5 -4 M596 424 l8 -6 M607 414 l6 -6"/>
+<path stroke-width="1.55" d="M560 429 l8 -5 M561 433 l9 -5 M564 436 l9 -6"/>
+<path stroke-width=".8" d="M577 436 l10 -5 M587 436 l9 -5 M601 433 l8 -7"/>
+</g>
+<g id="pale-strata-and-broken-seams" fill="none" stroke="#747069" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width=".8" d="M384 403 q16 10 32 16 l14 1 M431 421 l16 3 14 -2"/>
+<path stroke-width=".75" d="M467 427 l14 -6 11 2 M495 429 l13 -7 10 3"/>
+<path stroke-width=".7" d="M518 414 l8 -10 14 3 M543 419 l7 8 12 3"/>
+<path stroke-width=".8" d="M580 439 l10 -3 13 -10 M603 435 l8 -9"/>
+<path stroke-width=".65" d="M398 428 l9 -3 M444 430 l12 -2 M489 433 l14 -2"/>
+</g>
+<g id="low-bank-minor-engraving" fill="none" stroke="#34322d" stroke-linecap="round">
+<path stroke-width=".85" d="M339 526 l-4 7 M346 528 l-5 9 M354 527 l-5 10 M369 526 l-4 10"/>
+<path stroke-width=".7" d="M348 532 l8 2 M358 533 l8 3 M379 528 l-4 9"/>
+<path stroke-width="1.05" d="M476 526 l-4 10 M484 524 l-4 12 M500 525 l-7 11 M511 525 l-7 11"/>
+<path stroke-width=".8" d="M488 527 l8 4 M501 531 l9 3 M522 528 l-6 8"/>
+<path stroke-width="1.05" d="M561 527 l-4 10 M573 523 l-5 12 M587 523 l-6 14"/>
+</g>
+<g id="threshold-wear" fill="none" stroke="#6d685f" stroke-width=".85" stroke-linecap="round">
+<path d="M536 294 l4 6 M543 297 l3 7 M550 305 l-4 8"/>
+<path d="M613 267 l11 -1 M615 276 l12 0 M611 293 l9 -2"/>
+<path d="M637 298 l7 2 M640 317 l11 0 M633 357 l10 0"/>
+<path d="M633 409 l11 -3 M636 416 l9 0 M622 450 l8 3"/>
+</g>
+</svg>
