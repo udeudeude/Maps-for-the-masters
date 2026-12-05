@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 096)
+Updated: 2026-12-04 (experiment 097)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot: judge the picture and criticism, not the number of paths, strokes, tests, or commits. Keep the existing schedule and expiration unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot judges the art and criticism, not file volume, strokes, tests or commits. Keep the existing schedule and expiration unchanged.
 
-## Current experiment: 096 | The Sanctuary Across the Grain
+## Current experiment: 097 | The Side-lit Chamber Beyond a Broken Crosswall
 
-[**Direct view of editable artwork**](experiments/096-the-sanctuary-across-the-grain/map.svg) · [Adversarial evaluation](experiments/096-the-sanctuary-across-the-grain/EVALUATION.md)
+[**Direct editable artwork**](experiments/097-the-side-lit-chamber-beyond-the-screen/map.svg) · [Adversarial evaluation](experiments/097-the-side-lit-chamber-beyond-the-screen/EVALUATION.md)
 
-**What changed:** Drew and inspected successive whole-map versions of a sanctuary cut **across** the direction of approach. Rejected a detached eastern stone mass; replaced the north roof and sanctuary hill with one continuous enclosing rock contour. Two approaches circle a western headland into a court; an oblique pair of gate jambs leads to a north-south inner chamber behind a broken crosswall. Carefully placed short intersecting ink groups around six contour regions. Replaced an exposed drawn bench with an actual shallow incision into the southern bank and reframed to remove distracting blank area.
+**What changed:** A new original, editable whole-joint drawing, not another coat of ink on 096. The western headland and two approaches remain. Sanctuary rock shoulders, entry turn, lower-bank resting incision, crosswall and inward room were redrawn as a single spatial arrangement. Three versions were rendered and visually inspected. A's upper crosswall squeezed the altar against a shallow rim; B lowered and anchored the crosswall, made a deeper natural floor cove, and composed selective ink fields. C reframed the same final geometry at legible scale, removing empty stone margins.
 
-**What failed:** The western court is still undifferentiated. The carved sanctuary reads too much like an elongated oval, and the partial crosswall consists of two linear bars rather than an effective threshold. Hatch cuts remain comparatively uniform and superficial. The resting indentation is more credible than an unattached line but too shallow to become a protected center. **Do not promote 096. 041 remains the strongest whole-map drawing; 042 remains the stronger branching alternative.**
+**What failed:** The final crosswall still looks like a broad linear barrier, insufficiently integrated with masonry and rock. The resting place is now a deeper U-shaped cut but still does not have a protected, inhabitable back. Most hatching remains detached, rhythmically predictable teeth rather than a convincing geological substance. The central court is vacant. **Do not promote 097: 041 is still the strongest complete drawing, and 042 remains the stronger branching alternative.**
 
-**Two lenses:** Dyson Logos: fair overall legibility, insufficiently coherent, dark interwoven geological texture; little cartographic specificity or exploratory intrigue. Christopher Alexander: the entrance turn creates a better sequence, but nested centers do not yet reinforce one another; the new pocket is not sufficiently sheltered. Neither personally judged this work.
+**Dyson Logos lens:** improved local dark undercuts and marginally clearer ink field groupings; still sparse, mechanical surface grain and little cave-specific mystery. **Christopher Alexander lens:** clearer nested court, gate, and inner room than 096, but the potential centers do not yet reinforce each other. Neither artist actually judged the drawing.
 
-**Visual process:** Read state, design decision and latest evaluation. Examined 095's exact SVG source and committed raster and compared actual source contours of 041/042 and the earlier 094 raster. Consulted Dyson Logos's original *Hive in Carver's Cave*. Rendered and visually inspected four whole-map drawing states A, B, C and D. The exact final source was rendered again before committing. Complete fine engraving of 041/042 was not freshly rendered.
+**Visual evidence:** Read current state, design decision and 096 evaluation, viewed 096's committed rendered image, examined actual 041/042 SVG contours, and consulted original Dyson Logos cave maps. Rendered, examined, criticized and revised candidates A, B and C. Re-rendered the final committed SVG. Complete engraved versions of 041 and 042 were not freshly rendered.
 
-**Next design move:** Make a focused, finished-scale original drawing of the rock/masonry crosswall and the northern sanctuary rim with selective dark ink, showing whether the crosswall can hold a genuinely protected chamber. If not, change the room's geometry instead of adding another round of ticks. Keep 041 as the incumbent.
+**Next move:** Draw one stepped stone-and-masonry joint at finished scale, with wall thickness and an offset sanctuary center. If it cannot make a truly sheltered room, abandon this crosswall variant instead of adding another layer of engraving. Preserve 041 and 042 as comparators. No geometry engines or additional tests.
 
 ## Retained comparators
 
@@ -88,3 +88,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [094 | rock island and central court silhouette diagnostic; no promotion](experiments/094-the-stone-island-and-lost-court/map.svg)
 - [095 | physically integrated rock-and-masonry threshold, but still unconvincing ink and spatial centers; not promoted](experiments/095-the-sanctuary-inside-the-hill/map.svg)
 - [096 | transverse sanctuary within continuous hill, selective ink; not promoted](experiments/096-the-sanctuary-across-the-grain/map.svg)
+
+- [097 | lowered, rock-anchored crosswall and deepened south cove; unpromoted](experiments/097-the-side-lit-chamber-beyond-the-screen/map.svg)
