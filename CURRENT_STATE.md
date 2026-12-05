@@ -1,24 +1,24 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 110)
+Updated: 2026-12-05 (experiment 111)
 
-**Governing rule: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot evaluates visual and architectural quality. Keep existing hourly schedule and expiration unchanged.
+**Governing rule: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot evaluates the *drawings*, not the production statistics. Keep the existing hourly schedule and expiration unchanged.
 
-## Current experiment: 110 | The Ledge That Is a Landing
+## Current experiment: 111 | The Bedrock Bench in the Wall
 
-[**Exact editable SVG artwork**](experiments/110-the-ledge-that-is-a-landing/map.svg) · [Adversarial evaluation](experiments/110-the-ledge-that-is-a-landing/EVALUATION.md)
+[**Exact editable SVG artwork**](experiments/111-the-bedrock-bench-in-the-wall/map.svg) · [Adversarial evaluation](experiments/111-the-bedrock-bench-in-the-wall/EVALUATION.md)
 
-**What changed:** Instead of making another small isolated seat, I worked on the western sanctuary's arrival as a substantial quarried resting terrace. Five rendered and inspected original drawings explored a whole-map angled landing, a deeper roof pocket, and finally a close-scale, faceted terrace, rock-rooted lower return, and side-entry gateway. The retained editable SVG was rendered and inspected at its exact published source hash.
+**What changed:** The western sanctuary's wall is reformed as a substantial excavated resting bay instead of a separate miniature crescent ledge. The northern rock shoulder, built western wall, quarried short sitting slab, broad resting floor, southern rock return, and dogleg into the sanctuary are now drawn together. The two western approaches regain a white crooked connecting fissure. Five candidate stages were rendered and inspected, including uninked revisions and source-exact final engraving.
 
-**What failed:** The whole-map trials made either a roof cap or a dangling eyebrow. Even in the retained close study, the stacked contour lines resemble a floating roof or suspended shelf. The stone shoulders and masonry do not create a genuine protective enclosure. Hatching remains thin, comb-like and weakly responsive to the rock. **No promotion.** Neither Dyson Logos nor Christopher Alexander personally judged the drawing.
+**What failed:** The first bay was just a thin crease; the first engraved fissure was unintentionally sealed at its foot and was rejected. The final mouth is still far too exposed to the enormous upstream bowl, the bay is more legible than intimate, and the southern stone remains a row of ornamental comb hatches rather than convincing geology. The built sanctuary is overly rectilinear and poorly differentiated. There is no defensible claim that 111 surpasses 041. **No promotion.**
 
-**Dyson Logos lens:** legible route, still crude and repetitive ink; insufficient material density and exploratory incident relative to his original cave maps. **Christopher Alexander lens:** a more generous resting hypothesis, but no real nested center or consequential threshold. 041 still has the strongest overall composition; 042 offers richer branching.
+**Dyson Logos lens:** Fissure and thresholds read clearly; rock engraving remains thin, repetitive and lacking geological intelligence or incident compared with original caves. **Christopher Alexander lens:** The ledge finally belongs to a single rock/masonry enclosure, but that enclosure has an exposed mouth and weak relation to larger spatial centers. Neither artist personally judged the work.
 
-**Evidence limitation:** 109, 041 and 042 original vector sources and their existing evaluations were revisited; the latest predecessors' exact complete engravings were not freshly rasterized this session. The new 110 drawing *was* repeatedly rendered, inspected and source-hash-verified.
+**Evidence:** The exact committed SVG was re-rendered and inspected at 1500 × 1020 pixels; Git blob `ba551596015956d39a4033e39ac7ce60e442eafd` matches the inspected source. The most recent 110 raster was visually examined. 041 and 042 were examined through original vector content and evaluations, **not** freshly rendered complete fine engraving. Original Dyson Logos examples were inspected: [*The Travellers Caves*](https://dysonlogos.blog/2018/09/20/the-travellers-caves/) and [*The Cold Caves*](https://dysonlogos.blog/2021/07/08/heart-of-darkling-the-cold-caves/).
 
-**Next artistic move:** Discard parallel concentric terrace strokes. Compose one visually continuous **concave boundary** formed jointly by quarried sitting floor, southern rock shoulder and the sanctuary west wall; carve the resting platform into the *wall thickness* as a radical alternative. Judge uninked positive space and the turn before any hatching. Resist recording another same-shaped experiment unless it has a discernibly better place.
+**Next design move:** Draw the whole entrance as an *occluded sequence*; recess and rotate the rest center behind an opposing rock shoulder so arrival requires a genuine turn. Judge shelter and positive space with all engraving removed. Resist another ornamental bench, wall cap, or engineering workaround.
 
-**Pilot signal:** The recurring miniature cove/ledge studies still have not produced a better complete drawing than 041. Repeated work should not be mistaken for progress.
+**Pilot signal:** 111 is more spatially coherent locally than 110, but this method still has not produced a better complete map than 041. That is evidence against serial miniatures as the principal working method.
 
 ## Retained comparators
 
@@ -112,4 +112,4 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [108 | stone-knuckle inset, no promotion](experiments/108-the-sill-in-the-stone-knuckle/map.svg)
 - [109 | rock-rooted screen, failed large arrival, no promotion](experiments/109-the-screen-and-the-landing/map.svg)
 - [110 | faceted terrace fragment, still unpromoted](experiments/110-the-ledge-that-is-a-landing/map.svg)
-
+- [111 | larger wall-thickness resting bay and continuous white fissure; compositional study only, not promoted](experiments/111-the-bedrock-bench-in-the-wall/map.svg)
