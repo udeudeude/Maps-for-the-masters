@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>109 D | A low screen and the resting terrace</title>
+<rect width="1000" height="640" fill="white"/>
+<g id="northern-hill" fill="none" stroke="#211f1c" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 209 L48 207 63 205 79 207 Q97 196 112 200 L129 197 146 200 171 198 193 198 214 201 234 206 Q261 218 282 230 L304 230 323 225 345 216 371 201 390 194 408 179 434 166 450 156 Q462 152 476 159 L494 163 508 173 518 189 537 194 547 209 567 215 581 224 596 227 615 227 630 236"/>
+</g>
+<g id="middle-rock-boundary" fill="none" stroke="#201f1c" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 285 L48 285 68 283 88 285 111 284 135 285 162 284 188 286 210 284 230 287 247 285"/>
+<path d="M294 296 L312 301 335 315 360 334 384 355 406 372 429 386 449 395 472 396 490 385 509 360 527 346 540 339 550 341 562 349 575 359 588 368 603 373 616 369 630 357"/>
+<path d="M247 285 l-3 13 6 14 -1 10 9 12 -2 11 11 12 -1 11 13 15 -3 13 12 17 -2 13 14 14"/>
+<path d="M294 296 l-2 13 10 11 -3 12 13 12 -4 13 14 16 -4 14 14 16 -5 15 15 16 1 13"/>
+<path d="M26 455 L48 453 70 450 94 452 119 449 143 449 166 452 191 452 217 450 245 453 270 450 299 444 M342 446 L363 444 386 442 410 440 431 435 454 434 477 431 500 433 521 432 544 437 563 438 586 440 610 443"/>
+<path d="M26 519 L47 517 64 517 86 514 110 514 135 510 159 513 185 511 208 513 232 514 257 518 282 518 305 519 330 519 355 519 379 519 403 516 427 519 451 519 476 516 500 514 526 515 550 514 575 513 603 510"/>
+</g>
+<g id="sanctuary-walls" fill="none" stroke="#1c1b19" stroke-width="3.3" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M630 236 L641 219 641 155 633 142 750 142 771 152 820 152 830 162 900 162 907 180 907 272"/>
+<path d="M634 237 L648 254 651 265"/>
+<path d="M652 299 L656 321 669 343 671 375 658 389 650 414 651 439"/>
+<path d="M646 473 L645 498 630 515 631 555"/>
+<path d="M907 272 L931 281 Q956 298 955 342 Q959 378 931 400 L907 407 907 545 888 558 631 555"/>
+<path d="M752 144 L752 205 M752 227 L752 266 744 279"/>
+<path d="M826 158 L826 215 M826 242 L826 267"/>
+<path d="M663 322 L697 309 706 297 744 297 M777 297 L825 297 846 287 907 287"/>
+<path d="M699 311 L699 373 M699 404 L699 452 721 468"/>
+<path d="M744 468 L855 468 875 450 875 420 M875 386 L875 301"/>
+<path d="M653 440 L684 439 693 450 693 495 M693 518 L693 556"/>
+<path d="M774 468 L774 496 M774 519 L774 555 M856 468 L856 555"/>
+<path d="M752 267 L752 294 M826 267 L826 288"/>
+</g>
+<g id="resting-ledge-made-from-the-bank" fill="none" stroke="#302e29" stroke-linejoin="round" stroke-linecap="round">
+<path stroke-width="2.1" d="M577 361 L585 369 602 379 618 371"/>
+<path stroke-width="1.65" d="M582 354 L594 361 610 367 624 359"/>
+<path stroke-width="1" d="M583 369 l-2 7 M601 379 l1 8 M616 371 l3 6"/>
+</g>
+<g id="rock-rooted-cross-screen" fill="none" stroke="#272421" stroke-linecap="square" stroke-linejoin="miter">
+<path stroke-width="3.3" d="M544 340 L552 330 565 325 578 320 589 315 601 316"/>
+<path stroke="#868077" stroke-width="1" d="M548 344 L559 335 571 332 589 324 602 325"/>
+<path stroke-width="1.5" d="M601 313 l3 7 M605 314 l3 7"/>
+</g>
+<g id="courtyard-objects" stroke="#4b4640" fill="none" stroke-width="1.4">
+<path d="M778 389 L797 376 818 383 826 402 816 419 791 419 772 401 Z M783 390 l16 -8 15 6 5 13 -8 13 -16 -1 -15 -12 Z"/>
+<path d="M722 344 l9 -8 13 6 4 13 -11 10 -13 -5 Z"/>
+<path d="M775 503 l17 -7 12 9 -5 14 -18 3 -8 -11 Z"/>
+</g>
+
+<g id="arrival-footfall" fill="none" stroke="#706a61" stroke-linecap="round">
+<path stroke-width="1.05" d="M609 283 l12 -3 M610 291 l13 -3 M620 308 l12 -1"/>
+<path stroke-width=".8" d="M599 332 l-9 8 2 8 M612 328 l-3 12 8 5 M624 330 l-1 16"/>
+</g>
+<g id="stone-seams-and-strata" fill="none" stroke="#6f6a62" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width=".8" d="M364 364 Q388 376 407 391 M414 394 l17 6 22 -2"/>
+<path stroke-width="1" d="M459 407 q20 2 35 -5 l11 -14 M504 402 q13 8 27 10 l20 0"/>
+<path stroke-width=".8" d="M557 410 l20 4 21 -7 M602 417 l21 -9"/>
+<path stroke-width=".8" d="M513 198 l19 8 9 12 M540 223 l14 4 16 0 M570 232 l18 3 11 -1"/>
+<path stroke-width=".65" d="M389 193 l14 -8 M431 169 l16 -6 M461 149 l12 0"/>
+</g>
+<g id="carved-ledge-and-wear" fill="none" stroke="#292722" stroke-linecap="round">
+<path stroke-width="1.1" d="M584 382 l12 1 15 -4 11 -7 M580 357 l6 -2 M614 363 l11 -9"/>
+<path stroke-width=".85" d="M586 385 l-2 7 M603 383 l1 7 M619 376 l4 5"/>
+<path stroke-width="1" d="M626 281 l13 -3 M630 288 l9 0 M649 282 l9 1 M649 299 l11 0"/>
+</g>
+
+</svg>
