@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="975" viewBox="0 0 1000 650">
+<title>112 | The chamber beyond the blind shoulder | Ink study</title>
+<rect width="1000" height="650" fill="white"/>
+<g fill="none" stroke="#252322" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<!-- Upper passage, natural roof turns into a projecting opaque rock promontory -->
+<path d="M24 174 L54 170 70 173 94 169 111 166 136 170 152 165 173 169 188 166 210 168 235 176 250 174 274 180 292 187 305 194 320 190 338 182 358 171 376 159 397 155 413 147 435 151 450 160 473 158 487 169 507 176 521 188 528 206 544 216 552 237 568 248 578 266 600 277 609 292 613 315 620 338 620 365 623 385 617 407"/>
+<!-- upper passage floor: chamber edge climbs into a narrow bend -->
+<path d="M24 279 L52 275 68 279 83 273 110 276 126 270 152 272 170 263 194 267 218 264 241 268 265 271 284 265 298 272 309 287 318 307 330 321 343 333 353 350"/><path d="M385 365 403 373 422 379 448 378 470 373 488 360 512 351 535 353 549 367 570 383 585 403 599 423 606 433"/>
+<!-- the blind shoulder closes the direct view; route curls below it -->
+<path d="M617 407 L627 399 639 383 646 365 644 348 651 331 668 315 683 300 694 277 715 278 727 288 737 289 748 300"/>
+<!-- rock island, lower face making the western arrival and a fork -->
+<path d="M24 390 L50 386 75 391 94 385 113 389 129 386 155 390 180 384 204 388 229 383 244 386 267 378 283 381 297 394 301 410 313 421 318 440 335 453 349 468 374 477 398 472 420 479"/><path d="M445 474 464 468 485 461 502 449 522 440 544 438 562 430 574 418 585 425 606 433"/>
+<!-- lower approach rock bank -->
+<path d="M24 473 L51 470 74 474 90 469 114 472 139 467 157 471 178 463 199 466 224 460 242 463 259 459 280 465 295 468 307 479 326 493 349 506 366 518 381 523 401 519 424 529 451 525 476 531 503 525 526 520 541 526 562 521 579 514 599 504 615 490 627 472"/>
+<path d="M24 566 L58 561 82 564 101 559 126 561 148 556 174 562 193 555 218 560 239 552 263 558 286 553 309 561 334 557 359 567 384 568 408 570 434 564 459 576 486 573 510 582 535 577 564 582 592 575 616 583 642 576 658 580 675 572"/>
+<!-- The side chamber opens AFTER the almost closed throat. Its back is entirely stone. -->
+<path d="M606 433 L624 441 643 452 662 464 682 469 704 469 722 463 740 452"/>
+<!-- small north-side rock undercut and return, holding a low sitting slab -->
+<path d="M683 300 L692 316 706 325 721 321 738 304" stroke-width="2.3"/>
+<path d="M692 316 L691 329 703 337 720 334 738 320 738 304" stroke-width="1.8"/>
+<path d="M703 337 L706 342 722 340 738 320" stroke-width="1.25"/>
+<!-- short wall kink, grows from rock above and meets sanctuary -->
+<path d="M748 300 L756 300 762 293 762 230 777 209 821 208 846 213 875 209 885 217 937 218 951 233 951 351"/>
+<!-- western sanctuary wall with upper door BELOW screened rest, lower gate -->
+<path d="M762 303 L762 361"/>
+<!-- Angled jamb and little inward turn keep the porch a place rather than an opening in a rectangular cell. -->
+<path d="M773 369 L787 384 787 398 M790 421 L807 421" stroke-width="2.2"/>
+<path d="M762 422 L762 484"/>
+<path d="M762 516 L762 560 778 576 946 576 963 561 963 510"/>
+<path d="M951 351 L963 364 973 379 975 402 970 424 960 437"/>
+<!-- sanctuary partitions: upper range, irregular court, eastern apse and lower gallery -->
+<path d="M821 208 L821 265 M821 299 L821 365 791 365 M844 212 L844 289 M844 322 L844 365 821 365 M951 351 L904 351" stroke-width="2.4"/>
+<path d="M762 445 L809 445 M835 445 L886 445 M886 445 L886 482 M886 508 L886 576 M762 516 L811 516 M831 516 L886 516" stroke-width="2.6"/>
+<path d="M905 445 L933 445 M960 437 L950 448 950 482 M950 520 L963 510" stroke-width="2.5"/>
+<!-- sanctuary threshold stones and abutting wall thickness -->
+<path d="M754 382 L754 410 M753 447 L753 484 M753 516 L753 559" stroke-width="1"/>
+<!-- A low, raised stone floor around the court well, not another arbitrary rectangle -->
+<path d="M824 399 Q836 389 850 391 M922 388 Q933 396 937 415 M827 431 L840 435" stroke-width="1.05"/>
+<!-- well / stone within court -->
+<path d="M876 387 l15 -7 17 8 1 17 -17 10 -17 -10 Z M882 390 l9 -5 12 6 0 11 -12 7 -10 -6 Z" stroke-width="1.08"/>
+<!-- Thin interior bench against eastern court wall -->
+<path d="M942 463 L931 464 930 482 942 483 M932 469 L939 469" stroke-width="1.0"/>
+<!-- short broken stair, low south range -->
+<path d="M790 527 l0 33 M797 527 l0 33 M804 527 l0 33" stroke-width="1.0"/>
+</g>
+<!-- Artisanal bedrock shading: individual hatch families carry the cliff's changes of bearing.
+     No patterned fills or procedural repeats. The white fissure is explicitly cut clear. -->
+<g id="engraving" fill="none" stroke="#26221e" stroke-linecap="round" stroke-linejoin="round">
+<g id="roof-incisions" stroke-width="1.15">
+<path d="M39 171 l-3 -13 m15 11 l-1 -22 m10 25 l8 -20 m10 19 l11 -17 m3 17 l1 -14 m16 11 l6 -21 m8 24 l13 -20"/>
+<path d="M151 165 l-4 -19 m8 19 l3 -10 m13 16 l8 -23 m8 19 l11 -17 M208 169 l-2 -16 m12 18 l6 -10"/>
+<path d="M242 174 l-3 -12 m13 14 l10 -21 m-6 25 l9 -13 m8 11 l12 -14 m2 20 l17 -20"/>
+<path d="M303 191 l9 -12 m3 15 l16 -17 M338 181 l-1 -16 m7 15 l10 -14"/>
+<path d="M378 159 l-5 -25 m12 20 l3 -19 m7 20 l12 -18 m-5 12 l15 -23 M420 151 l-4 -21 m11 22 l7 -13 m5 14 l16 -20"/>
+<path d="M463 162 l-1 -17 m16 19 l17 -21 m-9 25 l13 -13 m10 18 l21 -15 M525 189 l16 -17 m-8 30 l16 -13"/>
+<path d="M539 217 l21 -18 m-13 27 l12 -8 M554 235 l19 -13 m-9 27 l13 -17 M578 266 l22 -13 m-13 20 l11 -5 M600 301 l21 -10 m-17 21 l17 -2 M611 341 l18 -1"/>
+</g>
+<!-- A few darker crossing units are placed where the stone turns, not distributed mechanically. -->
+<g id="roof-knots" stroke-width="1.05">
+<path d="M377 143 l23 12 M390 132 l21 20 M405 132 l16 18 M410 144 l21 -9 M425 131 l12 15"/>
+<path d="M484 151 l23 19 m-11 -27 l26 29 m-14 -26 l16 9 M523 176 l25 17"/>
+<path d="M543 209 l21 19 m-17 -23 l28 24 m-11 -23 l18 18 M576 247 l17 16 m-5 -25 l19 20"/>
+<path d="M595 284 l20 21 m-10 -24 l21 22 M599 301 l25 -2 M603 310 l19 11"/>
+</g>
+<g id="small-nose-engraving" stroke-width="1.15">
+<path d="M617 394 l-18 -6 m19 0 l-14 -13 m13 5 l-13 -15 M607 338 l-19 -10 M601 320 l-20 -6"/>
+<path d="M638 379 l-14 -5 m18 -9 l-17 -8 M645 344 l-13 -10 M654 326 l-10 -15 M664 318 l-8 -16 M680 301 l-9 -17"/>
+<path d="M624 374 l14 8 M627 354 l16 5 M637 340 l14 4 M647 317 l13 5 M663 297 l16 8"/>
+<path d="M694 279 l-3 -16 m9 14 l8 -17 m4 16 l13 -18 m-2 21 l14 -14 M736 289 l8 -17"/>
+</g>
+<g id="roof-fissures" stroke="#5d564d" stroke-width=".9">
+<path d="M376 131 l6 -12 11 -3 m-4 19 l8 -11 M449 141 l6 -18 14 -5"/>
+<path d="M539 184 l10 -8 8 -13 M582 242 l12 -11 6 -12 M600 297 l-3 -16 8 -10"/>
+<path d="M657 299 l-3 -12 7 -10 M720 265 l10 -17 8 -4"/>
+</g>
+<!-- Rock mass between the two western approaches; light in the long runs, denser only at turns. -->
+<g id="middle-stone-grain" stroke-width="1.08">
+<path d="M71 278 l-3 16 m18 -19 l5 22 M106 274 l-3 12 m12 -10 l11 23 m2 -24 l5 15 M157 272 l-6 19 m12 -22 l8 18"/>
+<path d="M218 264 l-1 21 M238 269 l9 14 M258 270 l-4 18 M284 265 l10 23 m13 -4 l13 22"/>
+<path d="M317 307 l-5 17 m12 -9 l9 16 m8 -5 l17 20 M368 359 l-9 17 m21 -10 l8 17"/>
+<path d="M404 374 l-7 18 m13 -14 l10 20 M437 378 l-3 15 M454 375 l9 18 m4 -21 l15 17 M483 363 l11 19"/>
+<path d="M502 352 l-7 16 m17 -16 l8 21 M532 353 l-4 17 m11 -12 l13 22 m3 3 l15 20 M584 405 l-7 14"/>
+</g>
+<g id="middle-rock-shadow" stroke-width="1.25">
+<path d="M41 391 l-4 -15 m15 10 l11 -16 m15 21 l-1 -19 M100 385 l-6 -15 m16 17 l14 -15"/>
+<path d="M163 390 l-4 -16 M192 385 l2 -17 m12 18 l10 -18 M241 385 l-4 -19 m13 13 l16 -18"/>
+<path d="M279 382 l-6 -18 M292 390 l17 -17 m-8 29 l21 -11 M313 421 l18 -12 m-13 25 l20 -12 M340 456 l19 -18"/>
+<path d="M374 476 l-6 -20 m17 19 l13 -15 M411 477 l7 -19 M432 477 l12 -17 M463 468 l4 -18 m9 14 l17 -14"/>
+<path d="M504 449 l-6 -13 m18 8 l14 -16 M546 436 l-1 -18 m13 14 l12 -15 M577 423 l7 -13"/>
+</g>
+<!-- The double oblique fissure is a path, not a dark stripe. Short cuts respect its clear white center. -->
+<g id="western-fractures" stroke-width="1.35">
+<path d="M300 296 l-5 17 M307 311 l5 10 M322 323 l-5 13 M329 337 l10 8 M357 357 l4 15"/>
+<path d="M303 413 l12 -6 M316 433 l17 -8 M332 451 l16 -9 M353 466 l14 -14"/>
+</g>
+<!-- All hatch families below the lower passage start at its own enclosing rock contour. -->
+<g id="southern-bank" stroke-width="1.15">
+<path d="M49 566 l-10 23 m20 -27 l2 15 m10 -13 l15 25 M99 559 l-9 18 m13 -19 l17 23 m14 -21 l7 17"/>
+<path d="M161 560 l-8 20 m15 -19 l13 13 M187 558 l-3 17 m10 -18 l16 20 m9 -18 l6 12 M246 556 l-8 20 m21 -19 l10 18"/>
+<path d="M278 556 l-5 25 M300 558 l13 18 m7 -16 l-5 16 M340 556 l6 16 M362 567 l12 21 m-2 -23 l4 12"/>
+<path d="M405 569 l-5 21 m11 -23 l8 13 M439 571 l-5 20 m16 -17 l12 22 M472 575 l15 15 m3 -14 l-4 19"/>
+<path d="M509 579 l-8 20 m19 -20 l15 17 M549 581 l-8 17 m19 -15 l11 16 M589 578 l-7 19 m17 -21 l12 17"/>
+<path d="M629 579 l-9 19 M669 573 l-4 13"/>
+</g>
+<g id="southern-bank-knots" stroke-width="1.0">
+<path d="M45 582 l25 -8 m-20 19 l32 -15 M88 584 l17 -16 m-4 20 l24 -20"/>
+<path d="M234 580 l20 -17 m-12 25 l27 -17 M265 584 l15 -18 M300 580 l25 8"/>
+<path d="M415 588 l24 -12 m-18 18 l20 -14 M455 592 l21 -16 M478 599 l25 -16"/>
+<path d="M534 602 l28 -20 m-9 20 l24 -17 M581 604 l23 -17"/>
+</g>
+<!-- The threshold grows dark by local overlap between rock, bench and the built return. -->
+<g id="resting-cove-shadow" stroke-width="1.15">
+<path d="M646 454 l4 17 m5 -13 l7 18 m2 -13 l11 17 M684 469 l3 19 m6 -20 l11 20 M709 468 l15 12 m0 -17 l12 15"/>
+<path d="M650 451 l19 13 M661 459 l17 13 M670 466 l22 2 M703 466 l21 8"/>
+<path d="M679 307 l-9 -6 m13 -3 l-4 -12 M692 300 l6 -21 M702 312 l-3 -14 M718 324 l15 -16"/>
+<path d="M737 305 l11 -13 M733 323 l14 -5 M736 344 l18 2 M735 352 l15 10"/>
+<path d="M692 319 l-8 6 m15 6 l-7 10 M710 337 l-2 10"/>
+</g>
+<g id="archaeological-floor-traces" stroke="#837b6f" stroke-width="1.05">
+<path d="M369 284 l17 -7 14 3 M397 292 l9 -2 8 4 M428 302 l10 5 m10 3 l6 -4"/>
+<path d="M529 336 l11 -4 12 4 m-5 7 l14 3 M572 354 l9 3"/>
+<path d="M660 414 l10 -7 13 3 M686 406 l12 2 M707 429 l15 -2"/>
+<path d="M823 402 l7 -4 M862 469 l12 -2 M916 505 l19 -3"/>
+</g>
+<g id="stones" stroke="#504b43" stroke-width="1.2">
+<path d="M418 303 l8 -6 10 3 3 9 -9 6 -11 -4 Z M422 306 l8 -5 7 2"/>
+<path d="M547 391 l6 -3 7 4 -1 6 -8 3 -6 -5 Z"/>
+<path d="M685 404 l4 -3 7 2 1 5 -9 3 -5 -3 Z"/>
+</g>
+</g>
+<!-- Composed dark-bearing masses, not a blanket texture: four different rock gestures. -->
+<g id="bearing-2-midstone-fold" fill="none" stroke="#39352f" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round">
+<path d="M307 336 l24 20 m-15 -30 l23 26 m-13 -24 l23 18 m-18 -23 l25 20 M340 341 l19 16"/>
+<path d="M306 347 l20 -11 m-13 20 l27 -17 m-13 25 l21 -16 M347 353 l18 -14"/>
+<path d="M360 361 l20 14 m-14 -24 l24 17 m-13 -27 l20 19 m-10 -24 l22 24"/>
+<path d="M355 370 l19 -20 M368 378 l26 -22 m-16 30 l25 -25 M395 373 l21 -26"/>
+<path d="M420 383 l-2 -24 m10 18 l6 -23 m7 17 l9 -20 m0 22 l15 -16"/>
+<path d="M426 377 l22 -12 m-19 26 l25 -11 M445 394 l15 -14 M455 397 l15 -15"/>
+<path d="M345 400 l11 -15 m1 29 l15 -25 M368 409 l20 -15 M387 401 l14 -17"/>
+<path d="M345 404 l27 15 m-14 -27 l29 19 m-15 -27 l26 17 M393 405 l18 9"/>
+<path d="M317 366 l-3 11 9 11 m-1 -4 l8 3 M396 421 l19 -5 13 3" stroke="#746c5f" stroke-width=".85"/>
+</g>
+<g id="bearing-3-occluding-nose" fill="none" stroke="#2b2925" stroke-width="1.15" stroke-linecap="round">
+<path d="M575 284 l23 -3 m-20 15 l26 -5 M585 306 l29 -5 M590 314 l29 -5"/>
+<path d="M588 282 l15 27 m-7 -25 l16 32 m-8 -24 l15 30 M610 309 l13 25"/>
+<path d="M590 338 l25 12 m-31 -1 l29 11 m-29 -1 l22 18 m-25 -7 l25 16"/>
+<path d="M596 339 l-13 25 m26 -17 l-19 29 m25 -20 l-18 30 m16 -16 l-16 25"/>
+<path d="M569 367 l27 19 m-32 -8 l23 17 M574 393 l20 4"/>
+<path d="M623 345 l-10 -18 m18 13 l-10 -19 M629 349 l12 -11 M631 357 l12 -7 M619 390 l13 -12"/>
+<path d="M567 330 l-7 -12 8 -7 M582 394 l-9 12 7 8 M634 350 l13 -11 8 3" stroke="#7d7569" stroke-width=".8"/>
+</g>
+<g id="bearing-4-low-bank-fracture" fill="none" stroke="#37332e" stroke-width="1.25" stroke-linecap="round">
+<path d="M335 561 l14 21 m-18 -10 l21 22 m-12 -38 l22 24 M355 564 l18 18 m-8 -24 l18 20"/>
+<path d="M351 576 l18 -21 m-12 35 l23 -29 M373 593 l19 -30 m-13 31 l21 -22"/>
+<path d="M414 565 l17 27 m-10 -29 l22 21 m-11 -16 l21 24 M448 573 l21 20"/>
+<path d="M410 580 l18 -13 m-8 22 l19 -13 m-6 20 l24 -15 M451 600 l21 -14"/>
+<path d="M485 585 l16 13 m-9 -21 l22 13 M510 580 l19 14 m-14 -25 l25 18"/>
+</g>
+
+<g id="the-westerly-fissure" stroke-linecap="round" stroke-linejoin="round">
+<path fill="white" stroke="none" d="M353 350 Q352 365 366 386 L377 401 382 415 404 438 415 457 420 479 L445 474 Q450 451 430 436 L414 416 406 395 395 375 385 365 Z"/>
+<g fill="none" stroke="#252322" stroke-width="2.4">
+<path d="M353 350 Q352 365 366 386 L377 401 382 415 404 438 415 457 420 479"/>
+<path d="M385 365 Q395 375 406 395 L414 416 430 436 Q450 451 445 474"/>
+</g>
+<g fill="none" stroke="#554f46" stroke-width="1.1">
+<path d="M365 385 l-11 5 M379 411 l-10 6 M405 438 l-10 3 M429 448 l12 -2 M404 395 l11 -4"/>
+</g>
+</g>
+</svg>
