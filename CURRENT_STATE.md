@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 097)
+Updated: 2026-12-04 (experiment 098)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot judges the art and criticism, not file volume, strokes, tests or commits. Keep the existing schedule and expiration unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot judges visible drawing and adversarial criticism, not file volume, stroke counts, or commits. Existing hourly schedule and expiration remain unchanged.
 
-## Current experiment: 097 | The Side-lit Chamber Beyond a Broken Crosswall
+## Current experiment: 098 | White Cuts in the Stone
 
-[**Direct editable artwork**](experiments/097-the-side-lit-chamber-beyond-the-screen/map.svg) · [Adversarial evaluation](experiments/097-the-side-lit-chamber-beyond-the-screen/EVALUATION.md)
+[**Direct editable artwork**](experiments/098-white-cuts-in-the-stone/map.svg) · [Adversarial evaluation](experiments/098-white-cuts-in-the-stone/EVALUATION.md)
 
-**What changed:** A new original, editable whole-joint drawing, not another coat of ink on 096. The western headland and two approaches remain. Sanctuary rock shoulders, entry turn, lower-bank resting incision, crosswall and inward room were redrawn as a single spatial arrangement. Three versions were rendered and visually inspected. A's upper crosswall squeezed the altar against a shallow rim; B lowered and anchored the crosswall, made a deeper natural floor cove, and composed selective ink fields. C reframed the same final geometry at legible scale, removing empty stone margins.
+**What changed:** Designed a new complete geological composition with twin approaches around a rock promontory, a re-cut lower resting cove, and a sanctuary screen with masonry thickness rooted in the same rock mass. Five successive rendered drawings were actually inspected: uninked outline, revised black hatching, densely crossed hatching, flat black-rock silhouette, and black-rock/white-cut woodcut. The last was committed. Its Git blob is the exact local SVG that was rendered.
 
-**What failed:** The final crosswall still looks like a broad linear barrier, insufficiently integrated with masonry and rock. The resting place is now a deeper U-shaped cut but still does not have a protected, inhabitable back. Most hatching remains detached, rhythmically predictable teeth rather than a convincing geological substance. The central court is vacant. **Do not promote 097: 041 is still the strongest complete drawing, and 042 remains the stronger branching alternative.**
+**What failed:** The crowded black hatching became barbed wire. Black stone finally clarifies the negative-space hierarchy but becomes too dominant. White cuts provide only sparse geological information. The masonry screen still resembles a slanting barrier, the center is vacant, the altar does not inhabit its place, and the resting cove remains a semicircle open to the court. **Do not promote 098. 041 is still strongest overall; 042 remains the branching foil.**
 
-**Dyson Logos lens:** improved local dark undercuts and marginally clearer ink field groupings; still sparse, mechanical surface grain and little cave-specific mystery. **Christopher Alexander lens:** clearer nested court, gate, and inner room than 096, but the potential centers do not yet reinforce each other. Neither artist actually judged the drawing.
+**Dyson Logos lens:** clearer rock-versus-floor reading, but far poorer geological engraving and exploratory detail than his actual cave maps. **Christopher Alexander lens:** continuous rock now embraces the sanctuary, yet entry, cove, and chamber do not form mutually sustaining spatial centers. Neither artist personally judged this work.
 
-**Visual evidence:** Read current state, design decision and 096 evaluation, viewed 096's committed rendered image, examined actual 041/042 SVG contours, and consulted original Dyson Logos cave maps. Rendered, examined, criticized and revised candidates A, B and C. Re-rendered the final committed SVG. Complete engraved versions of 041 and 042 were not freshly rendered.
+**Evidence and limitation:** Read state, design decision, latest evaluation; rendered and inspected the exact latest (097) SVG; examined original 041/042 SVG contours and architectural paths and original Dyson Logos cave drawings; rendered and inspected 098's five candidates. 041/042's *complete fine engraving was not freshly rendered*, so comparisons with their detailed art remain qualified.
 
-**Next move:** Draw one stepped stone-and-masonry joint at finished scale, with wall thickness and an offset sanctuary center. If it cannot make a truly sheltered room, abandon this crosswall variant instead of adding another layer of engraving. Preserve 041 and 042 as comparators. No geometry engines or additional tests.
+**Next design move:** In a new uninked composition, carve a **side-fed, asymmetrical resting refuge with a protected back**, not another U-shaped bank notch. Compose the access, stone shoulder, screen wall and offset sanctuary center together. Judge positive and negative spaces against 041 and 042 *before engraving*. Test whether black stone's stronger figure-ground relationship survives in a less oppressive, partly white treatment. Reject rather than decorate weak space.
 
 ## Retained comparators
 
@@ -90,3 +90,4 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [096 | transverse sanctuary within continuous hill, selective ink; not promoted](experiments/096-the-sanctuary-across-the-grain/map.svg)
 
 - [097 | lowered, rock-anchored crosswall and deepened south cove; unpromoted](experiments/097-the-side-lit-chamber-beyond-the-screen/map.svg)
+- [098 | negative-space woodcut hypothesis, clearer silhouette but poor engraving and weak cove; not promoted](experiments/098-white-cuts-in-the-stone/map.svg)
