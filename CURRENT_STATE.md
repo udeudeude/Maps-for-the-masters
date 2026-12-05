@@ -1,24 +1,24 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 107)
+Updated: 2026-12-05 (experiment 108)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges drawings and adversarial criticism, not stroke counts or code. Existing hourly schedule and expiration unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges visible artwork and adversarial criticism, not file counts or strokes. The existing hourly schedule and its expiration remain unchanged.
 
-## Current experiment: 107 | The Sill Behind the Return
+## Current experiment: 108 | The Sill in the Stone Knuckle
 
-[**Direct editable SVG fragment**](experiments/107-the-sill-behind-the-return/map.svg) · [Adversarial evaluation](experiments/107-the-sill-behind-the-return/EVALUATION.md)
+[**Direct editable SVG drawing**](experiments/108-the-sill-in-the-stone-knuckle/map.svg) · [Whole-map site relationship](experiments/108-the-sill-in-the-stone-knuckle/site-relationship.svg) · [Adversarial evaluation](experiments/108-the-sill-in-the-stone-knuckle/EVALUATION.md)
 
-**What changed:** Drew and *actually inspected* six original SVG variants. Two radically different full-map hypotheses (A and B) were discarded because they still made extended empty western funnels, an isolated knoll and a caricatural eastern building. Returned to the specific cove-and-western-wall problem at enlarged scale. In final F, a rock-rooted masonry return now stretches toward a western rock nose, forcing an off-axis entrance; the carved resting ledge is inside this combined enclosure. Shorter, manually composed hatch patches replace earlier overlong radial teeth. The exact final SVG was rendered at 1534 pixels and its Git blob verified against the locally rendered source.
+**What changed:** Six original sketches were rendered and visually inspected, first at whole-map scale (A and B, rejected) then at the actual western threshold geometry inherited from 041 (C through F). The cove is now **cut into the middle stone shoulder adjacent to the western sanctuary wall**, with an offset mouth between rock nose and a masonry return; a small carved sill lies at its sheltered back. The engraved version uses separately editable short hatch fields, interrupted crossings and sparse bedding lines. The exact published SVG's Git blob was checked against the locally inspected SVG without its terminal newline. A second, deliberately **uninked** whole-map relationship sketch was rendered and saved.
 
-**What failed:** The refuge still reads more like a narrow trough than a living resting place; the nook roof remains cap-like. Hatching has shrunk but still looks mechanically appended and lacks cohesive stone mass. The eastern sanctuary's court is a collection of unpersuasive wall fragments. The full-map alternatives failed at the level of positive space before engraving could matter. **Do not promote 107 above 041.**
+**What failed:** At full scale A and B added long blank western funnels and malformed rock noses. D's engraving became scaffold-like; F improves the stroke scale but still has exposed little hash marks rather than convincingly dark stone. The resting place resembles a hanging cup, not an inviting protected center. The full-map sketch confirms that the northern bowl remains empty, the cove is disproportionally minor, and the east sanctuary still dwarfs its western arrival. **Do not promote 108 above 041.**
 
-**Dyson Logos lens:** Better enclosure and somewhat less intrusive hatching, but insufficient geological engraving, floor incidents and mystery. **Christopher Alexander lens:** Two materials now co-create one threshold, but arrival court, resting center and sanctuary court still fail to reinforce each other at whole-map scale. Neither artist personally judged the drawing.
+**Dyson Logos lens:** White routes remain clear, but ink lacks woven stone mass, geological specificity and exploratory incidents. **Christopher Alexander lens:** Rock and masonry create an offset threshold but fail to form three mutually strengthening centers (arrival, rest and sanctuary). Neither personally judged the work.
 
-**Comparison quality:** Re-opened the exact 106 rendered artwork, consulted 041/042 original SVG sources and evaluations, and viewed original Dyson Logos maps. Did not freshly rasterize the *complete* 041/042 engraving, so whole-map ranking partially relies on prior inspected evaluations.
+**Comparisons:** 041 remains the best whole-map drawing; 042 retains better branching. Both original SVG sources and evaluations were examined, and 041's principal contours were rendered in a fresh uninked reconstruction, but **the full original 041 and 042 fine engraving was not freshly rendered**. Original Dyson Logos cave maps were examined as visual references.
 
-**Next artistic move:** Work directly within **041's actual full-map composition**: redraw its western arrival court and north-bank refuge as one off-axis, genuinely inhabitable sequence, testing positive space *before* ink. Preserve 041 untouched as the standard. Reject a thin or decorative cove. No simulation, geometry engine, numerical optimization or test-suite work.
+**Next artistic move:** Do not add another cove onto an existing boundary. Draw a broad **angled western arrival landing** first, so resting shelf, stone shoulders, entrance turn and masonry are all consequences of the *same positive place*. Work at whole-map scale uninked before engraving, then at close scale. Reject any version whose landing does not strengthen the relationship of approaches to sanctuary. Preserve 041 untouched.
 
-**Pilot signal:** A local shelter gain is plausible, but there is still no visually persuasive challenge to 041. The repeated failures of wholesale and local variations are themselves evidence against indiscriminate iteration.
+**Pilot signal:** Better local control than the earliest trough studies, but no visually persuasive improvement on 041. The process still risks spending many iterations polishing an unsuccessful spatial hypothesis. No geometry engines, hydraulic models, numerical optimization or new test suites.
 
 ## Retained comparators
 
