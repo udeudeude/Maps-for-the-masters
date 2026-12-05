@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>108 | Site relationship: refuge in the middle rock shoulder</title>
+<desc>Full-map uninked spatial check, based on the principal contours of study 041. Engraved fragment is separately committed as map.svg.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g id="living-stone-edges" fill="none" stroke="#1d1c1a" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="2.5" d="M26 208 L49 208 64 205 80 207 Q95 199 111 201 L126 198 144 201 Q157 194 173 199 L194 199 209 201 226 204 240 210 254 215 Q270 232 287 232 L303 230 319 227 Q338 220 353 211 L374 199 390 192 403 181 Q421 172 435 164 L449 156 Q463 154 474 160 L493 161 505 170 Q514 181 517 187 L533 191 541 204 558 209 570 216 583 225 596 229"/>
+<path stroke-width="2.4" d="M26 284 L47 284 62 286 80 283 Q95 287 110 284 L129 286 142 283 159 284 177 286 Q192 281 207 286 L223 285 238 288 248 285"/>
+<path stroke-width="2.4" d="M294 295 L305 296 320 304 330 306 347 311 361 322 377 335 392 350 409 363 422 379 441 390 456 401 477 401 492 390 505 376 517 361 519 347 515 338 522 323 536 318 547 317 559 325 555 341 545 354 547 371 561 386 580 391 597 383 608 369 615 352 618 335"/>
+<path stroke-width="2.4" d="M248 285 L244 298 251 311 250 321 260 333 256 343 269 357 266 368 279 383 276 397 290 413 289 429 302 444"/>
+<path stroke-width="2.4" d="M294 295 L293 309 302 318 299 332 312 344 307 358 322 374 318 388 332 404 327 418 341 435 343 447"/>
+<path stroke-width="2.3" d="M27 455 L47 452 60 454 Q80 447 95 450 L117 449 133 447 153 451 171 451 188 453 205 450 Q219 452 234 449 L251 452 Q271 447 289 450 L300 444"/>
+<path stroke-width="2.3" d="M343 447 L359 444 370 442 386 444 401 438 418 439 433 433 449 434 462 430 474 434 492 435 510 433 525 436 542 438 555 436 575 439 593 441 608 443"/>
+<path stroke-width="2.3" d="M27 519 L46 517 59 518 Q73 511 88 515 L105 512 119 515 137 510 Q153 514 168 509 L183 513 202 512 218 515 Q234 513 249 517 L269 516 283 520 305 518 Q325 522 339 517 L354 520 373 516 391 520 407 517 Q421 519 436 516 L457 519 474 515 490 515 503 512 521 515 536 511 553 515 569 510 587 514 604 510"/>
+</g>
+<g id="sanctuary-bearing-walls" fill="none" stroke="#191918" stroke-width="3.8" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M621 226 L621 154 633 142 751 142 769 152 820 152 830 161 900 161 906 179 906 273"/>
+<path d="M624 230 L618 243 617 259"/>
+<path d="M618 284 L623 292 625 305 625 384"/>
+<path d="M618 497 L626 510 628 539 631 555"/>
+<path d="M906 273 L931 282 Q956 300 955 341 Q958 380 932 399 L907 407"/>
+<path d="M907 407 L907 545 889 557 631 555"/>
+<path d="M754 145 L754 203 M754 227 L754 267 746 278"/>
+<path d="M827 158 L827 215 M827 242 L827 267"/>
+<path d="M620 310 L690 310 706 297 L745 297 M778 297 L825 297 845 288 906 288"/>
+<path d="M698 311 L698 372 M698 406 L700 450 722 468"/>
+<path d="M740 468 L854 468 873 450 873 419 M873 385 L873 301"/>
+<path d="M616 432 L680 432 691 447 691 495 M691 517 L691 555"/>
+<path d="M774 468 L774 496 M774 520 L774 554 M856 468 L856 554"/>
+<path d="M754 267 L754 294 M827 267 L827 288"/>
+<path d="M613 267 l11 -1 M615 276 l12 0"/>
+<path d="M625 414 L624 437 618 445 620 467"/>
+</g>
+<!-- Newly drawn stone-and-screen relationship: the western return guards an off-axis room in the central bank. -->
+<g id="rock-rooted-western-return" fill="none" stroke="#1b1a18" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="3.1" d="M625 314 L606 309 590 308 577 305 563 303 550 301"/>
+<path stroke-width=".95" stroke="#7c7870" d="M631 314 L607 315 587 314 567 309"/>
+<path stroke-width="1.65" d="M556 387 L568 391 580 392 591 389 600 382"/>
+<path stroke-width="1.1" d="M560 383 L570 385 582 386 591 383"/>
+</g>
+<g id="courtyard-incident" stroke="#363430" fill="none" stroke-width="1.5">
+<path d="M776 386 L797 374 819 383 824 406 804 421 781 413 770 395 Z"/>
+<path d="M784 389 l16 -9 16 6 3 17 -16 12 -17 -5 -9 -14 Z" stroke="#78726b" stroke-width="1"/>
+<path d="M776 395 Q796 378 812 397 Q817 410 799 410" stroke="#7b766d" stroke-width=".9"/>
+</g>
+</svg>
