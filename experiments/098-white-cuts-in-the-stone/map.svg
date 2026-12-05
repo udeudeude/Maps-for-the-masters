@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="960" viewBox="0 0 1000 640">
+<title>098 | White Cuts in the Stone</title>
+<desc>An original editable high-contrast stone-and-masonry study: twin approaches around a rock promontory, a stepped sanctuary screen rooted into the hill, and a small resting incision in the lower bank.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g stroke="#181816" stroke-linejoin="round" stroke-linecap="round">
+<!-- continuous high rock above both approach and sanctuary -->
+<path fill="#1e1e1c" stroke-width="3.0" d="M18 18 H982 V600 L951 600 944 583 Q939 568 946 555 L939 543 949 525 941 509 946 489 938 478 950 456 943 441 948 426 Q938 412 943 400 L936 381 944 368 937 349 945 336 939 316 943 301 934 281 945 267 Q940 245 930 233 L914 228 907 218 887 223 878 214 861 223 849 216 Q835 219 825 224 L810 219 798 233 777 235 758 246 743 239 730 253 714 248 Q703 254 695 274 L680 287 677 299 660 313 653 330 638 340 625 358 611 353 Q600 358 584 350 L577 335 582 321 574 304 583 286 578 275 589 262 579 246 586 236 576 223 557 224 Q548 219 535 225 L521 219 503 227 487 220 468 224 452 216 438 219 Q425 211 414 211 L400 201 387 202 375 193 362 196 347 183 331 186 318 176 302 179 293 169 277 173 260 163 244 168 226 161 204 165 189 158 170 162 151 153 136 157 117 150 100 154 81 149 66 153 44 148 18 145Z"/>
+<!-- central rock island? no, headland separating two approach routes -->
+<path fill="#1e1e1c" stroke-width="2.9" d="M18 300 45 301 65 296 85 300 103 295 121 302 143 299 159 304 182 298 201 301 222 297 240 302 260 299 277 306 296 308 317 317 328 321 344 335 355 342 367 361 376 364 389 384 393 400 405 407 403 422 396 433 383 437 376 446 356 445 340 455 322 448 301 454 283 449 266 451 240 445 224 452 206 445 184 452 167 455 145 452 126 461 102 457 83 465 62 459 40 464 18 461Z"/>
+<!-- lower bank, with reentrant deep cove and two shielding shoulders -->
+<path fill="#1e1e1c" stroke-width="2.9" d="M18 554 48 550 68 554 88 548 110 552 134 544 155 550 178 543 200 546 223 540 245 543 268 536 289 539 311 533 331 529 348 526 366 523 382 517 400 511 413 499 425 493 Q440 490 451 501 L459 521 Q463 536 451 546 L443 564 Q434 580 448 591 Q465 604 482 593 L495 581 Q504 572 506 557 L522 542 Q532 538 545 547 L559 558 581 567 597 558 615 560 631 568 649 561 663 571 680 565 699 573 718 567 737 574 753 572 773 579 791 579 808 588 829 585 848 592 865 586 885 594 905 592 925 602 948 601 951 610 V640 H18Z"/>
+</g>
+<!-- wall rooted against roof at (625 358), its slant seals room, a small doubled masonry wall with proper door -->
+<g fill="none" stroke="#1e1c19" stroke-linejoin="bevel" stroke-linecap="square">
+<path stroke-width="2.2" d="M626 352 645 370 659 375 676 378 687 384 705 385 718 394 746 399 M781 410 804 413 823 420 837 418 854 424 874 424 892 435 914 431 940 440"/>
+<path stroke-width="2.2" d="M631 364 643 381 661 388 671 391 683 394 702 397 716 405 742 412 M782 422 802 426 817 433 838 432 851 440 871 437 888 448 912 446 941 452"/>
+<path stroke-width="1.0" d="M659 375 l-6 13 M681 381 l-5 11 M703 385 l-4 12 M718 394 l-5 11 M805 413 l-4 14 M824 420 l-6 14 M853 424 l-5 16 M874 424 l-3 13 M893 434 l-5 14 M914 431 l-2 15"/>
+<path stroke-width="1.1" d="M747 399 l-3 13 M782 408 l0 13"/>
+<!-- threshold not perpendicular to hall: two steps toward left --><path stroke-width="1.25" d="M744 414 Q754 418 782 421 M740 422 Q757 428 780 429"/>
+</g>
+<!-- a rounded plinth away from gate axis, in upper right chamber -->
+<g fill="none" stroke="#282622" stroke-linejoin="round">
+<path stroke-width="2.1" d="M817 290 833 282 851 285 861 298 857 316 838 323 819 318 811 302Z"/>
+<path stroke-width=".85" stroke="#827d73" d="M821 295 l15 -8 12 4 8 11 -2 10 -16 6 -16 -5 -5 -11Z"/>
+<path stroke-width=".65" stroke="#8e8981" d="M832 292 l1 18 M847 293 l-4 13"/>
+</g>
+<!-- cove bench as contour of stone and floor cut, not drawn-on glyph -->
+<g stroke-linecap="round" fill="none">
+<path d="M431 568 q-1 19 15 27 19 8 36 -2 17 -10 18 -28" stroke="#555047" stroke-width="1.45"/>
+<path d="M440 574 q3 15 16 16 19 2 33 -15" stroke="#aaa49a" stroke-width=".8"/>
+<path d="M502 554 l10 -10 13 -3" stroke="#77726b" stroke-width="1.15"/>
+</g>
+
+<g id="carved-light-in-living-stone" stroke="#f7f7f5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- A handful of strata, interrupted at the headland and the chamber's carved edge -->
+<path stroke-width="1.4" d="M43 132 81 135 96 133 125 138 M154 141 l27 1 19 7 27 -2 M264 153 l29 8 20 -3 24 12 M363 174 l17 12 24 0 M432 198 l16 9 30 -2 16 5 M522 199 l18 7 22 -4"/>
+<path stroke-width=".8" d="M64 125 l37 3 M178 133 l28 5 M288 148 l25 9 M385 167 l23 10 M484 190 l30 7 M533 192 l27 6"/>
+<path stroke-width="1.35" d="M603 340 l-12 -9 1 -15 -4 -11 9 -17 M623 335 l9 -19 16 -15 M662 295 l7 -17 11 -9 M690 249 l9 -15 24 -10 M745 218 l19 -8 14 1 M817 201 l22 -5 16 7 M881 195 l21 8"/>
+<path stroke-width=".8" d="M595 322 l9 -12 M628 314 l13 -12 M661 277 l11 -12 M702 238 l12 -7 M748 210 l15 -6 M811 194 l17 -6 M886 187 l12 5"/>
+<!-- short highlights at bevels and angular chips around rock shoulders -->
+<path stroke-width="1.05" d="M613 347 l-6 -4 M627 349 l10 -12 M646 324 l9 -13 M677 282 l10 -11 M709 247 l12 -10 M741 233 l12 -8 M767 225 l8 -12 M794 219 l9 -13 M833 213 l9 -9 M870 211 l12 -6"/>
+<path stroke-width=".7" d="M618 337 l6 -13 M644 307 l11 -10 M692 260 l6 -12 M738 224 l9 -6 M808 207 l7 -9"/>
+<!-- Middle bank, a continuous stone with a tight curl of cuts only near its nose -->
+<path stroke-width="1.45" d="M55 315 l39 -2 M147 319 l32 -5 M229 319 l31 -4 M286 325 l21 9 M325 347 l17 9 M354 377 l17 13 M372 406 l11 10 M366 431 l-18 3 M329 438 l-28 -7 M273 432 l-25 -4 M186 435 l-23 7"/>
+<path stroke-width=".85" d="M337 365 l14 7 M353 388 l17 12 M370 418 l10 3 M350 420 l13 -3 M300 427 l17 4 M258 435 l17 2"/>
+<path stroke-width="1.2" d="M356 338 l-12 -9 M367 353 l-15 -8 M382 379 l-14 -11 M390 398 l-13 -10 M390 425 l-15 -3"/>
+<!-- carved cove: dark rock wraps around the small floor, which is light -->
+<path stroke-width="1.4" d="M318 550 l30 -8 18 -8 M385 531 l16 -12 18 -14 M420 515 l9 7 M429 539 l-5 15 M418 570 l-1 14 M434 607 l17 12 19 1 M475 617 l19 -9 16 -23 M525 560 l17 8 23 17 M597 579 l17 -6 M653 590 l17 -7 M723 592 l23 -5"/>
+<path stroke-width=".75" d="M364 546 l24 -9 M403 525 l14 -12 M417 549 l-7 21 M430 598 l10 12 M462 618 l15 -8 M499 610 l12 -15 M553 580 l22 12 M663 602 l19 -12"/>
+<!-- east cliff striations make its thickness legible without altering the floor -->
+<path stroke-width="1.35" d="M958 245 l8 30 -5 28 M963 336 l5 23 -6 15 M965 402 l6 33 -6 22 M961 471 l7 26 -2 31 M962 550 l-2 22"/>
+<path stroke-width=".8" d="M957 280 l-6 13 M960 357 l-7 14 M957 432 l-5 13 M959 510 l-7 11"/>
+</g>
+<g id="white-gouges" stroke="#fff" fill="none" stroke-linecap="round">
+<!-- close-packed *short* hatch clusters, in bays rather than a uniform fence -->
+<path stroke-width="1.3" d="M328 154 l-4 -10 M334 158 l-4 -14 M342 165 l-4 -15 M347 169 l-3 -11 M355 170 l-2 -8 M390 187 l5 -13 M395 194 l8 -15 M401 196 l11 -17 M408 197 l8 -13"/>
+<path stroke-width=".85" d="M326 146 l19 5 M329 140 l18 5 M389 179 l19 8 M394 173 l16 7 M395 185 l16 7"/>
+<path stroke-width="1.2" d="M674 275 l-8 -8 M678 270 l-9 -12 M684 265 l-9 -13 M691 256 l-6 -12 M696 250 l-4 -9 M741 226 l-5 -12 M748 224 l-3 -14 M755 224 l-2 -15 M761 220 l1 -11"/>
+<path stroke-width=".9" d="M666 268 l18 -9 M672 263 l17 -8 M677 256 l16 -9 M733 215 l21 8 M739 210 l22 8"/>
+<path stroke-width="1.3" d="M355 353 l-12 -5 M363 359 l-13 -8 M369 368 l-15 -9 M374 378 l-15 -10 M382 385 l-15 -12 M389 402 l-16 -7 M391 409 l-17 -4"/>
+<path stroke-width=".9" d="M346 350 l13 -7 M355 360 l13 -6 M366 371 l11 -6 M375 386 l13 -5 M380 396 l13 -7"/>
+<path stroke-width="1.2" d="M403 510 l-8 -12 M410 508 l-8 -15 M418 507 l-7 -17 M425 507 l-4 -16 M430 514 l-3 -17 M436 523 l-2 -11"/>
+<path stroke-width=".9" d="M396 503 l26 -5 M399 496 l24 -4 M405 492 l22 -4 M411 503 l19 -2"/>
+<path stroke-width="1.15" d="M449 594 l-9 16 M456 601 l-5 16 M468 604 l-2 17 M481 602 l5 15 M493 586 l12 9"/>
+<path stroke-width=".85" d="M437 606 l22 -6 M445 612 l23 -10 M470 612 l18 -10"/>
+<path stroke-width="1.1" d="M865 220 l8 -10 M875 219 l8 -13 M885 213 l10 -13 M895 216 l10 -7 M908 225 l12 -5"/>
+</g>
+
+</svg>
