@@ -1,10 +1,26 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 114)
+Updated: 2026-12-05 (experiment 115)
+
+## Current experiment: 115 | The Quarried Bed Behind the Stone Nose
+
+[**Editable SVG: enlarged west-sanctuary fragment, diagnostic only**](experiments/115-the-quarried-bed-behind-the-stone-nose/map.svg) · [Criticism](experiments/115-the-quarried-bed-behind-the-stone-nose/EVALUATION.md)
+
+**What changed:** Returned to study 041's western stone/masonry logic at enlarged scale. Drew an original hidden side chamber with a bed directly quarried against its rock back, opposing south mass, two arrivals and an offset sanctuary return. Compared uninked contours, long slash ink, angular faceted ink, and the retained selectively placed dark pocket hatches. Rendered and inspected the final SVG, including the exact compacted content published to GitHub.
+
+**What failed:** The north recess is an unconvincing pear-shaped cavity, the seat resembles a drawn L more than a truly habitable ledge, southern engraving is still comb-like, and masonry looks attached rather than born from the rock. Floor and approach remain underdifferentiated. The larger 041 drawing is still better. Neither Dyson Logos nor Christopher Alexander actually judged this drawing.
+
+**Verdict:** no promotion. **041 stays best complete map; 042 retains more supple branching.** 115 is a close-scale drawing study, not a replacement whole map. Original Dyson Logos works were consulted; 041 and 042 source contours were inspected, but their full engraving was not freshly rendered.
+
+**Next:** Recompose the bulbous cove as two unequal interlocking stone faces and a seat with obvious usable depth, hidden behind the nose. Assess its linework before any hatching. Do not confuse more marks with better art.
+
+---
+
+## Previous experiment: 114 | The Court Beneath the Stone Lip
 
 **Governing rule: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Judge the seven-day pilot by visible artistic quality, not quantities of commits or marks. Keep the hourly schedule and expiration unchanged.
 
-## Current experiment: 114 | The Court Beneath the Stone Lip
+## 114 archival record
 
 [**Editable SVG (diagnostic, not promoted)**](experiments/114-the-court-beneath-the-stone-lip/map.svg) · [Uninked opposing-mass study](experiments/114-the-court-beneath-the-stone-lip/uninked.svg) · [Adversarial evaluation](experiments/114-the-court-beneath-the-stone-lip/EVALUATION.md)
 
