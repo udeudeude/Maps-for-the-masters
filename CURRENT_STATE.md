@@ -1,8 +1,24 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 115)
+Updated: 2026-12-05 (experiment 116)
 
-## Current experiment: 115 | The Quarried Bed Behind the Stone Nose
+## Current experiment: 116 | The Quarry Niche and Two Arrivals
+
+[**Editable SVG: original western joint study, not promoted**](experiments/116-the-quarry-niche-and-two-arrivals/map.svg) · [Adversarial evaluation](experiments/116-the-quarry-niche-and-two-arrivals/EVALUATION.md)
+
+**What changed:** The west is no longer one enormous undifferentiated approach. An irregular central rock tongue divides two arrivals before they reunite at a bent quarry niche. The larger resting shelf now uses the upper rock contour as its back. Redrew both shoulders and the adjacent western masonry, not only the ledge. Uninked silhouette and several ink and rock-screen alternatives were rendered and actually examined.
+
+**What failed:** The center still does not become a place. The central bank has a sharp beak, the resting shelf is an underlined bracket, the route into the cove is scarcely concealed, and the sanctuary wall still seems attached to the rock. One ink version made cactus-like spikes; another made floating crosses; an unconventional stone screen looked like a laid-on object. Those versions were rejected. Therefore the committed artwork is an **uninked diagnostic**, not an engraved map. The published Git blob was verified to equal the rendered source.
+
+**Dyson Logos lens:** clearer approach hierarchy, but inadequate geology, ink craft, mystery and floor discoveries. **Christopher Alexander lens:** a promising nesting of two approaches, meeting and niche, but no living positive center and no convincing shared stone/masonry threshold. Neither artist personally judged it.
+
+**Verdict:** no promotion. **041 remains the strongest complete map; 042 retains more flexible branching.** Full rendering of their elaborate engravings was not repeated during this cycle. Original source paths and the prior evaluations were inspected; Dyson Logos's *Travellers Caves* and *Cold Caves* were viewed.
+
+**Next:** work directly in 041's courtyard/rock joint. Draw the arrival as a broad, naturally protected positive floor without another carved ledge. Reject the pointed bank and any decorative hatch field that does not communicate material depth. Design, not engineering.
+
+---
+
+## Previous experiment: 115 | The Quarried Bed Behind the Stone Nose
 
 [**Editable SVG: enlarged west-sanctuary fragment, diagnostic only**](experiments/115-the-quarried-bed-behind-the-stone-nose/map.svg) · [Criticism](experiments/115-the-quarried-bed-behind-the-stone-nose/EVALUATION.md)
 
