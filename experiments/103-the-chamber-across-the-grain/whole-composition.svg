@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1040" viewBox="0 0 1000 650">
+<title>103 | The chamber excavated across the grain</title>
+<desc>Original editable hand-composed map fragment. A small transverse resting chamber is cut within the northern bedrock; its off-axis entry joins a two-approach landing screened by masonry rooted to the middle bank, before a rock-anchored sanctuary gate. A deliberate but imperfect engraved study, not a promoted whole-map design.</desc>
+<rect width="1000" height="650" fill="white"/>
+<g stroke="#20201e" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round" id="cliff">
+<!-- north edge of two approaches: eventually continuous stone into western sanctuary roof -->
+<path d="M32 193 L57 190 79 195 103 189 124 193 148 189 168 192 189 185 213 190 234 183 258 187 278 181 306 187 330 180 349 185 370 179 392 187 416 183 439 193 458 188 481 204 503 202 527 210 548 206 571 214 592 211 615 221 639 224 662 235 687 239 711 252"/>
+<!-- upper edge of medial stone, making the upper passage a real channel -->
+<path d="M32 400 L58 395 84 399 107 392 135 401 163 395 187 394 214 388 234 394 257 392 278 398 301 397 321 409 341 406 364 416 387 413 405 426 426 426 446 436 467 434 487 441 509 443 532 450 554 453 Q572 448 592 431"/>
+<!-- lower edge of medial stone and lower-edge bedrock: the second western route -->
+<path d="M32 488 L58 486 79 492 101 484 125 488 149 483 179 486 201 482 221 475 243 478 263 467 285 471 308 457 329 463 349 455 370 461 389 469 413 478 433 486 458 502 474 506 492 512 511 515 Q529 519 548 509 L573 493 601 469 626 465"/>
+<path d="M32 585 L61 579 83 585 110 577 135 584 161 574 185 576 214 567 241 569 261 556 282 559 303 552 321 558 344 551 363 561 389 558 412 566 431 558 457 567 478 563 500 572 522 568 540 577 566 570 591 579 617 574 643 586 670 581 691 590 711 584 734 591 758 587 787 592 815 595 843 593 872 600 909 595 964 602"/>
+<!-- deep lower rim of northern hill: gaps are a crooked entry passage cut into rock -->
+<path d="M32 303 L61 297 80 302 105 295 130 302 153 293 177 295 199 286 225 291 246 286 271 294 289 291 316 300 336 305 350 316 365 325 378 344 398 346 414 364 437 374 462 383 486 390 509 389 527 399 548 395 570 402 590 400 607 394" />
+<!-- the opposite edge of the entrance tunnel is continuous with the stone below the sanctuary -->
+<path d="M631 372 Q643 347 660 323 L682 289 711 252 Q737 240 755 239 L777 227 801 231 827 221 849 225 873 216 898 219 917 212 942 216 967 213"/>
+</g>
+<g id="inner-room-cut-into-north-rock" stroke="#20201e" stroke-width="2.7" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M458 311 L451 298 448 276 454 260 456 244 472 239 485 227 507 232 520 226 540 229 559 240 574 249 579 272 580 290 571 312"/>
+<!-- resting stone follows the rear wall: long, traversable low platform -->
+<path d="M463 252 L478 246 495 247 510 243 529 244 544 250 552 255 562 264" stroke-width="1.8"/>
+<path d="M467 260 L480 253 495 255 510 251 528 253 541 259 552 264" stroke="#77736a" stroke-width="1"/>
+<path d="M458 311 L470 319 486 322 512 323 536 325" stroke-width="4"/>
+<path d="M460 318 L475 327 490 331 514 333 536 334" stroke-width="1.65"/>
+<!-- entrance is deliberately offset to the east: no direct sight of the sheltered back -->
+<path d="M552 322 L576 334 598 371 607 394" stroke-width="2.6"/>
+<path d="M570 312 L594 324 619 350 631 372" stroke-width="2.6"/>
+</g>
+<g id="rock-rooted-sanctuary-walls" fill="none" stroke="#20201e" stroke-linejoin="round" stroke-linecap="square">
+<!-- sanctuary western masonry joins upper rock but opens away from the rest chamber -->
+<path d="M711 252 L711 292 702 309 702 336" stroke-width="5"/>
+<path d="M726 249 L726 292 716 311 716 336" stroke-width="2.15"/>
+<path d="M703 376 L708 404 718 420 714 466 733 490 737 518" stroke-width="5"/>
+<path d="M717 372 L723 398 730 415 729 461 745 485 749 514" stroke-width="2.15"/>
+<!-- both gateposts carry broken masonry, not floating bars -->
+<path d="M700 338 L717 341 M702 373 L717 369" stroke-width="2"/>
+<path d="M711 286 l14 3 M709 317 l12 4 M714 401 l11 -3 M721 421 l11 -6 M725 460 l10 0 M736 486 l10 -7" stroke-width="1"/>
+<!-- lower wall closes into the southern rock -->
+<path d="M737 518 L774 533 814 530 849 540 890 538 931 543 967 546" stroke-width="4"/>
+<path d="M749 515 L779 522 815 520 850 529 893 526 932 532 968 535" stroke-width="1.8"/>
+<path d="M967 215 L967 546" stroke-width="4"/>
+<path d="M957 220 L957 534" stroke-width="1.55"/>
+</g>
+<g id="thresholds-and-thick-masonry" stroke="#25231f" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- clipped wall makes half-enclosed landing at the turn; not a ceremonial bar -->
+<path d="M592 431 L614 426 637 418 658 413 679 411" stroke-width="4.2"/>
+<path d="M596 441 L618 438 641 431 661 425 680 424" stroke-width="1.85"/>
+<path d="M614 426 l4 12 M638 419 l3 12 M660 413 l2 12 M675 411 l4 13" stroke-width=".95"/>
+<path d="M678 409 L688 413 688 426 680 427" stroke-width="1.1"/>
+<path d="M703 337 l-9 9 5 9 14 -2 9 -11 M702 376 l-9 -9 4 -10 17 0 9 11" stroke-width="1.5"/>
+</g>
+<g id="sanctuary-floor" fill="none" stroke="#24221e" stroke-linejoin="round">
+<!-- off-axis niche & central stone rather than symmetric altar -->
+<path d="M823 342 Q833 324 853 319 L872 323 892 341 896 364 882 380 862 389 842 380 829 367 Z" stroke-width="2"/>
+<path d="M834 347 Q849 328 866 331 L884 348 883 366 868 377 848 370 Z" stroke="#868078" stroke-width=".9"/>
+<path d="M922 277 l13 -5 11 11 -6 16 -16 1 -7 -13 Z" stroke-width="1.7"/>
+<path d="M927 282 l7 -3 6 7 -4 8 -8 0" stroke="#8b847b" stroke-width=".75"/>
+<path d="M779 457 l15 -7 11 5 0 10 -22 7 -9 -7Z" stroke-width="1.6"/>
+</g>
+<g id="directional-floor-hints" fill="none" stroke="#a5a098" stroke-width=".75" stroke-linecap="round">
+<path d="M95 246 l13 -2 M174 247 l16 -3 M262 251 l13 1 M343 282 l10 3 M92 525 l19 -4 M220 517 l13 -1 M400 501 l13 2 M566 450 l15 -4 M658 424 l12 -4 M766 312 l17 -3 M804 491 l16 1 M929 482 l16 -1"/>
+</g>
+<!-- The engraving is drawn in distinct local fields. Stroke directions bend around the stone and deliberately leave the place of rest untouched. -->
+<g id="engraved-rock-field-upper" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#22211e" stroke-width="1.08">
+<path d="M365 178 l-12 16 M378 178 l-16 22 M391 184 l-13 23 M402 180 l-14 24 M416 181 l-18 27 M428 185 l-16 23 M439 189 l-11 24 M450 187 l-15 27 M467 197 l-15 25 M481 202 l-16 27 M498 199 l-14 23 M511 202 l-16 27 M528 208 l-14 23 M540 205 l-13 22 M555 211 l-12 18 M567 212 l-9 17 M587 210 l-13 26 M603 215 l-12 25 M619 224 l-14 26 M633 223 l-14 25 M649 228 l-12 21 M663 233 l-16 26 M679 238 l-11 20 M696 242 l-12 23"/>
+<path d="M386 202 l11 7 M405 206 l8 8 M422 211 l8 7 M446 218 l9 7 M470 226 l9 8 M491 231 l10 7 M518 232 l8 9 M550 229 l8 8 M582 233 l9 9 M614 249 l12 7 M653 257 l10 7 M677 266 l11 6" stroke-width=".83"/>
+<path d="M387 193 l-4 10 M403 190 l-8 16 M424 197 l-8 12 M443 204 l-7 16 M460 214 l-9 13 M485 210 l-9 17 M504 211 l-11 16 M535 219 l-9 15 M570 218 l-6 14 M600 226 l-10 16 M640 238 l-8 13 M669 247 l-9 14" stroke="#666057" stroke-width=".6"/>
+</g>
+<g stroke="#292722" stroke-width=".8">
+<path d="M353 196 l12 6 M370 198 l9 8 M401 210 l11 7 M431 214 l10 9 M466 226 l11 8 M481 219 l9 7 M515 226 l12 8 M559 227 l9 7 M594 239 l12 9 M627 255 l10 9 M662 265 l10 7"/>
+<path d="M357 207 l-10 11 M383 212 l-11 15 M407 219 l-13 18 M437 227 l-10 13 M467 229 l-9 9 M496 227 l-5 10 M528 235 l-5 11 M556 238 l-7 14 M582 248 l-5 10 M615 264 l-13 13 M647 268 l-15 16 M676 278 l-13 18"/>
+</g>
+</g>
+<g id="cove-left-shoulder-ink" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#26241f" stroke-width="1.04">
+<path d="M437 241 l-14 -9 M435 253 l-17 -8 M434 265 l-17 -4 M435 279 l-15 3 M437 293 l-18 9 M443 307 l-13 13 M453 322 l-10 18"/>
+<path d="M421 243 l-14 -9 M414 254 l-15 -5 M412 272 l-16 2 M419 289 l-18 10 M424 308 l-17 14 M439 324 l-14 17 M448 340 l-7 13" stroke-width=".78"/>
+<path d="M415 237 l-5 12 M411 257 l-5 17 M415 278 l-4 15 M420 303 l-5 12 M433 316 l-6 13" stroke="#716c63" stroke-width=".62"/>
+</g>
+<path d="M424 241 l-5 5 M419 268 l-8 4 M424 291 l-7 8 M433 310 l-5 11 M446 331 l-5 11" stroke="#28251f" stroke-width="1.4"/>
+</g>
+<g id="rock-under-the-resting-room" fill="none" stroke-linecap="round">
+<g stroke="#24231f" stroke-width="1.07">
+<path d="M464 328 l-13 18 M475 334 l-13 21 M489 335 l-15 25 M506 337 l-12 27 M520 341 l-13 24 M537 342 l-10 23 M552 343 l-8 21 M566 353 l-6 18 M578 362 l-6 18 M594 381 l-7 12"/>
+<path d="M456 346 l12 7 M476 354 l13 8 M491 367 l11 8 M510 367 l11 9 M527 363 l11 10 M545 373 l12 8 M562 377 l11 7" stroke-width=".79"/>
+<path d="M471 343 l-7 12 M496 344 l-8 18 M516 344 l-8 14 M543 348 l-6 13 M565 363 l-7 12 M588 377 l-6 10" stroke="#6c655c" stroke-width=".61"/>
+<path d="M452 356 l10 5 M475 369 l10 6 M498 379 l11 6 M523 378 l9 7 M547 385 l8 6 M576 387 l8 6" stroke="#3b3732" stroke-width=".8"/>
+</g>
+<g stroke="#24221f" stroke-width="1.5"><path d="M458 323 l-5 12 M482 331 l-6 12 M535 336 l-6 13 M572 329 l-7 7"/></g>
+</g>
+<g id="rock-east-of-cove-and-around-passage" fill="none" stroke-linecap="round">
+<g stroke="#21201d" stroke-width="1.02">
+<path d="M596 269 l9 -20 M607 279 l12 -22 M620 282 l11 -20 M633 292 l13 -19 M647 302 l10 -18 M662 313 l13 -19 M676 321 l12 -18 M688 315 l10 -21"/>
+<path d="M592 294 l11 -16 M600 312 l14 -22 M613 324 l13 -19 M622 330 l15 -20 M636 345 l13 -16 M645 337 l15 -17 M659 325 l10 -15 M680 292 l8 -12" stroke-width=".83"/>
+<path d="M597 257 l11 6 M611 276 l11 7 M628 283 l13 7 M647 298 l10 9 M665 307 l11 8 M599 304 l11 8 M613 318 l9 7 M632 322 l8 8" stroke-width=".74"/>
+<path d="M600 276 l6 -14 M622 300 l8 -11 M640 316 l8 -12 M672 293 l9 -13 M683 309 l11 -14" stroke="#7f776d" stroke-width=".55"/>
+</g>
+<g stroke="#26231e" stroke-width="1.26"><path d="M592 306 l9 -10 M601 319 l11 -10 M621 338 l10 -13 M651 309 l10 -10"/></g>
+</g>
+<g id="upper-route-cliff-face" stroke="#26231f" fill="none" stroke-linecap="round">
+<g stroke-width="1.03"><path d="M278 291 l-7 17 M294 297 l-6 15 M316 305 l-7 18 M334 310 l-8 19 M354 321 l-7 20 M375 333 l-8 19 M392 350 l-10 17 M415 359 l-9 17 M436 377 l-9 17 M462 385 l-9 14 M484 391 l-6 13 M507 390 l-6 15 M528 397 l-5 15 M549 397 l-5 15"/></g>
+<g stroke-width=".75"><path d="M293 310 l8 5 M320 318 l9 6 M348 336 l9 7 M375 351 l10 8 M406 373 l7 6 M432 392 l8 6 M463 400 l10 6 M488 406 l10 7 M514 410 l10 5 M539 410 l9 5"/></g>
+<g stroke="#726a61" stroke-width=".56"><path d="M304 306 l-4 10 M363 332 l-5 9 M381 348 l-6 13 M425 375 l-5 10 M471 388 l-6 13 M530 402 l-4 12"/></g>
+</g>
+<g id="middle-rock-circulation-banks" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#24211e" stroke-width="1.08"><path d="M327 402 l-9 13 M347 412 l-11 17 M364 410 l-10 20 M385 415 l-12 21 M403 424 l-12 20 M422 427 l-13 20 M446 434 l-11 21 M468 434 l-12 24 M492 442 l-12 21 M512 443 l-10 23 M537 451 l-11 18 M559 453 l-9 20 M576 448 l-9 15"/></g>
+<g stroke="#27241f" stroke-width=".8"><path d="M338 420 l11 8 M363 428 l9 9 M387 438 l11 8 M413 440 l10 8 M441 455 l10 9 M466 464 l9 10 M492 468 l10 9 M517 470 l10 9 M544 468 l10 9"/></g>
+<g stroke="#7f766d" stroke-width=".57"><path d="M349 437 l-4 9 M398 444 l-5 12 M443 456 l-5 11 M479 470 l-6 10 M531 473 l-5 11"/></g>
+<g stroke="#292521" stroke-width=".98"><path d="M314 466 l-11 18 M332 461 l-11 19 M357 461 l-13 22 M380 469 l-9 21 M400 479 l-11 19 M427 484 l-10 22 M451 500 l-10 20 M471 505 l-10 21 M501 516 l-8 18 M523 519 l-8 17 M542 516 l-10 16 M573 491 l-7 15"/></g>
+<g stroke-width=".76"><path d="M322 481 l9 7 M348 485 l12 9 M383 494 l10 8 M412 500 l10 9 M447 513 l10 7 M489 526 l11 7 M528 531 l8 7"/></g>
+</g>
+<g id="sanctuary-overhang-hatch" fill="none" stroke="#27241f" stroke-linecap="round">
+<g stroke-width="1.04"><path d="M714 246 l5 -17 M729 238 l5 -15 M741 236 l6 -19 M758 236 l7 -18 M777 226 l6 -15 M797 229 l6 -17 M817 226 l6 -16 M840 222 l5 -16 M862 222 l6 -15 M878 219 l5 -15"/></g>
+<g stroke-width=".72"><path d="M720 232 l11 4 M746 220 l8 5 M766 214 l10 8 M801 213 l10 7 M831 212 l8 6 M858 208 l9 6"/></g>
+<path d="M729 223 l-6 9 M762 220 l-5 10 M807 215 l-4 10 M852 211 l-5 9" stroke="#736e65" stroke-width=".55"/>
+</g>
+<g id="dark-bearing-rock-creases" fill="#25221e" stroke="none">
+<path d="M602 381 q4 5 5 12 l-1 6 -3 -5 -2 -9Z"/>
+<path d="M625 357 q9 -11 16 -24 l-3 13 -10 19Z"/>
+<path d="M431 296 q2 12 13 20 l-8 -1 -8 -12Z"/>
+<path d="M572 309 q9 -11 9 -22 l3 7 -8 20Z"/>
+<path d="M708 254 q11 -6 17 -11 l-4 15 -11 5Z"/>
+</g>
+<g id="cove-floor-marks-and-cut-ledge" fill="none" stroke="#6f6a62" stroke-linecap="round" stroke-linejoin="round">
+<path d="M478 280 l8 -3 M497 290 l6 -2 M523 289 l8 -1 M554 298 l6 -3" stroke-width=".55"/>
+<path d="M470 256 l-1 12 M495 252 l0 8 M528 250 l1 10 M551 258 l3 11" stroke="#38342e" stroke-width=".9"/>
+<path d="M478 267 l-3 7 M505 269 l-1 8 M539 271 l2 8" stroke-width=".7"/>
+</g>
+<g id="floor-specific-small-signs" fill="none" stroke="#7f7970" stroke-width=".77" stroke-linecap="round">
+<path d="M596 436 l9 -3 7 5 -2 7 -9 2 -8 -5Z M600 438 l7 3 M621 443 l8 -3 M680 448 l7 -2 M749 402 l10 -1 M773 468 l8 -3 M804 414 l13 3"/>
+<path d="M791 285 l7 -2 5 4 -3 5 -9 -2Z M802 304 l7 -1 M859 414 l11 1 M898 488 l14 -3"/>
+</g>
+<g id="closely-woven-engraving-at-room-and-threshold" stroke="#302b24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width=".68"><path d="M415 218 l10 8 M421 225 l10 7 M418 234 l10 6 M421 244 l9 4 M426 230 l-8 8 M433 236 l-8 9 M428 247 l-8 9 M436 250 l-8 9 M418 260 l-9 6"/>
+<path d="M572 229 l9 8 M578 237 l9 8 M583 244 l9 8 M587 252 l8 9 M581 259 l9 6 M590 266 l9 7 M595 272 l8 8 M603 281 l8 7 M604 290 l10 7"/>
+<path d="M578 344 l9 9 M584 354 l9 9 M594 363 l10 7 M601 371 l9 9 M606 384 l7 8 M604 349 l-7 10 M615 342 l-8 11 M620 352 l-7 8"/>
+<path d="M480 350 l10 8 M487 358 l10 7 M497 353 l-8 12 M508 357 l-8 11 M517 356 l11 8 M527 358 l-9 12 M532 370 l10 9 M546 365 l-7 12 M555 381 l9 7"/>
+<path d="M365 424 l8 7 M371 436 l10 7 M382 431 l-8 12 M399 438 l9 7 M407 444 l-8 11 M421 444 l9 7 M432 454 l-8 12 M445 449 l10 7 M454 458 l-7 10 M475 465 l-6 11"/></g>
+<g stroke="#797067" stroke-width=".46"><path d="M424 233 l5 -6 M435 244 l-5 9 M420 251 l7 -5 M582 248 l4 -8 M592 278 l-4 11 M603 290 l-6 7 M598 362 l5 -7 M613 357 l-5 8 M489 355 l6 -8 M512 362 l-5 7 M533 375 l8 -6 M401 445 l4 -9 M438 461 l4 -10"/></g>
+</g>
+</svg>
