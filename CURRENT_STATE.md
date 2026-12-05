@@ -1,8 +1,22 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 116)
+Updated: 2026-12-05 (experiment 117)
 
-## Current experiment: 116 | The Quarry Niche and Two Arrivals
+## Current experiment: 117 | The Court That Cost a Route
+
+[**Editable SVG: original west-sanctuary engraving, diagnostic not promoted**](experiments/117-the-court-that-cost-a-route/map.svg) · [Uninked study](experiments/117-the-court-that-cost-a-route/uninked.svg) · [Adversarial evaluation](experiments/117-the-court-that-cost-a-route/EVALUATION.md)
+
+**What changed:** Drew the rock shoulders and sanctuary return jointly at 041's coordinate scale, replacing 116's pointed tongue with a broader positive western floor. A resting plane occupies the lower rock edge; the masonry is turned to create a narrower gate. The uninked, deep-pocket, long-tooth-ink, shadow-lens-ink and restrained-ink versions were rendered and visually criticized. The old U-shaped carved-pocket hypothesis and comb-like engraving were rejected.
+
+**What failed:** The terrace still resembles a small roof, the floor is too empty, and the engraved stone remains sparse. More importantly, the proposed large court consumes the area occupied by the central rock bank/lower approach in study 041. Adopting it would sacrifice the established route branching. It is a useful diagnosis, **not** an improved whole map. Neither artist personally judged it. Original Dyson maps were revisited; 041/042 contours were rendered from original path data, but their full original engravings were not freshly rendered.
+
+**Verdict:** no promotion. **041 remains strongest as a whole; 042 retains richer branching.**
+
+**Next:** Stay on 041's actual branching silhouette, preserve both west approaches, and try moving the *masonry wall* west to define a smaller forecourt beside an existing route instead of carving a new room into stone. Judge the spatial structure uninked before engraving. DESIGN, NOT ENGINEERING.
+
+---
+
+## Previous experiment: 116 | The Quarry Niche and Two Arrivals
 
 [**Editable SVG: original western joint study, not promoted**](experiments/116-the-quarry-niche-and-two-arrivals/map.svg) · [Adversarial evaluation](experiments/116-the-quarry-niche-and-two-arrivals/EVALUATION.md)
 

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1000" viewBox="300 255 585 375">
+<title>117 | The Court Borrowed from the Western Rock | engraver study</title>
+<desc>Original and individually editable ink map study of the western sanctuary joint, built as a compositional challenge to 041: a broad court held between a broken cliff fold, a long lower shoulder, quarried resting plane, and offset masonry threshold.</desc>
+<rect x="260" y="200" width="690" height="500" fill="white"/>
+<g fill="none" stroke="#211f1b" stroke-linejoin="round" stroke-linecap="round">
+  <!-- The northern face grows down toward the arrival floor, then curls back before the gate. -->
+  <path id="north-stone-edge" d="M286 305 C309 302 326 308 344 322 Q357 330 370 350 L389 363 Q397 375 418 383 Q436 391 449 404 Q466 412 482 407 L499 399 Q510 394 519 383 L534 369 Q536 359 531 354 Q525 348 533 338 L548 320 Q562 310 577 304 L602 301 Q618 301 627 312 L648 331" stroke-width="3.5"/>
+  <!-- A low, continuous southern shoulder sheltering a floor broad enough to inhabit. -->
+  <path id="south-stone-edge" d="M286 565 L318 558 Q341 557 359 551 L383 549 Q411 541 429 540 L454 536 Q473 536 493 527 L515 521 Q533 516 553 515 Q566 515 579 504 L595 493 Q611 488 627 502 L647 511" stroke-width="3.7"/>
+
+  <!-- Returned masonry is not allowed to seal the landing. -->
+  <path id="wall-north" d="M648 331 L657 349 654 378 669 393 674 424" stroke-width="5"/>
+  <path id="wall-south" d="M648 511 L665 504 668 485 M665 520 L679 546 701 558 858 558" stroke-width="5"/>
+  <path id="inner-wall-north" d="M689 326 L711 327 727 354 858 354" stroke-width="4.5"/>
+  <path id="inner-wall-south" d="M713 524 L730 534 858 534" stroke-width="4.5"/>
+  <path id="porch-return" d="M674 424 L682 448 M668 485 L690 485 703 497" stroke-width="4.8"/>
+  <path id="opposing-return" d="M704 382 L723 394 723 433 M723 466 L723 495" stroke-width="4.1"/>
+  <path id="sanctuary-division" d="M749 354 L749 411 M749 448 L749 534" stroke-width="3.5"/>
+ </g>
+ <!-- A usable quarried platform is defined by a plane and an edge, not another little chamber. -->
+ <g id="resting-terrace" stroke="#302b25" stroke-linejoin="round" stroke-linecap="round" fill="none">
+  <path id="seat-top" d="M455 536 L465 519 474 510 Q488 504 504 503 L531 506 Q545 508 557 515" stroke-width="2.4"/>
+  <path id="seat-tread" d="M468 520 Q488 514 505 514 L528 516 Q542 519 550 520" stroke="#817970" stroke-width="1.25"/>
+  <path id="seat-joints" d="M478 510 L480 520 M529 505 L528 517" stroke="#716b63" stroke-width="1.15"/>
+  <path id="terrace-stairs" d="M452 529 L464 532 M446 525 L460 527 M441 520 L454 522" stroke-width="1.55"/>
+ </g>
+ <g id="threshold" fill="none" stroke="#4b4640" stroke-width="1.5">
+ <path d="M670 448 L683 451 M671 455 L685 457"/>
+ <path d="M672 477 L691 476 M670 481 L690 481"/>
+ </g>
+ <g id="rock-crack" stroke="#777069" fill="none" stroke-width="1.2" stroke-linecap="round">
+ <path d="M493 397 Q507 385 517 376 M548 318 L556 337 553 350"/>
+ <path d="M545 521 Q563 528 575 538 M607 484 L622 469 626 456"/>
+ </g>
+
+</svg>
