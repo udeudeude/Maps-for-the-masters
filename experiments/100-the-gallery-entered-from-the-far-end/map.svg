@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1125" viewBox="0 0 1100 750">
+<title>100 | The Passing Gallery, silhouette</title>
+<rect width="1100" height="750" fill="white"/>
+<g fill="#f0eee9" stroke="#231f1b" stroke-linejoin="round" stroke-width="3">
+<path id="north-rock" d="M42 44 H1058 V110 L1040 108 1020 120 1000 117 979 133 960 129 940 141 920 137 907 151 884 148 872 165 849 167 834 183 812 185 801 203 782 205 770 223 746 230 733 244 710 247 694 262 674 268 655 288 Q638 308 619 309 L603 298 587 287 580 273 Q581 254 565 251 L548 258 535 256 519 248 507 251 495 245 476 249 464 241 443 240 432 234 410 237 395 229 375 230 356 223 337 224 315 217 294 215 271 210 250 211 233 204 213 207 191 199 170 205 146 198 126 201 102 197 82 201 64 196 42 200Z"/>
+<path id="middle-bluff" d="M42 332 66 329 89 333 109 326 132 331 150 328 171 334 196 330 216 338 244 333 265 341 292 345 317 344 337 355 360 354 379 365 401 366 423 376 437 389 450 401 468 412 485 426 500 429 511 443 500 461 484 470 478 484 458 489 439 502 418 499 403 511 380 509 362 519 337 516 314 528 288 522 269 535 244 528 222 539 200 533 180 546 155 542 131 550 104 548 79 554 42 553Z"/>
+<path id="south-rock-with-longitudinal-gallery" d="M42 639 68 635 92 637 111 630 139 633 164 622 185 625 209 616 233 619 255 606 275 612 298 600 324 605 344 594 371 598 392 583 411 580 433 571 455 571 472 558 502 557 524 553 547 546 578 548 612 536 635 538 647 547 Q638 556 618 561 L581 565 549 570 522 578 Q503 587 487 603 Q469 614 482 630 L496 641 521 647 542 646 Q562 642 585 643 L619 625 Q647 614 672 591 Q694 568 708 552 L723 550 Q736 551 750 558 L778 567 795 572 813 584 840 587 858 598 879 599 901 609 928 611 949 624 974 626 992 636 1018 644 1034 651 1058 655 V749 H42Z"/>
+</g>
+<g id="sanctuary-crosswall" stroke="#25221f" fill="none" stroke-linejoin="bevel" stroke-linecap="square">
+<path stroke-width="5" d="M622 308 L641 323 654 337 678 344 701 361 727 371 743 392 M783 409 807 420 836 427 858 442 885 450 906 464 932 469 958 487 979 496 1000 506 1022 514 1058 530"/>
+<path stroke-width="1.65" d="M616 322 L638 336 649 352 675 359 694 375 721 386 736 409 M778 424 802 436 830 440 851 456 879 465 900 478 925 485 953 501 973 511 993 520 1015 530 1058 546"/>
+<path stroke-width="1.1" d="M654 338 l-7 13 M700 362 l-6 14 M836 428 l-7 13 M886 450 l-6 15 M932 470 l-6 14 M981 498 l-8 13 M1025 515 l-8 16"/>
+<path stroke-width="2" d="M743 392 l-8 17 8 7 M783 409 l-6 15 -8 8 M741 431 l34 14 M736 439 l38 15"/>
+</g>
+<g id="gallery-return" stroke="#211f1c" fill="none" stroke-linejoin="bevel">
+<path stroke-width="4.2" d="M736 520 l-4 23 -8 8"/>
+<path stroke-width="1.8" d="M747 523 l-4 26 -13 9"/>
+<path stroke-width="1.2" d="M729 535 l14 3"/>
+</g>
+<g id="interior-centers" stroke="#37332e" fill="none" stroke-linejoin="round">
+<path stroke-width="2.3" d="M889 281 l21 -14 29 6 15 20 -5 27 -25 17 -27 -4 -17 -19 Z"/>
+<path stroke-width="1" d="M896 287 l17 -12 21 6 11 14 -5 20 -19 13 -20 -3 -13 -14 Z"/>
+<path stroke-width="2.6" d="M635 473 Q642 464 655 461 L665 458 681 466 689 479 692 492 683 509 671 515 651 510 639 500 631 488Z"/>
+<path stroke-width=".9" d="M644 482 657 471 676 476 684 490 672 503 653 503 642 492Z M650 485 q15 -9 25 3 q-6 10 -18 8"/>
+
+</g>
+<!-- The broken, load-bearing wall return shares the stone entrance; it is NOT a separate enclosure. -->
+<g id="masonry-return-to-gallery" fill="none" stroke="#26231f" stroke-linecap="square" stroke-linejoin="bevel">
+<path stroke-width="4.4" d="M797 427 784 445 772 460 M761 484 748 499 737 520"/>
+<path stroke-width="1.55" d="M804 437 790 454 780 468 M770 490 758 505 746 524"/>
+<path stroke-width="1" d="M789 445 l10 10 M777 461 l8 9 M755 500 l11 8 M742 516 l13 6"/>
+<path stroke-width="1.7" d="M765 472 l-5 11 12 8 M757 466 l-8 8 5 9"/>
+</g>
+<!-- The bench emerges from the bank: no free-standing boat shaped object. -->
+<g id="borrowed-stone-ledge" stroke="#312c25" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#f0eee9" stroke-width="1.65" d="M482 630 Q495 619 514 615 L541 617 555 630 563 643 Q534 653 510 645Z"/>
+<path fill="none" stroke-width=".95" d="M491 626 514 622 538 624 553 635 M517 621 l-2 8 M537 624 l-1 8"/>
+</g>
+<!-- Worn floor marks at the approach and the standing basin. They do not prescribe movement. -->
+<g id="floor-traces" fill="none" stroke="#9a9388" stroke-linecap="round" stroke-width=".85">
+<path d="M534 487 l14 -4 M557 488 l11 -3 M583 484 l8 2 M610 523 l11 -4 M675 532 l16 -5 M693 514 l12 -3"/>
+<path d="M448 524 l12 -7 M472 524 l13 -6 M527 538 l10 -5 M783 383 l12 -1 M809 373 l16 -2"/>
+<path d="M543 586 l9 -2 M569 593 l13 -4 M593 584 l11 -2"/>
+</g>
+<!-- Deliberately composed engraving patches. Short cuts accumulate in a few geological stress zones, not everywhere. -->
+<g id="engraving" stroke="#26221e" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- northern western rock: slanted bedding, irregular intervals, areas of silence -->
+<path stroke-width="1.25" d="M111 197 l14 -26 M120 199 l18 -28 M130 199 l16 -22 M146 195 l11 -16 M172 202 l17 -24 M180 200 l16 -18 M195 199 l14 -14 M214 207 l11 -15"/>
+<path stroke-width=".8" d="M113 185 l18 6 M139 178 l11 7 M178 187 l17 5 M206 195 l12 3"/>
+<path stroke-width="1" d="M104 178 l17 -8 M128 166 l20 -2 M162 179 l14 -5 M201 180 l10 -6"/>
+<!-- western roof second formation: finer lines crowd the change in slope, not a neat row -->
+<path stroke-width="1.25" d="M314 213 l15 -21 M325 219 l18 -25 M337 224 l15 -25 M350 219 l14 -19 M362 227 l12 -18 M381 225 l12 -19 M406 230 l10 -22 M420 235 l15 -20"/>
+<path stroke-width=".9" d="M316 206 l18 6 M340 208 l18 7 M374 213 l15 3 M396 215 l20 6"/>
+<path stroke-width="1" d="M320 190 q17 -3 29 -2 M362 194 l29 -4 M406 200 l23 -6"/>
+<!-- roof seam above the sanctuary's west bearing: convergent triangular weight -->
+<path stroke-width="2.1" d="M541 250 l-8 -31 M550 255 l-6 -32 M560 250 l6 -27 M577 265 l-6 -27 M586 288 l-14 -20 M603 298 l-21 -14 M618 301 l-27 -19 M627 302 l-18 -24 M638 291 l-12 -22"/>
+<path stroke-width="1" d="M529 236 l30 9 M530 227 l25 12 M542 220 l22 15 M570 235 l19 13 M576 254 l21 10 M579 265 l23 6 M594 273 l26 0 M604 283 l23 -5"/>
+<path stroke-width=".65" d="M535 214 l17 5 M555 210 l10 11 M583 224 l13 12 M600 233 l15 9 M605 247 l23 5 M623 261 l19 5"/>
+<!-- headland crest and west shoulder: the dark side of the wandering route -->
+<path stroke-width="1.35" d="M306 347 l-7 25 M319 346 l-5 30 M337 356 l-8 29 M352 356 l-7 24 M367 361 l-6 29 M384 368 l-9 27 M400 370 l-8 28 M419 384 l-11 25"/>
+<path stroke-width=".85" d="M310 362 l17 6 M343 369 l19 10 M378 383 l19 7 M402 395 l15 9"/>
+<path stroke-width="1" d="M309 385 l18 -7 M344 399 l20 -7 M380 403 l17 -7 M416 417 l15 -10"/>
+<!-- dark compressed nose of the headland, a concentration of planes -->
+<path stroke-width="2.05" d="M468 417 l-17 20 M484 428 l-20 24 M495 442 l-23 18 M501 458 l-28 5 M479 473 l-23 -7 M464 483 l-15 -10"/>
+<path stroke-width=".95" d="M457 424 l28 16 M452 437 l28 12 M449 451 l29 2 M445 461 l21 2 M452 475 l22 -2"/>
+<!-- the upper gallery shoulder: a darker fault running inside stone, terminating at the protected back -->
+<path stroke-width="1.4" d="M442 573 l-7 25 M456 568 l-5 27 M471 558 l-3 27 M489 555 l-7 20 M514 552 l-6 17 M534 549 l-5 17 M554 543 l-3 18 M578 546 l-2 17 M605 538 l-1 18 M621 535 l-5 20"/>
+<path stroke-width=".85" d="M440 582 l20 -8 M448 591 l18 -13 M476 570 l16 -12 M500 568 l17 -13 M531 563 l21 -13 M558 556 l16 -8 M582 557 l19 -9 M607 551 l18 -12"/>
+<!-- gallery's blind back: sound is absorbed by a dark quarried breast -->
+<path stroke-width="1.9" d="M469 605 l-20 1 M477 616 l-30 6 M483 633 l-29 10 M493 641 l-25 19 M512 648 l-12 24 M533 652 l-6 22 M556 649 l-2 25 M579 644 l7 24"/>
+<path stroke-width=".85" d="M456 610 l17 9 M454 624 l20 8 M468 645 l20 -1 M480 657 l20 -6 M500 664 l17 -7 M524 663 l23 -11 M547 665 l20 -15"/>
+<path stroke-width="1.1" d="M445 624 l-10 16 M461 664 l-16 16 M489 681 l-11 12 M553 682 l17 -22"/>
+<!-- the longer south rim follows the diagonal grain; widening light to the southeast -->
+<path stroke-width="1.45" d="M608 631 l12 26 M625 616 l17 29 M645 605 l20 27 M663 587 l25 30 M684 571 l26 30 M715 561 l18 25 M748 560 l16 30 M769 567 l13 27 M802 581 l11 27"/>
+<path stroke-width=".8" d="M613 644 l16 -10 M653 625 l20 -13 M704 596 l16 -9 M776 590 l14 -8"/>
+<path stroke-width=".85" d="M609 667 l16 -19 M629 658 l20 -20 M658 645 l21 -20 M692 628 l14 -18 M721 604 l22 -17 M754 606 l17 -16"/>
+<!-- isolated, scarce teeth where a single bedding fracture interrupts smooth southern rock -->
+<path stroke-width="1.1" d="M135 628 l6 16 M157 625 l7 13 M171 620 l-4 22 M183 623 l7 18 M257 606 l4 20 M268 609 l8 17 M283 602 l2 17"/>
+<path stroke-width=".7" d="M132 644 l19 -4 M165 642 l18 -7 M252 626 l25 -9"/>
+</g>
+<g id="dark-creases" fill="#2d2925">
+<path d="M583 278 l20 15 16 16 -13 -2 -17 -11Z"/>
+<path d="M491 438 l10 5 -9 14 -19 11 7 -18Z"/>
+<path d="M462 591 l7 -12 -4 22 -8 15Z"/>
+<path d="M635 544 l12 3 -15 15 -27 5 17 -12Z"/>
+</g>
+<!-- Fine counter-cuts: narrow pockets of shadow, preserving the white of the floor. -->
+<g id="close-ink" fill="none" stroke="#2e2a24" stroke-linecap="round">
+<path stroke-width=".82" d="M526 236 l8 -19 M531 243 l10 -21 M539 241 l8 -17 M546 242 l9 -14 M567 242 l10 -18 M573 251 l9 -17 M596 282 l3 -19 M602 289 l7 -22"/>
+<path stroke-width=".7" d="M543 237 l19 6 M554 233 l16 8 M580 254 l18 6 M584 265 l18 3 M594 277 l23 -2"/>
+<path stroke-width=".75" d="M461 451 l11 10 M464 446 l14 9 M462 458 l11 4 M448 595 l9 4 M445 605 l12 2 M439 620 l13 0 M455 639 l12 -7"/>
+<path stroke-width=".7" d="M617 649 l-4 20 M627 639 l-7 18 M641 627 l-7 19 M654 621 l-9 19 M670 604 l-9 21 M687 588 l-11 20"/>
+<path stroke-width=".85" d="M350 506 l-15 -14 M360 511 l-17 -14 M369 502 l-13 -11 M388 499 l-16 -11 M395 492 l-11 -8"/>
+<path stroke-width=".65" d="M350 501 l15 -5 M367 497 l12 -5 M378 491 l8 -3"/>
+</g>
+</svg>

@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 099)
+Updated: 2026-12-04 (experiment 100)
 
 **Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot judges visible drawing and adversarial criticism, not file volume, stroke counts, or commits. Existing hourly schedule and expiration remain unchanged.
 
-## Current experiment: 099 | Rest Behind the Blind Rock Lip
+## Current experiment: 100 | The Gallery Entered from the Far End
 
-[**Direct editable artwork**](experiments/099-rest-behind-the-blind-lip/map.svg) · [Adversarial evaluation](experiments/099-rest-behind-the-blind-lip/EVALUATION.md)
+[**Direct editable artwork**](experiments/100-the-gallery-entered-from-the-far-end/map.svg) · [Adversarial evaluation](experiments/100-the-gallery-entered-from-the-far-end/EVALUATION.md)
 
-**What changed:** Drew a four-stage original study of the western sanctuary crosswall, western headland, southern resting hollow and one long rock visor that partially conceals its entrance. The cove gained a deeper back and a side approach. I rendered and actually inspected all four candidates. Rejected A's rounded overhang and C's scattered engraved flags; committed D's quieter, localized four-zone ink as a diagnostic.
+**What changed:** Replaced the exposed, perpendicular U-shaped recess of 099 with an original elongated **lateral-entry resting gallery** cut westward into the southern rock bank. The visitor passes its eastern mouth, turns back into the narrow cut, and reaches the protected west back. Redrew the adjoining western sanctuary masonry, with a broken returning wall that braces the gallery approach; composed several distinct ink fields around the roof bearing, headland and bank and integrated a small rock ledge. Drew, rendered and visually inspected A (uninked), B (engraved), and C (revised) at 1320–1650 pixels. The rendered final SVG has a confirmed matching Git blob.
 
-**What failed:** The cove still looks like a U-shaped notch approached head-on, the visor is an independent projection, and the sanctuary masonry has insufficient relationship to the resting place. The hatching and wall still lack convincing hand-crafted geology and architectural wholeness. **Do not promote 099. 041 remains the strongest whole-map study and 042 remains the branching foil.**
+**What failed:** The long gallery still has a spoon-like outline and the seat remains an eye-shaped mark. Several roof hatch fields still look like repeatable grids rather than geology. The central court, basin and sanctuary remain too vacant and unrelated to produce a strongly nested set of centers. **Do not promote 100. 041 remains the strongest whole-map work; 042 remains the branching comparator.**
 
-**Dyson Logos lens:** selective rock-contact cuts are less noisy than C but still crude, sparse and repetitive compared with his original cave engravings. **Christopher Alexander lens:** a slight off-axis turn is present, yet the approach, seat, court and sanctuary are not mutually reinforcing centers. Neither artist personally judged the drawing.
+**Dyson Logos lens:** More convincing continuous white entry and localized stone-contact inking, still much less irregular and detailed than his original cave maps. **Christopher Alexander lens:** A genuinely lateral, protected back is an improvement on the 099 U, but the gallery, court, wall and inner sanctuary do not compose a whole. These are interpretive lenses; neither person personally judged the drawing.
 
-**Evidence and limitation:** Reviewed the latest source and rendered 098 image and rendered 097; fetched the original 041/042 vector sources and their evaluations but did not freshly render the entirety of their high-detail engraving. Inspected the original *Hive in Carver's Cave* ink map and the four locally rendered 099 drawings. All new SVG source is editable.
+**Comparison limits:** Rendered the exact 099 source. Examined the actual 041/042 SVG sources and their evaluations, but did not freshly render their complete fine engraving. Compared original Dyson Logos cave drawings (*Hive in Carver's Cave*, *The Travellers Caves*).
 
-**Next design move:** Stop making a U-shaped cove perpendicular to a long lower bank, and resist the temptation to compensate with hatch count. Draw a sideways **resting gallery along a passage**, passing from compression into a protected expansion at the masonry/rock joint, and test whether the passage's turn itself generates an inhabitable center. Hold 041 and 042 unchanged as comparators.
+**Next design move:** Stop designing another isolated recess in a parallel bank. Redraw the junction of both approaches, the western masonry gate and the resting center as one continuous figure-ground composition, with real divergence, compression and rejoining. Test uninked positive space first, then select a few convincing geological inking neighborhoods. Preserve 041/042 unchanged.
 
 ## Retained comparators
 
@@ -93,3 +93,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [098 | negative-space woodcut hypothesis, clearer silhouette but poor engraving and weak cove; not promoted](experiments/098-white-cuts-in-the-stone/map.svg)
 
 - [099 | side-fed refuge behind long rock visor; selective ink, still U-shaped; no promotion](experiments/099-rest-behind-the-blind-lip/map.svg)
+
+- [100 | longitudinal side-entry gallery, meaningful shelter hypothesis but not promoted](experiments/100-the-gallery-entered-from-the-far-end/map.svg)
