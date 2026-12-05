@@ -1,24 +1,24 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 111)
+Updated: 2026-12-05 (experiment 112)
 
-**Governing rule: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot evaluates the *drawings*, not the production statistics. Keep the existing hourly schedule and expiration unchanged.
+**Governing rule: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges the *drawings*, not commits or stroke counts. Keep the existing hourly schedule and expiration unchanged.
 
-## Current experiment: 111 | The Bedrock Bench in the Wall
+## Current experiment: 112 | The Chamber Beyond the Blind Shoulder
 
-[**Exact editable SVG artwork**](experiments/111-the-bedrock-bench-in-the-wall/map.svg) · [Adversarial evaluation](experiments/111-the-bedrock-bench-in-the-wall/EVALUATION.md)
+[**Exact editable SVG artwork**](experiments/112-the-chamber-beyond-the-blind-shoulder/map.svg) · [Adversarial evaluation](experiments/112-the-chamber-beyond-the-blind-shoulder/EVALUATION.md)
 
-**What changed:** The western sanctuary's wall is reformed as a substantial excavated resting bay instead of a separate miniature crescent ledge. The northern rock shoulder, built western wall, quarried short sitting slab, broad resting floor, southern rock return, and dogleg into the sanctuary are now drawn together. The two western approaches regain a white crooked connecting fissure. Five candidate stages were rendered and inspected, including uninked revisions and source-exact final engraving.
+**What changed:** Drew the northern rock shoulder down into a genuine sightline-blocking nose, nearly meeting the central rock tongue. The narrow opening now makes a real turn before widening into the resting chamber. The ledge is quarried into the upper rock backing; the sanctuary porch and western wall are composed with that chamber, not added later. Restored a white, navigable diagonal fissure between the western approaches. Dark-bearing hatch fields follow the rock's larger changes of direction. Uninked and several inked compositions were drawn, rendered and inspected.
 
-**What failed:** The first bay was just a thin crease; the first engraved fissure was unintentionally sealed at its foot and was rejected. The final mouth is still far too exposed to the enormous upstream bowl, the bay is more legible than intimate, and the southern stone remains a row of ornamental comb hatches rather than convincing geology. The built sanctuary is overly rectilinear and poorly differentiated. There is no defensible claim that 111 surpasses 041. **No promotion.**
+**What failed:** Earlier cove drawings remained exposed, and a later candidate contained an accidentally disconnected nose, discovered and corrected before acceptance. The retained engraving still looks like crossed sticks or widely spaced comb teeth, the stone masses are underdeveloped, and the built rooms remain diagrammatic. The rest center lacks intimacy despite the narrower throat; an oversized upstream chamber competes with it.
 
-**Dyson Logos lens:** Fissure and thresholds read clearly; rock engraving remains thin, repetitive and lacking geological intelligence or incident compared with original caves. **Christopher Alexander lens:** The ledge finally belongs to a single rock/masonry enclosure, but that enclosure has an exposed mouth and weak relation to larger spatial centers. Neither artist personally judged the work.
+**Dyson Logos lens:** A real exploratory choice and clearer concealment, but geological ink, incidental detail and precision are still markedly inferior to his original cave maps. **Christopher Alexander lens:** The narrow passage, screened chamber, ledge and porch give a more convincing nested sequence, but the chamber is not yet an intrinsically rich or compelling place. Neither artist personally judged it.
 
-**Evidence:** The exact committed SVG was re-rendered and inspected at 1500 × 1020 pixels; Git blob `ba551596015956d39a4033e39ac7ce60e442eafd` matches the inspected source. The most recent 110 raster was visually examined. 041 and 042 were examined through original vector content and evaluations, **not** freshly rendered complete fine engraving. Original Dyson Logos examples were inspected: [*The Travellers Caves*](https://dysonlogos.blog/2018/09/20/the-travellers-caves/) and [*The Cold Caves*](https://dysonlogos.blog/2021/07/08/heart-of-darkling-the-cold-caves/).
+**Evidence:** The *exact committed SVG* was re-rendered and visually inspected at 1500 × 975 pixels. Its Git blob \`ad6a98df031f91cae927619f9304dfee3870cadc\` matches the locally rendered original. I inspected the prior exact 111 render. 041 and 042's original vector sources and evaluations were revisited, **not** newly rendered at their complete engraving fidelity. Original Dyson Logos examples: [*The Travellers Caves*](https://dysonlogos.blog/2018/09/20/the-travellers-caves/) and [*The Cold Caves*](https://dysonlogos.blog/2021/07/08/heart-of-darkling-the-cold-caves/).
 
-**Next design move:** Draw the whole entrance as an *occluded sequence*; recess and rotate the rest center behind an opposing rock shoulder so arrival requires a genuine turn. Judge shelter and positive space with all engraving removed. Resist another ornamental bench, wall cap, or engineering workaround.
+**Disposition:** Keep 112 as a local architectural discovery, **not as a new champion**. Preserve 041 as the strongest complete drawing; 042 remains stronger in varied subsidiary destinations. The pilot's many consecutive unpromoted studies are negative evidence for continued isolated cove refinement.
 
-**Pilot signal:** 111 is more spatially coherent locally than 110, but this method still has not produced a better complete map than 041. That is evidence against serial miniatures as the principal working method.
+**Next design move:** Work within **041's actual whole-map positive-space composition**, transforming the western arrival and sanctuary together. Test whether the resting edge can be carved into the main arrival court instead of being a separate pocket. Judge the composition with ink removed; add fine hatching only when the places themselves improve. Reject the hypothesis if the court still becomes a large featureless bowl.
 
 ## Retained comparators
 
@@ -113,3 +113,4 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [109 | rock-rooted screen, failed large arrival, no promotion](experiments/109-the-screen-and-the-landing/map.svg)
 - [110 | faceted terrace fragment, still unpromoted](experiments/110-the-ledge-that-is-a-landing/map.svg)
 - [111 | larger wall-thickness resting bay and continuous white fissure; compositional study only, not promoted](experiments/111-the-bedrock-bench-in-the-wall/map.svg)
+- [112 | actual blind shoulder and accessible oblique fissure; local gain in shelter, no promotion](experiments/112-the-chamber-beyond-the-blind-shoulder/map.svg)
