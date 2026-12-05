@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="220 132 635 437">
+<title>119 | The Hall Behind the Bent Gate | editable original fragment engraving</title>
+<desc>An original drawing study of a western hall with an S-turn entrance, rock-backed resting recess and a separate exit toward the sanctuary interior, on preserved 041 routes. Editorial ink fields follow local stone masses. Not an accepted replacement for 041.</desc>
+<rect x="205" y="120" width="710" height="475" fill="white"/>
+<!-- Retained drawing of 041's western approaches, redrawn only at the junction. -->
+<g id="inherited-site-boundaries" fill="none" stroke="#262520" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round">
+<path id="upper-stone-shore" d="M215 202 L226 204 240 210 254 215 Q270 232 287 232 L303 230 319 227 Q340 218 357 208 L374 199 390 192 403 181 Q421 172 435 164 L449 156 Q463 154 474 160 L493 161 505 170 Q514 181 517 187 L533 191 541 204 558 209 570 216 583 225 596 229"/>
+<path id="middle-north" d="M215 285 L223 285 238 288 248 285 M294 295 L305 296 320 304 337 310 352 319 366 336 377 350 391 360 407 371 423 385 440 396 456 400 472 398 487 391 504 379 517 365 531 348 542 328 551 312 561 298 573 294 589 292 601 293"/>
+<path id="fissure-north" d="M248 285 L244 298 251 311 250 321 260 333 256 343 269 357 266 368 279 383 276 397 290 413 289 429 302 444 M294 295 L293 309 302 318 299 332 312 344 307 358 322 374 318 388 332 404 327 418 341 435 343 447"/>
+<path id="middle-south" d="M215 450 L251 452 Q271 447 289 450 L300 444 M343 447 L359 444 370 442 386 444 401 438 418 439 433 433 449 434 462 430 474 434 492 435 510 433 525 436 542 438 555 436 575 439 593 441 608 443"/>
+<path id="south-rock" d="M215 513 L218 515 Q234 513 249 517 L269 516 283 520 305 518 Q325 522 339 517 L354 520 373 516 391 520 407 517 Q421 519 436 516 L457 519 474 515 490 515 503 512 521 515 536 511 553 515 569 510 587 514 604 510"/>
+</g>
+<!-- The shoulder and the wall define one entry in section, not an added porch. -->
+<g id="redrawn-northern-shoulder" fill="none" stroke="#25241f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M596 229 Q600 237 607 240 L604 250 597 257 Q592 262 597 266 L609 270"/>
+<path d="M601 293 L610 301 616 311 628 314 636 329"/>
+</g>
+<g id="sanctuary-masonry" fill="none" stroke="#22211d" stroke-width="3.25" stroke-linecap="round" stroke-linejoin="miter">
+<path id="north-west-wall" d="M621 226 L621 154 633 142 751 142 769 152 820 152 830 161 850 161"/>
+<path id="western-gate-upper-jamb" d="M621 226 L636 231 651 237 661 249 678 257 687 269 687 280"/>
+<path id="western-gate-lower-jamb" d="M610 301 L624 313 635 328 637 350"/>
+<path id="southern-court-wall" d="M637 350 L649 352 650 370 658 385 671 390 692 391 707 385 716 374 718 353 736 352"/>
+<path id="inner-threshold-upper" d="M736 352 L736 320"/>
+<path id="inner-threshold-lower" d="M736 294 L736 242 751 234"/>
+<path id="inner-wing" d="M751 234 L751 203 M751 178 L751 142"/>
+<path id="outer-south-wall" d="M637 350 L620 360 618 382 608 397 608 430 M608 483 L616 497 616 545 631 555 L850 555"/>
+<path id="main-rooms-right" d="M751 234 L800 234 M800 261 L800 287 L850 287 M736 352 L796 352 L807 368 L850 368"/>
+<path d="M798 378 L798 438 L823 465 L850 465 M700 395 L700 431 M700 466 L700 502 M700 523 L700 553"/>
+</g>
+<!-- A low masonry cheek belongs to the threshold, leaving an open turning passage. -->
+<g id="entry-stones" fill="none" stroke="#25241f" stroke-linecap="round" stroke-linejoin="round">
+<path d="M605 269 L613 272 L618 278" stroke-width="2.6"/>
+<path d="M610 301 L616 301 L622 306" stroke-width="2.8"/>
+<path d="M685 277 L691 280 L698 277" stroke-width="2.7"/>
+<path d="M636 329 L638 334 L644 337" stroke-width="2.4"/>
+</g>
+<!-- A stone bench is CUT INTO the southern rock/masonry seam, not a loose box. -->
+<g id="carved-resting-bed" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path id="resting-floor-plane" d="M663 385 L666 376 L697 376 L704 384" stroke="#24221d" stroke-width="2.1"/>
+<path id="front-lip" d="M666 376 L666 372 L697 372 L697 376" stroke="#8c8578" stroke-width="1.2"/>
+<path id="cut-steps" d="M671 381 l0 5 M697 380 l0 4" stroke="#6f695f" stroke-width="1"/>
+</g>
+<!-- Structural guide: two notches in the built edge create useful, unequal centers. -->
+<g id="site-incidents" fill="none" stroke="#aaa397" stroke-width=".9" stroke-linecap="round">
+<path d="M684 311 l9 -3 7 4 -6 5 -10 -1 Z"/>
+<path d="M709 323 l4 -2 5 3 -3 3 -6 -1 Z"/>
+</g>
+
+<!-- STONE: five deliberately unequal tonal passages. Every hatching stroke is editable. -->
+<g id="ink-at-upper-shoulder" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M454 154 Q464 149 477 152 M472 154 l10 -8 M488 162 l9 -12 M505 166 l7 -11" stroke="#77736b" stroke-width=".7"/>
+<path d="M453 152 l-4 -5 M463 149 l-2 -8 M470 150 l1 -7 M481 155 l6 -9 M487 158 l6 -7 M497 162 l8 -9 M505 169 l7 -7" stroke="#272622" stroke-width="1.2"/>
+<path d="M490 151 l-1 -6 M496 155 l0 -7 M502 158 l3 -8 M510 167 l5 -7" stroke="#49453e" stroke-width=".9"/>
+<path d="M519 182 Q522 172 531 166 M526 186 Q530 174 538 170 M537 192 Q544 180 552 174" stroke="#272622" stroke-width="1.1"/>
+<path d="M530 183 l11 -9 M533 186 l15 -10 M538 189 l16 -12 M542 193 l14 -8 M548 201 l16 -11" stroke="#393631" stroke-width="1.05"/>
+<path d="M545 182 l7 7 M553 183 l9 6 M559 190 l9 6 M567 194 l7 7 M576 200 l8 4" stroke="#777169" stroke-width=".7"/>
+<path d="M571 212 l8 -7 M579 215 l11 -8 M584 221 l12 -8 M592 226 l9 -6 M598 232 l8 -5" stroke="#272521" stroke-width="1.2"/>
+<path d="M581 208 l-5 -8 M586 212 l-3 -12 M590 217 l1 -11 M598 221 l2 -13 M602 227 l4 -12" stroke="#5a554e" stroke-width=".85"/>
+<path d="M607 237 l14 -7 M605 243 l15 -5 M601 251 l13 -2 M599 259 l14 3 M606 268 l11 6" stroke="#272622" stroke-width="1.13"/>
+<path d="M610 235 l5 7 M614 232 l8 7 M607 249 l6 7 M606 260 l9 5" stroke="#5f5a51" stroke-width=".8"/>
+</g>
+<g id="deep-rock-undercuts" fill="#24221f" stroke="none">
+<path d="M523 192 Q534 196 542 202 L554 207 559 211 548 208 533 202 L524 199 Z M571 215 L582 223 589 228 579 224 Z"/>
+<path d="M586 231 Q596 232 601 242 L600 251 594 259 Q590 265 602 269 L594 267 Q588 263 591 256 L599 246 Q603 240 586 231 Z"/>
+<path d="M520 359 Q531 345 539 335 L550 322 Q544 335 540 344 L530 358 Z M552 309 Q561 300 572 297 L583 294 Q569 301 560 311 Z"/>
+<path d="M638 350 L649 352 L650 370 658 385 665 390 657 391 646 374 Z M705 386 L716 374 718 353 724 355 720 382 709 393 702 394 Z"/>
+</g>
+<g id="ink-at-middle-rock-fold" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M500 402 Q508 398 517 384 M506 415 Q523 398 535 372" stroke="#847e74" stroke-width=".7"/>
+<path d="M516 379 l-8 12 M525 367 l-9 15 M532 352 l-9 17 M541 335 l-10 16 M546 328 l-8 15 M553 313 l-8 15" stroke="#25231f" stroke-width="1.15"/>
+<path d="M512 388 l-10 4 M523 377 l-10 5 M531 363 l-9 6 M539 350 l-10 7 M546 328 l-10 5" stroke="#49453e" stroke-width=".85"/>
+<path d="M523 387 l12 -10 M528 390 l13 -13 M534 388 l13 -14 M539 379 l16 -12" stroke="#5b554c" stroke-width=".72"/>
+<path d="M548 315 l-5 14 M556 305 l-3 17 M563 300 l3 15 M570 299 l7 12 M579 295 l10 12 M589 295 l11 10" stroke="#262521" stroke-width="1.15"/>
+<path d="M550 324 l-5 11 M558 323 l-4 13 M566 317 l2 15 M573 313 l5 13 M584 311 l8 11 M596 310 l9 10" stroke="#403b35" stroke-width=".85"/>
+<path d="M563 329 Q575 320 582 328 M577 336 Q590 326 596 335 M588 342 l12 -3 M601 332 l10 2" stroke="#6d665d" stroke-width=".66"/>
+<path d="M607 312 l9 11 M612 311 l11 12 M619 315 l8 13 M627 323 l7 14 M634 330 l6 12" stroke="#292722" stroke-width="1.2"/>
+<path d="M612 329 l-5 14 M621 337 l-8 14 M630 340 l-5 15 M635 346 l-3 14" stroke="#777067" stroke-width=".65"/>
+<path d="M507 418 l7 4 M516 410 l7 5 M523 403 l5 5" stroke="#a39b90" stroke-width=".6"/>
+</g>
+<g id="stone-fractures-and-pockets" fill="none" stroke-linecap="round">
+<path d="M523 409 l8 3 10 -2 M544 388 l9 -3 M554 345 l11 1 9 -4" stroke="#777169" stroke-width=".7"/>
+<path d="M588 320 l5 8 -2 9 M608 343 l8 6 -2 14 M538 382 l-3 8 5 8" stroke="#3f3a33" stroke-width=".9"/>
+<path d="M594 343 l3 5 M599 347 l2 4 M586 347 l5 2 M625 363 l6 6" stroke="#a19a8e" stroke-width=".65"/>
+</g>
+<!-- Bedrock bedding deliberately interrupts rather than carpets the lower cliff. -->
+<g id="ink-at-lower-rock" fill="none" stroke-linecap="round">
+<path d="M471 523 l-8 11 M478 526 l-6 15 M487 525 l-4 12 M498 521 l1 14 M505 519 l6 12" stroke="#312e28" stroke-width="1.08"/>
+<path d="M479 534 l16 5 M483 543 l16 4 M499 534 l16 5 M504 539 l11 8" stroke="#726c64" stroke-width=".7"/>
+<path d="M536 520 l-6 14 M544 522 l-3 16 M555 521 l4 15 M564 520 l8 14 M575 523 l11 11" stroke="#2b2926" stroke-width="1.13"/>
+<path d="M550 533 l11 8 M561 539 l11 8 M576 536 l10 8 M586 530 l13 8" stroke="#746c63" stroke-width=".77"/>
+<path d="M591 516 l8 9 M600 515 l9 12" stroke="#49433d" stroke-width="1.05"/>
+</g>
+<!-- Thick doorway, dressed stone courses, and quiet occupation marks. -->
+<g id="masonry-dressing" fill="none" stroke="#777169" stroke-linecap="round" stroke-width=".85">
+<path d="M632 233 l1 7 M641 237 l-1 8 M653 245 l-4 8 M668 253 l-4 7 M679 265 l-5 5 M684 275 l-5 6"/>
+<path d="M612 293 l6 -2 M620 305 l8 -4 M630 317 l8 -4 M639 342 l7 -3"/>
+<path d="M673 390 l1 6 M686 391 l0 6 M705 389 l3 5 M714 381 l9 -1"/>
+<path d="M741 279 l7 0 M741 288 l7 1 M742 330 l7 0 M741 341 l9 2"/>
+<path d="M625 172 l-8 0 M625 187 l-9 1 M625 204 l-10 -2 M624 220 l-8 -2"/>
+<path d="M751 247 l8 0 M751 263 l9 1 M751 282 l9 0"/>
+<path d="M614 395 l-10 3 M613 412 l-10 -2 M614 428 l-10 1"/>
+</g>
+<g id="resting-edge-detail" fill="none" stroke="#37342f" stroke-linecap="round">
+<path d="M668 375 l6 0 M680 374 l7 0 M690 374 l5 0" stroke-width=".9"/>
+<path d="M649 370 l-5 3 M709 381 l8 -3" stroke-width="1.1"/>
+<path d="M658 392 l5 3 M671 392 l5 3 M687 394 l5 2 M702 395 l6 0" stroke-width=".68"/>
+</g>
+<g id="threshold-and-floor-incidents" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M616 275 l5 -1 M617 281 l5 -2 M622 288 l7 -3" stroke="#77736b" stroke-width=".86"/>
+<path d="M648 299 l9 -4 7 4 -4 6 -9 0 Z M656 298 l6 1" stroke="#a19b92" stroke-width=".75"/>
+<path d="M690 315 l6 -2 5 2 M705 316 l4 4 M716 330 l7 -3" stroke="#a39b91" stroke-width=".65"/>
+</g>
+</svg>
