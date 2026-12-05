@@ -1,24 +1,24 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 106)
+Updated: 2026-12-05 (experiment 107)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges drawings and adversarial visual criticism, not commits or code. Existing hourly schedule and expiration unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges drawings and adversarial criticism, not stroke counts or code. Existing hourly schedule and expiration unchanged.
 
-## Current experiment: 106 | The Crossing Before the Bent Gate
+## Current experiment: 107 | The Sill Behind the Return
 
-[**Direct editable SVG**](experiments/106-the-crossing-before-the-bent-gate/map.svg) · [Adversarial evaluation](experiments/106-the-crossing-before-the-bent-gate/EVALUATION.md)
+[**Direct editable SVG fragment**](experiments/107-the-sill-behind-the-return/map.svg) · [Adversarial evaluation](experiments/107-the-sill-behind-the-return/EVALUATION.md)
 
-**What changed:** Stopped serially attaching pockets to an unchanged bank. Drew, rendered and inspected five actual whole-composition variants (A-E), starting with a white-space-only plan. Replaced the long central rock stripe with two distinct masses divided by a diagonal traversable fissure that connects the north and south approaches. Turned the western sanctuary wall toward the arrivals; connected its northern masonry to the adjacent rock, and attempted an integrated resting shelf with an angled return. Applied localized, individually editable cut and crossed hatch fields to the junctions. The final 1500-pixel render was inspected; the committed artwork's Git blob matches the rendered local file.
+**What changed:** Drew and *actually inspected* six original SVG variants. Two radically different full-map hypotheses (A and B) were discarded because they still made extended empty western funnels, an isolated knoll and a caricatural eastern building. Returned to the specific cove-and-western-wall problem at enlarged scale. In final F, a rock-rooted masonry return now stretches toward a western rock nose, forcing an off-axis entrance; the carved resting ledge is inside this combined enclosure. Shorter, manually composed hatch patches replace earlier overlong radial teeth. The exact final SVG was rendered at 1534 pixels and its Git blob verified against the locally rendered source.
 
-**What failed:** The new fissure is spatially useful but the rest remains an unconvincing scribbled sliver at the wall, not a protected place. The long horizontal left corridors still dominate; a large rounded central rock body resembles a blank island, while the eastern sanctuary reads as a compartmented block. Hatching remains thin, patterned and not convincingly geological. **No promotion over 041**; 042 remains the more varied branching alternative.
+**What failed:** The refuge still reads more like a narrow trough than a living resting place; the nook roof remains cap-like. Hatching has shrunk but still looks mechanically appended and lacks cohesive stone mass. The eastern sanctuary's court is a collection of unpersuasive wall fragments. The full-map alternatives failed at the level of positive space before engraving could matter. **Do not promote 107 above 041.**
 
-**Dyson Logos lens:** Clearer alternate route through the white fissure, but local ink pockets resemble grids and teeth rather than deeply composed geology. **Christopher Alexander lens:** A meaningful crossing center exists between arrivals and gates, but the resting center and sanctuary court fail to grow from mutually reinforcing boundaries. Neither artist personally judged the drawing.
+**Dyson Logos lens:** Better enclosure and somewhat less intrusive hatching, but insufficient geological engraving, floor incidents and mystery. **Christopher Alexander lens:** Two materials now co-create one threshold, but arrival court, resting center and sanctuary court still fail to reinforce each other at whole-map scale. Neither artist personally judged the drawing.
 
-**Comparison quality:** Inspected the exact rendered 105 predecessor, read 041 and 042's original vector sources and adversarial evaluations, and viewed original Dyson Logos cave maps. Did not freshly rasterize the full 041 or 042 engraving, so the whole-map comparison is partly informed by prior inspected evaluations.
+**Comparison quality:** Re-opened the exact 106 rendered artwork, consulted 041/042 original SVG sources and evaluations, and viewed original Dyson Logos maps. Did not freshly rasterize the *complete* 041/042 engraving, so whole-map ranking partially relies on prior inspected evaluations.
 
-**Next artistic move:** Work at thumbnail scale on *three bounded positive spaces* rather than accumulating fragments: a crossing/arrival court, a genuinely shielded resting place, and the forecourt of a sanctuary. Make one radical whole-map silhouette with a building *wrapped around a rock knoll* instead of a square eastern block. Before adding any hatching, reject it if the white spaces still read as parallel stripes feeding a box.
+**Next artistic move:** Work directly within **041's actual full-map composition**: redraw its western arrival court and north-bank refuge as one off-axis, genuinely inhabitable sequence, testing positive space *before* ink. Preserve 041 untouched as the standard. Reject a thin or decorative cove. No simulation, geometry engine, numerical optimization or test-suite work.
 
-**Pilot signal:** A genuinely new route topology, but no artistic surpassing of 041. More drawing has not by itself solved the structure of the place.
+**Pilot signal:** A local shelter gain is plausible, but there is still no visually persuasive challenge to 041. The repeated failures of wholesale and local variations are themselves evidence against indiscriminate iteration.
 
 ## Retained comparators
 
@@ -105,3 +105,6 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 
 - [104 | shared rock-wall threshold; rejected as whole-map replacement](experiments/104-the-resting-fold-at-the-western-gate/map.svg)
 - [105 | subtractive gate-landing study; dogleg tooth and comb hatching still fail, not promoted](experiments/105-the-landing-borrowed-from-the-threshold/map.svg)
+
+- [106 | angled crossing and attempted stone/masonry joint, unpromoted](experiments/106-the-crossing-before-the-bent-gate/map.svg)
+- [107 | western rock-rooted return and sheltered trough study; still no promotion](experiments/107-the-sill-behind-the-return/map.svg)
