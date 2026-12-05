@@ -101,9 +101,9 @@
 <path d="M614 395 l-10 3 M613 412 l-10 -2 M614 428 l-10 1"/>
 </g>
 <g id="resting-edge-detail" fill="none" stroke="#37342f" stroke-linecap="round">
-<path d="M668 375 l6 0 M680 374 l7 0 M690 374 l5 0" stroke-width=".9"/>
-<path d="M649 370 l-5 3 M709 381 l8 -3" stroke-width="1.1"/>
-<path d="M658 392 l5 3 M671 392 l5 3 M687 394 l5 2 M702 395 l6 0" stroke-width=".68"/>
+<path d="M662 360 l6 0 M673 359 l9 0 M688 358 l7 0" stroke-width=".9"/>
+<path d="M650 364 l-5 2 M701 364 l8 -3" stroke-width="1.1"/>
+<path d="M654 377 l5 3 M666 377 l4 3 M680 377 l5 3 M692 374 l6 3" stroke-width=".68"/>
 </g>
 <g id="threshold-and-floor-incidents" stroke-linecap="round" stroke-linejoin="round" fill="none">
 <path d="M616 275 l5 -1 M617 281 l5 -2 M622 288 l7 -3" stroke="#77736b" stroke-width=".86"/>
