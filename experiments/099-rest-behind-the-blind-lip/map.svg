@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1125" viewBox="0 0 1100 750">
+<title>099 D | Rest Behind the Blind Rock Lip</title>
+<desc>Original, individually editable hand-composed SVG drawing study. A sheltered chamber entered sideways through the fold of a western stone shoulder, adjacent to the sanctuary crosswall.</desc>
+<rect x="0" y="0" width="1100" height="750" fill="#fff"/>
+<!-- rock ceiling; the sanctuary roof and approach bank are one stone -->
+<path id="roof" fill="#f1f0ec" stroke="#221f1b" stroke-width="3.4" stroke-linejoin="round" d="M42 40 H1058 V96 L1043 94 1032 103 1011 98 990 111 976 107 961 119 949 115 931 130 913 128 899 139 884 137 870 152 856 148 840 162 827 159 811 175 793 171 775 191 755 189 739 207 721 206 705 224 690 226 676 246 670 265 651 276 642 293 626 307 619 323 602 322 590 311 580 315 567 299 562 283 569 267 563 255 557 240 543 227 532 216 514 212 503 203 485 200 470 192 460 179 443 181 426 173 412 177 398 169 383 174 367 165 350 168 335 163 318 166 298 158 281 162 265 156 248 161 230 155 215 159 194 153 177 159 155 155 139 162 122 156 105 160 83 156 65 164 42 162Z"/>
+<!-- western blunt headland: holds two possible paths apart -->
+<path id="headland" fill="#f1f0ec" stroke="#221f1b" stroke-width="3.35" stroke-linejoin="round" d="M42 332 67 332 87 326 111 334 129 326 150 334 171 329 187 338 209 334 230 344 252 338 270 343 290 342 309 348 327 352 345 349 358 360 378 366 391 378 408 379 422 394 436 405 451 418 452 430 464 438 455 455 448 462 434 468 427 481 409 478 392 490 377 488 362 501 344 498 327 510 305 506 289 516 269 510 252 523 228 520 212 527 191 521 172 532 153 524 130 534 111 529 91 538 66 537 42 540Z"/>
+<!-- lower bedrock. The western breast narrows the side-fed door, the southern hollow deepens behind it -->
+<path id="lower-mass" fill="#f1f0ec" stroke="#221f1b" stroke-width="3.45" stroke-linejoin="round" d="M42 631 69 626 87 630 110 623 135 627 158 617 184 620 207 611 230 616 251 606 275 612 301 601 323 604 347 596 372 597 397 589 414 587 436 579 448 563 Q460 554 471 561 Q482 570 488 589 Q493 607 506 632 Q522 653 553 665 Q586 671 615 654 Q648 642 661 614 Q675 591 673 569 Q670 548 680 532 Q687 522 708 528 L728 540 744 541 765 552 786 551 806 560 827 560 846 573 866 571 884 579 906 577 924 589 942 589 967 606 986 601 1006 614 1024 615 1042 631 1058 635 V748 H42Z"/>
+<!-- integrated stone visor. Continuous right-hand rock, stretching left above shelter and making a side-entry turn -->
+<path id="visor" fill="#f1f0ec" stroke="#221f1b" stroke-width="3.4" stroke-linejoin="round" d="M1058 556 1040 555 1025 548 1006 549 988 542 969 547 953 539 933 540 915 531 898 530 880 521 862 524 846 515 827 515 811 504 792 508 777 496 755 497 741 484 724 484 709 476 691 475 676 466 651 460 627 455 606 447 583 451 569 458 550 457 540 469 544 483 564 497 575 505 596 511 602 522 Q603 537 594 544 Q581 552 570 553 L598 557 617 552 638 541 653 537 677 545 699 561 720 567 744 580 772 589 800 603 824 608 850 623 873 627 899 641 922 643 947 655 973 660 1000 670 1025 676 1058 683Z"/>
+<!-- masonry borrows northern cliff for a diagonal crosswall, with a broad offset gap -->
+<g id="sanctuary-wall" fill="none" stroke="#241f1a" stroke-linejoin="bevel" stroke-linecap="square">
+<path stroke-width="3.3" d="M607 307 630 318 647 337 668 347 687 352 706 365 722 370 741 386 758 391 M808 417 827 424 847 429 865 440 886 446 903 461 924 465 944 474 966 483 981 493 1003 500 1023 513 1058 526"/>
+<path stroke-width="2.4" d="M602 323 624 331 639 348 662 362 684 367 700 380 719 385 736 400 754 405 M804 431 822 438 842 446 863 457 882 462 899 475 920 479 941 488 961 500 976 507 998 516 1017 529 1058 542"/>
+<!-- join stones but do not subdivide uniformly -->
+<path stroke-width="1.15" d="M649 339 l-9 9 M683 352 l-8 14 M720 370 l-6 16 M847 430 l-8 15 M886 446 l-7 16 M925 465 l-8 15 M965 483 l-8 17 M1004 501 l-7 14"/>
+<!-- offset entry has an actual return and an intermediate tread, not a perfunctory gap -->
+<path stroke-width="1.6" d="M758 391 l-5 16 4 8 M808 417 l-5 15 -4 8 M765 424 Q782 428 800 432 M761 435 Q781 439 797 442"/>
+</g>
+<!-- sanctuary's inhabitable focus is deliberately not centered on gateway -->
+<g id="sanctuary" fill="none" stroke="#3b342c" stroke-linejoin="round"><path stroke-width="2.6" d="M878 273 900 258 921 263 939 281 937 306 919 322 896 320 881 305Z"/><path stroke-width=".95" d="M885 277 901 265 918 270 932 284 929 302 916 314 900 313 888 302Z"/><path stroke-width="1" d="M893 303 l14 -13 19 1"/></g>
+<g id="ledge-at-protected-back" fill="none" stroke="#554c3e" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="2.4" d="M543 640 Q568 653 592 646 Q614 644 634 621"/><path stroke-width="1.05" d="M548 634 Q569 642 591 639 Q616 635 628 614"/><path stroke-width="1.2" d="M541 642 l-6 9 M634 621 l8 7"/></g>
+
+<!-- Selective engraving: four concentrated places, no texture carpeting. -->
+<g id="local-engraving" stroke="#221f1b" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<!-- a fault fold at the wall root: lines retreat into stone, not out into the path -->
+<path stroke-width="2.3" d="M548 263 l-10 -23 M553 273 l-17 -14 M563 290 l-18 -13 M575 303 l-12 -6 M587 309 l-8 -17 M599 316 l-8 -15"/>
+<path stroke-width="1.25" d="M540 243 l22 13 M544 255 l20 10 M547 264 l25 12 M551 275 l20 7 M567 287 l21 9"/>
+<path stroke-width="1.5" d="M570 250 q-9 -8 -16 -8 M577 280 l-15 -13 M587 296 l-11 -6"/>
+<!-- headland nose, darker undercut across a small triangular bay -->
+<path stroke-width="2.2" d="M410 392 l12 18 8 17 M421 389 l17 22 8 14 M435 402 l12 12 M445 422 l-9 15 M439 441 l-18 9"/>
+<path stroke-width="1" d="M411 403 l21 19 M414 411 l20 12 M425 430 l16 5 M424 440 l13 1"/>
+<!-- south rock breast and resting cavity. Strokes point INTO the rock, growing dark near the back -->
+<path stroke-width="1.8" d="M438 588 l9 21 M446 581 l8 27 M460 588 l8 31 M484 644 l12 20 M498 652 l12 26 M513 660 l17 24 M548 674 l-4 19 M561 675 l5 17 M592 661 l19 12 M609 646 l23 14 M627 628 l24 12"/>
+<path stroke-width=".9" d="M445 602 l16 12 M448 614 l12 10 M483 655 l18 9 M494 667 l18 7 M511 673 l13 4 M546 679 l13 0 M597 665 l21 -11 M611 653 l18 -8 M624 643 l15 -11"/>
+<!-- visor tip, a living stone shoulder rather than a detached ornamental screen -->
+<path stroke-width="2.1" d="M552 470 l21 6 M553 480 l27 8 M560 491 l23 7 M576 502 l14 13 M595 515 l-11 18 M607 521 l-9 20"/>
+<path stroke-width="1.1" d="M560 463 l-5 16 M570 458 l-4 22 M584 455 l-7 24 M594 457 l-5 22 M605 460 l-7 26 M615 463 l-4 23 M620 481 l-3 17 M630 486 l-6 21 M646 489 l-10 20"/>
+<path stroke-width=".8" d="M560 478 l29 -2 M566 486 l27 -4 M581 496 l19 -5 M597 502 l21 -8 M607 510 l19 -9 M630 511 l11 -10"/>
+<!-- one irregular bedding seam in the northern mass: no evenly repeated sawteeth -->
+<path stroke-width="1.4" d="M86 127 l42 -5 21 8 M181 132 l33 -7 23 4 M286 141 l39 -2 15 10 M388 153 l23 2 19 13"/>
+<path stroke-width=".8" d="M118 137 l-8 -9 M130 134 l1 -8 M204 140 l-4 -11 M221 137 l7 -8 M316 155 l-8 -12 M326 154 l0 -8 M404 164 l-7 -8"/>
+<!-- discrete, low floor traces at the neck: worn turning footfall, not a guiding arrow -->
+<path stroke="#8f8678" stroke-width=".85" d="M500 525 q-15 12 -11 27 M506 529 q-10 8 -9 19 M699 452 l16 7"/>
+</g>
+<g id="deep-rock" fill="#2c2823" stroke="none">
+<path d="M593 307 Q602 304 609 321 L599 317 590 310Z"/>
+<path d="M438 446 l14 -10 -7 16 -12 9 -7 4Z"/>
+<path d="M539 470 Q544 456 558 456 L555 472 549 480Z"/>
+<path d="M459 595 l7 12 11 25 -9 -10Z"/>
+</g>
+</svg>

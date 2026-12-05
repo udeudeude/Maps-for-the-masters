@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 098)
+Updated: 2026-12-04 (experiment 099)
 
 **Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot judges visible drawing and adversarial criticism, not file volume, stroke counts, or commits. Existing hourly schedule and expiration remain unchanged.
 
-## Current experiment: 098 | White Cuts in the Stone
+## Current experiment: 099 | Rest Behind the Blind Rock Lip
 
-[**Direct editable artwork**](experiments/098-white-cuts-in-the-stone/map.svg) · [Adversarial evaluation](experiments/098-white-cuts-in-the-stone/EVALUATION.md)
+[**Direct editable artwork**](experiments/099-rest-behind-the-blind-lip/map.svg) · [Adversarial evaluation](experiments/099-rest-behind-the-blind-lip/EVALUATION.md)
 
-**What changed:** Designed a new complete geological composition with twin approaches around a rock promontory, a re-cut lower resting cove, and a sanctuary screen with masonry thickness rooted in the same rock mass. Five successive rendered drawings were actually inspected: uninked outline, revised black hatching, densely crossed hatching, flat black-rock silhouette, and black-rock/white-cut woodcut. The last was committed. Its Git blob is the exact local SVG that was rendered.
+**What changed:** Drew a four-stage original study of the western sanctuary crosswall, western headland, southern resting hollow and one long rock visor that partially conceals its entrance. The cove gained a deeper back and a side approach. I rendered and actually inspected all four candidates. Rejected A's rounded overhang and C's scattered engraved flags; committed D's quieter, localized four-zone ink as a diagnostic.
 
-**What failed:** The crowded black hatching became barbed wire. Black stone finally clarifies the negative-space hierarchy but becomes too dominant. White cuts provide only sparse geological information. The masonry screen still resembles a slanting barrier, the center is vacant, the altar does not inhabit its place, and the resting cove remains a semicircle open to the court. **Do not promote 098. 041 is still strongest overall; 042 remains the branching foil.**
+**What failed:** The cove still looks like a U-shaped notch approached head-on, the visor is an independent projection, and the sanctuary masonry has insufficient relationship to the resting place. The hatching and wall still lack convincing hand-crafted geology and architectural wholeness. **Do not promote 099. 041 remains the strongest whole-map study and 042 remains the branching foil.**
 
-**Dyson Logos lens:** clearer rock-versus-floor reading, but far poorer geological engraving and exploratory detail than his actual cave maps. **Christopher Alexander lens:** continuous rock now embraces the sanctuary, yet entry, cove, and chamber do not form mutually sustaining spatial centers. Neither artist personally judged this work.
+**Dyson Logos lens:** selective rock-contact cuts are less noisy than C but still crude, sparse and repetitive compared with his original cave engravings. **Christopher Alexander lens:** a slight off-axis turn is present, yet the approach, seat, court and sanctuary are not mutually reinforcing centers. Neither artist personally judged the drawing.
 
-**Evidence and limitation:** Read state, design decision, latest evaluation; rendered and inspected the exact latest (097) SVG; examined original 041/042 SVG contours and architectural paths and original Dyson Logos cave drawings; rendered and inspected 098's five candidates. 041/042's *complete fine engraving was not freshly rendered*, so comparisons with their detailed art remain qualified.
+**Evidence and limitation:** Reviewed the latest source and rendered 098 image and rendered 097; fetched the original 041/042 vector sources and their evaluations but did not freshly render the entirety of their high-detail engraving. Inspected the original *Hive in Carver's Cave* ink map and the four locally rendered 099 drawings. All new SVG source is editable.
 
-**Next design move:** In a new uninked composition, carve a **side-fed, asymmetrical resting refuge with a protected back**, not another U-shaped bank notch. Compose the access, stone shoulder, screen wall and offset sanctuary center together. Judge positive and negative spaces against 041 and 042 *before engraving*. Test whether black stone's stronger figure-ground relationship survives in a less oppressive, partly white treatment. Reject rather than decorate weak space.
+**Next design move:** Stop making a U-shaped cove perpendicular to a long lower bank, and resist the temptation to compensate with hatch count. Draw a sideways **resting gallery along a passage**, passing from compression into a protected expansion at the masonry/rock joint, and test whether the passage's turn itself generates an inhabitable center. Hold 041 and 042 unchanged as comparators.
 
 ## Retained comparators
 
@@ -91,3 +91,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 
 - [097 | lowered, rock-anchored crosswall and deepened south cove; unpromoted](experiments/097-the-side-lit-chamber-beyond-the-screen/map.svg)
 - [098 | negative-space woodcut hypothesis, clearer silhouette but poor engraving and weak cove; not promoted](experiments/098-white-cuts-in-the-stone/map.svg)
+
+- [099 | side-fed refuge behind long rock visor; selective ink, still U-shaped; no promotion](experiments/099-rest-behind-the-blind-lip/map.svg)
