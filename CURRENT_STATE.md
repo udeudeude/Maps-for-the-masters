@@ -1,27 +1,26 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 105)
+Updated: 2026-12-05 (experiment 106)
 
 **Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges drawings and adversarial visual criticism, not commits or code. Existing hourly schedule and expiration unchanged.
 
-## Current experiment: 105 | The Landing Borrowed from the Threshold
+## Current experiment: 106 | The Crossing Before the Bent Gate
 
-[**Direct editable SVG**](experiments/105-the-landing-borrowed-from-the-threshold/map.svg) · [Adversarial evaluation](experiments/105-the-landing-borrowed-from-the-threshold/EVALUATION.md)
+[**Direct editable SVG**](experiments/106-the-crossing-before-the-bent-gate/map.svg) · [Adversarial evaluation](experiments/106-the-crossing-before-the-bent-gate/EVALUATION.md)
 
-**What changed:** Drew, rendered, and inspected four revisions (A-D) at a fixed original scale and a closer focus. Instead of adding another rounded resting cove, removed the self-contained room entirely and attempted to make the northern rock overhang, southern shoulder, ledge, and western sanctuary gate one dogleg arrival-and-resting landing. The exact final SVG was rendered at 1400 pixels, visually inspected, and matched to its committed Git blob.
+**What changed:** Stopped serially attaching pockets to an unchanged bank. Drew, rendered and inspected five actual whole-composition variants (A-E), starting with a white-space-only plan. Replaced the long central rock stripe with two distinct masses divided by a diagonal traversable fissure that connects the north and south approaches. Turned the western sanctuary wall toward the arrivals; connected its northern masonry to the adjacent rock, and attempted an integrated resting shelf with an angled return. Applied localized, individually editable cut and crossed hatch fields to the junctions. The final 1500-pixel render was inspected; the committed artwork's Git blob matches the rendered local file.
 
-**What failed:** The cut shelf now joins the southern rock, but remains a thin graphic incision rather than an inhabitable place; the southern shoulder reads as a hook or tooth. North rock inking still resembles fence slats and clipped ladders despite smaller strokes and crossed pockets. The white court remains large and amorphous, not a set of mutually supporting places. **No promotion over 041**; 042 still has the more intriguing branching. This localized alternative is not a new complete-map champion.
+**What failed:** The new fissure is spatially useful but the rest remains an unconvincing scribbled sliver at the wall, not a protected place. The long horizontal left corridors still dominate; a large rounded central rock body resembles a blank island, while the eastern sanctuary reads as a compartmented block. Hatching remains thin, patterned and not convincingly geological. **No promotion over 041**; 042 remains the more varied branching alternative.
 
-**Dyson Logos lens:** Readable stone, masonry and access route, but thin cartographic specificity, unconvincing hatching hierarchy, and insufficient exploratory discovery. **Christopher Alexander lens:** Deleting the room is the right departure, but the cove/landing cannot form a living center when the surrounding court is leftover space. Neither artist personally judged this work.
+**Dyson Logos lens:** Clearer alternate route through the white fissure, but local ink pockets resemble grids and teeth rather than deeply composed geology. **Christopher Alexander lens:** A meaningful crossing center exists between arrivals and gates, but the resting center and sanctuary court fail to grow from mutually reinforcing boundaries. Neither artist personally judged the drawing.
 
-**Comparison quality:** Read the original 041 and 042 SVG source paths and evaluations, and independently rendered a comparison of their original structural contours. Their complete dense ink was not freshly rasterized; this limitation is explicit. Examined original Dyson Logos cave maps as visual standards.
+**Comparison quality:** Inspected the exact rendered 105 predecessor, read 041 and 042's original vector sources and adversarial evaluations, and viewed original Dyson Logos cave maps. Did not freshly rasterize the full 041 or 042 engraving, so the whole-map comparison is partly informed by prior inspected evaluations.
 
-**Next artistic move:** Stop adding local pockets, ledges, or stone horns to the same court. Start with the full composition's **white-space hierarchy**: relationships of both routes, the western sanctuary face, arrival court, and rest in one simultaneous architectural drawing. Try rotating or reversing the gate orientation rather than just trimming rock noses. Demand that the floor become a compelling sequence of places before any hatching. If that does not improve, document the failure precisely.
+**Next artistic move:** Work at thumbnail scale on *three bounded positive spaces* rather than accumulating fragments: a crossing/arrival court, a genuinely shielded resting place, and the forecourt of a sanctuary. Make one radical whole-map silhouette with a building *wrapped around a rock knoll* instead of a square eastern block. Before adding any hatching, reject it if the white spaces still read as parallel stripes feeding a box.
 
-**Pilot signal:** Four drawings and a material change in spatial hypothesis, but still no convincing art improvement over 041. Persistent non-promotions are evidence against the current serial-local-studies method.
+**Pilot signal:** A genuinely new route topology, but no artistic surpassing of 041. More drawing has not by itself solved the structure of the place.
 
 ## Retained comparators
-
 
 - [041 | strongest whole-map composition](experiments/041-the-wall-borrowed-from-the-hill/map.svg)
 - [042 | stronger branching alternative](experiments/042-the-quiet-in-the-fold/map.svg)
