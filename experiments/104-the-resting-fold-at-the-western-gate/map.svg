@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="930" viewBox="120 115 455 315">
+<title>104 | The resting fold at the western gate</title>
+<desc>Original close-scale pen-and-ink study, combining an undercut stone resting ledge with a turning threshold and rock-anchored sanctuary masonry.</desc>
+<rect width="600" height="440" fill="#fff"/>
+<defs>
+<clipPath id="hill"><path d="M8 8H591V87L568 91 547 86 529 96 508 102 495 118 477 121 464 135 448 141 438 160 422 167 411 183 404 198 395 217 379 229 357 233 337 227 324 217 312 198 310 178 306 160 296 151 280 145 266 154 249 156 238 171 225 175 214 190 215 207 220 225 234 237 249 246 268 253 290 253 307 266 325 275 343 298 329 309 315 295 292 286 277 289 259 274 240 279 226 267 205 264 192 247 175 249 155 234 134 240 116 225 93 228 69 216 49 221 25 210 8 215Z"/></clipPath>
+<clipPath id="buttress"><path d="M8 337l28 -7 22 5 22 -13 23 7 24 -9 22 7 21 -6 24 14 23 0 22 16 24 3 26 19 24 4 27 17 27 9 22 21 15 20 5 12H8Z"/></clipPath>
+</defs>
+<!-- sculpted rock boundary, the alcove is a fold in a continuous wall, not an inserted separate oval -->
+<g stroke="#221f1c" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M8 215l17 -5 24 11 20 -5 24 12 23 -3 18 15 21 -6 20 15 17 -2 13 17 21 3 14 12 19 -5 18 15 15 -3 23 9 18 13" stroke-width="3.2"/>
+ <path d="M8 337l28 -7 22 5 22 -13 23 7 24 -9 22 7 21 -6 24 14 23 0 22 16 24 3 26 19 24 4 27 17 27 9 22 21 15 20" stroke-width="3.1"/>
+ <path d="M8 36l29 -4 25 9 27 -11 26 5 24 -9 27 8 24 -9 25 8 27 -10 26 10 27 -8 28 13 25 -6 28 12 26 -7 26 14 26 -9 24 12 25 -8 26 15 24 -5 26 12 26 -7 25 11" stroke-width="3.15"/>
+ <path d="M591 87l-23 4 -21 -5 -18 10 -21 6 -13 16 -18 3 -13 14 -16 6 -10 19 -16 7 -11 16 -7 15 -9 19 -16 12 -22 4" stroke-width="3.5"/>
+</g>
+<!-- protected inner ledge and an oblique return, formed from the same rock -->
+<g stroke="#1f1d1a" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M357 233q-15 -7 -20 -6 l-13 -10 -12 -19 -2 -20 -4 -18 -10 -9 -16 -6 -14 9 -17 2 -11 15 -13 4 -11 15 1 17 5 18 14 12 15 9 19 7 22 0 17 13 18 9" stroke-width="3.8"/>
+ <path d="M343 298q15 14 23 35" stroke-width="3.6"/>
+ <path d="M357 233q7 13 20 17l17 14 12 20" stroke-width="3.7"/>
+ <!-- Shelf embedded in rear of pocket: flat enough to sit, visibly chiseled on front -->
+ <path d="M215 201Q236 189 249 190L271 187Q292 190 313 201" stroke-width="2.0"/>
+ <path d="M216 206Q234 201 248 202L267 199Q291 203 311 211" stroke="#696359" stroke-width=".85"/>
+ <path d="M234 196l4 -15 M265 195l-1 -14 M292 197l4 -14" stroke="#504a42" stroke-width=".8"/>
+ <path d="M224 209l4 9 m62 -6 7 8" stroke="#8c8378" stroke-width=".73"/>
+ <!-- narrow shelf-entry step and a slight stone lip; opening is bent by the rock nose -->
+ <path d="M339 273q10 -4 18 1l7 7" stroke="#7b7268" stroke-width="1"/>
+</g>
+<!-- masonry west wall physically takes load from surrounding stone, with an off-axis entry -->
+<g stroke="#24221e" fill="none" stroke-linecap="square" stroke-linejoin="round">
+ <path d="M464 135l3 35 -8 23 4 27 12 22" stroke-width="5.7"/>
+ <path d="M478 121l4 46 -8 25 6 25 11 20" stroke-width="1.7"/>
+ <path d="M479 296l-7 15 7 29 20 24 4 41 23 27" stroke-width="5.7"/>
+ <path d="M494 301l-7 12 9 25 18 20 4 41 21 26" stroke-width="1.7"/>
+ <path d="M591 87V440 M579 88V437" stroke-width="2.4"/>
+ <path d="M466 167l15 2 m-20 25 14 -2 m-12 26 17 -2 m-7 24 17 -4 M472 314l17 -2 m-8 28 15 -3 m3 26 15 -5 m-7 41 13 -1" stroke-width="1.08"/>
+ <!-- gateposts emerge from wall thickness, stairs turn inboard -->
+ <path d="M475 242l-10 6 4 10 15 -2 7 -13 M479 296l-10 -7 4 -11 14 -4 10 11" stroke-width="1.55"/>
+ <path d="M470 263l7 0 m-5 7 7 -2" stroke="#898279" stroke-width=".8"/>
+</g>
+<!-- a low wall rising from the terminal shoulder curves a modest forecourt -->
+<g stroke="#292621" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M406 284q18 -1 31 6 l13 13" stroke-width="3.5"/>
+<path d="M407 293q16 3 25 8 l12 10" stroke="#5f5850" stroke-width="1.25"/>
+<path d="M424 288l-4 9 m16 -2 -6 10" stroke-width=".85"/>
+</g>
+<!-- near entrance, a hand-sized worked block, not a symbolic altar -->
+<path d="M440 333l7 -5 9 4 2 8 -7 5 -10 -3Z" stroke="#625d54" stroke-width="1.2" fill="none"/>
+<!-- multi-scale hatch fields closely assembled along the cut edges, rather than rays from the hole -->
+<g clip-path="url(#hill)" fill="none" stroke="#24211c" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke-width="1.18"><path d="M12 208l12 -16 m-4 21 13 -18 m-1 25 14 -21 m-1 24 14 -21 m0 25 15 -19 m-3 25 13 -18 m-1 25 14 -19 m-2 25 15 -20 m-1 24 13 -20 m0 23 15 -20 m-1 25 16 -21 m0 26 15 -19 m-1 24 13 -18 m0 26 13 -17 m3 22 13 -17"/></g>
+ <g stroke-width=".74"><path d="M18 202l12 8 m-1 -13 12 8 m-2 -14 13 8 m-2 -14 14 9 m-3 -13 12 8 m-3 -12 13 9 m-2 -12 14 9 m-2 -11 14 8 m-1 -11 13 9 m0 -13 14 9 m1 -13 13 9 m1 -13 13 8 m2 -12 13 10"/></g>
+ <g stroke-width=".55"><path d="M24 211l10 -7 m-2 17 12 -9 m-1 18 12 -10 m1 19 11 -11 m3 20 11 -11 m3 19 11 -11 m4 20 11 -11 m5 17 12 -12 m6 20 12 -11 m6 21 11 -10 m5 18 11 -13"/></g>
+ <!-- nested small cuts follow the cove's left cheek -->
+ <g stroke-width="1.13"><path d="M203 166l-16 -8 m13 20 -17 -6 m10 21 -18 -3 m19 17 -16 4 m21 15 -16 7 m26 12 -15 12 m27 7 -12 13 m30 -2 -12 15"/></g>
+ <g stroke-width=".74"><path d="M186 160l10 -11 m-13 20 11 -8 m-14 20 12 -7 m-15 22 13 -5 m-11 23 12 -2 m-9 24 12 4 m-3 20 12 7 m3 22 12 7"/></g>
+ <g stroke-width=".57"><path d="M187 159l9 7 m-16 8 11 6 m-16 10 10 4 m-9 15 11 3 m-7 18 12 -1 m-3 18 10 -3 m1 19 11 -6"/></g>
+ <!-- around rear wall grain is tight, no giant isolated whiskers -->
+ <g stroke-width="1.06"><path d="M221 149l-8 -14 m19 7 -6 -15 m20 7 -3 -17 m21 15 2 -18 m18 17 4 -17 m16 18 8 -16 m15 19 10 -15 m15 20 13 -13 m9 25 15 -10 m7 29 14 -7"/></g>
+ <g stroke-width=".76"><path d="M226 130l11 6 m7 -14 12 6 m8 -13 13 7 m10 -13 13 8 m10 -10 13 8 m12 -8 12 9 m12 -6 11 10 m12 -4 11 10"/></g>
+ <g stroke-width=".55"><path d="M227 132l6 -11 m11 14 7 -11 m11 15 8 -11 m10 16 8 -11 m10 16 8 -12 m11 20 10 -14 m9 21 11 -11 m9 22 11 -10"/></g>
+ <!-- shared rock and masonry root -->
+ <g stroke-width="1.11"><path d="M380 217l12 -15 m-5 22 13 -16 m-3 23 13 -17 m-3 22 14 -19 m-3 23 14 -19 m-4 25 14 -20 m-3 25 15 -18 m-3 25 15 -19 m-3 27 14 -20 m-3 26 13 -17"/></g>
+ <g stroke-width=".74"><path d="M384 202l11 8 m-1 -15 12 9 m-2 -15 12 9 m-1 -15 12 9 m0 -14 12 8 m0 -14 13 9 m-1 -16 12 9 m0 -15 12 9"/></g>
+ <g stroke-width=".59"><path d="M395 219l-10 11 m18 -6 -10 12 m18 -7 -11 12 m17 -8 -12 13 m19 -8 -11 12 m20 -8 -11 12 m21 -11 -9 12"/></g>
+ <path d="M198 214q-2 14 10 30l-8 -3 -9 -20Z M307 190q4 20 13 25l-12 -7 -7 -15Z M403 268q-1 19 13 30l-9 -3 -10 -17Z" fill="#27231f" stroke="none"/>
+</g>
+<g clip-path="url(#buttress)" fill="none" stroke="#25231f" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="1.14"><path d="M13 332l-9 15 m18 -15 -9 17 m20 -17 -8 19 m22 -23 -10 21 m22 -24 -11 21 m25 -22 -11 22 m25 -22 -12 23 m26 -22 -12 23 m27 -22 -12 24 m27 -24 -13 25 m29 -25 -13 26 m27 -25 -13 27 m28 -24 -13 25 m29 -25 -12 23 m28 -23 -10 22"/></g>
+<g stroke-width=".75"><path d="M12 360l13 -9 m-3 19 13 -10 m-2 20 13 -11 m-2 21 13 -11 m-3 21 14 -11 m-2 19 14 -11 m-1 21 14 -12 m0 21 15 -11 m0 21 14 -12 m2 22 14 -12 m3 23 13 -11 m5 23 13 -11"/></g>
+<g stroke-width=".6"><path d="M20 354l12 9 m8 -12 14 10 m11 -12 13 10 m13 -11 13 10 m14 -12 13 10 m15 -12 13 10 m17 -11 13 11 m20 -10 14 10 m19 -9 14 10"/></g>
+</g>
+<!-- Quiet walking floor, sparse pebbles. -->
+<g stroke="#807a70" stroke-width=".65" stroke-linecap="round" fill="none"><path d="M269 272l8 3 m29 13 8 2 M353 352l9 3 M393 368l10 -2 M435 385l9 -4 M455 250l7 2 M534 290l11 -3 M530 376l8 -4 M563 417l11 0"/></g>
+</svg>

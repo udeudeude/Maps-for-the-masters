@@ -1,22 +1,22 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 103)
+Updated: 2026-12-05 (experiment 104)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot measures the actual drawings and adversarial criticism; hourly schedule and expiration unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot judges actual drawings and skeptical criticism; hourly schedule and expiration unchanged.
 
-## Current experiment: 103 | The Chamber Excavated Across the Grain
+## Current experiment: 104 | The Resting Fold at the Western Gate
 
-[**Direct viewable SVG: detailed fragment**](experiments/103-the-chamber-across-the-grain/map.svg) · [Whole composition](experiments/103-the-chamber-across-the-grain/whole-composition.svg) · [Adversarial evaluation](experiments/103-the-chamber-across-the-grain/EVALUATION.md)
+[**Direct editable SVG: localized drawing**](experiments/104-the-resting-fold-at-the-western-gate/map.svg) · [Adversarial evaluation](experiments/104-the-resting-fold-at-the-western-gate/EVALUATION.md)
 
-**What changed:** Replaced the recurring external U-shaped ledge with a small transverse room *inside* the northern geological mass. Its resting platform is against the far wall; its offset south-eastern doorway is reached through a crooked cut from the approach. A masonry screen now grows from the median rock shoulder and turns the passage toward the western sanctuary gate. Drew, rendered, and visually inspected five stages A–E; retained E at finished fragment scale and included a whole-map context drawing. The separate ink fields were composed rather than generated.
+**What changed:** Drew five directly inspected hand-authored vector variants (A-E). A introduced a transverse refuge in the full western section; B reconceived a tighter stone/door junction; C tested a continuous protective headland; D made a closer rock-and-masonry fragment. E altered the seat itself, replacing a detached lozenge with a single cut shelf joining the inner rocky wall, and cropped the drawing for scrutiny. The actual retained SVG was rasterized and visually inspected. No new geometry engines or test suites.
 
-**What failed:** A appeared as a balloon attached to the hillside; B's room remained outside the rock until the hill was redrawn around it in C. D's hatch strokes resembled radiating bristles. E improves the apparent excavation and roots the screen, but its resting ledge still reads more like an engraved emblem than a truly inhabitable surface. Hatching is still oversized and repetitive, the white forecourt is weak, and the complete western approaches remain unacceptably band-like. **No promotion over 041.** 042 retains better branching.
+**What failed:** A-C still resembled a small symbolic chamber attached to long parallel bands. D's pill-shaped seat literally floated inside that chamber. E's ledge attaches more convincingly but the refuge remains a thumb-like alcove, the rock hatch arrays are still sparse combs or projecting eyelashes, and the masonry gate has insufficient reciprocal spatial relationship with the resting place. The crop magnifies these faults; it is not a substitute for whole-map quality. **No promotion over 041.** 042 remains the better branching alternative. Five revisions are not five artistic successes.
 
-**Applied critical lenses:** Dyson Logos: clearer room/rock separation than 102, but weaker ink density, irregularity, inhabited detail and exploratory mystery than his original maps. Christopher Alexander: more credible enclosure and a sequential threshold from two routes into refuge and sanctuary, but the centers do not sufficiently reinforce each other. Neither artist personally judged the work. The exact retained SVG and its whole-map crop were rendered and visually inspected; original 041/042 source geometry and the latest 102 render were studied, but complete 041/042 engraving was not freshly rendered.
+**Dyson Logos lens:** Readable paired paths, stone and wall, but poor geological specificity and limited exploratory intrigue compared with his original cave maps. **Christopher Alexander lens:** More believable physical contact at the resting surface, but a weak sequence of centers and almost no mutual reinforcement between refuge, arrival court and gate. Neither artist personally judged the work. Their work is being used only as distinct interpretive lenses. The 041/042 vector source and published evaluations were re-read; their complete fine ink was not freshly rasterized in this run.
 
-**Next design move:** Do not enlarge the hatch vocabulary to disguise an unresolved room. Draw the resting room's inner boundary and the sanctuary's gateway **as one intimate architectural sequence**, with believable human-scaled ledge, an actual turn, and constrained court. Or abandon the inserted room entirely if 041's simpler spatial rhythm remains superior. Keep both comparators untouched, reject weaker candidates, and judge by the visible drawing.
+**Next design move:** STOP attaching round rooms to a passage and then hatching the resulting shape. Return to 041's already more persuasive whole-map rhythm and try removing the new room altogether. Draw the *shared threshold and widened standing/resting landing* from negative space first: one bench cut into the existing western sanctuary rock joint, not a second chamber. Decide if the place is sheltered at plain-outline size before applying any engraving. If not, diagnose and reject it. The pilot's continuing non-promotions are a serious warning of artistic stagnation.
 
-**Pilot signal:** Another productive drawing experiment but no demonstrated whole-map improvement. Continued non-promotions are a warning that the method may be stalling. No engineering work.
+**Pilot signal:** Five actual drawings and a small ledge improvement, but no convincing rise in overall cartographic quality. Tool activity is not the goal.
 
 ## Retained comparators
 
@@ -101,3 +101,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [102 | east-facing refuge and rock-rooted masonry screen; local diagnostic only, not promoted](experiments/102-the-refuge-behind-the-rock-rooted-screen/map.svg)
 
 - [103 | carved transverse chamber and rock-rooted forewall; still unpromoted](experiments/103-the-chamber-across-the-grain/map.svg)
+
+- [104 | shared rock-wall threshold; rejected as whole-map replacement](experiments/104-the-resting-fold-at-the-western-gate/map.svg)
