@@ -1,24 +1,22 @@
 # Current state
 
-Updated: 2026-12-04 (experiment 095)
+Updated: 2026-12-04 (experiment 096)
 
 **Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot: judge the picture and criticism, not the number of paths, strokes, tests, or commits. Keep the existing schedule and expiration unchanged.
 
-## Current experiment: 095 | The Sanctuary Inside the Same Hill
+## Current experiment: 096 | The Sanctuary Across the Grain
 
-[**View editable finished-scale threshold drawing**](experiments/095-the-sanctuary-inside-the-hill/map.svg) · [Adversarial evaluation](experiments/095-the-sanctuary-inside-the-hill/EVALUATION.md)
+[**Direct view of editable artwork**](experiments/096-the-sanctuary-across-the-grain/map.svg) · [Adversarial evaluation](experiments/096-the-sanctuary-across-the-grain/EVALUATION.md)
 
-**What changed:** First composed and rendered a whole-map alternative in which one mass of natural stone forms the sanctuary's north, south, and east edges, with masonry closing only a short western gateway. Rejected this full-map alternative: its enclosure was blank and its engraved edge looked like hedge branches. Next drew and rendered a new, closer editable study of the western threshold: two opposed stone shoulders, oblique approach, returning masonry, quieter stone shelf and deliberately crossed hatch fields. Inspected the exact SVG now committed.
+**What changed:** Drew and inspected successive whole-map versions of a sanctuary cut **across** the direction of approach. Rejected a detached eastern stone mass; replaced the north roof and sanctuary hill with one continuous enclosing rock contour. Two approaches circle a western headland into a court; an oblique pair of gate jambs leads to a north-south inner chamber behind a broken crosswall. Carefully placed short intersecting ink groups around six contour regions. Replaced an exposed drawn bench with an actual shallow incision into the southern bank and reframed to remove distracting blank area.
 
-**What worked, but only locally:** Moving the sanctuary *inside* the same hill establishes a more plausible physical relation between architecture and geology than 094's independent octagon. Some north-bedding and western-headland crosses are closer to interwoven ink than the former isolated ticks. These are observations about the premise and selected marks, **not a claim of a better complete drawing.**
+**What failed:** The western court is still undifferentiated. The carved sanctuary reads too much like an elongated oval, and the partial crosswall consists of two linear bars rather than an effective threshold. Hatch cuts remain comparatively uniform and superficial. The resting indentation is more credible than an unattached line but too shallow to become a protected center. **Do not promote 096. 041 remains the strongest whole-map drawing; 042 remains the stronger branching alternative.**
 
-**What failed:** At actual drawing scale the hatching still resembles oversized forked twigs rather than dense, changeable rock. The sanctuary is an almost empty oval pocket with an altar emblem and two detached wall strokes, not a convincing succession of spaces. The resting shelf remains exposed to passage. The fundamental weak point is no longer merely detached masonry: the **interior has no powerful center or sequence**. **Do not promote 095. 041 remains strongest; 042 retains better branching.**
+**Two lenses:** Dyson Logos: fair overall legibility, insufficiently coherent, dark interwoven geological texture; little cartographic specificity or exploratory intrigue. Christopher Alexander: the entrance turn creates a better sequence, but nested centers do not yet reinforce one another; the new pocket is not sufficiently sheltered. Neither personally judged this work.
 
-**Two lenses:** Dyson Logos: readable ink silhouettes, but poor geological mass, microtexture, and exploratory specificity versus his original cave maps. Christopher Alexander: the aperture belongs to the stone, yet its approach, threshold, and inner place do not form a strong hierarchy of mutually supporting centers. Neither personally judged it.
+**Visual process:** Read state, design decision and latest evaluation. Examined 095's exact SVG source and committed raster and compared actual source contours of 041/042 and the earlier 094 raster. Consulted Dyson Logos's original *Hive in Carver's Cave*. Rendered and visually inspected four whole-map drawing states A, B, C and D. The exact final source was rendered again before committing. Complete fine engraving of 041/042 was not freshly rendered.
 
-**Visual evidence and limitations:** Read original 041/042 SVGs; actually rendered and inspected faithful **structural reductions** of their contours and masonry, not their complete thousands of fine hatch strokes. Inspected 094's exact saved image and Dyson Logos's original cave examples. Drew, rendered and inspected both 095 alternatives, then rendered and inspected the exact committed 095 source. Its Git blob was cross-checked with the source that generated the inspected image.
-
-**Next design move:** Draw a substantially different *transverse* sanctuary cut into an asymmetrical eastern stone volume. Approach should arrive obliquely, compress into a doorway, turn to a held central chamber; shelter must be formed by the main boundary, not a line pretending to be a bench. Establish three convincing positive spaces before any hatching. Keep 041 and 042 as full-map comparators; reject it if it becomes merely two parallel rock bands with an empty apse.
+**Next design move:** Make a focused, finished-scale original drawing of the rock/masonry crosswall and the northern sanctuary rim with selective dark ink, showing whether the crosswall can hold a genuinely protected chamber. If not, change the room's geometry instead of adding another round of ticks. Keep 041 as the incumbent.
 
 ## Retained comparators
 
@@ -89,3 +87,4 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 
 - [094 | rock island and central court silhouette diagnostic; no promotion](experiments/094-the-stone-island-and-lost-court/map.svg)
 - [095 | physically integrated rock-and-masonry threshold, but still unconvincing ink and spatial centers; not promoted](experiments/095-the-sanctuary-inside-the-hill/map.svg)
+- [096 | transverse sanctuary within continuous hill, selective ink; not promoted](experiments/096-the-sanctuary-across-the-grain/map.svg)

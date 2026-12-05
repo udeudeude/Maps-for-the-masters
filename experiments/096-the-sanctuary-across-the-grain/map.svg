@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="800" viewBox="0 145 1000 500">
+<title>096 | The Sanctuary Across the Grain</title>
+<desc>Two approaches to an oblique gate and transverse sanctuary excavated inside a continuous hill. Original editable vector drawing.</desc>
+<rect width="1000" height="700" fill="#fff"/>
+<g id="stone-silhouette" fill="#f8f7f3" stroke="#24231f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path id="roof-and-sanctuary-hill" d="M25 25 H975 V675 H617 L617 566 610 546 615 529 640 523 663 524 681 519 Q697 527 711 505 L719 486 739 472 761 453 780 460 794 451 Q816 446 830 430 L844 408 Q855 400 855 383 L862 362 855 346 867 327 863 307 850 289 847 267 829 257 819 245 800 242 785 249 770 240 753 247 Q728 244 720 268 L700 279 700 297 Q681 308 686 329 L675 346 681 365 667 388 670 402 657 414 637 425 617 427 605 437 590 432 579 428 Q570 412 570 390 L565 368 574 348 Q571 331 579 313 L580 292 Q587 268 607 246 L606 238 Q590 226 577 232 L564 229 545 234 529 227 511 231 Q495 238 479 246 L458 240 440 242 423 235 405 239 388 230 373 230 Q353 229 336 217 L315 209 296 205 282 207 Q262 204 249 206 L234 199 217 205 196 200 177 204 158 198 141 200 126 194 106 199 90 193 73 196 60 189 42 193 25 188Z"/>
+<path id="central-headland" d="M25 306 47 307 63 302 81 308 100 305 116 310 138 305 159 308 179 302 199 308 220 306 237 313 Q258 311 274 318 L294 319 313 329 329 331 Q345 340 357 350 L367 367 383 374 393 386 406 391 409 406 416 416 410 436 399 447 380 449 371 461 347 463 329 456 310 463 289 453 273 447 255 450 237 446 Q222 452 207 452 L190 464 178 463 160 475 140 474 123 480 100 481 83 489 59 483 41 487 25 484Z"/>
+<path id="south-bank" d="M25 580 43 582 61 576 82 581 104 569 120 571 138 564 156 571 173 562 197 569 217 556 239 564 256 554 273 556 292 549 314 560 330 554 Q351 553 366 548 L388 538 404 538 Q422 531 434 521 L446 518 453 522 458 539 Q464 550 478 550 L493 543 Q503 532 507 517 L517 508 531 520 544 513 Q559 518 576 535 L593 547 616 557 633 549 647 565 650 675 H25Z"/>
+</g>
+<g id="engraved-roof-west" fill="none" stroke="#292723" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="1.15" d="M80 194 l-4 -6 M87 195 l-5 -10 M96 193 l-4 -8 M103 198 l-6 -8 M115 196 l-4 -7 M127 195 l-6 -10 M139 199 l-3 -8 M152 198 l-5 -9 M160 197 l-3 -7 M171 203 l-5 -9 M186 200 l-5 -8 M195 199 l-4 -8 M205 204 l-6 -10 M215 203 l-3 -7 M225 204 l-5 -10 M235 198 l-5 -10 M246 207 l-4 -8"/>
+<path stroke-width=".85" d="M83 186 l9 5 M97 188 l9 4 M109 190 l7 -2 M130 187 l10 5 M143 191 l10 2 M167 188 l9 8 M179 195 l11 4 M200 194 l9 7 M213 196 l11 4 M233 193 l11 4 M244 199 l9 4 M260 201 l10 -4 M90 184 l4 -5 M138 183 l4 -6 M180 193 l0 -7"/>
+<path stroke-width=".68" d="M93 181 l6 4 M121 180 l5 6 M164 184 l8 4 M197 184 l8 6 M232 188 l10 2 M155 191 l4 4 M222 192 l4 4 M107 183 l3 4"/>
+</g>
+<g id="engraved-bending-roof" fill="none" stroke="#24231f" stroke-linecap="round">
+<path stroke-width="1.12" d="M295 206 l-6 -8 M304 210 l-4 -11 M313 207 l-5 -12 M326 215 l-5 -14 M335 218 l-4 -12 M342 224 l-3 -13 M351 227 l2 -12 M362 229 l3 -12 M374 230 l6 -15 M385 229 l9 -14 M396 238 l8 -14 M409 236 l5 -12 M421 236 l9 -16 M434 239 l7 -10 M446 243 l10 -15 M465 244 l9 -15 M482 244 l5 -11 M494 237 l8 -14 M510 232 l5 -11 M527 231 l9 -15 M544 232 l8 -12 M564 232 l7 -11 M583 228 l9 -11"/>
+<path stroke-width=".86" d="M292 198 l10 5 M309 193 l11 5 M322 203 l9 3 M343 209 l10 4 M353 214 l10 6 M363 218 l15 4 M379 217 l10 6 M390 220 l14 9 M405 222 l12 7 M420 219 l13 9 M433 221 l8 5 M450 225 l9 8 M460 225 l11 8 M481 226 l10 6 M498 219 l10 5 M514 217 l11 8 M529 217 l9 7 M548 213 l10 5 M564 216 l10 8 M582 212 l12 8 M590 224 l7 -9"/>
+<path stroke-width=".7" d="M318 192 l10 3 M352 203 l12 2 M372 208 l10 4 M399 212 l13 5 M425 211 l10 5 M460 214 l12 3 M489 212 l8 4 M526 208 l10 2 M555 209 l11 1 M330 206 l6 -5 M440 216 l4 -6 M565 214 l5 -6"/>
+<path d="M343 226 l11 2 8 -1 -15 -3Z M415 235 l12 2 9 -2 -10 -2Z M581 231 l13 -3 7 6 -11 -2Z" fill="#292723" stroke="none"/>
+</g>
+<g id="headland-engraving" fill="none" stroke="#25231f" stroke-linecap="round">
+<path stroke-width="1.22" d="M329 331 l-10 8 M338 340 l-13 8 M346 343 l-10 13 M355 352 l-11 10 M362 365 l-14 9 M374 373 l-14 12 M381 382 l-13 12 M393 388 l-15 8 M401 397 l-17 7 M408 405 l-14 9 M413 419 l-17 3 M410 434 l-14 -5 M398 447 l-11 -9 M378 450 l-5 -12 M363 459 l-3 -13 M348 463 l0 -13 M329 455 l4 -12 M313 461 l3 -10"/>
+<path stroke-width=".82" d="M315 327 l15 6 M322 340 l16 3 M333 346 l15 4 M338 358 l18 6 M352 369 l18 6 M361 384 l17 5 M370 396 l19 5 M383 410 l18 -2 M388 421 l17 3 M385 438 l14 2 M358 443 l16 7 M337 444 l13 5 M321 447 l11 8 M347 362 l10 -6 M378 404 l8 -8"/>
+<path stroke-width=".68" d="M323 334 l7 2 M336 355 l8 2 M352 376 l10 3 M381 413 l8 -3 M366 435 l7 4 M342 450 l5 -3"/>
+<path d="M393 389 l9 5 6 11 -11 -7Z M395 428 l12 -4 -3 9 -9 1Z" fill="#24231f" stroke="none"/>
+</g>
+<g id="south-bank-engraving" fill="none" stroke="#292723" stroke-linecap="round">
+<path stroke-width="1.12" d="M340 552 l-4 10 M349 552 l-2 13 M360 550 l2 11 M370 544 l4 14 M382 540 l5 12 M394 538 l5 11 M404 539 l7 13 M418 532 l4 14 M429 526 l8 17 M440 521 l9 13 M456 535 l-7 10 M469 548 l2 9 M481 549 l3 10 M494 542 l7 10 M506 523 l13 10 M520 508 l5 14 M536 516 l10 12 M551 519 l9 13 M563 529 l7 13 M576 539 l8 12"/>
+<path stroke-width=".87" d="M335 559 l11 -6 M349 561 l12 -9 M365 557 l13 -11 M378 553 l10 -9 M395 551 l11 -11 M409 548 l13 -8 M423 543 l13 -11 M441 537 l13 -11 M461 545 l-7 12 M473 559 l11 -12 M485 557 l13 -11 M501 536 l11 -9 M519 521 l8 -4 M542 531 l10 -5 M559 539 l11 -4 M574 548 l10 -3 M472 532 l5 -10 M515 531 l6 -7"/>
+<path stroke-width=".6" d="M341 566 l7 -4 M385 559 l8 -4 M409 555 l8 -4 M450 536 l7 2 M483 528 l6 -6 M515 526 l7 2 M550 544 l5 -4"/>
+<path d="M468 550 l9 2 9 -4 -8 6Z M530 512 l9 5 -6 3 -8 -4Z" fill="#2c2925" stroke="none"/>
+</g>
+<g id="sanctuary-shoulder-ink" fill="none" stroke="#282621" stroke-linecap="round">
+<path stroke-width="1.17" d="M572 387 l14 -6 M573 377 l14 -7 M565 366 l16 -8 M569 349 l15 -5 M570 332 l14 -4 M580 312 l15 -2 M581 294 l15 2 M589 279 l13 6 M592 260 l14 4 M606 248 l13 6 M610 235 l14 3 M581 419 l13 -8 M595 429 l7 -12 M604 433 l8 -11 M615 427 l7 -12 M629 426 l3 -12 M643 420 l-2 -13 M652 414 l-2 -12 M665 404 l-5 -9 M676 388 l-10 -8"/>
+<path stroke-width=".81" d="M582 362 l15 1 M580 351 l12 2 M585 339 l17 3 M585 324 l11 5 M588 308 l12 5 M598 291 l9 8 M604 275 l12 9 M611 259 l14 6 M615 241 l12 7 M590 392 l13 -5 M597 409 l11 -4 M604 418 l12 -8 M616 418 l11 -8 M632 415 l10 -9 M648 405 l10 -8 M662 387 l11 -2 M571 363 l4 -7"/>
+<path stroke-width=".6" d="M590 347 l9 -3 M597 315 l7 4 M610 274 l9 -1 M621 255 l7 5 M600 396 l5 -5 M627 410 l7 -8 M658 399 l7 -6"/>
+<path d="M571 374 l7 -13 1 20 -4 7Z M611 425 l15 -6 -4 10 -9 6Z M649 410 l13 -14 -5 15Z" fill="#262520" stroke="none"/>
+</g>
+<g id="inner-chamber-ink" fill="none" stroke="#25231f" stroke-linecap="round">
+<path stroke-width="1.18" d="M722 265 l-6 -14 M731 253 l-5 -13 M743 249 l-4 -10 M753 246 l-2 -11 M764 242 l3 -12 M774 241 l5 -10 M788 249 l7 -14 M802 242 l9 -10 M818 248 l10 -9 M828 256 l11 -5 M843 267 l12 -1 M847 280 l13 1 M857 294 l13 5 M862 312 l13 3 M865 326 l13 0 M861 344 l13 6 M861 363 l12 5 M855 387 l13 2 M851 401 l10 7 M840 417 l10 10 M829 429 l8 11"/>
+<path stroke-width=".88" d="M714 254 l12 4 M727 242 l9 6 M740 232 l12 10 M761 230 l10 9 M779 226 l10 9 M794 228 l12 9 M813 234 l9 10 M837 250 l10 9 M852 269 l11 7 M861 289 l11 6 M869 306 l12 8 M873 323 l11 7 M865 346 l12 9 M864 369 l11 11 M849 402 l9 10 M834 429 l8 9 M823 440 l10 10 M789 448 l9 13 M779 456 l2 12 M760 450 l0 10"/>
+<path stroke-width=".64" d="M735 236 l8 2 M768 233 l7 3 M813 228 l6 5 M856 265 l8 2 M877 331 l5 4 M868 359 l8 4 M853 394 l8 3 M814 446 l6 5 M755 456 l-1 9"/>
+<path d="M752 246 l10 -5 12 1 -8 5Z M864 328 l6 -8 -3 12Z M851 402 l3 11 -10 13 6 -15Z" fill="#24231f" stroke="none"/>
+</g>
+<g id="central-rock-grain" fill="none" stroke="#333029" stroke-linecap="round">
+<path stroke-width=".88" d="M174 308 l-4 9 M181 307 l-2 11 M190 307 l4 8 M205 307 l6 9 M216 306 l6 9 M228 311 l2 8 M244 313 l4 10 M256 313 l7 8 M270 318 l6 10 M291 321 l3 10 M176 464 l-4 -9 M186 461 l-3 -11 M196 462 l-3 -12 M206 452 l0 -11 M215 454 l5 -9 M229 449 l5 -8 M245 449 l4 -11"/>
+<path stroke-width=".64" d="M178 318 l10 -5 M199 315 l10 -4 M220 318 l9 -5 M239 321 l10 -5 M264 326 l10 -5 M190 450 l11 5 M215 442 l7 8 M232 440 l11 5"/>
+</g>
+<g id="masonry" stroke="#24231f" stroke-linejoin="bevel" stroke-linecap="square" fill="none">
+<path id="northern-door-jamb" d="M636 425 l18 11 13 18" stroke-width="4.7"/>
+<path id="southern-door-jamb" d="M681 519 l-6 -18 9 -17" stroke-width="4.7"/>
+<path d="M649 432 l-3 7 7 8 -4 8" stroke-width="1.2"/>
+<path d="M680 487 l-6 5 4 9 -5 8" stroke-width="1.2"/>
+<path id="sanctuary-screen-left" d="M685 352 L713 351 734 344" stroke-width="3.7"/>
+<path id="sanctuary-screen-right" d="M783 338 810 342 848 344" stroke-width="3.7"/>
+<path d="M732 344 734 355 743 357 M785 337 l4 10 -5 8" stroke-width="1.0"/>
+</g>
+<g id="floor-hints" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M465 536 Q478 538 491 531" stroke="#9a958b" stroke-width="1"/>
+<path d="M467 540 Q478 542 491 534" stroke="#aaa69c" stroke-width=".8"/>
+<path d="M458 527 q5 3 7 8 M495 530 l6 -7" stroke="#777167" stroke-width=".8"/>
+<path d="M333 261 l9 4 M351 266 l11 6 M365 271 l8 9 M382 279 l6 8" stroke="#b4ada1" stroke-width="1.1"/>
+<path d="M346 506 l14 -4 M365 501 l10 -7 M383 495 l9 -7" stroke="#b4ada1" stroke-width="1.1"/>
+<path d="M485 335 q10 -12 25 -4 q12 5 16 18 q-4 14 -20 16 q-13 2 -21 -12 q-4 -8 0 -18Z" stroke="#66625a" stroke-width="1.3"/>
+<path d="M495 338 q9 -4 15 2 q7 7 4 14 q-8 6 -16 0" stroke="#989289" stroke-width=".9"/>
+<path d="M737 384 q13 -7 22 -5 M745 395 q12 -7 22 -2" stroke="#a8a298" stroke-width="1"/>
+<path d="M772 284 l20 -9 25 9 3 22 -21 12 -26 -12Z" stroke="#24231f" stroke-width="2"/>
+<path d="M781 288 l14 -6 18 6 2 14 -17 9 -17 -9Z" stroke="#777167" stroke-width=".95"/>
+<path d="M780 290 l13 16 M803 284 l8 18" stroke="#a09b91" stroke-width=".75"/>
+<path d="M747 421 l28 -5 M740 410 l25 -6 M740 394 l16 -5" stroke="#afaa9e" stroke-width="1"/>
+</g>
+</svg>
