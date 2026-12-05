@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 165 1000 450">
+<title>097 | The Side-lit Chamber Beyond a Broken Crosswall</title>
+<desc>Original, editable ink study of the western sanctuary joint and the inner room. Rock shoulders, a turned entry, a low cove in the lower bank, uneven stone grain, and masonry returning into the hill.</desc>
+<rect width="1000" height="650" fill="white"/>
+<g id="rock-forms" fill="#f7f6f2" stroke="#272521" stroke-linejoin="round" stroke-linecap="round">
+<path id="northern-roof-and-shoulder" stroke-width="2.65" d="M24 26 H976 L976 202 953 202 941 205 933 214 916 216 899 207 881 217 866 210 844 216 832 226 808 223 793 234 777 239 766 234 749 247 736 247 725 257 710 269 701 287 685 300 681 312 670 320 674 334 660 347 665 362 655 371 645 380 638 395 624 402 613 396 605 410 596 404 581 407 571 390 568 376 571 360 575 347 572 330 582 311 581 288 596 266 610 251 605 241 592 230 578 231 564 227 552 232 539 229 522 235 509 229 491 238 475 239 459 243 443 237 426 243 409 237 395 231 377 233 359 225 344 217 323 212 308 206 288 205 273 208 257 204 240 206 220 202 203 204 185 198 166 203 147 197 126 201 107 194 88 198 69 192 55 196 39 189 24 191 Z"/>
+<path id="central-western-headland" stroke-width="2.6" d="M24 313 48 311 67 307 84 312 101 308 119 312 135 307 152 311 171 305 192 310 213 309 233 312 253 310 274 316 291 320 312 330 332 334 352 347 365 359 381 372 390 389 399 394 411 400 415 411 416 426 405 438 392 441 383 452 365 454 348 461 331 452 316 459 295 451 278 445 260 450 241 445 224 450 206 448 191 456 178 464 162 463 146 472 127 469 109 479 91 475 73 484 53 479 39 485 24 482Z"/>
+<path id="eastern-enclosing-rock" stroke-width="2.7" d="M932 211 947 213 960 223 976 228 V646 H879 L884 624 875 602 886 583 881 565 892 543 894 531 907 514 911 497 924 480 920 463 932 444 930 425 939 409 934 390 943 377 936 354 941 339 929 320 932 305 924 284 928 269 919 247 926 229Z"/>
+<path id="southern-bank-and-resting-cove" stroke-width="2.7" d="M24 575 43 574 61 570 82 575 103 567 123 570 141 565 158 567 175 561 192 567 213 557 231 564 249 557 266 559 287 551 310 559 326 555 345 553 362 546 381 543 397 537 414 534 433 528 448 526 462 515 473 521 480 535 481 549 476 557 488 569 507 572 518 561 527 544 539 529 555 531 571 542 582 548 597 540 611 525 623 517 638 520 651 512 667 508 680 506 698 513 713 508 731 516 750 510 765 518 784 520 802 516 821 526 838 520 855 527 866 541 883 545 893 559 885 578 878 597 886 619 878 646 H24 Z"/>
+</g>
+<!-- Stone-to-masonry relation: the flanks are not decorative outlines; they terminate the construction. -->
+<g id="carved-wall-and-crosswall" stroke="#24231f" fill="none" stroke-linejoin="bevel" stroke-linecap="square">
+<path id="northern-masonry-return" d="M635 396 652 402 665 406 684 411" stroke-width="4.4"/>
+<path id="southern-masonry-return" d="M649 514 661 489 675 482" stroke-width="4.3"/>
+<path id="crosswall-left" d="M681 410 712 408 743 406 773 403" stroke-width="5.1"/>
+<path id="crosswall-right" d="M806 400 839 404 867 405 900 408 934 408" stroke-width="5.1"/>
+<path d="M700 409 l-3 10 4 8 M724 407 l5 8 -2 7 M746 406 l2 8 7 3 M769 404 l-3 10 6 6 M811 401 l2 9 -6 6 M839 404 l-3 11 6 4 M867 405 l-2 11 6 6 M900 407 l-3 9 7 7" stroke-width=".95"/>
+<path id="doorstep" d="M775 419 Q790 422 805 414 M775 423 Q789 427 805 419" stroke="#8d8980" stroke-width="1.2"/>
+<path d="M665 405 l13 3 -4 10 M660 490 l-5 -10 -8 -4 M700 412 l3 12 -7 6" stroke="#777169" stroke-width="1.05"/>
+</g>
+<g id="north-rim-dark-undercuts" fill="#25231f" stroke="none">
+<path d="M746 248 q14 -8 24 -9 l-11 4 -6 11 -17 4Z"/>
+<path d="M814 224 831 224 846 216 839 229 829 233Z"/>
+<path d="M880 217 895 210 916 218 906 223 895 220 887 227Z"/>
+<path d="M702 282 l11 -14 8 -5 -8 16 -6 12Z"/>
+<path d="M672 319 l13 -19 -2 17 -8 13Z"/>
+<path d="M633 395 l15 -21 8 -5 -8 17 3 10 -12 6Z"/>
+<path d="M907 515 l13 -34 -1 18 -8 19Z"/>
+</g>
+<g id="north-rim-hatched-knots" fill="none" stroke="#2a2824" stroke-linecap="round">
+<path stroke-width="1.35" d="M694 294 l-5 -12 M705 282 l-7 -15 M716 268 l-3 -13 M733 252 l-2 -13 M745 246 l2 -13 M761 240 l5 -15 M779 238 l8 -16 M795 232 l8 -17 M817 222 l6 -13 M843 214 l4 -15 M860 212 l6 -13 M885 217 l9 -15 M902 210 l5 -14 M915 220 l11 -8"/>
+<path stroke-width=".83" d="M686 297 l10 -6 M698 281 l12 -8 M711 263 l11 -4 M727 248 l13 -5 M737 241 l10 -4 M749 239 l15 -6 M772 233 l14 -7 M786 229 l13 -5 M809 218 l11 -4 M826 219 l13 -8 M846 210 l12 -5 M866 206 l11 -6 M893 207 l14 5 M909 203 l13 6"/>
+<path stroke-width=".55" d="M690 283 l7 -5 M701 275 l8 -3 M725 245 l11 -2 M746 230 l8 2 M775 224 l9 -7 M796 217 l9 -3 M847 199 l8 2 M884 202 l7 -4 M902 205 l5 -5 M820 208 l7 -6"/>
+<path stroke-width="1.16" d="M677 330 l-11 -6 M671 347 l-13 -6 M666 360 l-12 -7 M647 380 l-10 -9 M637 397 l-12 -8 M613 398 l-13 -7 M599 404 l-9 -9 M581 395 l-12 -8"/>
+<path stroke-width=".75" d="M665 324 l7 -10 M655 338 l10 -7 M648 354 l12 -8 M638 369 l12 -10 M629 385 l14 -9 M613 388 l11 -10 M595 391 l8 -9 M581 380 l7 -9"/>
+</g>
+<g id="west-shoulder-engraving" fill="none" stroke="#2b2924" stroke-linecap="round">
+<path stroke-width="1.25" d="M310 330 l-4 13 M328 333 l-8 17 M350 347 l-9 12 M365 359 l-11 14 M381 372 l-12 11 M391 389 l-15 7 M403 399 l-14 9 M413 411 l-19 5 M415 429 l-17 -1 M397 439 l-8 -12 M381 447 l-6 -15 M362 454 l-2 -14 M347 456 l2 -15"/>
+<path stroke-width=".78" d="M296 329 l14 4 M315 338 l17 4 M330 348 l18 6 M343 364 l17 6 M358 378 l16 5 M375 390 l19 6 M388 403 l17 1 M389 416 l17 6 M383 433 l11 7 M360 438 l13 9 M338 442 l12 8 M312 447 l16 5"/>
+<path stroke-width=".56" d="M324 347 l9 1 M359 370 l7 -3 M382 398 l7 -2 M392 425 l8 -2 M361 448 l6 -4 M343 445 l-3 7"/>
+<path stroke-width="1.08" d="M206 449 l-3 -10 M224 449 l2 -11 M242 446 l4 -13 M255 450 l5 -12 M274 446 l5 -12 M297 451 l7 -12 M162 464 l-3 -12 M175 461 l1 -10"/>
+</g>
+<g id="lower-bank-ink-over-resting-place" stroke="#282621" fill="none" stroke-linecap="round">
+<path stroke-width="1.4" d="M359 548 l2 16 M377 543 l4 18 M397 537 l7 17 M413 533 l8 15 M431 528 l9 14 M451 525 l11 12 M461 515 l13 10 M481 529 l-8 15 M492 548 l-5 13 M505 548 l-2 13 M520 531 l11 13 M539 523 l7 16 M557 535 l6 16 M572 542 l7 15 M589 546 l8 13 M605 532 l12 10 M625 518 l9 13 M645 515 l10 14 M668 511 l5 13 M698 513 l6 11"/>
+<path stroke-width=".84" d="M358 561 l11 -9 M373 558 l11 -12 M387 554 l14 -12 M400 549 l12 -12 M419 544 l13 -13 M436 539 l12 -11 M460 537 l8 -7 M484 553 l12 -4 M511 556 l12 -9 M529 541 l13 -10 M548 544 l12 -7 M562 552 l11 -7 M582 555 l9 -8 M600 544 l15 -8 M618 539 l14 -13 M635 531 l11 -11 M658 528 l12 -12 M681 524 l13 -11 M705 524 l12 -12"/>
+<path stroke-width=".53" d="M376 563 l8 -7 M408 556 l11 -5 M436 545 l10 -3 M470 540 l6 5 M512 560 l8 -4 M539 547 l7 -3 M574 558 l7 -3 M615 545 l8 -8 M665 521 l8 -1 M691 519 l8 -4"/>
+<path stroke-width=".88" d="M455 521 l-2 -10 M463 520 l3 -13 M475 523 l7 -11 M522 525 l5 -11 M539 523 l7 -13"/>
+</g>
+<g id="eastern-rim-engravings" fill="none" stroke="#2a2924" stroke-linecap="round">
+<path stroke-width="1.3" d="M922 268 l15 -4 M925 288 l17 0 M934 306 l13 4 M928 324 l15 9 M937 353 l15 5 M940 375 l12 5 M934 392 l17 8 M937 415 l17 7 M929 440 l16 8 M926 461 l16 8 M919 481 l15 8 M906 512 l12 10 M893 542 l10 10"/>
+<path stroke-width=".83" d="M931 277 l11 11 M929 296 l15 11 M935 315 l9 12 M935 342 l12 9 M940 363 l14 9 M940 384 l12 12 M937 404 l12 10 M934 432 l14 11 M933 455 l13 14 M921 479 l13 15 M912 501 l12 12"/>
+<path stroke-width=".52" d="M940 306 l8 -3 M946 359 l8 -4 M944 419 l8 -4 M941 465 l7 -3 M928 503 l8 3"/>
+</g>
+<g id="cove-and-floor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- A side-fed usable landing: these contours are INSIDE the carved back, not an applied bench glyph. -->
+<path d="M481 545 q-1 15 13 22 13 5 24 -3 9 -8 12 -21" stroke="#8e887f" stroke-width="1.4"/>
+<path d="M486 552 q4 11 14 12 12 0 20 -10" stroke="#ada59a" stroke-width=".8"/>
+<path d="M541 495 l12 -7 M550 489 l9 -5 M554 503 l13 -3" stroke="#a59e93" stroke-width=".9"/>
+<path d="M526 321 l7 5 M532 329 l13 4 M539 335 l10 8 M554 343 l9 5" stroke="#bbb4a8" stroke-width="1.0"/>
+<path d="M693 459 q12 -11 22 -7 M708 469 q9 -7 17 -6 M733 474 q11 -9 20 -8" stroke="#b9b1a6" stroke-width=".9"/>
+<path d="M825 466 q9 -5 16 -2 M823 475 q11 -5 21 -2" stroke="#b6aca1" stroke-width=".8"/>
+<path d="M781 319 l20 -10 21 9 4 19 -24 11 -21 -9Z" stroke="#33312c" stroke-width="1.7"/>
+<path d="M789 322 l13 -6 14 5 3 12 -17 8 -14 -6Z" stroke="#8e877b" stroke-width=".85"/>
+<path d="M797 323 l-1 13 M812 324 l-6 10" stroke="#aaa398" stroke-width=".85"/>
+<path d="M846 299 l5 4 M864 300 l8 1 M753 299 l4 -3 M822 283 l7 -3" stroke="#b2a99e" stroke-width=".8"/>
+</g>
+
+<g id="roof-fault-and-grain" stroke="#292721" fill="none" stroke-linecap="round">
+<path stroke-width="1.35" d="M357 224 l4 -14 M370 232 l5 -14 M385 235 l8 -17 M399 234 l8 -13 M416 240 l8 -18 M431 239 l11 -14 M448 244 l7 -12 M464 240 l10 -17 M485 240 l9 -16 M505 233 l10 -16 M526 234 l8 -12 M547 230 l9 -15 M570 231 l6 -13 M591 231 l10 -8"/>
+<path stroke-width=".83" d="M352 218 l12 -2 M367 221 l14 5 M383 220 l15 8 M405 219 l13 8 M420 225 l15 7 M437 224 l13 9 M458 231 l13 4 M470 223 l14 9 M492 224 l10 8 M509 216 l13 11 M530 215 l12 9 M548 218 l13 7 M578 220 l10 10"/>
+<path stroke-width=".52" d="M360 207 l7 5 M392 216 l8 4 M423 211 l8 3 M452 220 l10 3 M489 219 l6 -6 M537 215 l6 -5 M566 217 l7 -4"/>
+<path d="M389 230 l8 3 11 -2 -12 -5Z M460 239 l12 -5 9 2 -11 5Z M572 231 l11 -7 11 3 -11 5Z" fill="#27251f" stroke="none"/>
+</g>
+<g id="southern-shadow-near-sanctuary" stroke="#2b2924" fill="none" stroke-linecap="round">
+<path stroke-width="1.2" d="M719 514 l5 13 M737 517 l4 11 M756 512 l7 15 M775 518 l6 13 M794 521 l8 13 M819 527 l4 13 M843 522 l10 13 M860 532 l6 13"/>
+<path stroke-width=".72" d="M708 525 l12 -7 M729 527 l11 -7 M749 524 l13 -9 M767 533 l15 -11 M793 533 l11 -7 M818 539 l10 -8 M840 538 l13 -10 M855 542 l13 -5"/>
+<path stroke-width=".54" d="M732 527 l4 7 M760 528 l5 7 M809 531 l8 7 M850 540 l6 8"/>
+<path d="M759 519 l12 0 8 5 -12 -2Z M829 528 l12 -6 8 1 -11 7Z" fill="#2a2823" stroke="none"/>
+</g>
+<g id="small-stone-finds" fill="white" stroke="#635d55" stroke-linejoin="round" stroke-width="1.0">
+<path d="M498 355 l7 -7 10 3 4 9 -6 7 -10 -2Z"/><path d="M515 356 l-3 4" fill="none"/>
+<path d="M555 460 l8 -4 5 5 -2 6 -8 0 -4 -4Z"/>
+<path d="M737 470 l8 -3 6 6 -3 5 -10 -1Z"/>
+</g>
+</svg>
