@@ -110,5 +110,6 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [107 | western rock-rooted return and sheltered trough study; still no promotion](experiments/107-the-sill-behind-the-return/map.svg)
 
 - [108 | stone-knuckle inset, no promotion](experiments/108-the-sill-in-the-stone-knuckle/map.svg)
-- [109 | rock-rooted screen, failed large arrival, no promotion](experiments/109-the-screen-and-the-landing/map.svg)\n- [110 | faceted terrace fragment, still unpromoted](experiments/110-the-ledge-that-is-a-landing/map.svg)
+- [109 | rock-rooted screen, failed large arrival, no promotion](experiments/109-the-screen-and-the-landing/map.svg)
+- [110 | faceted terrace fragment, still unpromoted](experiments/110-the-ledge-that-is-a-landing/map.svg)
 
