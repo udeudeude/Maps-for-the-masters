@@ -1,8 +1,26 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 117)
+Updated: 2026-12-05 (experiment 118)
 
-## Current experiment: 117 | The Court That Cost a Route
+## Current experiment: 118 | A Screen Borrowed from the Upper Gate
+
+[**Editable SVG artwork, diagnostic only**](experiments/118-the-screen-borrowed-from-the-upper-gate/map.svg) · [Uninked study](experiments/118-the-screen-borrowed-from-the-upper-gate/uninked.svg) · [Adversarial evaluation](experiments/118-the-screen-borrowed-from-the-upper-gate/EVALUATION.md)
+
+**What changed:** Examined and freshly rendered 117's *exact SVG*, then studied 041/042's original vector contours. Drew and rendered lower-gate forecourt variations, rejected the pointed choke, and relocated the masonry intervention to the upper western gate. The retained SVG advances a drawn wall into 041's upper arrival and places a resting stone beside the central bank, while preserving 041's two routes and crooked fissure. Rendered and examined uninked and engraved states, and rejected an unconventional roof-cove that looked like an ornamental box. Fetched and verified the committed source against the exact rendered artwork.
+
+**What failed:** In the uninked picture the new arrival remains a *thin wedge*, not a protected inhabitable center; the resting stone is still a little box rather than a convincing place. Hatching remains thin and comb-like, with much of the stone strangely blank. The wall looks added to the hillside, not grown with it. This is a diagnostic, not a higher-quality whole map.
+
+**Dyson Logos lens:** Route legibility survives, but ink structure, geological variety and exploratory specificity are inadequate. **Christopher Alexander lens:** Existing branching is spared, but the entry/bench/forecourt do not cohere into a nested center. Neither artist actually judged it. Full 041 and 042 fine engraving was not freshly rendered; their actual source contours were inspected. Original Dyson cave examples were revisited.
+
+**Verdict: do not promote. 041 remains the strongest complete composition; 042 has richer branching.** Neither 117's route-consuming court nor 118's cramped masonry wedge solves the junction.
+
+**Next:** Draw an *asymmetrical, substantial sheltered arrival floor* with one natural and one built edge, uninked at true 041 scale. Reject it if it erases routes or reduces to a screen and a box. Contrast with the radical possibility of putting rest on the sanctuary side of the existing wall. No engineering work.
+
+The seven-day pilot remains governed by [decision 0003](decisions/0003-design-not-engineering.md); the existing hourly schedule and expiration remain unchanged.
+
+---
+
+## Previous experiment: 117 | The Court That Cost a Route
 
 [**Editable SVG: original west-sanctuary engraving, diagnostic not promoted**](experiments/117-the-court-that-cost-a-route/map.svg) · [Uninked study](experiments/117-the-court-that-cost-a-route/uninked.svg) · [Adversarial evaluation](experiments/117-the-court-that-cost-a-route/EVALUATION.md)
 
