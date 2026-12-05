@@ -1,22 +1,24 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 104)
+Updated: 2026-12-05 (experiment 105)
 
-**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot judges actual drawings and skeptical criticism; hourly schedule and expiration unchanged.
+**Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges drawings and adversarial visual criticism, not commits or code. Existing hourly schedule and expiration unchanged.
 
-## Current experiment: 104 | The Resting Fold at the Western Gate
+## Current experiment: 105 | The Landing Borrowed from the Threshold
 
-[**Direct editable SVG: localized drawing**](experiments/104-the-resting-fold-at-the-western-gate/map.svg) · [Adversarial evaluation](experiments/104-the-resting-fold-at-the-western-gate/EVALUATION.md)
+[**Direct editable SVG**](experiments/105-the-landing-borrowed-from-the-threshold/map.svg) · [Adversarial evaluation](experiments/105-the-landing-borrowed-from-the-threshold/EVALUATION.md)
 
-**What changed:** Drew five directly inspected hand-authored vector variants (A-E). A introduced a transverse refuge in the full western section; B reconceived a tighter stone/door junction; C tested a continuous protective headland; D made a closer rock-and-masonry fragment. E altered the seat itself, replacing a detached lozenge with a single cut shelf joining the inner rocky wall, and cropped the drawing for scrutiny. The actual retained SVG was rasterized and visually inspected. No new geometry engines or test suites.
+**What changed:** Drew, rendered, and inspected four revisions (A-D) at a fixed original scale and a closer focus. Instead of adding another rounded resting cove, removed the self-contained room entirely and attempted to make the northern rock overhang, southern shoulder, ledge, and western sanctuary gate one dogleg arrival-and-resting landing. The exact final SVG was rendered at 1400 pixels, visually inspected, and matched to its committed Git blob.
 
-**What failed:** A-C still resembled a small symbolic chamber attached to long parallel bands. D's pill-shaped seat literally floated inside that chamber. E's ledge attaches more convincingly but the refuge remains a thumb-like alcove, the rock hatch arrays are still sparse combs or projecting eyelashes, and the masonry gate has insufficient reciprocal spatial relationship with the resting place. The crop magnifies these faults; it is not a substitute for whole-map quality. **No promotion over 041.** 042 remains the better branching alternative. Five revisions are not five artistic successes.
+**What failed:** The cut shelf now joins the southern rock, but remains a thin graphic incision rather than an inhabitable place; the southern shoulder reads as a hook or tooth. North rock inking still resembles fence slats and clipped ladders despite smaller strokes and crossed pockets. The white court remains large and amorphous, not a set of mutually supporting places. **No promotion over 041**; 042 still has the more intriguing branching. This localized alternative is not a new complete-map champion.
 
-**Dyson Logos lens:** Readable paired paths, stone and wall, but poor geological specificity and limited exploratory intrigue compared with his original cave maps. **Christopher Alexander lens:** More believable physical contact at the resting surface, but a weak sequence of centers and almost no mutual reinforcement between refuge, arrival court and gate. Neither artist personally judged the work. Their work is being used only as distinct interpretive lenses. The 041/042 vector source and published evaluations were re-read; their complete fine ink was not freshly rasterized in this run.
+**Dyson Logos lens:** Readable stone, masonry and access route, but thin cartographic specificity, unconvincing hatching hierarchy, and insufficient exploratory discovery. **Christopher Alexander lens:** Deleting the room is the right departure, but the cove/landing cannot form a living center when the surrounding court is leftover space. Neither artist personally judged this work.
 
-**Next design move:** STOP attaching round rooms to a passage and then hatching the resulting shape. Return to 041's already more persuasive whole-map rhythm and try removing the new room altogether. Draw the *shared threshold and widened standing/resting landing* from negative space first: one bench cut into the existing western sanctuary rock joint, not a second chamber. Decide if the place is sheltered at plain-outline size before applying any engraving. If not, diagnose and reject it. The pilot's continuing non-promotions are a serious warning of artistic stagnation.
+**Comparison quality:** Read the original 041 and 042 SVG source paths and evaluations, and independently rendered a comparison of their original structural contours. Their complete dense ink was not freshly rasterized; this limitation is explicit. Examined original Dyson Logos cave maps as visual standards.
 
-**Pilot signal:** Five actual drawings and a small ledge improvement, but no convincing rise in overall cartographic quality. Tool activity is not the goal.
+**Next artistic move:** Stop adding local pockets, ledges, or stone horns to the same court. Start with the full composition's **white-space hierarchy**: relationships of both routes, the western sanctuary face, arrival court, and rest in one simultaneous architectural drawing. Try rotating or reversing the gate orientation rather than just trimming rock noses. Demand that the floor become a compelling sequence of places before any hatching. If that does not improve, document the failure precisely.
+
+**Pilot signal:** Four drawings and a material change in spatial hypothesis, but still no convincing art improvement over 041. Persistent non-promotions are evidence against the current serial-local-studies method.
 
 ## Retained comparators
 
@@ -103,3 +105,4 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [103 | carved transverse chamber and rock-rooted forewall; still unpromoted](experiments/103-the-chamber-across-the-grain/map.svg)
 
 - [104 | shared rock-wall threshold; rejected as whole-map replacement](experiments/104-the-resting-fold-at-the-western-gate/map.svg)
+- [105 | subtractive gate-landing study; dogleg tooth and comb hatching still fail, not promoted](experiments/105-the-landing-borrowed-from-the-threshold/map.svg)
