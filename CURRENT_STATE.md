@@ -1,20 +1,22 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 101)
+Updated: 2026-12-05 (experiment 102)
 
 **Governing direction: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Seven-day pilot judges visible art and adversarial criticism, not code, strokes or commits. Hourly schedule and expiration unchanged.
 
-## Current experiment: 101 | Rest at the Blind Turn
+## Current experiment: 102 | The Refuge Behind the Rock-Rooted Screen
 
-[**Direct editable SVG**](experiments/101-rest-at-the-blind-turn/map.svg) · [Adversarial evaluation](experiments/101-rest-at-the-blind-turn/EVALUATION.md)
+[**Direct editable SVG**](experiments/102-the-refuge-behind-the-rock-rooted-screen/map.svg) · [Adversarial evaluation](experiments/102-the-refuge-behind-the-rock-rooted-screen/EVALUATION.md)
 
-**What changed:** Drew, rendered and inspected six original compositions (A–F). Rejected the parallel-bank and separate-island routes and moved the cove onto the upper path, against the western sanctuary gate. An angled rock tongue separates two western arrivals and a thin stone fin shields a side turn. The final ink consists of manually composed shorter cuts at selected roof, lip, junction and lower-bank neighborhoods.
+**What changed:** Drew and visually inspected eleven close-scale approaches and revisions, A–K. Rejected 101's upright cap-and-finger cove in favor of a side-entry refuge excavated into the east face of a crooked stone headland. A double-lined masonry screen now begins within its northern shoulder, leading into a dogleg; the resting ledge alters the rock wall rather than floating as a separate object. Edited distinct manually composed hatch fields and rendered the exact retained SVG.
 
-**What failed:** The cove still looks like a peaked cap above a finger-shaped tongue; its ledge does not convincingly create a place for rest. The court and sanctuary are too vacant. E's broader hatching formed mechanical scaffolding, so F uses shorter, sparser marks; even so the geology remains schematic. **No promotion. 041 remains the strongest complete drawing; 042 remains the branching foil.**
+**What failed:** The east-facing refuge has a clearer back but still resembles a clawed indentation, its resting ledge reads as a notch, the screen terminates too abruptly, and the eastern sanctuary gate remains a separate gesture. Hatching stays too regular and sparsely woven, especially away from the cove. We rejected the more literal oval/pentagonal ledge alternatives. **No promotion. 041 remains strongest complete map; 042 remains the branching foil.**
 
-**Dyson Logos lens:** Readable branching, weak geological specificity and ink density. **Christopher Alexander lens:** A better cove-to-gate adjacency, but still no nested sheltering center. Neither artist personally judged it. Examined original Logos cave maps and actual 041/042 vector contours; the latter's complete engraving was not freshly rendered. Compared with the exact prior rendering of 100.
+**Dyson Logos lens:** Clearer local negative space, still inferior geological engraving, mystery and floor specificity. **Christopher Alexander lens:** More credible protected back and entry turn, still lacking mutually reinforcing spatial centers, dignified rest, and an integrated sanctuary threshold. Neither artist personally judged the work. The actual 101 drawing and exact 102 candidate were freshly rendered and inspected; 041/042's original vector geometry was examined but their full engraving was not newly rendered. Referenced original Logos maps.
 
-**Next design move:** A close-scale stone-masonry-floor joint that actually shelters an off-axis resting ledge. Reject the arrangement if positive space is still unconvincing before adding ink. No engineering work.
+**Next design move:** Start with 041's complete spatial figure, not another decorative rock notch. Draw a small *transverse resting room with an offset entry* in uninked stone and masonry, making the carved ledge a genuine boundary. Reject if its positive space still reads as a claw, trough, or attached symbol. Only then invest in engravings. Keep 041 and 042 untouched and do not manufacture progress.
+
+**Pilot signal:** The continuing run of unpromoted studies is evidence of a design-method stall, not cumulative artistic improvement. No engineering work.
 
 ## Retained comparators
 
@@ -95,3 +97,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [100 | longitudinal side-entry gallery, meaningful shelter hypothesis but not promoted](experiments/100-the-gallery-entered-from-the-far-end/map.svg)
 
 - [101 | upper cove alongside the western gate; retained diagnostic, no promotion](experiments/101-rest-at-the-blind-turn/map.svg)
+
+- [102 | east-facing refuge and rock-rooted masonry screen; local diagnostic only, not promoted](experiments/102-the-refuge-behind-the-rock-rooted-screen/map.svg)
