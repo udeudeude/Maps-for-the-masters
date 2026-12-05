@@ -1,5 +1,25 @@
 # Current state
 
+Updated: 2026-12-05 (experiment 119)
+
+## Current experiment: 119 | The Hall Behind the Bent Gate
+
+[**Direct editable SVG artwork**](experiments/119-the-hall-behind-the-bent-gate/map.svg) · [Detail at drawing scale](experiments/119-the-hall-behind-the-bent-gate/detail.svg) · [Uninked drawing](experiments/119-the-hall-behind-the-bent-gate/uninked.svg) · [Rejected deeper room](experiments/119-the-hall-behind-the-bent-gate/rejected-deep-alcove.svg) · [Adversarial evaluation](experiments/119-the-hall-behind-the-bent-gate/EVALUATION.md)
+
+**What changed:** Read current state, decision 0003, and 118's evaluation. Inspected 118's actual previously rendered image and its SVG source; revisited the vector sources and evaluations of 041/042 and original Dyson cave maps. On 041's retained two routes and crooked fissure, redrew the upper western rock shoulder and sanctuary wall as a bent, staggered gate around a **larger inner hall**, with a stone-cut resting recess along its southern wall. Several uninked versions and engraved revisions were rendered and visually inspected. The current SVG is identical to the inspected exact file (Git blob `a7d77b0`). A separate enlarged detail allows close critique.
+
+**What failed:** The initial jamb crossed the stone contour. A longer roof-ink treatment was spiky and the dark rock patches too arrow-like, so they were reduced. A much deeper alcove turned into a black-edged basin and damaged the lower sanctuary partition; it was rejected. Even the retained sheltered floor remains more diagrammatic than inhabitable. The ledge looks like a miniature trough, the geology has empty expanses and partly spiky comb-like marks, and stone and masonry still meet as an abrupt line.
+
+**Dyson Logos lens:** Route choice survives and a few selective dark undercuts give better emphasis, but material richness and confident local ink craft are still insufficient. **Christopher Alexander lens:** Rest has more floor and a secondary threshold than 118's exterior wedge, but the room is not yet a strong positive center. Neither artist personally judged the work.
+
+**Verdict: no promotion. 041 remains strongest as a whole, 042 retains richer route branching.** 119 is an architectural comparison, not a better finished map. Complete 041/042 engravings were not freshly rendered in this session; original source geometry and their evaluations were consulted.
+
+**Next:** Stop extending benches and screens. Redraw a *whole 150–200-unit stone-and-masonry neighborhood* at 041's actual scale, testing an oblique geological fold as the room-forming edge. Judge its uninked room and both routes first. No engineering work.
+
+The existing seven-day pilot schedule and expiration remain unchanged.
+
+---
+
 Updated: 2026-12-05 (experiment 118)
 
 ## Current experiment: 118 | A Screen Borrowed from the Upper Gate
