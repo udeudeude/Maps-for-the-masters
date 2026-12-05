@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1020" viewBox="326 132 465 337">
+<title>105 | The Landing Borrowed from the Threshold</title>
+<desc>An original, editable pen-and-ink exploration of a sanctuary threshold as an inhabitable resting landing: not a separate cove. The rock turns against the western masonry, and the ledge is cut into the overhanging shoulder. Every line is vector artwork.</desc>
+<rect x="0" y="0" width="1000" height="640" fill="white"/>
+<defs>
+  <clipPath id="north-stone"><path d="M307 55H622V228 L602 229 595 236 584 242 571 241 565 248 560 255 550 249 548 240 555 232 551 224 541 219 535 207 517 198 510 185 497 172 481 160 451 156 436 162 412 175 395 187 379 195 356 209 335 223 307 232 Z"/></clipPath>
+  <clipPath id="central-stone"><path d="M310 295 L338 307 366 333 392 360 420 380 440 394 455 399 474 396 491 388 509 375 524 355 539 337 542 319 536 304 530 292 530 282 538 274 548 274 557 285 567 296 582 300 607 296 L614 440 576 438 550 437 518 436 494 434 474 437 450 433 431 436 418 440 401 440 386 446 367 443 349 449 329 448 309 447Z"/></clipPath>
+</defs>
+<!-- the cove was deleted; north shoulder folds into the small landing itself -->
+<g fill="none" stroke="#191919" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M326 225 Q345 216 357 208 L375 198 391 191 406 181 Q425 166 439 162 L450 157 474 160 490 164 Q506 172 515 188 L532 194 540 207 551 213 555 222 563 228 559 236 552 245 560 253 568 254 576 247 585 246 597 236 608 231" stroke-width="2.25"/>
+ <path d="M326 311L342 319 362 339 380 354 402 375 426 390 441 398 457 401 475 397 491 386 509 374 526 351 539 337 542 319 536 304 530 292 530 282 538 274 548 274 557 285 567 296 582 300 605 295" stroke-width="2.35"/>
+ <path d="M326 444l21 3 21 -6 19 1 16 -3 16 0 17 -5 18 2 14 -4 19 3 17 -3 19 5 17 -2 19 3 22 2 19 -2 17 3 15 -3" stroke-width="2.2"/>
+</g>
+<!-- the rock lip makes a guarded, dogleg vestibule, not a separate room -->
+<g fill="none" stroke="#24211e" stroke-linecap="round" stroke-linejoin="round">
+  <!-- a quarried edge is a small landing surface, excavated *into* the south shoulder -->
+  <path d="M570 292q11 -5 24 -3l8 -3" stroke-width="1.5"/>
+  <path d="M574 295q11 -2 24 -4" stroke="#706a61" stroke-width=".55"/>
+  <path d="M572 289l-2 -5 m10 6 1 -7 m12 6 3 -7" stroke="#7d766b" stroke-width=".7"/>
+  <!-- concave stone shelf cast a narrow edge shadow, not a free-standing tablet -->
+  <path d="M571 291q13 -5 25 -4" stroke="#24221e" stroke-width="1"/>
+  <!-- the north wall still bears a thin bedding scar but no circular alcove -->
+  <path d="M540 215q-3 9 0 14 l9 7" stroke="#55524b" stroke-width=".9"/>
+  <path d="M546 226l11 4" stroke="#66615a" stroke-width=".75"/>
+  <!-- return lines within the southern nose, geological bedding not a room boundary -->
+  <path d="M533 285q-7 8 -1 18l7 11" stroke="#615b51" stroke-width=".7"/>
+  <path d="M539 278l7 -8 9 5" stroke="#24231f" stroke-width="1"/>
+  <path d="M537 290l8 9 m-2 -17 12 9" stroke="#4e4b43" stroke-width=".75"/>
+</g>
+<!-- sanctuary wall: two thicknesses and interruptions, root buried in north rock -->
+<g fill="none" stroke="#1b1b1a" stroke-linecap="square" stroke-linejoin="miter">
+ <path d="M614 154L614 223 603 233 601 246" stroke-width="3.15"/>
+ <path d="M601 276l8 10 8 11 0 64 -8 18 -1 50" stroke-width="3.15"/>
+ <path d="M608 482l7 12 0 51 16 10" stroke-width="3.15"/>
+ <path d="M624 158L623 221 612 235 612 248" stroke="#80796e" stroke-width="1.2"/>
+ <path d="M611 276l8 11 8 10 0 65 -8 20 -1 44" stroke="#77746d" stroke-width="1.35"/>
+ <path d="M602 245l10 0 9 -5 m-20 36 11 0 9 4" stroke-width="1.85"/>
+ <path d="M604 250l13 -1 m-14 20 13 0" stroke="#5a534a" stroke-width="1"/>
+ <path d="M615 176l9 0 m-10 20 9 0 m-9 20 9 2 M619 310l8 0 m-9 25 9 0 m-9 25 9 0 m-18 40 10 3" stroke="#59544a" stroke-width=".8"/>
+ <path d="M619 154L633 142 746 142 766 154 783 154 M621 311L693 311 706 299 748 299" stroke-width="3.15"/>
+ <path d="M620 429L682 429 692 440 692 467 M682 466L692 465" stroke-width="2.6"/>
+ <path d="M747 142L747 202 M747 226L747 270 741 280" stroke-width="3.0"/>
+ <path d="M749 299l34 0" stroke-width="3.15"/>
+</g>
+<!-- inner wall masonry joints subordinate to the rock -->
+<g fill="none" stroke="#777369" stroke-linecap="round" stroke-width=".8">
+ <path d="M641 144l2 13 M673 142l-2 13 M715 142l3 14 M650 310l3 -12 M681 311l-2 -9 M660 430l-4 10 M687 437l-6 8"/>
+ <path d="M622 336l9 2 M622 352l8 -2 M621 395l9 -3 M620 417l8 0"/>
+</g>
+<!-- Cut marks are edited as small connected fields: darker at the shoulder and at the gate, quieter elsewhere. -->
+<g clip-path="url(#north-stone)" fill="none" stroke="#24221e" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke-width=".75"><path d="M349 213l-4 -7 m9 3 -3 -9 m8 6 -2 -8 m9 4 0 -9 m7 5 2 -8 m8 0 3 -9 m7 2 4 -9 m7 2 5 -8 m7 1 7 -9 m8 -1 6 -7"/>
+ <path d="M433 166l-3 -9 m7 7 -2 -10 m6 8 0 -11 m7 5 2 -10 m8 12 3 -9 m8 10 5 -11 m8 13 5 -8 m9 11 7 -10 m8 14 8 -11"/>
+ <path d="M514 189l8 -9 m-2 13 9 -10 m-5 14 9 -9 m-4 13 9 -8 m-5 13 10 -7 m-5 14 9 -6 m-6 13 10 -7 m-6 15 10 -7 m-7 15 11 -7 m-7 14 11 -8"/>
+ <path d="M568 251l9 -7 m-8 12 10 -7 m-10 14 11 -9 m-8 16 9 -9"/></g>
+ <g stroke-width=".65"><path d="M358 196l8 4 m-3 -11 8 5 m-3 -11 8 5 m-2 -12 8 4 m-2 -11 9 3 m-3 -11 8 4 m-2 -12 8 3"/>
+ <path d="M447 147l9 3 m-7 -9 10 3 m-7 -11 12 4 m-8 -11 11 5 m-8 -12 12 4 m-8 -10 11 3"/>
+ <path d="M514 176l10 4 m-5 -11 11 4 m-6 -12 10 4 m-4 -13 12 4 m-5 -10 13 4"/>
+ <path d="M547 214l8 4 m-2 -10 9 3 m-3 -10 9 2 m-3 -9 8 3 m-4 -9 11 4"/></g>
+ <g stroke="#655e53" stroke-width=".55"><path d="M361 198l-4 6 m11 -9 -5 7 m13 -10 -5 7 m14 -10 -5 7 m18 -16 -4 6 m15 -13 -4 8"/>
+ <path d="M474 163l-6 5 m15 -3 -5 7 m14 -3 -6 8 m13 -5 -6 10 m17 -5 -6 8"/>
+ <path d="M538 212l-5 7 m12 -4 -6 7 m13 -5 -7 8 m17 -10 -7 9 m17 -7 -8 10"/></g>
+ <g stroke="#25231f" stroke-width="1.05"><path d="M400 167l7 -10 7 2 6 -10 m57 -7 7 -8 0 -11 10 -8 M565 188l10 -6 7 -12 10 -2"/>
+ <path d="M520 187l7 -6 5 8 m41 16 8 -5 7 -10 5 2"/></g>
+ <path d="M534 199q13 5 17 17l6 8 -9 -6 -7 -11 -9 -3Z" fill="#292824" stroke="none"/>
+</g>
+<g clip-path="url(#central-stone)" fill="none" stroke="#282621" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke-width=".85"><path d="M344 326l-8 9 m15 -5 -7 9 m16 -3 -7 8 m17 -3 -8 9 m17 -4 -8 9 m18 -3 -8 10 m19 -4 -8 11 m19 -4 -8 11 m18 -4 -8 10"/>
+ <path d="M411 383l-7 12 m16 -8 -6 13 m16 -8 -5 13 m18 -6 -5 12 m17 -13 1 11 m9 -13 3 12 m8 -14 5 10 m7 -14 6 10"/>
+ <path d="M510 372l7 9 m-2 -15 8 8 m-1 -16 9 7 m-3 -17 8 7 m-1 -16 8 8 m-2 -16 9 8"/>
+ <path d="M533 290l-9 7 m12 -5 -9 8 m12 -3 -10 8 m13 -1 -9 9 m17 -5 -11 10 m16 -8 -8 11 m17 -10 -7 10"/>
+ <path d="M565 302l-4 9 m10 -8 -4 10 m10 -10 -3 10 m12 -10 -4 10 m12 -10 -4 11"/></g>
+ <g stroke-width=".64"><path d="M349 338l8 4 m-1 -11 8 5 m0 -10 8 5 m-1 -9 8 5 m-1 -8 7 3"/>
+ <path d="M396 401l11 5 m-3 -12 10 6 m-2 -13 11 6 m-3 -13 11 6 m-4 -13 10 6"/>
+ <path d="M463 417l-8 7 m16 -9 -7 8 m17 -11 -6 9 m17 -15 -6 9 m15 -13 -6 10"/>
+ <path d="M537 320l8 -7 m-6 17 9 -8 m-5 17 9 -8 m-6 18 10 -8 m-7 17 10 -8"/>
+ </g>
+ <g stroke="#292724" stroke-width="1.05"><path d="M369 355l-5 8 -9 1 m32 17 5 9 9 0 M469 396l-6 8 4 9 m49 -47 8 -3 4 -9"/>
+ <path d="M542 302l7 5 0 10 m30 -10 6 7 -4 8"/></g>
+ <path d="M536 295l9 11 -9 -5Z" fill="#272522" stroke="none"/>
+</g>
+<!-- Dense pocket engraving: finite little cuts, crossed locally at the stone's dark joints. -->
+<g clip-path="url(#north-stone)" fill="none" stroke-linecap="round">
+ <g stroke="#201f1c" stroke-width=".82"><path d="M385 184l5 -7 m-2 10 6 -8 m-1 12 7 -8 m-2 13 6 -7 m-1 11 5 -7 m-3 11 7 -8"/><path d="M456 143l4 -7 m-1 10 5 -8 m-1 11 6 -9 m-1 12 6 -8 m-1 12 6 -8 m-1 13 6 -9"/><path d="M529 185l4 -7 m0 12 5 -9 m0 13 5 -8 m0 13 6 -9 m-1 14 5 -8 m1 13 6 -8"/><path d="M566 203l6 -6 m-3 11 6 -6 m-2 12 7 -7 m-3 12 7 -7 m-2 12 7 -8 m-2 13 7 -8"/></g>
+ <g stroke="#2a2825" stroke-width=".7"><path d="M389 177l7 4 m-5 2 8 5 m-5 0 8 5 m-5 -1 8 5 m-6 -1 8 4"/><path d="M460 137l7 4 m-5 2 8 5 m-5 1 8 5 m-5 -1 7 4 m-4 -1 7 4"/><path d="M530 181l9 5 m-7 -1 9 5 m-6 -1 9 6 m-6 -1 8 5 m-5 -1 7 5"/><path d="M569 199l8 6 m-5 -2 9 5 m-5 -1 9 6 m-6 -1 8 5 m-6 -1 9 6"/></g>
+ <g stroke="#605b53" stroke-width=".47"><path d="M391 179l-1 8 m8 -6 -2 8 m9 -8 -3 9 m7 -5 -4 9"/><path d="M463 138l-2 8 m10 -6 -4 9 m11 -6 -4 9 m10 -4 -4 9"/><path d="M536 185l-3 8 m10 -5 -3 8 m10 -7 -4 10 m10 -6 -4 10"/><path d="M577 202l-3 8 m10 -5 -4 8 m10 -6 -4 9 m9 -8 -3 9"/></g>
+</g>
+<g clip-path="url(#central-stone)" fill="none" stroke-linecap="round">
+ <g stroke="#22211e" stroke-width=".78"><path d="M380 388l-4 8 m9 -5 -4 9 m9 -5 -5 10 m10 -5 -4 9 m10 -4 -4 10 m9 -5 -4 9"/><path d="M474 409l6 -7 m-3 11 7 -8 m-4 12 7 -8 m-3 12 7 -8 m-4 12 7 -8"/><path d="M523 330l6 -6 m-3 10 7 -7 m-3 10 7 -8 m-3 11 7 -8 m-3 10 7 -9"/><path d="M580 314l6 -8 m-3 12 7 -9 m-3 12 8 -9 m-3 12 8 -9 m-3 12 8 -9"/></g>
+ <g stroke="#2b2925" stroke-width=".7"><path d="M376 397l8 4 m-6 0 9 5 m-6 -1 10 5 m-5 -1 9 5 m-5 -1 8 5"/><path d="M479 403l8 6 m-5 -1 9 6 m-5 -1 9 5 m-5 -1 9 5"/><path d="M525 324l9 6 m-7 -2 9 7 m-7 -3 10 6 m-7 -2 11 6"/><path d="M582 308l9 5 m-6 -1 9 6 m-6 -1 9 6 m-6 -1 9 6"/></g>
+</g>
+
+<!-- floor is deliberately mostly quiet: enough residue for occupation but not debris confetti -->
+<g fill="none" stroke="#928a80" stroke-width=".75" stroke-linecap="round">
+ <path d="M512 278l9 2 m-10 9 3 -4 M539 289l5 -3 M586 320l9 3 M573 352l5 -1 M650 276l10 -3 M680 371l8 -2 M728 348l9 1"/>
+</g>
+</svg>
