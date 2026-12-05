@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="784" viewBox="0 183 1000 490">
+<title>116 | The Quarry Niche and Two Arrivals</title><desc>Hand-composed editable cartographic study of a bent arrival: rock nose, inward-facing resting shelf, southern opposing shoulder and a western sanctuary gate.</desc>
+<rect width="1100" height="720" fill="white"/>
+<defs><clipPath id="north-rock"><path d="M -10 238 C 51 239 77 229 127 229 Q159 220 186 228 L232 231 Q262 228 289 241 L313 250 Q341 251 355 271 Q377 292 395 313 L416 352 Q433 373 452 381 Q473 383 484 365 L492 341 483 320 Q495 289 525 271 L550 250 582 235 615 229 Q640 227 658 235 L683 242 713 264 Q736 284 739 309 L729 332 711 359 715 375 735 390 759 389 L1110 -10 H-10 Z"/></clipPath><clipPath id="south-rock"><path d="M -10 628 Q76 623 130 605 L194 592 Q244 598 280 585 L323 572 Q354 570 376 552 L416 539 Q439 526 465 518 L492 495 Q520 473 543 456 L564 455 Q588 440 608 447 L630 453 Q648 466 647 482 L660 501 Q680 525 712 536 L744 549 Q775 551 804 560 L853 578 1110 592 L1110 730 H-10 Z"/></clipPath><clipPath id="middle-rock"><path d="M -10 356 Q69 349 124 351 L179 344 Q222 345 258 352 L305 366 Q335 375 358 385 L400 399 Q429 413 453 423 L448 434 Q420 446 389 450 L347 458 Q310 466 272 478 L231 489 Q194 501 164 495 L-10 501 Z"/></clipPath></defs>
+<g fill="none" stroke="#1b1a19" stroke-linejoin="round" stroke-linecap="round">
+<path id="middle-rock-boundary" d="M -10 356 Q69 349 124 351 L179 344 Q222 345 258 352 L305 366 Q335 375 358 385 L400 399 Q429 413 453 423 L448 434 Q420 446 389 450 L347 458 Q310 466 272 478 L231 489 Q194 501 164 495 L-10 501 Z" stroke-width="2.8"/>
+<path id="north" d="M -10 238 C 51 239 77 229 127 229 Q159 220 186 228 L232 231 Q262 228 289 241 L313 250 Q341 251 355 271 Q377 292 395 313 L416 352 Q433 373 452 381 Q473 383 484 365 L492 341 483 320 Q495 289 525 271 L550 250 582 235 615 229 Q640 227 658 235 L683 242 713 264 Q736 284 739 309 L729 332 711 359 715 375 735 390 759 389" stroke-width="3.25"/>
+<path id="south" d="M -10 628 Q76 623 130 605 L194 592 Q244 598 280 585 L323 572 Q354 570 376 552 L416 539 Q439 526 465 518 L492 495 Q520 473 543 456 L564 455 Q588 440 608 447 L630 453 Q648 466 647 482 L660 501 Q680 525 712 536 L744 549 Q775 551 804 560 L853 578 1110 592" stroke-width="3.3"/>
+<path id="west-wall-upper" d="M 759 389 Q786 384 807 363 L815 341 804 311 815 281 848 257 878 244 903 258 L1108 258" stroke-width="3.0"/>
+<path id="west-wall-lower" d="M 803 559 Q801 529 798 512 L806 482 813 463 814 450" stroke-width="3.3"/>
+<path id="north-masonry" d="M 877 245 L898 226 1094 226" stroke-width="4"/>
+<path id="south-masonry" d="M 841 579 L868 606 1095 606" stroke-width="4"/>
+</g>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M30 248 Q95 240 151 249 L201 256" stroke="#69655e" stroke-width="1.15"/>
+<path d="M220 239 Q275 251 311 268" stroke="#69655e" stroke-width="1.15"/>
+<path d="M323 279 Q355 290 370 314 L383 344" stroke="#76716a" stroke-width="1.05"/>
+<path d="M387 335 Q397 358 421 380" stroke="#79756e" stroke-width="1.2"/>
+<path d="M721 437 Q755 440 784 429" stroke="#817a72" stroke-width="1.05"/>
+<path d="M24 604 Q106 595 159 582" stroke="#79756e" stroke-width="0.95"/>
+<path d="M230 581 L271 571 Q298 572 315 557" stroke="#8b867e" stroke-width="1.1"/>
+<path d="M364 535 Q389 517 430 511" stroke="#77716a" stroke-width="1.0"/>
+<path d="M479 483 L502 459 Q525 443 548 438" stroke="#746f68" stroke-width="1.2"/>
+<path d="M602 435 Q627 437 647 450" stroke="#736d67" stroke-width="1.0"/>
+<path d="M665 480 Q678 508 713 518" stroke="#756f68" stroke-width="1.15"/>
+<path d="M756 565 L797 579" stroke="#8a847c" stroke-width="1.15"/>
+<path d="M80 366 L163 362 Q229 358 297 382 L348 404 M115 479 L177 476 244 470 Q326 448 382 435" stroke="#827c73" stroke-width="1.0"/>
+</g>
+<path id="resting-shelf" d="M552 249 L555 288 596 301 650 300 706 288 714 265" fill="white" stroke="#292724" stroke-width="2" stroke-linejoin="round"/>
+<path d="M562 273 L603 281 653 281 704 276 M560 291 L598 305 650 305 702 294" stroke="#89847c" stroke-width="1" fill="none"/>
+<path d="M550 251 l-5 22 12 17 M713 267 l8 15 -11 15" fill="none" stroke="#847e76" stroke-width=".9"/>
+<g id="stone-steps" stroke="#4a4640" fill="none" stroke-width="1.4"><path d="M688 359 l14 7 M701 378 l19 5 M711 391 l21 7"/></g>
+<g id="masonry-interior" fill="none" stroke="#242321" stroke-width="2.3">
+<path d="M 881 254 L905 240 1093 240"/>
+<path d="M 851 586 L873 595 1091 595"/>
+<path d="M 906 258 L906 343"/>
+<path d="M 908 369 L908 408"/>
+<path d="M 908 446 L908 483"/>
+<path d="M 908 521 L908 604"/>
+<path d="M 923 350 L1006 350"/>
+<path d="M 1044 352 L1096 352"/>
+<path d="M 927 514 L997 514"/>
+<path d="M 1039 514 L1099 514"/>
+</g>
+<g fill="none" stroke="#838079" stroke-width="1"><path d="M875 277 l-8 11"/><path d="M880 307 l-7 10"/><path d="M880 351 l-8 8"/><path d="M846 567 l9 -7"/><path d="M854 585 l9 -7"/><path d="M940 227 l-3 15"/><path d="M1010 226 l2 14"/><path d="M961 606 l3 -14"/></g>
+<g id="threshold-details" stroke="#4b4944" fill="none" stroke-width="1.15"><path d="M 790 434 L808 435 M797 444 L815 446 M796 449 L812 451"/></g>
+<g id="floor-events" fill="none" stroke="#68645f" stroke-width="1.2"><path d="M278 420 l21 -3 9 8 -6 7 -19 -3 Z M283 425 l15 -2"/><path d="M368 449 l24 -6 9 9 -10 6 -19 -2 Z"/><path d="M757 487 l13 -6 11 6 -6 9 -14 -1 Z"/><path d="M440 445 l12 -2 6 5"/><path d="M325 474 l14 -5 18 2"/><path d="M707 471 l16 -5"/></g>
+</svg>
