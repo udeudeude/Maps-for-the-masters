@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="960" viewBox="0 0 1000 640">
+<title>106 | The Crossing Before the Bent Gate</title>
+<desc>An original editable pen-and-ink whole-map trial: separate upper and lower approaches, a white diagonal crossing between rock masses, a side resting fold contiguous with a turned western sanctuary wall, and two unequal entrance thresholds. Original manually drawn paths and local ink fields.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g fill="none" stroke="#191714" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4">
+<!-- north roof: a high breathing chamber and lower knuckled roof above the blind landing -->
+<path d="M32 147L53 150 73 144 95 151 119 142 145 144 169 136 190 141 214 134 242 138 269 132 301 137 326 129 348 138 368 136 390 145 405 156 428 160 447 173 462 181 478 195 492 194 502 185 513 170 525 156 537 152 553 156 564 170 566 187 557 206 560 224 573 233 590 228 601 210 615 206 628 213 637 226 635 245 623 264 615 272 623 286 640 293 652 288 669 267 691 257"/>
+<!-- west middle stone: a sloping spur with a canted blind end -->
+<path d="M32 263 Q57 260 78 268 L98 263 121 271 143 264 169 269 191 259 211 260 231 251 253 256 270 249 296 255 315 266 329 277 335 290 348 303 350 317 357 331 351 343 341 355 334 374 315 388 301 399 281 411 262 422 246 423 222 421 207 414 182 420 164 416 142 419 119 409 98 415 76 408 55 415 32 411"/>
+<!-- facing mass: recessed bite, then widening rock wedge separating the two gates -->
+<path d="M422 296L440 286 459 282 476 291 488 304 503 304 511 292 515 276 524 264 540 263 551 275 558 294 570 300 581 300 597 309 609 324 608 342 601 359 599 375 611 387 628 393 648 390 669 375 682 372 L681 413 669 416 653 424 640 440 621 451 603 466 580 476 564 487 539 497 517 502 494 494 475 487 457 474 440 455 431 438 420 426 411 408 400 389 391 370 396 356 397 343 393 327 400 313 410 305Z"/>
+<!-- bottom shore of lower route: three changing scales of passage -->
+<path d="M32 534 Q58 529 80 534 L105 530 126 536 148 529 170 533 190 529 213 533 235 527 255 535 279 533 300 538 323 535 337 544 354 547 374 554 394 548 416 553 436 556 457 565 481 570 508 567 530 560 551 549 573 536 592 526 614 515 627 503 642 495 660 491 684 482"/>
+<!-- short differential offshoot from the north into a visually protected ledge, not an oval room -->
+<path d="M643 279Q653 274 668 268" stroke-width="1.5"/>
+</g>
+<!-- sanctuary grown around two rock-facing routes, not a flat facade -->
+<g fill="none" stroke="#191714" stroke-linejoin="miter" stroke-linecap="square" stroke-width="3">
+ <path d="M672 192L690 211 701 234 691 257 695 283"/>
+ <path d="M709 315L724 335 725 349 712 368 718 383 734 398"/>
+ <path d="M751 425L748 445 761 463 754 487 772 508"/>
+ <path d="M679 189L750 153 897 153 929 168 963 167 963 281"/>
+ <path d="M772 508L835 536 936 540 966 521 965 464"/>
+ <path d="M963 281L963 320 M963 356L965 464"/>
+ <!-- chambers: modest northern range, a central gathering and southern gallery -->
+ <path d="M749 154L743 225 765 246 815 246 M842 246L884 241 896 218"/>
+ <path d="M763 246L761 281 778 297 831 297 852 284"/>
+ <path d="M736 399L782 387 805 399 879 393 921 405 930 440"/>
+ <path d="M835 536L838 480 830 459 M834 436L835 398"/>
+ <path d="M907 270Q926 283 930 307L912 336"/>
+</g>
+<!-- A thick low return shares the shoulder's substance; its opening faces away from the west approach -->
+<g fill="none" stroke="#24211e" stroke-linecap="round" stroke-linejoin="round">
+<path d="M640 293q4 10 13 14l12 8 8 1" stroke-width="2.0"/>
+<path d="M642 298q5 10 12 13l11 7" stroke="#767066" stroke-width=".75"/>
+<path d="M650 304l-3 9 M659 309l-2 10" stroke-width=".65"/>
+</g>
+<!-- stone resting shelf and distinct small doorstep, aligned with actual bedrock -->
+<g fill="none" stroke="#5d554a" stroke-linejoin="round" stroke-linecap="round">
+<path d="M643 281Q658 270 678 271" stroke-width="1.3"/>
+<path d="M648 288Q661 280 678 280" stroke-width=".85"/>
+<path d="M651 287L649 294 M670 277L676 285" stroke-width=".65"/>
+<path d="M696 290L707 296 M698 298L708 304" stroke-width="1.1"/>
+<path d="M739 408l12 10 M741 419l10 9" stroke-width="1.1"/>
+</g>
+<defs>
+<clipPath id="north-ink"><path d="M0 0H685L669 263 656 280 639 289 623 285 615 272 623 264 635 245 637 226 628 213 615 206 601 210 590 228 573 233 560 224 557 206 566 187 564 170 553 156 537 152 525 156 513 170 502 185 492 194 478 195 462 181 447 173 428 160 405 156 390 145 368 136 348 138 326 129 301 137 269 132 242 138 214 134 190 141 169 136 145 144 119 142 95 151 73 144 53 150 32 147H0Z"/></clipPath>
+<clipPath id="west-ink"><path d="M0 263L32 263 55 261 78 268 98 263 121 271 143 264 169 269 191 259 211 260 231 251 253 256 270 249 296 255 315 266 329 277 335 290 348 303 350 317 357 331 351 343 341 355 334 374 315 388 301 399 281 411 262 422 246 423 222 421 207 414 182 420 164 416 142 419 119 409 98 415 76 408 55 415 32 411H0Z"/></clipPath>
+<clipPath id="island-ink"><path d="M422 296L440 286 459 282 476 291 488 304 503 304 511 292 515 276 524 264 540 263 551 275 558 294 570 300 581 300 597 309 609 324 608 342 601 359 599 375 611 387 628 393 648 390 669 375 682 372 681 413 669 416 653 424 640 440 621 451 603 466 580 476 564 487 539 497 517 502 494 494 475 487 457 474 440 455 431 438 420 426 411 408 400 389 391 370 396 356 397 343 393 327 400 313 410 305Z"/></clipPath>
+<clipPath id="south-ink"><path d="M0 640V534L32 534 58 529 80 534 105 530 126 536 148 529 170 533 190 529 213 533 235 527 255 535 279 533 300 538 323 535 337 544 354 547 374 554 394 548 416 553 436 556 457 565 481 570 508 567 530 560 551 549 573 536 592 526 614 515 627 503 642 495 660 491 684 482 700 476 720 476V640Z"/></clipPath>
+</defs>
+<!-- ink: intimate groups organized by fault, cleavage and black undercut, not a continuous stamp -->
+<g clip-path="url(#north-ink)" fill="none" stroke="#22201d" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke-width=".86">
+ <path d="M87 145l-7 -17 m14 21 -4 -17 m13 14 -2 -16 m12 15 1 -14 m11 15 5 -14 m9 10 7 -13 m12 11 9 -13 m12 11 8 -12 m15 10 8 -11"/>
+ <path d="M225 137l-3 -18 m11 17 0 -20 m12 19 5 -19 m11 19 8 -19 m8 18 12 -16 m8 17 14 -15 m10 17 15 -15"/>
+ <path d="M380 145l-2 -16 m12 18 2 -17 m8 23 8 -21 m0 26 11 -17 m1 22 15 -14 m0 24 17 -13 m2 28 18 -10 m-2 25 14 -7"/>
+ <path d="M522 165l-13 -12 m19 9 -7 -17 m15 9 0 -14 m11 15 7 -14 m1 16 12 -15 m-8 32 17 -12 m-15 31 17 -8 m-14 22 17 -7"/>
+ <path d="M604 218l-4 -13 m14 10 0 -15 m10 17 7 -15 m-6 29 15 -8 m-15 19 15 -4 m-21 17 14 4 m-21 8 16 7 m-21 -2 10 9"/>
+ </g>
+ <g stroke="#5c554c" stroke-width=".64">
+ <path d="M85 133l18 7 8 -3 m13 -9 14 10 9 -4 m7 -9 17 7 11 -4 m28 -4 12 7 15 -4 m11 -11 17 10 17 -2 m-3 -16 19 10 10 -6"/>
+ <path d="M377 131l12 7 m7 -13 16 8 m2 -17 16 11 m-6 -15 16 9 m-1 -14 12 10 m-1 -13 11 8"/>
+ <path d="M521 140l14 10 m-3 -18 14 11 m-4 -17 13 11 m-5 -15 12 10 m-3 43 12 9 m-11 2 12 11 m-10 4 11 9"/>
+ <path d="M609 198l12 9 m-5 -15 11 9 m-1 -16 10 10 m-4 -16 11 8 m-15 43 12 8 m-16 5 11 8 m-18 8 13 5"/>
+ </g>
+ <g stroke-width="1.2"><path d="M177 119l8 -13 8 2 6 -9 m80 19 10 -10 7 4 12 -11 m116 33 5 -14 11 -4 7 8 M533 154l5 -12 9 1 M601 228l8 -8 7 4"/></g>
+ <g stroke-width=".67"><path d="M404 150l-8 10 m15 -7 -7 11 m16 -6 -7 12 m15 -7 -9 13 m15 -6 -9 13 m17 -6 -8 11 m17 -7 -6 10"/>
+ <path d="M562 203l-9 7 m14 -5 -9 8 m14 -3 -9 9 m15 -4 -8 9 m15 -4 -7 8"/></g>
+</g>
+<g clip-path="url(#west-ink)" fill="none" stroke="#23211f" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke-width=".84">
+ <path d="M86 268l3 18 m7 -22 7 20 m5 -17 10 18 m8 -19 12 18 m8 -17 13 18 m9 -18 15 18"/>
+ <path d="M217 261l3 16 m8 -20 7 18 m8 -17 11 18 m10 -20 13 16 m8 -18 12 13 m9 -12 15 11"/>
+ <path d="M316 270l-6 16 m16 -10 -7 16 m15 -7 -11 16 m17 -9 -10 17 m17 -5 -12 16 m19 -3 -13 15 m18 -7 -17 12"/>
+ <path d="M348 345l13 9 m-21 4 14 11 m-23 -2 12 12 m-25 -2 10 15 m-25 -4 8 14 m-22 -6 7 16"/>
+ <path d="M80 410l-5 -17 m17 17 -3 -19 m17 18 4 -19 m13 20 7 -18 m12 17 10 -18 m11 20 14 -17 m13 14 17 -13"/>
+ <path d="M236 421l-4 -17 m15 19 0 -22 m13 20 6 -20 m9 18 10 -18 m10 15 14 -19 m-1 14 16 -17"/>
+ </g>
+ <g stroke="#6a6258" stroke-width=".56">
+ <path d="M75 280l18 -6 12 3 m1 10 15 -8 15 4 m-8 12 19 -7 14 6 m5 -1 18 -8 13 4 m-1 12 16 -10 12 4"/>
+ <path d="M257 286l16 -8 13 7 m-1 11 18 -11 11 5 m-3 15 14 -12 m-3 20 19 -11"/>
+ <path d="M320 370l16 -9 m-18 21 13 -5 m-21 17 14 -6 m-21 18 16 -6"/>
+ <path d="M183 403l10 11 m5 -18 12 12 m6 -18 14 11 m3 -17 14 11 m2 -17 16 11"/>
+ </g>
+ <g stroke-width="1.1"><path d="M201 284l8 -12 10 0 4 -8 m65 41 10 -12 9 2 m3 75 11 -1 7 -11 m-145 45 10 -9 12 4"/></g>
+</g>
+<g clip-path="url(#island-ink)" fill="none" stroke="#252320" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke-width=".86">
+ <path d="M433 292l5 -18 m8 13 9 -19 m7 15 12 -17 m3 22 12 -17 m-2 28 11 -18 m8 26 10 -15"/>
+ <path d="M523 265l-4 -18 m13 15 -1 -22 m11 22 6 -20 m2 25 10 -15 m-1 34 14 -14 m-5 27 16 -12 m-5 26 15 -12"/>
+ <path d="M606 312l9 -12 m-4 22 14 -14 m-12 24 16 -11 m-19 24 16 -8 m-18 21 20 -7 m-18 21 20 -7 m-15 24 21 -2"/>
+ <path d="M405 355l-17 -8 m16 18 -18 -4 m17 16 -17 1 m20 13 -18 6 m25 8 -17 9 m27 5 -18 12 m27 4 -16 13"/>
+ <path d="M469 478l-8 15 m20 -8 -2 19 m16 -10 4 22 m12 -17 8 20 m15 -20 14 19 m8 -23 17 13 m7 -24 18 8"/>
+ <path d="M634 425l6 18 m-17 -10 4 20 m-18 -10 0 20 m-19 -11 -5 19 m-19 -12 -8 20 m-16 -11 -13 18"/>
+ </g>
+ <g stroke="#6e675d" stroke-width=".61">
+ <path d="M429 314l13 -8 m-8 17 16 -10 m-8 21 17 -12 m-7 25 18 -12 m-5 27 19 -14"/>
+ <path d="M519 283l13 -10 14 6 m-16 10 15 -12 14 8 m-8 7 15 -11 m-10 24 17 -8 m-5 18 18 -7"/>
+ <path d="M622 347l17 -7 m-16 18 18 -5 m-15 18 18 -2 m-10 17 18 3 m-9 14 17 6"/>
+ <path d="M419 403l16 -9 m-13 22 18 -11 m-11 23 18 -8 m-7 20 17 -7"/>
+ <path d="M467 463l17 -11 m-11 21 19 -10 m-6 20 19 -10 m4 19 20 -8 m1 14 19 -6"/>
+ <path d="M554 450l12 -15 m0 18 14 -16 m0 16 15 -15 m-1 16 16 -13"/>
+ </g>
+ <g stroke-width="1.3"><path d="M468 305l8 8 9 -3 4 10 m69 -25 12 6 3 12 M600 380l11 5 6 11 m-167 57 7 12 12 2 m73 25 12 -11 12 5"/></g>
+</g>
+<g clip-path="url(#south-ink)" fill="none" stroke="#262320" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke-width=".88">
+ <path d="M92 534l-5 18 m17 -20 -2 21 m14 -18 1 21 m14 -23 5 20 m13 -22 9 20 m11 -19 13 18 m13 -17 14 14"/>
+ <path d="M270 535l-5 20 m16 -19 1 19 m14 -19 6 22 m9 -21 10 20 m9 -14 16 18 m11 -11 18 13"/>
+ <path d="M452 565l-9 19 m19 -18 -5 19 m16 -17 0 23 m14 -22 5 21 m14 -22 11 18 m10 -23 15 15 m9 -24 17 10"/>
+ <path d="M577 540l10 17 m-5 -22 13 16 m-5 -23 15 12 m-3 -22 16 10 m-3 -24 18 8"/>
+ </g>
+ <g stroke="#6f685e" stroke-width=".58"><path d="M112 548l19 8 m-15 6 22 6 m-3 8 20 8 m-13 -31 20 6 m2 -15 19 9"/><path d="M285 557l18 10 m-12 4 20 11 m-11 -27 21 10 m-6 -18 20 8"/><path d="M468 586l16 10 m-8 -20 17 11 m-5 -19 18 9 m-5 -19 18 10 m-5 -20 17 10"/><path d="M584 557l17 11 m-6 -20 19 10 m-4 -19 19 10"/></g>
+ <path d="M213 546l11 12 10 -3 7 13 m160 3 11 13 11 -2 8 12 m170 -46 11 10 8 -3" stroke-width="1.15"/>
+</g>
+<!-- Worked stone: the resting place is a broad surface with its back behind the exposed stone nose. -->
+<g fill="none" stroke="#4e4841" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M648 289Q661 279 676 278L684 280 M651 295Q667 287 683 289" stroke-width="1.28"/>
+ <path d="M649 287l-3 -7 m15 3 1 -8 M657 292l-1 7 m23 -11 3 7" stroke-width=".68"/>
+ <path d="M673 273l11 -8 m-7 14 10 -5" stroke-width=".72"/>
+</g>
+<!-- masonry drawn with local thickness and construction, never heavy contour everywhere -->
+<g fill="none" stroke="#6c655b" stroke-width=".9" stroke-linecap="round">
+ <path d="M681 196L697 214 708 234 699 257 703 281 M714 316L729 335 730 351 717 370 723 382 738 393"/>
+ <path d="M756 426L755 445 769 461 762 486 780 506"/>
+ <path d="M750 157L753 225 771 240 M776 300L831 303 M788 389L807 404 M831 532L843 481"/>
+ <path d="M683 216l10 -5 m-2 27 13 -3 m-5 18 -10 -4 M727 341l-10 -3 m-2 40 12 1 M755 443l-10 1 m19 27 -12 1 m18 28 -9 4"/>
+ <path d="M773 156l1 13 m38 -16 -1 14 m48 -15 -2 13 m72 14 -8 12 M966 204l-11 1 m10 38 -10 0 M965 478l-13 0 m-18 58 -6 -15 m-64 15 -1 -14 M792 511l10 -12"/>
+</g>
+<!-- courts and halls have inhabitable specificity, quieter than enclosing geology -->
+<g fill="none" stroke="#6c655b" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M788 322l13 -7 13 4 6 12 -8 12 -14 3 -12 -12Z M794 326l9 -5 9 4 3 7 -5 7 -11 1 -7 -8Z" stroke-width="1.15"/>
+ <path d="M875 301l24 0 6 13 -6 8 -24 0 -6 -11Z M878 306h19l2 7 -4 4h-17Z" stroke-width="1.3"/>
+ <path d="M877 433l27 -1 0 9 -26 0Z M903 435l6 7 m-33 -5 -5 6" stroke-width="1.0"/>
+ <path d="M853 190l22 0 0 12 -22 0Z M860 189l0 13 m7 -13v13" stroke-width=".9"/>
+ <path d="M757 362l-7 7 m13 -1 -7 9 m13 -3 -8 10" stroke-width="1.1"/>
+ <path d="M866 475l21 -7 11 8 -2 12 -22 6 -11 -7Z" stroke-width="1.0"/>
+ <path d="M873 475l11 -3 m-10 13 15 -4 M834 235h-8l-5 -8 M844 233h7l4 -7" stroke-width=".8"/>
+</g>
+<!-- The fissure earns its existence: stepping stones and water trace, not a decorative river. -->
+<g fill="none" stroke="#857f75" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M366 352l10 -3 4 5 -8 4Z M378 369l11 -4 4 7 -10 3Z M361 391l13 -5 4 7 -13 5Z" stroke-width=".85"/>
+ <path d="M351 337q7 12 7 19t-5 16 M363 379q-5 10 -1 15" stroke-width=".6" stroke-dasharray="3 4"/>
+ <path d="M165 215l9 -2 3 1 m80 -17 8 2 M465 229l7 -3 m-3 12 11 -3 M582 346l9 2 M681 347l8 -5 M616 482l7 -2 M735 464l6 3" stroke-width=".75"/>
+</g>
+
+<!-- High-intensity fault pockets: marks cross as particular splintering, with open white veins between clusters. -->
+<g clip-path="url(#west-ink)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke="#26231f" stroke-width=".82">
+ <path d="M307 280l14 9 m-9 -2 13 10 m-12 -3 14 10 m-9 -3 15 11 m-13 -1 15 11 m-11 -3 12 10 m-11 -2 10 10"/>
+ <path d="M308 284l-6 12 m14 -8 -8 14 m15 -7 -8 14 m16 -8 -8 15 m15 -8 -7 13 m14 -7 -7 13 m13 -8 -6 12"/>
+ <path d="M330 347l-12 9 m10 -3 -13 9 m9 -4 -12 11 m8 -6 -12 11 m7 -6 -13 10 m5 -6 -11 10"/>
+ </g>
+ <g stroke="#6d6256" stroke-width=".58"><path d="M304 290l12 16 m-10 -5 12 16 m-10 -4 14 15 m-8 -2 13 14 m-8 -1 10 12"/><path d="M324 353l12 6 m-17 1 13 9 m-18 0 12 10 m-21 -2 14 12"/></g>
+ <path d="M344 317l5 12 -4 11 -9 11 -5 -5 9 -13Z" stroke="none" fill="#393530" opacity=".9"/>
+</g>
+<g clip-path="url(#island-ink)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke="#282520" stroke-width=".79">
+  <path d="M410 323l12 -11 m-10 17 13 -12 m-11 19 14 -14 m-12 22 13 -15 m-11 23 14 -15 m-11 24 13 -13"/>
+  <path d="M410 317l12 8 m-15 2 14 10 m-15 1 16 11 m-13 0 13 10 m-11 2 11 9 m-9 3 12 9"/>
+  <path d="M428 389l-9 14 m14 -11 -9 14 m17 -7 -9 15 m18 -8 -9 16 m17 -8 -10 16 m16 -6 -9 14"/>
+  <path d="M428 396l13 9 m-9 -2 13 10 m-10 -1 14 12 m-9 -2 14 12 m-6 -5 12 10"/>
+  <path d="M554 286l12 6 m-10 0 13 6 m-7 -1 12 7 m-8 -2 13 8 m-8 -3 13 9 m-6 -3 13 9"/>
+  <path d="M551 288l4 -15 m1 22 7 -17 m-2 22 9 -17 m-4 22 11 -17 m-6 22 11 -15 m-7 23 13 -15"/>
+  <path d="M554 466l8 -14 m0 18 9 -15 m-1 17 10 -15 m-2 15 12 -15 m-1 12 13 -14 m-1 11 14 -15"/>
+  <path d="M556 464l11 8 m-5 -12 12 8 m-4 -12 13 9 m-3 -13 13 8 m-4 -13 12 8"/>
+ </g>
+ <g stroke="#756d62" stroke-width=".56"><path d="M420 330l8 10 m-9 0 11 10 m-10 0 11 11 m-10 -1 11 11 m-9 1 11 11"/><path d="M550 281l14 13 m-9 0 14 14 m-10 0 15 14 m-10 0 15 12"/><path d="M553 457l10 14 m-4 -18 12 15 m-5 -20 12 13"/></g>
+ <path d="M409 359l5 14 9 12 -7 -4 -13 -18Z" fill="#38332e" stroke="none"/>
+</g>
+<g clip-path="url(#north-ink)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+ <g stroke="#24221f" stroke-width=".7">
+ <path d="M570 211l9 -13 m-7 19 10 -14 m-7 20 11 -14 m-7 20 12 -14 m-8 19 13 -15 m-8 20 12 -13"/>
+ <path d="M562 205l15 11 m-13 -4 16 11 m-12 -3 16 11 m-12 -1 16 12 m-10 -1 13 9"/>
+ <path d="M610 234l14 -8 m-13 13 15 -8 m-15 13 14 -7 m-14 13 14 -7 m-15 13 14 -8"/>
+ <path d="M612 233l5 13 m0 -17 5 15 m0 -18 5 15 m1 -17 5 15"/>
+ </g>
+ <g stroke="#756e63" stroke-width=".5"><path d="M580 206l-3 15 m9 -13 -2 15 m9 -10 -3 16 m9 -8 -4 18"/><path d="M617 227l6 10 m-2 -13 7 10 m-4 -13 7 11"/></g>
+ <path d="M620 248l10 -11 -3 13 -8 14Z" fill="#3a342f" stroke="none"/>
+</g>
+
+</svg>
