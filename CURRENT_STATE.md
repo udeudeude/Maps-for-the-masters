@@ -1,24 +1,24 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 112)
+Updated: 2026-12-05 (experiment 113)
 
 **Governing rule: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges the *drawings*, not commits or stroke counts. Keep the existing hourly schedule and expiration unchanged.
 
-## Current experiment: 112 | The Chamber Beyond the Blind Shoulder
+## Current experiment: 113 | The Landing That Did Not Become a Place
 
-[**Exact editable SVG artwork**](experiments/112-the-chamber-beyond-the-blind-shoulder/map.svg) · [Adversarial evaluation](experiments/112-the-chamber-beyond-the-blind-shoulder/EVALUATION.md)
+[**Editable SVG (rejected experiment)**](experiments/113-the-landing-that-did-not-become-a-place/map.svg) · [Uninked composition](experiments/113-the-landing-that-did-not-become-a-place/uninked.svg) · [Adversarial evaluation](experiments/113-the-landing-that-did-not-become-a-place/EVALUATION.md)
 
-**What changed:** Drew the northern rock shoulder down into a genuine sightline-blocking nose, nearly meeting the central rock tongue. The narrow opening now makes a real turn before widening into the resting chamber. The ledge is quarried into the upper rock backing; the sanctuary porch and western wall are composed with that chamber, not added later. Restored a white, navigable diagonal fissure between the western approaches. Dark-bearing hatch fields follow the rock's larger changes of direction. Uninked and several inked compositions were drawn, rendered and inspected.
+**What changed:** Drew four alternatives around the double western arrival, traversable crooked fissure, stone shoulders, returned western masonry and a ledge embedded in the middle rock. Rebalanced the height of the northern passage and made the northern shoulder confront the central rock at the gate. Drew and inspected uninked and engraved candidates. Kept the fourth as a **negative study**, not a new champion.
 
-**What failed:** Earlier cove drawings remained exposed, and a later candidate contained an accidentally disconnected nose, discovered and corrected before acceptance. The retained engraving still looks like crossed sticks or widely spaced comb teeth, the stone masses are underdeveloped, and the built rooms remain diagrammatic. The rest center lacks intimacy despite the narrower throat; an oversized upstream chamber competes with it.
+**What failed:** The large western white space becomes only a slightly narrowed funnel, not an inhabitable resting center. Even with a flatter embedded ledge, the rest reads as a few lines. The sanctuary is still an oversized compartmented building with a detached western facade. Hatches remain fence teeth and woven sticks. This is a genuine compositional failure, not missing engineering.
 
-**Dyson Logos lens:** A real exploratory choice and clearer concealment, but geological ink, incidental detail and precision are still markedly inferior to his original cave maps. **Christopher Alexander lens:** The narrow passage, screened chamber, ledge and porch give a more convincing nested sequence, but the chamber is not yet an intrinsically rich or compelling place. Neither artist personally judged it.
+**Dyson Logos lens:** Clear split circulation, but crude, even stone engraving and little exploratory specificity. **Christopher Alexander lens:** The corridor's proportions improved over early drafts, but neither the rock shoulders nor the masonry generate a nested arrival, refuge and porch. Neither artist personally judged the work.
 
-**Evidence:** The *exact committed SVG* was re-rendered and visually inspected at 1500 × 975 pixels. Its Git blob \`ad6a98df031f91cae927619f9304dfee3870cadc\` matches the locally rendered original. I inspected the prior exact 111 render. 041 and 042's original vector sources and evaluations were revisited, **not** newly rendered at their complete engraving fidelity. Original Dyson Logos examples: [*The Travellers Caves*](https://dysonlogos.blog/2018/09/20/the-travellers-caves/) and [*The Cold Caves*](https://dysonlogos.blog/2021/07/08/heart-of-darkling-the-cold-caves/).
+**Evidence:** Visually inspected the exact 112 drawing and multiple exact 113 renders, including the final 1500-pixel image. Read 041/042 original vector sources and evaluations; their complete fine engraving was not freshly rendered, so this is **not** a print-quality full side-by-side. Revisited Dyson Logos's *Travellers Caves* and *Cold Caves* references.
 
-**Disposition:** Keep 112 as a local architectural discovery, **not as a new champion**. Preserve 041 as the strongest complete drawing; 042 remains stronger in varied subsidiary destinations. The pilot's many consecutive unpromoted studies are negative evidence for continued isolated cove refinement.
+**Disposition:** No promotion. **041 remains the strongest complete composition; 042 still has better branching; 112 has a more credible concealed rest than 113.** Four new revisions confirm that shaping yet another small ledge beside a facade is not the appropriate working method.
 
-**Next design move:** Work within **041's actual whole-map positive-space composition**, transforming the western arrival and sanctuary together. Test whether the resting edge can be carved into the main arrival court instead of being a separate pocket. Judge the composition with ink removed; add fine hatching only when the places themselves improve. Reject the hypothesis if the court still becomes a large featureless bowl.
+**Next design move:** An enlarged redesign of the existing 041 rock-and-court joint. Draw opposing masses first and insist on three genuinely distinct positive spaces, approach, protected resting place and sanctuary porch, before drawing a room or adding hatching. Consider a radical reversal in which a rock refuge is the primary arrival and the sanctuary a secondary discovery. Reject failures early rather than engraving them.
 
 ## Retained comparators
 
@@ -114,3 +114,5 @@ No geometry engines, hydraulic models, numerical optimization or new test suites
 - [110 | faceted terrace fragment, still unpromoted](experiments/110-the-ledge-that-is-a-landing/map.svg)
 - [111 | larger wall-thickness resting bay and continuous white fissure; compositional study only, not promoted](experiments/111-the-bedrock-bench-in-the-wall/map.svg)
 - [112 | actual blind shoulder and accessible oblique fissure; local gain in shelter, no promotion](experiments/112-the-chamber-beyond-the-blind-shoulder/map.svg)
+
+- [113 | narrower upper arrival and integrated ledge; four visual revisions, diagnostic failure, not promoted](experiments/113-the-landing-that-did-not-become-a-place/map.svg)

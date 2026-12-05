@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>113 | The Arrival Held at the Western Seam</title>
+<desc>Original editable dungeon ink drawing exploring the actual proportions of study 041: a positive arrival landing cut jointly from the middle stone and the sanctuary western wall. No embedded raster textures.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g fill="none" stroke="#201f1b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 209 L51 208 66 205 89 208 Q107 198 126 200 L146 198 162 201 182 197 202 200 Q221 202 240 211 L260 219 Q275 230 288 232 L307 231 Q337 221 358 216 L379 216 397 226 412 242 Q428 255 445 250 L466 240 479 236 Q500 234 515 244 L534 252 550 264 561 280 560 294" fill="none" stroke="#201f1b" stroke-width="3.0" />
+<path d="M560 294 Q575 300 586 294 L598 284 613 293 625 310" fill="none" stroke="#201f1b" stroke-width="3.15" />
+<path d="M26 287 L47 285 66 289 84 285 105 287 127 285 146 288 162 285 185 288 208 286 227 287 245 290" fill="none" stroke="#201f1b" stroke-width="2.75" />
+<path d="M289 298 Q315 300 337 314 L361 322 384 326 403 324 Q426 315 439 307 L463 293 Q479 283 495 289 L506 300 Q518 312 517 327 L515 340 Q507 354 515 368 L528 381 Q539 394 549 397 L565 395 Q584 392 592 388 Q601 394 608 406" fill="none" stroke="#201f1b" stroke-width="2.8" />
+<path d="M27 452 L52 450 72 453 96 450 116 453 137 449 164 451 185 451 207 450 224 451 248 451" fill="none" stroke="#201f1b" stroke-width="2.65" />
+<path d="M291 451 L311 450 324 446 346 448 369 443 385 446 406 440 428 438 Q453 432 471 435 L488 432 Q508 427 529 433 L547 429 Q559 426 568 414" fill="none" stroke="#201f1b" stroke-width="2.75" />
+<path d="M608 406 Q616 415 620 428" fill="none" stroke="#201f1b" stroke-width="2.9" />
+<path d="M625 310 Q616 318 617 329 L627 338" fill="none" stroke="#201f1b" stroke-width="2.85" />
+<path d="M245 290 L242 304 250 320 246 337 258 352 255 366 269 382 269 395 282 410 279 427 291 451" fill="none" stroke="#201f1b" stroke-width="2.7" />
+<path d="M289 298 L286 309 294 322 292 340 305 354 299 371 314 389 311 403 324 419 323 436 337 447" fill="none" stroke="#201f1b" stroke-width="2.7" />
+<path d="M27 517 L46 516 61 519 78 516 93 518 111 515 128 516 144 513 160 516 182 512 202 516 220 514 240 517 256 514 275 520 293 517 Q316 520 333 516 L356 517 375 513 393 516 413 513 434 516 452 514 472 516 488 514 Q517 513 530 511 L549 514 565 511 583 512 601 510" fill="none" stroke="#201f1b" stroke-width="2.7" />
+<path d="M27 585 L52 583 73 584 93 581 112 585 137 580 158 583 181 579 203 580 220 577 243 582 260 580 281 583 299 581 321 586 338 581 355 581 375 586 391 583 413 582 432 587 453 584 472 589 491 587 510 591 530 588 549 593 568 590 590 595 610 593" fill="none" stroke="#201f1b" stroke-width="2.7" />
+<path d="M336 447 Q346 456 347 469 Q353 476 364 473 L376 466 M378 470 Q390 467 402 470" fill="none" stroke="#45433d" stroke-width="1.85" />
+<path d="M584 512 Q592 495 605 489 L617 484" fill="none" stroke="#201f1b" stroke-width="2.6" />
+<path d="M622 232 L622 157 636 145 749 145 770 154 823 153 834 163 897 164 909 179 909 277" fill="none" stroke="#201f1b" stroke-width="3.4" />
+<path d="M622 232 L610 240 604 259 Q607 280 618 293 L628 311" fill="none" stroke="#201f1b" stroke-width="3.25" />
+<path d="M628 311 L628 332" fill="none" stroke="#201f1b" stroke-width="3.35" />
+<path d="M628 374 L624 397 Q617 417 621 443" fill="none" stroke="#201f1b" stroke-width="3.35" />
+<path d="M622 478 L620 489 621 541 635 555 889 555 910 535 910 404" fill="none" stroke="#201f1b" stroke-width="3.5" />
+<path d="M909 277 L927 281 Q949 295 955 325 Q959 362 941 386 L910 404" fill="none" stroke="#201f1b" stroke-width="3.1" />
+<path d="M628 332 L644 331 648 341 643 351 M628 374 L643 374 649 362" fill="none" stroke="#201f1b" stroke-width="2.7" />
+<path d="M652 339 Q663 345 675 344 L692 343 M652 367 L675 364 691 365" fill="none" stroke="#59564f" stroke-width="1.8" />
+<path d="M628 478 L637 468 648 470 M622 443 L638 449 650 448" fill="none" stroke="#201f1b" stroke-width="2.55" />
+<path d="M547 378 Q557 374 569 374 L582 369 594 368" fill="none" stroke="#4e4a42" stroke-width="1.6" />
+<path d="M551 385 Q569 386 584 378 L596 377" fill="none" stroke="#77736b" stroke-width="1.35" />
+<path d="M566 386 L565 374 M580 379 L581 370" fill="none" stroke="#44413c" stroke-width="1.3" />
+<path d="M620 390 l16 8 12 0 M610 408 l18 9 14 -5 M641 421 l12 6 19 -4 M594 428 l16 6 13 -5" fill="none" stroke="#928d83" stroke-width="0.95" />
+<path d="M756 147 L756 204 M755 224 L755 270 746 280" fill="none" stroke="#201f1b" stroke-width="3.0" />
+<path d="M826 157 L826 217 M826 237 L826 281" fill="none" stroke="#201f1b" stroke-width="3.0" />
+<path d="M629 306 L694 306 708 294 744 294" fill="none" stroke="#201f1b" stroke-width="3.2" />
+<path d="M777 294 L826 294 848 286 908 286" fill="none" stroke="#201f1b" stroke-width="3.2" />
+<path d="M701 309 L701 363 M701 401 L701 448 720 465" fill="none" stroke="#201f1b" stroke-width="2.9" />
+<path d="M741 465 L854 465 875 448 875 419 M875 387 L875 294" fill="none" stroke="#201f1b" stroke-width="3.0" />
+<path d="M623 448 L680 448 693 462 693 494 M693 513 L693 555" fill="none" stroke="#201f1b" stroke-width="3.0" />
+<path d="M775 466 L775 498 M775 519 L775 555 M854 465 L854 555" fill="none" stroke="#201f1b" stroke-width="3.0" />
+<path d="M787 356 L806 348 825 356 830 375 816 389 793 387 783 371 Z" fill="none" stroke="#201f1b" stroke-width="1.75" />
+<path d="M794 359 L807 354 819 361 821 373 813 382 798 379 791 369 Z" fill="none" stroke="#5e5b55" stroke-width="1.4" />
+<path d="M792 372 L807 369 819 373" fill="none" stroke="#868078" stroke-width="0.9" />
+<path d="M660 185 L679 183 691 197 685 213 668 212 660 199 Z M664 202 L674 193 686 197" fill="none" stroke="#56534e" stroke-width="1.25" />
+<path d="M795 192 L811 186 813 202 800 209 Z M787 208 L785 218 803 225" fill="none" stroke="#56534e" stroke-width="1.25" />
+<path d="M869 211 l20 0 M870 217 l16 0" fill="none" stroke="#68645d" stroke-width="1.3" />
+<path d="M722 491 l6 -5 7 3 -1 17 -10 3 Z" fill="none" stroke="#79746a" stroke-width="1.1" />
+<path d="M803 492 l-13 4 1 9 14 1" fill="none" stroke="#79746a" stroke-width="1.1" />
+<path d="M898 336 Q920 348 922 367" fill="none" stroke="#7a756d" stroke-width="1.15" />
+<path d="M875 425 l-24 -7 -15 3" fill="none" stroke="#817b71" stroke-width="1.1" />
+<path d="M639 494 L656 494 M640 499 L660 499 M640 504 L660 504 M642 509 L657 509" fill="none" stroke="#716d65" stroke-width="1.25" />
+<path d="M918 310 l12 -1 M925 386 l-8 -4 M897 418 l12 -8" fill="none" stroke="#65615b" stroke-width="1.2" />
+</g></svg>
