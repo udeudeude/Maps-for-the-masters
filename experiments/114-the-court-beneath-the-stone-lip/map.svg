@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1050" viewBox="0 0 1100 700">
+<title>114 — The Resting Court Beneath the Stone Lip: third ink trial</title>
+<desc>An original editable vector cartographic study. The stone-folded resting court is the primary center; the masonry sanctuary is discovered beyond an offset entry. Each rock edge, hatch family, ledge contour and masonry mark is editable.</desc>
+<rect width="1100" height="700" fill="white"/>
+<g fill="none" stroke="#181817" stroke-linecap="round" stroke-linejoin="round">
+<!-- North geological roof: a beak bends down into the approach -->
+<g id="northern-stone" stroke-width="2.9">
+<path d="M18 221 L65 224 Q80 218 97 218 Q120 212 142 218 L166 218 Q181 206 204 211 L236 211 Q254 206 270 209 L290 198 Q307 188 324 204 Q344 220 363 224 Q380 220 398 232 L415 245 Q434 256 451 247 Q466 239 479 222 Q491 200 507 193 Q534 194 545 212 Q557 223 564 242 L579 283 Q591 300 593 328 Q603 342 622 339 Q638 335 650 319 Q670 310 695 309 L721 306 Q739 303 748 288 Q758 272 763 251 Q777 229 795 224 Q812 224 824 230" />
+<path d="M824 230 Q843 231 860 239 Q877 246 896 238 Q904 224 918 208 L938 197 955 205 Q974 217 997 213 L1021 218 1034 238 1053 247 1082 259" />
+</g>
+<!-- The central bank divides two ways, its eastern nose is traversable around both sides -->
+<g id="dividing-stone" stroke-width="2.65">
+<!-- Left bank of the fissure. Its two open ends really meet the upper and lower walks. -->
+<path d="M18 329 Q69 322 113 327 Q158 319 194 323 L207 321 Q211 342 219 365 L236 393 Q246 416 260 432 L278 454 291 474 Q277 471 251 469 Q218 475 189 481 Q158 477 119 488 L74 484 18 496"/>
+<!-- Right bank of the traversable fissure continues into the projecting shoulder. -->
+<path d="M238 326 Q257 320 275 334 L300 353 Q319 370 321 397 Q339 419 361 418 Q377 411 392 395 L416 370 Q422 351 441 339 Q457 331 474 342 Q486 351 493 369 Q500 388 485 403 Q471 415 449 424 Q428 433 417 456 Q397 479 370 489 Q343 496 321 488 Q304 459 283 438 Q267 415 259 397 L243 367 Q235 344 238 326"/>
+</g>
+<!-- South bluffs; upper part bows into the court to protect the ledge -->
+<g id="southern-stone" stroke-width="2.8">
+<path d="M18 614 Q70 606 106 612 Q149 598 187 607 Q225 611 263 598 Q301 590 327 595 Q358 588 377 566 Q393 548 413 542 Q436 535 451 541 Q462 552 475 563 Q496 569 514 554 Q534 532 551 514 Q567 495 589 491 Q615 484 627 473 Q650 454 675 445 Q697 421 719 416 Q741 413 755 430 Q768 448 775 479 Q794 493 795 525 L788 561 Q796 596 807 624" />
+<path d="M824 682 Q818 637 825 597 Q846 574 843 556 L850 537 Q864 515 887 522 L905 534 Q924 544 947 532 L978 519 Q996 517 1016 526 L1049 524 1082 515"/>
+</g>
+<!-- Rocky fragments and fold contours: not decoration; they indicate shoulders and strata -->
+<g id="strata" stroke-width="1.15">
+<path d="M25 205 Q78 201 111 201 M147 203 Q171 196 204 200 M260 191 Q278 179 292 181 M337 188 Q356 200 373 205"/>
+<path d="M466 206 Q484 183 506 178 Q526 178 548 199 M539 235 Q555 251 558 268 M561 278 Q576 301 572 321 M593 289 Q611 310 609 326"/>
+<path d="M654 290 Q673 285 691 287 M705 290 Q728 278 742 267 M755 250 Q781 210 800 206"/>
+<path d="M35 347 Q103 341 148 345 M202 341 Q239 342 261 355 M275 376 Q286 397 305 415"/>
+<path d="M346 442 Q358 447 374 439 M399 436 Q415 421 424 403 M435 360 Q454 350 467 355"/>
+<path d="M39 512 Q103 501 135 507 M164 492 Q206 485 235 486 M259 491 Q306 505 333 507"/>
+<path d="M395 554 Q414 524 445 519 M487 540 Q521 519 538 498 M575 477 Q604 464 615 445"/>
+<path d="M650 429 Q678 399 703 398 M729 403 Q753 399 775 424 M807 477 Q800 501 814 520"/>
+<path d="M818 253 Q803 240 795 222 M847 251 Q860 255 871 261 M1075 270 L1060 266"/>
+</g>
+<!-- Natural fault-cut from upper approach into the lower terrace, an actual white-path choice -->
+<g id="fissure" stroke="#615d55" fill="none" stroke-linecap="round" stroke-width=".9">
+<path d="M211 356 l-8 5 M233 382 l-7 4 M244 411 l-9 2 M270 442 l-7 5" />
+<path d="M253 350 l-8 4 M266 381 l-9 4 M281 409 l-8 5 M298 446 l-8 4"/>
+</g>
+<!-- Incised, inhabitable resting shelf following the north stone shoulder -->
+<g id="carved-ledge" stroke-linejoin="round" stroke-linecap="round">
+<!-- One contour is the cliff itself. The other shows the ledge quarried from it. -->
+<path d="M650 319 Q666 331 686 333 L712 332 Q727 330 739 303" fill="none" stroke="#262421" stroke-width="2.15"/>
+<path d="M663 320 Q685 325 708 322 Q720 318 731 310" fill="none" stroke="#69645d" stroke-width="1.15"/>
+<path d="M676 323 l-1 8 M697 326 l2 7 M717 318 l5 7" stroke="#373430" stroke-width="1.1"/>
+<path d="M703 374 Q717 376 729 368 Q744 361 754 367 M702 380 Q718 386 735 377" fill="none" stroke="#89847c" stroke-width="1"/>
+</g>
+<!-- A short sub-center in the floor; this is a spring-pool not an arbitrary symbol -->
+<g id="spring-and-drain" fill="none">
+<path d="M636 407 Q622 400 619 387 Q615 371 630 363 Q647 357 657 368 Q671 382 663 394 L653 404 Q646 410 636 407 Z" stroke="#3a3834" stroke-width="1.65"/>
+<path d="M634 400 Q625 391 625 379 Q627 370 638 369 Q647 372 653 381 M653 386 Q656 395 646 400" stroke="#76716b" stroke-width="1"/>
+<path d="M617 403 Q610 408 606 418 L597 432 M608 418 L602 425 M599 430 l-8 8" stroke="#969089" stroke-width=".8"/>
+<path d="M632 361 l-3 -6 M655 369 l5 -5 M665 386 l7 3" stroke="#908b83" stroke-width=".75"/>
+</g>
+<!-- The wall is rooted in two rock ends. The sanctuary is secondary, entered around a turn -->
+<g id="sanctuary-masonry" stroke="#171716" fill="none" stroke-linejoin="round" stroke-linecap="square">
+<!-- External walls split at the western entry, where the rock is the gate-post -->
+<path d="M848 282 L868 271 906 270 922 261 965 271 985 296 1018 295 1043 321 1045 367 Q1066 391 1051 416 L1030 441 1030 480 1004 509 961 510 939 528 899 519 872 499 844 492" stroke-width="4"/>
+<path d="M848 282 L834 315 836 357 M836 394 L835 426 846 447 842 467 844 492" stroke-width="4"/>
+<path d="M854 288 L843 317 846 355 M845 395 L844 424 854 445 852 468" stroke-width="1.3"/>
+<path d="M861 284 L874 279 906 278 926 269 961 280 980 304 1014 304" stroke-width="1.1"/>
+<path d="M1023 304 L1037 326 1038 367 M1040 416 L1022 439 1022 478 999 501 959 501 937 517 902 510 875 489" stroke-width="1.1"/>
+<!-- The western vestibule bends right before releasing into the larger central shrine -->
+<path d="M870 316 L871 349 879 349 M878 398 L870 406 870 443 887 458" stroke-width="2.6"/>
+<path d="M869 316 L908 299 940 309 M954 314 L967 331" stroke-width="2.5"/>
+<path d="M891 458 L922 459 M947 461 L970 461 995 444" stroke-width="2.6"/>
+<path d="M905 326 L905 346 M905 375 L905 394 M905 424 L905 446" stroke-width="2.3"/>
+<path d="M910 322 L954 323 970 339" stroke-width="1.2"/>
+<path d="M967 331 L988 333 1009 358 1008 389 Q1006 406 994 420" stroke-width="2.6"/>
+<path d="M970 335 L989 341 1003 358 M1001 391 Q994 410 981 414" stroke-width="1.15"/>
+<!-- A small northern chamber and a lower vestry are subordinate to the sanctuary center -->
+<path d="M908 299 L908 322 M940 309 L940 323" stroke-width="2.15" />
+<path d="M890 472 L918 471 M945 472 L990 474" stroke-width="2.25"/>
+<path d="M940 473 L941 498" stroke-width="1.8"/>
+</g>
+<g id="porch-turn" fill="none" stroke="#25231f" stroke-linecap="round">
+<path d="M799 340 L826 347 M802 411 L828 402" stroke-width="2.1"/>
+<path d="M832 355 L858 353 861 362 M832 395 L856 397 859 391" stroke-width="1.6"/>
+<path d="M864 359 L884 361 M863 386 L885 386" stroke-width="1.35"/>
+<path d="M874 364 l0 17 M882 365 l0 16" stroke-width="1.1"/>
+<path d="M847 365 q7 9 0 19" stroke-width=".95"/>
+<path d="M779 357 Q791 364 810 360 L826 361 M778 397 Q794 390 806 395 L827 392" stroke-width="1.2"/>
+<path d="M796 361 l-1 33 M801 364 l-1 27 M808 362 l-1 29" stroke-width=".8"/>
+<path d="M773 373 l-11 -2 M772 383 l-12 2" stroke-width=".85"/>
+</g>
+<g id="sanctuary-details" fill="none" stroke="#3e3b36" stroke-linejoin="round">
+<path d="M950 372 Q967 357 983 372 L991 393 Q984 411 963 421 Q946 419 937 400 Q937 380 950 372 Z" stroke-width="1.55"/>
+<path d="M952 382 Q966 370 976 380 Q989 392 979 402 Q969 412 956 405 Q947 393 952 382Z" stroke-width=".9"/>
+<path d="M918 389 l7 -5 8 5 -2 8 -9 2 -5 -7 Z M916 424 l8 -4 7 4 -2 8 -9 2 -5 -5 Z" stroke-width="1.25"/>
+<path d="M915 293 l14 -5 10 6 -3 9 -15 4 -9 -5 Z" stroke-width="1.15"/>
+<path d="M905 484 L928 482 M905 490 L928 488 M961 482 L977 483" stroke-width=".85" />
+<path d="M890 330 l-6 0 M890 342 l-6 0 M889 414 l-7 0 M892 430 l-7 0" stroke-width=".9"/>
+<path d="M1015 351 l8 0 M1014 363 l8 0 M1016 463 l8 0" stroke-width="1.1"/>
+</g>
+<!-- Deliberately separated hatch fields: rock grain turns with its own folded surfaces -->
+<g id="northern-hatch-islands" fill="none" stroke="#282723" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="1.25">
+<path d="M63 213 l-16 -24 M73 210 l-8 -25 M86 207 l2 -24 M103 203 l7 -21 M121 205 l9 -17"/>
+<path d="M49 198 l23 3 20 -7 M65 185 l17 11 M111 190 l20 8"/>
+<path d="M249 202 l-10 -19 M260 197 l-4 -27 M275 193 l7 -27 M288 184 l17 -20 M301 189 l20 -15"/>
+<path d="M247 182 l15 -9 14 4 M273 167 l18 4 11 -5 M276 189 l25 -3" />
+<path d="M365 211 l-2 -20 M379 217 l6 -22 M395 225 l12 -21 M411 237 l15 -20"/>
+<path d="M363 195 l23 10 M381 198 l23 5 M394 209 l23 9"/>
+</g>
+<g stroke-width="1.45">
+<path d="M483 214 l-6 -22 M497 200 l-2 -27 M510 192 l11 -28 M526 198 l18 -23 M541 212 l20 -20 M558 232 l24 -18"/>
+<path d="M471 198 l25 -12 M482 181 l18 13 M508 174 l20 12 M521 163 l26 18 M541 185 l21 11"/>
+<path d="M547 247 l-14 -7 M554 262 l-20 -9 M566 277 l-23 -8 M581 302 l-26 -5 M587 322 l-25 0"/>
+<path d="M548 256 l2 -20 M558 267 l8 -23 M569 292 l11 -18 M574 310 l14 -17 M581 319 l12 -12 M595 317 l12 -13"/>
+<path d="M575 284 l18 12 M570 303 l19 7 M589 325 l15 4"/>
+</g>
+<g stroke-width="1.1">
+<path d="M666 300 l-9 -24 M683 301 l-2 -25 M706 300 l5 -27 M730 295 l11 -25 M752 273 l18 -18" />
+<path d="M661 281 l20 -10 M675 273 l20 4 M696 279 l19 -9 M717 268 l19 5"/>
+<path d="M783 226 l-2 -19 M797 216 l8 -19 M816 221 l11 -18 M838 224 l17 -10 M855 232 l15 -8"/>
+</g>
+</g>
+<g id="central-bank-hatching" fill="none" stroke="#282723" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="1.15">
+<path d="M85 331 l-8 23 M100 329 l-2 23 M118 327 l5 24 M141 324 l10 25 M162 323 l12 23"/>
+<path d="M76 347 l30 -4 M98 351 l31 -9 M126 345 l20 -11"/>
+<path d="M273 338 l-17 19 M288 348 l-17 25 M304 369 l-15 22 M316 387 l-21 17 M326 402 l-15 25"/>
+<path d="M258 357 l28 4 M275 372 l24 5 M285 394 l27 0 M297 409 l25 7"/>
+</g>
+<g stroke-width="1.4">
+<path d="M425 375 l-20 -15 M438 349 l-12 -24 M450 341 l-2 -21 M461 342 l8 -24 M479 351 l16 -15"/>
+<path d="M417 340 l17 8 M429 328 l20 14 M444 323 l23 8 M463 317 l21 15"/>
+<path d="M485 386 l24 5 M474 404 l26 14 M458 415 l23 22 M440 426 l14 25" />
+<path d="M475 404 l-4 -20 M463 414 l-6 -16 M452 428 l-9 -14 M439 443 l-10 -11"/>
+</g>
+<g stroke-width="1.2">
+<path d="M211 478 l-5 18 M230 473 l3 20 M250 471 l13 20 M274 476 l13 20 M307 483 l15 18"/>
+<path d="M216 491 l28 -6 M240 497 l27 -10 M265 499 l25 -7"/>
+<path d="M364 485 l-3 22 M379 475 l8 24 M396 465 l15 22 M414 443 l19 18"/>
+</g>
+</g>
+<g id="south-rock-hatch-islands" fill="none" stroke="#252421" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-width="1.1">
+<path d="M76 610 l-10 -20 M90 607 l-3 -22 M107 606 l5 -22 M126 603 l11 -19"/>
+<path d="M65 586 l24 9 M85 586 l20 11 M109 587 l20 6"/>
+<path d="M267 602 l-8 -19 M284 596 l3 -23 M300 592 l12 -22 M319 592 l17 -18"/>
+<path d="M255 581 l27 -5 M273 567 l25 10 M293 579 l25 -6"/>
+</g>
+<g stroke-width="1.5">
+<path d="M411 547 l-15 -22 M427 537 l-9 -27 M443 535 l5 -29 M463 547 l18 -21 M484 556 l20 -20"/>
+<path d="M403 521 l25 8 M422 511 l22 9 M442 510 l22 12 M462 522 l19 11"/>
+<path d="M537 524 l-16 -20 M549 510 l-11 -21 M566 496 l-4 -23 M585 487 l6 -24 M606 484 l10 -24"/>
+<path d="M528 499 l22 6 M548 485 l22 8 M568 470 l23 8 M587 465 l20 8"/>
+</g>
+<g stroke-width="1.4">
+<path d="M664 453 l-9 -25 M679 443 l-5 -25 M696 422 l3 -22 M718 418 l13 -22 M742 417 l20 -17"/>
+<path d="M648 421 l23 8 M662 413 l27 4 M685 402 l25 8 M704 396 l20 11"/>
+<path d="M763 449 l17 -12 M778 473 l24 -8 M785 494 l25 0 M798 514 l20 5"/>
+<path d="M750 440 l19 14 M764 458 l19 13 M771 477 l23 14" />
+</g>
+</g>
+<g id="masonry-rock-joint-ink" fill="none" stroke="#272623" stroke-linecap="round">
+<path d="M801 273 l-9 -24 M812 283 l-4 -23 M824 290 l7 -25 M832 310 l18 -13 M822 327 l19 -7" stroke-width="1.5"/>
+<path d="M792 258 l22 2 M800 245 l26 7 M815 256 l15 10" stroke-width="1.05"/>
+<path d="M810 434 l19 -4 M816 447 l21 4 M825 467 l20 11 M808 500 l20 17" stroke-width="1.25"/>
+<path d="M804 440 l9 22 M813 452 l7 26 M819 466 l11 24" stroke-width="1.2" />
+<path d="M836 522 l19 6 M831 539 l18 14 M824 552 l18 19 M816 568 l13 19" stroke-width="1.1"/>
+</g>
+<!-- sparse floor rubble, local clustering rather than a repeated decorative fill -->
+<g id="floor-clues" fill="none" stroke="#706d67" stroke-width=".95">
+<path d="M96 273 l15 -2 M158 269 l9 1 M221 276 l14 -4 M274 288 l13 0 M368 282 l9 -4" />
+<path d="M69 544 l15 0 M147 536 l12 -2 M216 553 l8 -3 M279 532 l14 1 M364 526 l11 -5"/>
+<path d="M527 370 l7 -5 8 3 -3 8 -11 -1 Z M517 389 l12 -2 M552 418 l7 -4 6 4 -5 4 -8 -1 Z"/>
+<path d="M760 342 l6 -5 9 3 -4 7 -9 -1 Z M783 372 l9 -3 M777 395 l14 1 M765 444 l10 -4"/>
+<path d="M643 448 l12 -3 M674 350 l7 -2 M714 351 l11 -3"/>
+</g>
+</g>
+</svg>

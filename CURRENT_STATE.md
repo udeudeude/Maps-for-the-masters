@@ -1,24 +1,24 @@
 # Current state
 
-Updated: 2026-12-05 (experiment 113)
+Updated: 2026-12-05 (experiment 114)
 
-**Governing rule: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). The seven-day pilot judges the *drawings*, not commits or stroke counts. Keep the existing hourly schedule and expiration unchanged.
+**Governing rule: ARTISTIC DESIGN, NOT ENGINEERING.** [Decision 0003](decisions/0003-design-not-engineering.md). Judge the seven-day pilot by visible artistic quality, not quantities of commits or marks. Keep the hourly schedule and expiration unchanged.
 
-## Current experiment: 113 | The Landing That Did Not Become a Place
+## Current experiment: 114 | The Court Beneath the Stone Lip
 
-[**Editable SVG (rejected experiment)**](experiments/113-the-landing-that-did-not-become-a-place/map.svg) · [Uninked composition](experiments/113-the-landing-that-did-not-become-a-place/uninked.svg) · [Adversarial evaluation](experiments/113-the-landing-that-did-not-become-a-place/EVALUATION.md)
+[**Editable SVG (diagnostic, not promoted)**](experiments/114-the-court-beneath-the-stone-lip/map.svg) · [Uninked opposing-mass study](experiments/114-the-court-beneath-the-stone-lip/uninked.svg) · [Adversarial evaluation](experiments/114-the-court-beneath-the-stone-lip/EVALUATION.md)
 
-**What changed:** Drew four alternatives around the double western arrival, traversable crooked fissure, stone shoulders, returned western masonry and a ledge embedded in the middle rock. Rebalanced the height of the northern passage and made the northern shoulder confront the central rock at the gate. Drew and inspected uninked and engraved candidates. Kept the fourth as a **negative study**, not a new champion.
+**What changed:** Reversed the earlier hierarchy: a stone-framed western resting court becomes the proposed central destination; the masonry sanctuary is a subordinate discovery behind an offset entry. Sketched two opposing-mass silhouettes and three ink studies, inspected each, removed an absurd sharp cliff spike and a floating leaf-shaped bench, and **cut an actual white, traversable fissure** through the dividing bank instead of drawing a false double line across open floor. Rest, shoulders, entrance turn, hatch fields, and built wall were re-drawn together.
 
-**What failed:** The large western white space becomes only a slightly narrowed funnel, not an inhabitable resting center. Even with a flatter embedded ledge, the rest reads as a few lines. The sanctuary is still an oversized compartmented building with a detached western facade. Hatches remain fence teeth and woven sticks. This is a genuine compositional failure, not missing engineering.
+**What failed:** The resting ledge still resembles a smile in the wall. A round spring has little spatial authority. The large approaches remain too exposed and undifferentiated; the double-lined sanctuary is an applied architectural polygon rather than a natural continuation of rock. Hatch clusters remain crossed sticks instead of varied geological incision. Stronger route choice does not make the image great cartography.
 
-**Dyson Logos lens:** Clear split circulation, but crude, even stone engraving and little exploratory specificity. **Christopher Alexander lens:** The corridor's proportions improved over early drafts, but neither the rock shoulders nor the masonry generate a nested arrival, refuge and porch. Neither artist personally judged the work.
+**Dyson Logos lens:** More legible route choices and more concentrated local hatch fields, but insufficient geology, floor discoveries, and mystery. **Christopher Alexander lens:** More recognizable opposing shoulders and a secondary threshold, but the resting center is still not convincingly inhabitable and the whole lacks nested strength. Neither artist personally judged it.
 
-**Evidence:** Visually inspected the exact 112 drawing and multiple exact 113 renders, including the final 1500-pixel image. Read 041/042 original vector sources and evaluations; their complete fine engraving was not freshly rendered, so this is **not** a print-quality full side-by-side. Revisited Dyson Logos's *Travellers Caves* and *Cold Caves* references.
+**Evidence and limitations:** The exact 113 SVG was freshly rendered and examined. The actual 114 SVG was revised and freshly rendered from the published source. 041 and 042 were examined as original source files, and their exact principal contour paths were redrawn in reduced structural renders; their complete engraved images were **not** freshly rendered. Dyson Logos's *Travellers Caves* and *Cold Caves* original images were studied.
 
-**Disposition:** No promotion. **041 remains the strongest complete composition; 042 still has better branching; 112 has a more credible concealed rest than 113.** Four new revisions confirm that shaping yet another small ledge beside a facade is not the appropriate working method.
+**Verdict: no promotion. 041 remains the strongest complete composition; 042 retains richer route branching.** 114 makes a local improvement over 113 in a *real* crossing and stronger shelter hypothesis, but fails as the better map.
 
-**Next design move:** An enlarged redesign of the existing 041 rock-and-court joint. Draw opposing masses first and insist on three genuinely distinct positive spaces, approach, protected resting place and sanctuary porch, before drawing a room or adding hatching. Consider a radical reversal in which a rock refuge is the primary arrival and the sanctuary a secondary discovery. Reject failures early rather than engraving them.
+**Next artistic move:** Return to **041's actual rock-court joint at large scale**. Make one clearly inhabitable refuge before composing any further whole-map alternatives. Draw two substantially different engravings of the same successful contour, compare them at real display size, and reject decorative comb strokes. Do not add engineering systems, models, optimization or tests.
 
 ## Retained comparators
 
