@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1665" height="1185" viewBox="385 160 555 395">
+<title>143 | A resting room with a borrowed view</title>
+<rect x="385" y="160" width="555" height="395" fill="white"/>
+<g fill="none" stroke="#22201d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+<!-- Rock roof: western approach, a descending visor, and sheltered interior wall -->
+<path d="M385 193 C399 185 410 176 424 174 L439 167 Q456 158 470 166 L481 161 497 171 Q514 183 521 194 L534 197 Q548 215 549 230 C552 246 565 259 577 269 L576 289 Q575 301 583 309 L590 306 Q601 287 617 282 L620 293 L652 293 L659 281 L673 280"/>
+<!-- South rock / joined shoulder -->
+<path d="M385 359 L413 375 Q445 398 462 398 L480 391 Q505 377 521 358 Q531 345 545 342 L560 345 Q575 351 577 366 Q584 395 603 403 Q627 412 649 408 L676 405"/>
+<!-- Second lower route, plus natural bank behind main court -->
+<path d="M385 440 L414 436 440 440 470 435 494 439 520 435 549 439 567 441 Q581 450 598 446 L620 433"/>
+<path d="M385 516 L408 512 434 515 458 512 482 517 509 512 532 514 558 512 579 515 599 513"/>
+</g>
+<!-- The north retreat is held by the rock, but opened from the southern circulation. -->
+<g stroke="#2e2b27" fill="none" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"><path d="M583 309 Q587 320 588 330 L590 350"/></g>
+<!-- The ledge is an actual recess of the north rock face, not a separate furniture symbol. -->
+<g stroke="#6c655d" fill="none" stroke-width="0.75" stroke-linecap="round"><path d="M622 297 L650 297 M625 301 L640 301"/><path d="M621 293 l1 6 M651 293 l-1 6" stroke-width="1"/></g>
+<!-- Masonry: one substantial wall shared by the two places. Quiet sanctuary beyond. -->
+<g stroke="#181817" stroke-width="3.6" stroke-linejoin="miter" stroke-linecap="square" fill="none">
+<path d="M673 280 L685 278 686 313 M686 327 L686 375 M686 396 L686 405 676 405"/>
+<path d="M695 278 L695 314 M695 326 L695 375 M695 396 L695 405" stroke-width="1.5"/>
+<path d="M695 278 L715 255 827 255 841 267 902 267 909 279 L909 299"/>
+<path d="M909 299 Q931 303 944 327 Q950 347 939 370 Q931 387 909 393 L909 437 894 455 748 455 729 445 703 445 695 426"/>
+<path d="M729 267 L729 290 M729 310 L729 347 748 358" stroke-width="2.5"/>
+<path d="M786 267 L786 300 M786 318 L786 337" stroke-width="2.5"/>
+<path d="M724 399 L749 399 760 410 792 410" stroke-width="2.6"/>
+<path d="M859 318 L872 329 872 395 851 411" stroke-width="2.8"/>
+<path d="M748 455 L748 479 M817 455 L817 479" stroke-width="2.2"/>
+</g>
+<!-- An off-route room behind the west knuckle, with a north-turning door -->
+<g fill="none" stroke="#23211f" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square"><path d="M590 350 L619 350 M643 350 L686 350"/></g>
+<!-- The resting alcove looks obliquely into the sanctuary through a deep embrasure. -->
+<g fill="none" stroke="#403b35" stroke-linecap="round" stroke-width="1.15"><path d="M684 312 L695 316 M684 329 L695 325"/><path d="M687 318 L693 319 M687 323 L694 322" stroke-width="0.65"/></g>
+<!-- passage at level threshold -->
+<g stroke="#746f68" stroke-width="0.9" fill="none" stroke-linecap="round">
+<path d="M686 374 L697 374 M686 397 L697 397"/>
+<path d="M699 378 l8 0 M699 392 l8 0"/>
+<path d="M916 317 Q937 339 927 361 Q920 375 912 379"/>
+<path d="M694 412 L706 421 727 421 M713 263 L725 261"/>
+</g>
+</svg>
