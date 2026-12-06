@@ -1,5 +1,23 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 130)
+
+## Current experiment: 130 | The Room Above the Crossroads
+
+[**View editable SVG artwork**](experiments/130-the-room-above-the-crossroads/map.svg) · [Uninked study](experiments/130-the-room-above-the-crossroads/uninked.svg) · [Rejected halo](experiments/130-the-room-above-the-crossroads/rejected-continuous-halo.svg) · [Adversarial criticism](experiments/130-the-room-above-the-crossroads/EVALUATION.md)
+
+**What changed:** Read the previous state, the design-not-engineering decision and the 129 evaluation first; inspected the actual rendered 129 drawing, the source contours of 041 and 042, and original Dyson Logos cave maps. Drew an entirely new whole-neighborhood study with two west arrivals, an actual narrow traversable fissure, off-line upper resting pocket, deliberately grouped rock ink and masonry joined at both natural shoulders. Rendered and inspected the uninked and inked design; revised the fissure, connected the pocket roof and sanctuary boundaries, tried a denser continuous halo, judged that a visual regression, removed it, and re-rendered the retained SVG. Verified the published final artwork's exact string and hash against the rendered source.
+
+**What failed:** Better off-line circulation did not produce a good refuge. The pocket still looks like an attached smooth bulb, rock hatches like eyelashes, and the sanctuary like a generic rectangle. Dense continuous halo strokes worsened the drawing rather than enriching the stone. This remains noticeably inferior to 041's total craft and 042's branching. The complete 041/042 engravings were consulted in their original vector source but not freshly rasterized, qualifying close image comparisons. Neither artist judged the work. **No promotion: 041 remains best complete composition; 042 remains branching comparator.**
+
+**Next design move:** Eliminate the separate cove silhouette. Cut a single sheltered floor out of the *shared west masonry/rock wall* as one bent architectural mass. Make an unequivocal threshold and flat resting back, first as a close uninked drawing, then within 041's full composition. Reject anything that still reads as an attached pod. No engineering.
+
+Existing hourly seven-day schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 129)
 
 ## Current experiment: 129 | The Fault-Sheltered Floor
