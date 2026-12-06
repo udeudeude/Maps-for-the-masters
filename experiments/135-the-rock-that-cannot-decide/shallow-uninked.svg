@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="950" viewBox="530 206 435 338">
+<title>135: The Rock That Cannot Decide</title><desc>Original manually designed rock and masonry fragment, all contours and marks independently editable.</desc>
+<rect x="530" y="206" width="435" height="338" fill="white"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g id="western-approach-faces" stroke="#252321" stroke-width="2.3">
+ <path d="M528 207 L544 210 559 206 576 213 589 218 600 228 610 230 620 221"/>
+ <path d="M529 292 Q544 290 561 295 L577 291 593 294 609 296 623 301 635 315"/>
+ <path d="M529 440 L548 439 561 435 575 440 592 438 608 440 622 445 633 441"/>
+ <path d="M529 512 L545 515 562 510 578 514 595 510 610 515 626 513 639 516"/>
+ <path d="M619 223 L619 247 M619 279 L619 293" />
+ <path d="M633 440 L630 452 M630 488 L633 504 639 516" />
+</g>
+<!-- The upper passage approaches behind a projecting stone shoulder. -->
+<g id="sanctuary-outer-wall" stroke="#252321" stroke-width="2.5">
+ <path d="M648 307 L676 301 698 291 740 291 M768 291 L821 291 840 288 899 288 899 330"/>
+ <path d="M899 374 L899 413 M899 436 L899 534 883 542 650 542 640 534 639 521"/>
+ <path d="M667 439 L694 439 M718 439 L851 439 869 422 869 416"/>
+ <path d="M869 380 L869 313"/>
+ <path d="M791 446 L791 481 M791 503 L791 542 M849 446 L849 473 M849 492 L849 542"/>
+</g>
+<g id="court-architectural-incidents" stroke="#918b82" stroke-width=".75">
+ <path d="M690 435 l0 9 M719 435 l0 9 M785 481 l11 0 M785 503 l11 0 M844 473 l10 0 M844 492 l10 0"/>
+ <path d="M869 377 l10 0 M869 420 l10 0 M820 313 l8 -2 M817 426 l8 -2" />
+</g>
+<!-- East apse and service rooms preserve the structural context of the sanctuary. -->
+<path d="M899 311 Q927 319 930 345 Q933 369 919 384 L899 390" stroke="#252321" stroke-width="2.1"/>
+<path d="M912 337 q6 13 5 24 M911 379 l-7 7" stroke="#9a9489" stroke-width=".7"/>
+
+<g id="shallow-rock-edge" stroke="#22201d" stroke-width="2.9">
+ <path d="M635 315 C630 327 637 338 629 347 L633 358 Q626 373 633 386 L630 402 Q633 413 640 427 L632 441"/>
+</g>
+<g id="shallow-returned-wall" stroke="#272522" stroke-width="2.8">
+ <path d="M635 315 L667 320 697 307 721 312 744 321 758 335 758 349"/>
+ <path d="M754 378 L748 394 723 410 692 415 662 413 630 402" />
+ <path d="M790 351 l19 0 14 -15"/>
+</g>
+<!-- Long resting ledge is a continuous difference of floor level rather than an inserted item -->
+<g id="shallow-resting-edge" stroke="#746d63" stroke-width="1.0">
+ <path d="M642 398 C659 389 681 395 701 389 Q716 386 728 379"/>
+ <path d="M644 403 Q674 402 699 401 L723 393" stroke-width=".7"/>
+ <path d="M648 396 l-3 7 M728 378 l-5 13" stroke-width=".6"/>
+</g>
+<g stroke="#6e675e" stroke-width=".65">
+ <path d="M752 349 l11 -2 M746 378 l14 4 M758 347 l-2 7 M754 375 l-2 8"/>
+</g>
+</g></svg>
