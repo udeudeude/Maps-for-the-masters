@@ -1,5 +1,23 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 143)
+
+## Current experiment: 143 | The Resting Room With a Borrowed View
+
+[**Direct view: editable SVG study**](experiments/143-the-resting-room-with-a-borrowed-view/map.svg) · [Matching uninked study](experiments/143-the-resting-room-with-a-borrowed-view/uninked.svg) · [Adversarial evaluation](experiments/143-the-resting-room-with-a-borrowed-view/EVALUATION.md)
+
+**What changed:** Read this state, design decision 0003, and evaluation 142. Visually inspected the actual rendered 142 drawing, examined the 041/042 original vector compositions, and studied Dyson Logos's published cave maps. Hand-drew three contrasting western joint arrangements at the source coordinates, rendered and inspected them, rejected an overexposed court and a corridor-like rest. Developed a smaller quiet room reached by turning north out of the through route; its north ledge is cut into the rock, the eastern wall is shared with the sanctuary, and a narrow splayed aperture borrows a view into the chapel. Composed separate roof and southern-bank ink fields, examined three rendered ink revisions, removed a long black scarf and some mechanical scratches. The final published SVG's Git blob matches the exact rendered source. The 041 and 042 artworks are untouched.
+
+**What failed:** The retreat is now genuinely off the main line but remains boxlike, bounded by two blunt partition stubs. The viewing slot adds a relationship but not yet an inhabitable wall thickness. Dark ink remains too often scattered spines against white, and the adjoining eastern chapel is a schematic void. Full detailed engravings of 041 and 042 were read as sources rather than newly rendered; no credible claim of improved whole-map quality. Neither Dyson Logos nor Christopher Alexander personally judged the work. **No promotion. 041 stays strongest complete artwork; 042 remains the branching comparator.**
+
+**Next design move:** Draw two genuinely different treatments of the shared rock-and-masonry threshold as an *inhabitable thickness*: a splayed place to stand and an oblique hidden passage, considering the chapel as carefully as the retreat. Judge uninked relationships at the original map scale before adding ink. If another small western room fails to strengthen the whole, stop repeating this proposition. DESIGN, NOT ENGINEERING.
+
+The existing seven-day hourly schedule and expiration remain unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 142)
 
 ## Current experiment: 142 | The Wall Has a Back
