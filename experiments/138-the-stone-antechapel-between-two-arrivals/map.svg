@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>138 | The Stone Antechapel Between Two Arrivals</title>
+<desc>Original architectural drawing, on the established western sanctuary site. A rock-backed standing and resting court, with two arrivals and an eastward axial disclosure.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- ESTABLISHED TWO WESTERN APPROACHES AND TIGHT CROSS-FISSURE -->
+<g stroke="#25221e" stroke-width="2.6">
+<path d="M26 208 L49 208 64 205 80 207 Q95 199 111 201 L126 198 144 201 Q157 194 173 199 L194 199 209 201 226 204 240 210 254 215 Q270 232 287 232 L303 230 319 227 Q340 218 357 208 L374 199 390 192 403 181 Q421 172 435 164 L449 156 Q463 154 474 160 L493 161 505 170 Q514 181 517 187 L533 191 541 204 558 209 570 216 583 225 596 229"/>
+<path d="M26 284 L47 284 62 286 80 283 Q95 287 110 284 L129 286 142 283 159 284 177 286 Q192 281 207 286 L223 285 238 288 248 285"/>
+<path d="M248 285 L244 298 251 311 250 321 260 333 256 343 269 357 266 368 279 383 276 397 290 413 289 429 302 444"/>
+<path d="M294 295 L293 309 302 318 299 332 312 344 307 358 322 374 318 388 332 404 327 418 341 435 343 447"/>
+<path d="M27 455 L47 452 60 454 Q80 447 95 450 L117 449 133 447 153 451 171 451 188 453 205 450 Q219 452 234 449 L251 452 Q271 447 289 450 L300 444"/>
+<path d="M27 519 L46 517 59 518 Q73 511 88 515 L105 512 119 515 137 510 Q153 514 168 509 L183 513 202 512 218 515 Q234 513 249 517 L269 516 283 520 Q325 522 339 517 L354 520 373 516 391 520 407 517 Q421 519 436 516 L457 519 474 515 490 515 503 512 521 515 536 511 553 515 569 510 587 514 604 510"/>
+</g>
+<!-- HILL DIVIDING THE APPROACHES: NO THUMB COVE -->
+<g stroke="#27241f" stroke-width="3">
+<path d="M294 295 L310 300 322 305 336 310 352 319 366 336 377 350 392 361 408 373 424 386 440 395 Q458 405 472 396 L489 388 502 374 518 354 531 344 547 338 563 336 576 330 588 322 608 304 626 297"/>
+<path d="M343 447 L360 445 371 441 387 442 402 438 417 440 432 435 450 434 463 432 480 434 496 433 511 432 528 431 545 425 558 417 573 413 586 417 598 428 609 444 624 462"/>
+
+</g>
+<!-- MASONRY TAKES ITS DIRECTIONS FROM STONE AND BENDS EAST TO APSE -->
+<g stroke="#1a1918" stroke-width="4.5">
+<path d="M621 225 L621 154 634 142 750 142 768 152 820 152 830 161 901 161 906 179 906 273"/>
+<path d="M621 225 L604 236 604 254"/>
+<path d="M907 407 L907 545 889 556 632 556 617 543 617 495"/>
+<path d="M906 273 L931 282 Q956 300 955 341 Q958 380 932 399 L907 407"/>
+<path d="M750 142 L750 207 M750 233 L750 277"/>
+<path d="M825 155 L825 216 M825 242 L825 279"/>
+<path d="M663 513 L663 555 M780 515 L780 555 M856 479 L856 555"/>
+</g>
+<!-- THE HILL DOES NOT TERMINATE IN A POD: TWO ROCK SHOULDERS CONTINUE AS THE LONG NORTH AND SOUTH WALLS OF ONE SQUARE ROOM -->
+<g stroke="#211e1a" stroke-width="4.1">
+<!-- northern wall with offset opening for the upper approach, and a doorway to the northern cells -->
+<path d="M646 289 L669 288 694 291 720 290 738 290"/>
+<path d="M764 290 L789 289 812 290 821 301 821 345"/>
+<!-- southern wall, two thresholds leading to subsidiary spaces -->
+<path d="M624 462 L637 475 665 476 686 477"/>
+<path d="M716 478 L747 479 777 478 820 478 821 466 821 419"/>
+<!-- the lower side chamber is no longer a mere cell in a row -->
+<path d="M663 478 L663 490 M663 500 L663 513 M780 478 L780 496 M780 507 L780 515" stroke-width="3.5"/>
+<!-- narrow outer threshold to the apse -->
+<path d="M821 345 L833 345 M821 419 L833 419"/>
+</g>
+<!-- A USEFUL BEDROCK REST: SOLID BACK, BROAD LEVEL TOP, AND A VISIBLE TREAD -->
+<g stroke="#403b35" stroke-width="2.5">
+<path d="M654 289 L654 316 663 323 704 323 714 313"/>
+<path d="M656 302 L706 302 711 297"/>
+<path d="M654 316 L646 323 650 330 M663 323 l-2 7"/>
+</g>
+<!-- THE BENT ENTRY IS A SMALL DIRECTION CHANGE BEFORE THE LARGER SPACE -->
+<g stroke="#66615a" stroke-width="1.4">
+<path d="M611 338 L624 339 634 349 M607 345 L620 348"/>
+<path d="M611 436 L621 430 633 431 M621 444 L634 438"/>
+<path d="M730 298 L731 307 M771 300 L771 308"/>
+<path d="M698 481 L699 489 M709 482 L709 490"/>
+</g>
+<!-- STONE PIER, SHALLOW ALTAR RECESS, AND RAISED STEP SIGN A RELATION TO THE EAST APSE -->
+<g stroke="#302b27" stroke-width="2.3">
+<path d="M867 340 L867 355 M867 401 L867 418"/>
+<path d="M896 366 L903 366 903 389 896 389"/>
+<path d="M859 369 L869 369 M858 395 L869 395"/>
+</g>
+<!-- INK AS GROUPED PLANES, NOT AN EVEN BRISTLE HALO. ALL STROKES INDIVIDUAL PATHS. -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- Northwest fractured knuckle, shadows descend into the dividing rock -->
+<g stroke="#27231f" stroke-width="1.55">
+<path d="M404 378 l-1 12 8 6"/><path d="M420 392 l-4 12 6 8"/><path d="M439 400 l-3 14 9 6"/><path d="M467 399 l-6 12 10 7"/>
+<path d="M396 372 l7 -2 8 5"/><path d="M407 386 l8 -4 8 6"/><path d="M419 404 l7 -3 8 5"/><path d="M440 416 l9 -4 7 7"/><path d="M460 415 l10 -3 8 5"/>
+</g>
+<g stroke="#524a42" stroke-width="0.86">
+<path d="M403 398 l-6 8"/><path d="M414 405 l-8 9"/><path d="M430 416 l-7 10"/><path d="M449 419 l-7 8"/><path d="M466 419 l-8 8"/><path d="M476 408 l-5 11"/>
+</g>
+<!-- Mid-bank: diagonal seams and interleaved oblique darks acknowledge rock grain -->
+<g stroke="#24211e" stroke-width="1.9">
+<path d="M500 378 l11 8 -5 13"/><path d="M525 351 l12 10 -7 14"/><path d="M549 339 l9 12 -6 14"/><path d="M580 326 l7 12 -4 13"/><path d="M604 311 l9 10 -4 13"/>
+<path d="M514 408 l16 -6"/><path d="M545 379 l15 -9"/><path d="M577 352 l11 -6"/>
+</g>
+<g stroke="#655c51" stroke-width="0.8">
+<path d="M498 390 l-7 9"/><path d="M511 402 l-6 10"/><path d="M530 391 l-7 10"/><path d="M535 364 l-7 11"/><path d="M550 368 l-8 12"/><path d="M561 353 l-5 10"/><path d="M583 364 l-6 13"/><path d="M600 339 l-7 11"/><path d="M607 330 l-5 9"/>
+</g>
+<!-- Lower near-bank, short emphatic scarp shadows rather than identical slash rows -->
+<g stroke="#24211e" stroke-width="1.75">
+<path d="M481 429 l3 -12 8 -5"/><path d="M496 429 l4 -15 9 -5"/><path d="M513 428 l5 -15 8 -4"/><path d="M549 419 l5 -13 10 -7"/><path d="M579 411 l10 -13 8 -4"/>
+<path d="M509 412 l12 4"/><path d="M550 396 l10 5"/><path d="M590 378 l9 4"/>
+</g>
+<g stroke="#6d6257" stroke-width="0.84">
+<path d="M489 426 l-7 9"/><path d="M503 425 l-5 11"/><path d="M521 423 l-5 9"/><path d="M537 422 l-7 8"/><path d="M554 417 l-6 7"/><path d="M571 407 l-4 10"/><path d="M583 400 l-3 9"/>
+</g>
+<!-- Close north threshold stone: angular slips have roots and directions -->
+<g stroke="#27231e" stroke-width="1.55">
+<path d="M586 322 l-6 13"/><path d="M592 319 l-4 14"/><path d="M601 314 l-5 14"/><path d="M612 305 l-7 12"/><path d="M626 295 l-10 13"/><path d="M636 290 l-8 12"/><path d="M648 286 l-5 12"/>
+<path d="M580 339 l10 -2"/><path d="M592 336 l11 -3"/><path d="M606 325 l9 -1"/><path d="M622 315 l13 -3"/><path d="M637 306 l9 -4"/>
+</g>
+<!-- Accent along outer northern roof; keep the central view light -->
+<g stroke="#24211e" stroke-width="1.35">
+<path d="M538 194 l-6 11"/><path d="M565 200 l-5 15"/><path d="M591 208 l-6 16"/><path d="M612 210 l-9 13"/>
+<path d="M533 197 l9 -4"/><path d="M553 207 l10 -5"/><path d="M572 214 l9 -7"/><path d="M591 222 l9 -6"/>
+</g>
+<!-- Lower route stone is read as a separate landform, with quieter cuts -->
+<g stroke="#342f28" stroke-width="1.2">
+<path d="M542 514 l-5 13"/><path d="M568 511 l-6 12"/><path d="M597 510 l-8 13"/>
+<path d="M537 526 l9 -4"/><path d="M560 530 l9 -6"/><path d="M588 525 l9 -7"/>
+</g>
+
+<!-- Laminated fracture within the middle rock, distinct from the short undercut shadows -->
+<g fill="none" stroke="#332e27" stroke-linecap="round" stroke-linejoin="round">
+<path d="M448 411 Q466 416 483 409 L505 401 522 393 537 382 551 373" stroke-width="1.7"/>
+<path d="M462 423 L482 419 Q496 416 505 413 L522 405" stroke-width="1.1"/>
+<path d="M525 394 l10 3 9 -3 6 -8" stroke-width="1.25"/>
+<path d="M547 375 l8 1 8 -9" stroke-width="1.0"/>
+<path d="M568 345 l3 9 7 5" stroke-width="1.3"/>
+</g>
+<!-- Rock shivers and actual chips by the court joint -->
+<g stroke="#5b544c" stroke-width="0.9">
+<path d="M644 286 l5 -9 4 3"/><path d="M661 288 l7 -4"/><path d="M607 438 l-9 4"/><path d="M615 449 l-4 10"/><path d="M629 467 l-4 12"/>
+</g>
+<!-- Functional place signs: a block joint and threshold wear, not a decorative centerpiece -->
+<g stroke="#706b63" stroke-width="0.85">
+<path d="M691 317 l5 4"/><path d="M682 312 l4 -1"/><path d="M801 377 l9 -2"/><path d="M799 386 l11 -1"/><path d="M811 429 l-12 3"/><path d="M700 510 l10 0"/><path d="M720 513 l9 -1"/>
+</g>
+</g>
+
+</g>
+</svg>
