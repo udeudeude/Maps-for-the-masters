@@ -1,5 +1,23 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 129)
+
+## Current experiment: 129 | The Fault-Sheltered Floor
+
+[**View editable SVG study**](experiments/129-the-fault-sheltered-floor/map.svg) · [Uninked drawing](experiments/129-the-fault-sheltered-floor/uninked.svg) · [Rejected first silhouette](experiments/129-the-fault-sheltered-floor/rejected-arched-brow.svg) · [Adversarial evaluation](experiments/129-the-fault-sheltered-floor/EVALUATION.md)
+
+**What changed:** Read project state, design decision 0003, and the 128 evaluation. Examined the actual 128 vector source and the 041/042 original sources; revisited Dyson Logos originals and freshly rendered the local 127 whole-map comparator. Drew a new floor-first refuge fragment preserving two west arrivals, a thick dividing fault, and an east sanctuary wall while omitting attached chambers. Rendered and visually inspected a curled first version, a partial revision, a simplified final engraving, and the exact uninked final. The new drawn floor and local rock hatching are editable SVG paths.
+
+**What failed:** This inverse L-shaped-floor hypothesis is still more junction than room. The south terrace reads as a long bank; north and west shoulders do not wrap the floor; geological marks remain detached crosses and roof nicks. The first roof curl and dangling finger were rejected. Neither artist judged the work. The exact 128, 041 and 042 complete engravings could not be freshly rendered this run; no claim of a direct image-level comparison with their whole engraving. **Do not promote 129. Preserve 041 as strongest whole-map drawing and 042 for branching.**
+
+**Next design move:** Abandon more ledge refinement. Try a small three-sided rock pocket with the resting floor intentionally **off** the line of traffic, and one unequivocal threshold; reject the uninked room unless it is visibly inhabitable. Compare within 041's complete spatial context before detail work.
+
+Original hourly schedule and seven-day expiration unchanged. No geometry engines or new test suites.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 128)
 
 ## Current experiment: 128 | The Court With Two Arms

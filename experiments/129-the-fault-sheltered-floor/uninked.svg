@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="990" viewBox="20 138 820 495">
+<title>129 | The Room in the Shelter of the Fault</title>
+<desc>Original, editable hand-drawn fragment studying one positive, sheltered L-shaped refuge cut into bedrock between two independent westward passages and a masonry sanctuary wall. All marks are editable SVG paths.</desc>
+<rect width="980" height="700" fill="#ffffff"/>
+<g fill="none" stroke="#26231f" stroke-linejoin="round" stroke-linecap="round">
+<!-- NORTH: long low roof descends into the west arm, then overhangs the resting alcove. -->
+<path id="north-roof" stroke-width="3.3" d="M45 218 Q64 217 77 221 L100 216 124 220 150 216 174 219 201 214 230 217 255 213 281 219 Q298 216 308 207 L333 202 355 207 Q373 207 384 198 L410 194 Q425 194 440 205 L456 220 478 225 Q496 230 503 244"/>
+<path id="roof-turned-in" stroke-width="3.5" d="M503 244 Q523 253 546 257 Q571 251 589 255 L618 266 Q637 273 641 292 L642 328 Q644 345 661 351 L680 348"/>
+<!-- beneath upper approach, middle fault has a wide base, two unequal outward notches -->
+<path id="fault-upper-bank" stroke-width="3.4" d="M45 328 L77 326 107 330 132 325 156 330 184 327 213 327 242 330 Q263 328 276 335 L293 345 Q301 354 296 367 L311 388 Q311 405 324 419 Q336 435 349 433 Q363 436 376 426 L394 411 Q412 400 429 401 Q441 395 452 384"/>
+<path id="fault-upper-to-gate" stroke-width="3.15" d="M452 384 Q459 370 475 365 L499 359 Q508 345 523 342"/>
+<!-- South edge of passage forks from a narrow gate to the eventual resting court -->
+<path id="fault-lower-bank" stroke-width="3.5" d="M45 485 Q77 483 105 488 L143 483 166 488 192 486 221 489 251 484 Q279 486 290 479 L307 470 Q318 462 325 451 Q341 437 354 438 Q363 440 366 455 L382 470 Q402 478 424 470 Q440 466 455 456"/>
+<!-- LOWER route opens into undercroft and then climbs behind west rock shoulder -->
+<path id="lower-route-edge" stroke-width="3.6" d="M45 573 L78 568 104 573 132 568 157 574 188 569 213 570 241 569 272 571 Q298 567 317 574 L340 581 366 582 Q387 579 406 568 Q429 552 447 533 Q456 520 473 511"/>
+<!-- Court L's SOUTH arm rises from a central anchored stone bank -->
+<path id="southern-embrace" stroke-width="4.2" d="M473 511 Q499 508 518 522 Q528 533 551 535 L581 535 Q601 533 622 535 L651 532 Q685 525 708 505 L731 475"/>
+<!-- Court north arm: inner western shoulder, interior west corner, bedding of hewn stone -->
+
+
+<!-- Northern east edge: deep quiet socket ends in vertical rock face, not a formal room -->
+<path id="north-niche-return" stroke-width="3.4" d="M680 348 L700 341 Q714 326 723 322 L738 335 L740 365"/>
+<path id="north-niche-inside" stroke-width="1.1" stroke="#675f55" d="M687 360 L708 351 723 333"/>
+<!-- Stone rooted seating platform, nearly flush with whole lower and right boundary, not a boat icon -->
+<path id="resting-terrace" stroke-width="2.35" d="M578 515 Q614 518 644 511 Q671 507 691 494 L718 478 737 452"/>
+<path id="terrace-scar" stroke-width="1.1" stroke="#6c6157" d="M586 522 Q621 526 646 519 Q677 515 698 500 L722 484"/>
+<!-- The eastern wall belongs to the refuge and makes its right edge. The gate is set high; the terrace is not through traffic. -->
+<path id="east-sanctuary-wall" stroke-width="4.6" d="M740 365 Q750 372 759 377 L765 399 M765 441 L769 503 Q747 509 731 475"/>
+<path id="east-wall-inner" stroke-width="1.25" stroke="#72665b" d="M750 374 Q762 389 772 400 M772 452 L773 482"/>
+<!-- One small threshold beyond the wall. The map ends at its suggestion, not a necklace of appendages. -->
+
+
+<!-- Lower rock exterior continuation toward hidden depth -->
+<path id="south-rock-bedding" stroke-width="2.6" d="M455 584 Q482 602 507 594 Q528 589 542 594 L564 596 Q589 588 611 594 Q641 597 667 585 L697 586 Q719 577 735 552 L766 526"/>
+</g>
+<!-- Local designed hatch compositions: directional strokes keyed to bearing rock, not uniform eyelashes -->
+<g id="sheltered-floor-threshold" fill="none" stroke="#746a5e" stroke-linecap="round">
+<path stroke-width="1.45" d="M557 425 Q580 418 597 422 M607 423 l11 -1"/>
+<path stroke-width=".85" d="M560 432 Q582 425 601 429 M612 430 l9 -1"/>
+<path stroke-width=".78" d="M553 427 l5 10 M566 426 l6 10 M587 425 l4 10"/>
+</g>
+<!-- Strategic incident details belong to the ground: small erosion veins, abandoned cut, thresholds -->
+<g id="ground-incidents" fill="none" stroke="#655b50" stroke-linecap="round">
+<path stroke-width="1.1" d="M575 375 Q592 370 609 372 L630 369 M574 381 Q593 377 606 379"/>
+<path stroke-width=".95" d="M597 443 l11 -4 7 7 -6 8 M627 437 l7 6"/>
+<path stroke-width=".75" d="M607 448 l8 -4 M614 455 l7 -7"/>
+<path stroke-width=".95" d="M697 400 q13 3 23 -2 M700 406 q8 2 14 -1"/>
+<path stroke-width="1.45" d="M763 404 l-13 1 M762 412 l-12 0 M765 445 l-12 1 M765 455 l-12 0"/>
+<path stroke-width=".9" d="M553 438 l16 4 M560 446 l12 4 M545 461 l16 4 M549 469 l10 3"/>
+<path stroke-width=".75" d="M608 494 l15 -2 M615 500 l14 -2 M602 486 l10 2"/>
+<path stroke-width="1.0" d=""/>
+</g>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="990" viewBox="20 138 820 495">
+<title>129 | The Room in the Shelter of the Fault</title>
+<desc>Original, editable hand-drawn fragment studying one positive, sheltered L-shaped refuge cut into bedrock between two independent westward passages and a masonry sanctuary wall. All marks are editable SVG paths.</desc>
+<rect width="980" height="700" fill="#ffffff"/>
+<g fill="none" stroke="#26231f" stroke-linejoin="round" stroke-linecap="round">
+<!-- NORTH: long low roof descends into the west arm, then overhangs the resting alcove. -->
+<path id="north-roof" stroke-width="3.3" d="M45 218 Q64 217 77 221 L100 216 124 220 150 216 174 219 201 214 230 217 255 213 281 219 Q298 216 308 207 L333 202 355 207 Q373 207 384 198 L410 194 Q425 194 440 205 L456 220 478 225 Q496 230 503 244"/>
+<path id="roof-turned-in" stroke-width="3.5" d="M503 244 Q523 253 546 257 Q571 251 589 255 L618 266 Q637 273 641 292 L642 328 Q644 345 661 351 L680 348"/>
+<!-- beneath upper approach, middle fault has a wide base, two unequal outward notches -->
+<path id="fault-upper-bank" stroke-width="3.4" d="M45 328 L77 326 107 330 132 325 156 330 184 327 213 327 242 330 Q263 328 276 335 L293 345 Q301 354 296 367 L311 388 Q311 405 324 419 Q336 435 349 433 Q363 436 376 426 L394 411 Q412 400 429 401 Q441 395 452 384"/>
+<path id="fault-upper-to-gate" stroke-width="3.15" d="M452 384 Q459 370 475 365 L499 359 Q508 345 523 342"/>
+<!-- South edge of passage forks from a narrow gate to the eventual resting court -->
+<path id="fault-lower-bank" stroke-width="3.5" d="M45 485 Q77 483 105 488 L143 483 166 488 192 486 221 489 251 484 Q279 486 290 479 L307 470 Q318 462 325 451 Q341 437 354 438 Q363 440 366 455 L382 470 Q402 478 424 470 Q440 466 455 456"/>
+<!-- LOWER route opens into undercroft and then climbs behind west rock shoulder -->
+<path id="lower-route-edge" stroke-width="3.6" d="M45 573 L78 568 104 573 132 568 157 574 188 569 213 570 241 569 272 571 Q298 567 317 574 L340 581 366 582 Q387 579 406 568 Q429 552 447 533 Q456 520 473 511"/>
+<!-- Court L's SOUTH arm rises from a central anchored stone bank -->
+<path id="southern-embrace" stroke-width="4.2" d="M473 511 Q499 508 518 522 Q528 533 551 535 L581 535 Q601 533 622 535 L651 532 Q685 525 708 505 L731 475"/>
+<!-- Court north arm: inner western shoulder, interior west corner, bedding of hewn stone -->
+
+
+<!-- Northern east edge: deep quiet socket ends in vertical rock face, not a formal room -->
+<path id="north-niche-return" stroke-width="3.4" d="M680 348 L700 341 Q714 326 723 322 L738 335 L740 365"/>
+<path id="north-niche-inside" stroke-width="1.1" stroke="#675f55" d="M687 360 L708 351 723 333"/>
+<!-- Stone rooted seating platform, nearly flush with whole lower and right boundary, not a boat icon -->
+<path id="resting-terrace" stroke-width="2.35" d="M578 515 Q614 518 644 511 Q671 507 691 494 L718 478 737 452"/>
+<path id="terrace-scar" stroke-width="1.1" stroke="#6c6157" d="M586 522 Q621 526 646 519 Q677 515 698 500 L722 484"/>
+<!-- The eastern wall belongs to the refuge and makes its right edge. The gate is set high; the terrace is not through traffic. -->
+<path id="east-sanctuary-wall" stroke-width="4.6" d="M740 365 Q750 372 759 377 L765 399 M765 441 L769 503 Q747 509 731 475"/>
+<path id="east-wall-inner" stroke-width="1.25" stroke="#72665b" d="M750 374 Q762 389 772 400 M772 452 L773 482"/>
+<!-- One small threshold beyond the wall. The map ends at its suggestion, not a necklace of appendages. -->
+
+
+<!-- Lower rock exterior continuation toward hidden depth -->
+<path id="south-rock-bedding" stroke-width="2.6" d="M455 584 Q482 602 507 594 Q528 589 542 594 L564 596 Q589 588 611 594 Q641 597 667 585 L697 586 Q719 577 735 552 L766 526"/>
+</g>
+<!-- Local designed hatch compositions: directional strokes keyed to bearing rock, not uniform eyelashes -->
+<g id="roof-fracture-hatching" fill="none" stroke="#272521" stroke-linecap="round" stroke-width="1.3">
+<path d="M69 215 l-8 -17 m14 15 l-4 -17 m12 20 l-3 -12 M110 216 l-7 -18 m13 19 l-4 -13 M196 212 l-3 -17 m9 16 l-2 -13 M224 212 l4 -18 m4 17 l6 -15 M297 211 l10 -17 m-6 22 l13 -19 M346 199 l11 -16 m-8 24 l14 -13 M415 192 l17 -13 m-12 18 l18 -9 M462 215 l18 -10 m-14 16 l21 -10 M492 235 l17 -7"/>
+<path stroke-width=".9" d="M301 199 l20 7 M308 192 l21 10 M354 188 l17 12 M361 183 l18 9 M429 188 l10 16 M439 185 l12 19 M470 205 l20 14 M475 199 l21 12"/>
+</g>
+<g id="fault-shadow" fill="none" stroke="#302c27" stroke-linecap="round">
+<path stroke-width="1.45" d="M246 329 l8 21 m-2 -19 l9 17 m-2 -17 l12 18 M287 345 l10 18 m-4 -21 l10 17 M310 388 l18 7 M314 395 l18 8 M334 422 l20 -16 M341 427 l19 -14 M356 429 l19 -19 M387 408 l16 -19 M394 406 l20 -16 M419 399 l12 -16 M438 385 l14 -12"/>
+<path stroke-width="1" d="M244 339 l25 -2 M251 347 l24 -3 M259 354 l26 -3 M294 367 l25 -11 M301 374 l22 -11 M314 405 l25 -18 M321 413 l24 -18 M340 417 l25 -20 M353 411 l24 -18 M381 402 l17 10 M387 394 l19 9"/>
+<path stroke-width=".65" stroke="#8d8174" d="M272 361 l9 11 M277 358 l8 9 M351 396 l15 -5 M353 391 l12 -3 M399 382 l14 -4 M410 375 l18 -6"/>
+</g>
+<g id="lower-cliff-shadow" fill="none" stroke="#34302b" stroke-linecap="round">
+<path stroke-width="1.25" d="M114 571 l-9 17 m15 -16 l-6 12 M169 570 l-7 20 m13 -19 l-6 12 M241 570 l-2 18 m8 -18 l2 13 M308 575 l-2 23 M315 572 l2 20 M340 580 l9 18 M354 581 l9 13 M400 568 l17 16 M408 562 l19 14 M430 547 l21 12 M447 534 l17 11 M481 513 l17 20"/>
+<path stroke-width=".83" d="M308 586 l29 -5 M316 595 l28 -8 M334 604 l25 -12 M397 584 l28 -12 M413 591 l32 -14 M433 581 l27 -16 M464 555 l29 -11 M474 563 l30 -13 M482 571 l27 -11 M494 582 l22 -12"/>
+</g>
+<g id="shelter-shoulder-shadows" fill="none" stroke="#24221d" stroke-linecap="round">
+<path stroke-width="1.8" d="M510 248 l1 -18 M521 252 l4 -20 M532 258 l8 -18 M540 255 l9 -16 M552 256 l10 -12 M580 255 l14 -12 M600 260 l17 -12 M626 274 l15 -12 M635 289 l17 -3 M639 307 l17 4"/>
+<path stroke-width="1.1" d="M519 238 l17 10 M526 230 l18 12 M536 242 l20 10 M592 245 l20 13 M611 244 l18 12 M631 270 l18 17"/>
+<path stroke-width="1.3" d="M645 330 l10 -16 M650 339 l10 -16 M660 348 l12 -13 M683 346 l12 -12 M699 341 l12 -17 M717 324 l9 -14"/>
+<path stroke-width=".86" d="M643 313 l19 8 M646 319 l17 10 M662 332 l18 12 M687 332 l16 10"/>
+<path stroke-width="1.45" d="M691 344 l-7 -17 M700 340 l-7 -19 M708 329 l-9 -18 M727 327 l5 -18 M738 336 l14 -10 M741 352 l16 -4"/>
+<path stroke-width=".84" d="M680 327 l21 7 M684 320 l21 8 M701 313 l20 8 M725 313 l18 13"/>
+</g>
+<g id="terrace-undercut-hatching" fill="none" stroke="#302c27" stroke-linecap="round">
+<path stroke-width="1.75" d="M562 536 l-2 15 m12 -15 l1 17 M588 534 l3 17 M604 534 l8 17 M623 534 l11 15 M643 531 l13 14 M658 527 l14 12 M675 522 l15 12 M694 506 l16 10 M710 493 l14 10 M729 474 l13 5"/>
+<path stroke-width=".94" d="M561 545 l29 -9 M575 549 l28 -10 M588 555 l30 -15 M610 554 l28 -14 M628 553 l27 -13 M644 549 l29 -17 M665 541 l26 -18 M681 534 l28 -20 M700 518 l27 -18 M714 504 l22 -15"/>
+<path stroke-width=".65" stroke="#85796f" d="M584 548 l15 11 M626 546 l15 10 M663 533 l15 10 M702 501 l12 9"/>
+</g>
+<g id="sheltered-floor-threshold" fill="none" stroke="#746a5e" stroke-linecap="round">
+<path stroke-width="1.45" d="M557 425 Q580 418 597 422 M607 423 l11 -1"/>
+<path stroke-width=".85" d="M560 432 Q582 425 601 429 M612 430 l9 -1"/>
+<path stroke-width=".78" d="M553 427 l5 10 M566 426 l6 10 M587 425 l4 10"/>
+</g>
+<!-- Strategic incident details belong to the ground: small erosion veins, abandoned cut, thresholds -->
+<g id="ground-incidents" fill="none" stroke="#655b50" stroke-linecap="round">
+<path stroke-width="1.1" d="M575 375 Q592 370 609 372 L630 369 M574 381 Q593 377 606 379"/>
+<path stroke-width=".95" d="M597 443 l11 -4 7 7 -6 8 M627 437 l7 6"/>
+<path stroke-width=".75" d="M607 448 l8 -4 M614 455 l7 -7"/>
+<path stroke-width=".95" d="M697 400 q13 3 23 -2 M700 406 q8 2 14 -1"/>
+<path stroke-width="1.45" d="M763 404 l-13 1 M762 412 l-12 0 M765 445 l-12 1 M765 455 l-12 0"/>
+<path stroke-width=".9" d="M553 438 l16 4 M560 446 l12 4 M545 461 l16 4 M549 469 l10 3"/>
+<path stroke-width=".75" d="M608 494 l15 -2 M615 500 l14 -2 M602 486 l10 2"/>
+<path stroke-width="1.0" d=""/>
+</g>
+<g id="discrete-stone-scars" fill="none" stroke="#4b4239" stroke-linecap="round" stroke-width="1.2">
+<path d="M353 435 l-8 10 m10 -8 l-4 15 M383 468 l8 13 M390 466 l9 11 M424 466 l11 9 M435 464 l12 8 M468 512 l-8 -17 M478 514 l-7 -15"/>
+<path d="M770 509 l15 4 M767 519 l18 3 M761 531 l18 5 M737 552 l11 15 M742 549 l17 12"/>
+<path d="M694 518 l8 14 M701 514 l11 14 M732 509 l14 9 M743 498 l14 11"/>
+</g>
+</svg>
