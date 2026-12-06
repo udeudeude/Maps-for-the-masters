@@ -1,5 +1,25 @@
 # Current state
 
+Updated: 2026-12-05 (experiment 124)
+
+## Current experiment: 124 | The Fold Enters the Sanctuary
+
+[**Direct editable SVG**](experiments/124-the-fold-enters-the-sanctuary/map.svg) · [Uninked study](experiments/124-the-fold-enters-the-sanctuary/uninked.svg) · [Adversarial criticism](experiments/124-the-fold-enters-the-sanctuary/EVALUATION.md)
+
+**What changed:** Read the governing decision, state and 123 evaluation. Rendered and visually inspected 123's exact SVG and uninked map, reviewed 041/042 source and evaluations, and studied original Dyson Logos cave maps. Drew a new western stone-and-masonry neighborhood at whole-map scale with a larger sheltered white floor, an attached stone terrace, a bent western sanctuary return and southern entry turn, preserving both western arrivals and the fissure. Rendered uninked, then inked, and inspected the enlarged joint. Rejected the thicker-hook shoulder revision after seeing that its contour worsened the composition.
+
+**What failed:** This is still not a compelling positive resting center. The south shoulder curls as an isolated hook, the terrace consists of decorative parallel lines, geological hatching remains thin crossed rulers, and the masonry is still too diagrammatic. The middle and eastern rooms are weaker than 041's whole-map relationships. 041 and 042's exact complete engravings were read as SVG source, not freshly rendered, so full comparative judgments are qualified. Neither Dyson Logos nor Christopher Alexander personally judged the art.
+
+**Verdict: no promotion. 041 remains best complete composition; 042 remains the richer-branching alternative.**
+
+**Next:** Draw the southeastern closure and truly occupiable stone plane together in 041's whole map. If the space still looks like a through-corridor, discard the cove, shift rest into the main sanctuary court, and preserve the two arrivals. No geometry machinery; only visually judged drawing.
+
+The original hourly seven-day pilot and its expiration remain unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-05 (experiment 123)
 
 ## Current experiment: 123 | The Ledge Behind the Turn
