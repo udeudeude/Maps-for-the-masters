@@ -1,5 +1,25 @@
 # Current state
 
+Updated: 2026-12-05 (experiment 121)
+
+## Current experiment: 121 | The Widening Behind the Pinch
+
+[**Direct editable SVG drawing**](experiments/121-the-widening-behind-the-pinch/map.svg) · [Uninked composition](experiments/121-the-widening-behind-the-pinch/uninked.svg) · [Adversarial evaluation](experiments/121-the-widening-behind-the-pinch/EVALUATION.md)
+
+**What changed:** Read the state, decision 0003, and evaluation 120; freshly rendered and inspected the exact 120 art. Examined original 041/042 source geometry and evaluations and original Dyson cave maps. Discarded a revised 120-scale finger and a fresh but gun-shaped rock-bank sketch after rendering them uninked. Redrew a complete 860-by-580-unit west-sanctuary neighborhood: two unequal rock faces converge at a narrow western entry, then open toward the eastern room; made a thicker rock-integral sleeping ledge; preserved the walking fissure and **opened the lower architectural doorway** so two west arrivals remain usable. Compared uninked, overinked, and selective-ink states. Rendered and inspected the final exact published SVG and matched its Git blob (`539c4ca8`) to the local proof.
+
+**What failed:** The supposed sheltered cove still reads as a widened corridor rather than a place. The bedrock bench is less like a boat but still too much like a roof graphic. The confined hatch fields form tidy, thin crossmarks, not particular geological material. Sanctuary and rock still lack organic union. The extravagant first ink treatment worsened clarity. The new fragment was **not composed into 041's entire map**. Full engraved 041 and 042 were inspected as vector sources, but not freshly rendered at whole-map size here.
+
+**Dyson Logos lens:** routes remain legible, but ink richness and mystery are insufficient. **Christopher Alexander lens:** a stronger pinch-and-release, still no commanding positive resting center. Neither artist personally judged the drawing.
+
+**Verdict: reject promotion. 041 remains strongest as a complete composition; 042 is the richer-branching foil.**
+
+**Next:** Stop drawing symbolic benches. Within 041's actual whole-map composition, make a rock-and-masonry enclosure whose *floor* is the center and whose resting stone is a genuinely usable part of it; abandon the refuge if this remains only a corridor swelling. Judge uninked before inking.
+
+The original seven-day hourly schedule and expiration remain unchanged. No engineering work.
+
+---
+
 Updated: 2026-12-05 (experiment 120)
 
 ## Current experiment: 120 | The Recess Behind the Double Turn
