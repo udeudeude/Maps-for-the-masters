@@ -1,5 +1,25 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 127)
+
+## Current experiment: 127 | The Cloister Quarried from the Hill
+
+[**Direct editable SVG artwork**](experiments/127-the-cloister-quarried-from-the-hill/map.svg) · [Uninked architectural drawing](experiments/127-the-cloister-quarried-from-the-hill/uninked.svg) · [Adversarial visual evaluation](experiments/127-the-cloister-quarried-from-the-hill/EVALUATION.md)
+
+**What changed:** Read CURRENT_STATE.md, design decision 0003, and evaluation 126 first. Inspected the freshly rendered exact 126 and an earlier whole-map comparison, read 041/042's original SVGs, and studied Dyson Logos original cave maps. Drew and repeatedly rendered a new, original whole-neighborhood rock-cut cloister, replacing the failing little western cove with a court that is itself the proposed resting center. It has two separate western approaches, a crooked traversable fissure, north chamber, polygonal east apse and paired southern cells. Rejected a snail-like west rock curl, a rounded apse and false closed doorways; revised and inspected uninked and inked compositions. The final resolves actual gaps in northern, eastern, and southern doorways, and concentrates pen detail into selected fractured stone pockets. Final ink is editable SVG. **041 remains the comparator, not overwritten.**
+
+**What failed:** The much larger interior court is still too nearly circular; it reads as a necklace or arena, not an organically quarried cloister. Upper and southern rooms appear appended rather than born from the court's edge. The western natural bank remains too empty and the hatching still too evenly comb-like. These weaknesses matter more than stroke count. The map is **not** a better finished drawing than 041; 042 still has richer branching. The full 041/042 engravings were inspected in their source files but not freshly rasterized, limiting fine-detail comparison. Neither Dyson Logos nor Christopher Alexander personally judged the work.
+
+**Verdict: unpromoted architectural experiment.** The spatial hypothesis has more promise than another symbolic bench, but the silhouette has not earned promotion.
+
+**Next:** Draw a markedly **asymmetric L-shaped court** where rock and masonry create two different enclosure arms. Make upper and lower chambers share real wall mass and entrances with it. Reject the uninked composition unless it is visibly more inhabitable than 127's near-oval and 041's retained center. Do not respond to its problems by adding decorative hatching or technical machinery.
+
+Original hourly seven-day pilot schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 126)
 
 ## Current experiment: 126 | The Western Court Without a Bench
