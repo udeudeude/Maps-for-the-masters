@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1305" height="1014" viewBox="530 206 435 338">
+<title>136: A Court Made from the Edge, uninked candidate</title>
+<rect x="530" y="206" width="435" height="338" fill="white"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- Two approach corridors, the crooked open fissure and a thick intervening stone bank. -->
+<g stroke="#25231f" stroke-width="2.25">
+<path d="M530 214 L545 212 558 218 575 216 590 225 608 229 620 243 631 241 642 250"/>
+<path d="M530 297 Q547 294 564 297 L581 295 594 299 Q606 297 618 302 L639 306 650 311 665 315 Q674 318 683 328"/>
+<path d="M530 438 L546 435 559 441 577 436 592 439 612 437 627 440 Q644 437 660 442 L672 437"/>
+<path d="M530 515 L545 518 564 513 578 518 597 515 614 516 636 512 652 516 671 510"/>
+<path d="M642 250 L642 260 M642 282 L646 306"/>
+<path d="M671 443 L666 459 M666 489 L671 510"/>
+<!-- The rock shoulder is not a room; it is the wall of the larger court. -->
+<path d="M683 328 Q689 337 683 348 L676 355 668 353 Q655 360 660 370 L669 378 Q676 384 668 393 L662 403 Q670 410 669 420 L673 434 672 437"/>
+</g>
+<!-- Sanctuary walls remain shared with the rock; main court remains an L-shaped positive floor. -->
+<g stroke="#24221f" stroke-width="2.6">
+<path d="M683 328 L691 318 716 305 739 292 778 292 M802 292 L893 292 906 305 906 331"/>
+<path d="M906 373 L906 416 M906 442 L906 530 895 540 686 540 671 526 671 505"/>
+<path d="M671 461 L673 435"/>
+<!-- Shared north wall defines the first subsidiary room; court begins beneath. -->
+<path d="M720 316 L725 345 763 348 M791 348 L876 348 876 321"/>
+<!-- East living room shares a long wall, its entry returned toward the court, not just a door symbol. -->
+<path d="M874 381 L874 414 863 426 838 426 M808 426 L789 426 781 420"/>
+<!-- Lower service room is genuinely inside the total south wall. -->
+<path d="M743 464 L777 464 M811 464 L874 464 874 447"/>
+<path d="M777 466 L777 490 M777 510 L777 539 M853 466 L853 485 M853 504 L853 539"/>
+<path d="M906 317 Q932 327 938 348 Q942 370 921 386 L906 390" stroke-width="2.2"/>
+</g>
+<!-- A floor edge and a short folded retaining masonry return define a seated place inside the court, not an attached bay. -->
+<g stroke="#33302a" stroke-width="1.75">
+<path d="M670 422 L691 421 701 414 714 410 728 411 744 414"/>
+<path d="M681 435 Q701 429 716 435 L729 439 746 439"/>
+<path d="M728 371 L736 381 734 400"/>
+<path d="M744 414 L756 414 764 407"/>
+</g>
+<g stroke="#817d73" stroke-width=".85">
+<path d="M674 417 L688 415 699 406 714 403 730 405"/>
+<path d="M677 438 l10 8 M704 434 l3 7 M734 440 l1 8"/>
+<path d="M762 341 l0 12 M792 342 l0 12 M773 459 l0 10 M809 459 l0 10"/>
+</g></g></svg>
