@@ -1,5 +1,23 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 132)
+
+## Current experiment: 132 | The Court Takes the Rock In
+
+[**Direct editable SVG**](experiments/132-the-court-takes-the-rock-in/map.svg) · [Uninked revision](experiments/132-the-court-takes-the-rock-in/uninked.svg) · [Adversarial evaluation](experiments/132-the-court-takes-the-rock-in/EVALUATION.md)
+
+**What changed:** Read the current state, decision 0003 and evaluation 131; inspected 131, 041, 042 vector sources and original Dyson Logos published maps. Worked **in place in 041's actual coordinates and source** rather than making a disconnected new composition. Locally rendered and inspected three uninked redraws plus an engraved draft at full and enlarged scale. Rejected the curled, vessel-like and spiky versions. Published a conservative editable full-context 041-derived SVG whose western shared rock/masonry edge and interior court doorway have been redrawn, while retaining 041's two entrances, fissure and original ink. Removed two constricting south interior partitions. Preserved 041/042 originals unchanged.
+
+**What failed:** The western floor remains more diagrammatic side passage than inhabitable center; the attached-looking stone and token resting lines are unconvincing. The locally inspected engraved draft demonstrated that simple long slash hatches worsen the stone. The full published SVG preserves 041's detailed engraving but **was not freshly rendered in its entirety here**, and exact 131/041/042 complete raster comparisons were unavailable; no unsupported claim of finished improvement. Neither artist personally judged the work. **132 is not promoted. 041 remains strongest complete composition, 042 the branching foil.**
+
+**Next:** Try an *opposite* in-place scheme: make the large central sanctuary court itself the resting center and rearrange south/east wall relationships. Work silhouette-first, not more bench symbols, commits, or hatching. Compare with 041 and 042. No engineering.
+
+The existing seven-day hourly schedule and expiration are unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 131)
 
 ## Current experiment: 131 | The Room in the Rock Between
