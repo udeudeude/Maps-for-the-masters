@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>122 | The Court Inside the Fold | uninked whole-map drawing</title>
+<desc>Study 041's complete western branching retained; a new roof-and-bank fold shelters an inhabitable court opening east into a rebuilt sanctuary.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g id="inherited-approach-silhouette-from-041" fill="none" stroke="#22211e" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 208 L49 208 64 205 80 207 Q95 199 111 201 L126 198 144 201 Q157 194 173 199 L194 199 209 201 226 204 240 210 254 215 Q270 232 287 232 L303 230 319 227 Q340 218 357 208 L374 199 390 192 403 181 Q421 172 435 164 L449 156 Q463 154 474 160 L493 161 505 170 Q514 181 517 187 L533 191 541 204 558 209 570 216 583 225 596 229"/>
+<path d="M26 284 L47 284 62 286 80 283 Q95 287 110 284 L129 286 142 283 159 284 177 286 Q192 281 207 286 L223 285 238 288 248 285"/>
+<path d="M294 295 L305 296 320 304 337 310 352 319 366 336 377 350 391 360 407 371 423 385 440 396 456 400 472 398 487 391 504 379 517 365 531 348 542 328 551 312 561 298 573 294 589 292 601 293"/>
+<path d="M248 285 L244 298 251 311 250 321 260 333 256 343 269 357 266 368 279 383 276 397 290 413 289 429 302 444"/>
+<path d="M294 295 L293 309 302 318 299 332 312 344 307 358 322 374 318 388 332 404 327 418 341 435 343 447"/>
+<path d="M27 455 L47 452 60 454 Q80 447 95 450 L117 449 133 447 153 451 171 451 188 453 205 450 Q219 452 234 449 L251 452 Q271 447 289 450 L300 444"/>
+<path d="M343 447 L359 444 370 442 386 444 401 438 418 439 433 433 449 434 462 430 474 434 492 435 510 433 525 436 542 438 555 436 575 439 593 441 608 443"/>
+<path d="M27 519 L46 517 59 518 Q73 511 88 515 L105 512 119 515 137 510 Q153 514 168 509 L183 513 202 512 218 515 Q234 513 249 517 L269 516 283 520 305 518 Q325 522 339 517 L354 520 373 516 391 520 407 517 Q421 519 436 516 L457 519 474 515 490 515 503 512 521 515 536 511 553 515 569 510 587 514 604 510"/>
+</g>
+<!-- The new fold lies east of the inherited central bank, inside the west sanctuary neighborhood. -->
+<g id="new-room-forming-rock-faces" stroke="#1e1c19" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M601 293 Q613 297 623 307 L629 321 628 329 619 339" stroke-width="2.65"/>
+<path d="M610 371 L622 380 625 392 620 408 630 421 619 430 608 443" stroke-width="2.5"/>
+<path d="M600 230 L610 221 618 219 Q628 209 635 211" stroke-width="2.1"/>
+<!-- low bedrock side of resting floor, not a bench pictograph -->
+<path d="M630 421 Q654 420 671 419 Q695 418 715 409" stroke-width="2.15"/>
+<path d="M630 430 Q656 426 677 428 Q700 425 714 416" stroke="#7e7770" stroke-width=".8"/>
+<path d="M641 421 q5 -6 9 -8 M682 420 q6 -5 9 -9" stroke="#59544c" stroke-width=".65"/>
+</g>
+<!-- Sanctuary is adjusted to make a court enclosed by stone and a built wall, accessible by a side threshold. -->
+<g id="sanctuary-masonry-reconsidered" fill="none" stroke="#24211e" stroke-width="3.5" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M621 225 L621 154 633 142 751 142 769 152 820 152 830 161 900 161 906 179 906 273"/>
+<path d="M621 225 L606 232 603 247 M603 278 L609 286 618 298"/>
+<path d="M608 483 L616 497 616 545 631 555"/>
+<path d="M906 273 L931 282 Q956 300 955 341 Q958 380 932 399 L907 407 L907 545 889 557 631 555"/>
+<path d="M754 145 L754 203 M754 227 L754 267"/>
+<path d="M827 158 L827 215 M827 242 L827 267"/>
+<path d="M621 310 L690 310 706 297 L745 297 M778 297 L825 297 845 288 906 288"/>
+<!-- Bent masonry wall to the east of new protected court, with a single narrow oblique invitation. -->
+<path d="M742 297 L742 325 M742 386 L742 432 L721 452 698 452"/>
+<path d="M742 325 L754 336 M754 374 L742 386"/>
+<path d="M699 452 L699 494 M699 518 L699 555"/>
+<path d="M754 267 L754 294 M827 267 L827 288"/>
+<path d="M873 301 L873 385 M873 419 L873 450 854 468 740 468"/>
+<path d="M740 468 L722 468 699 452"/>
+<path d="M774 468 L774 496 M774 520 L774 554 M856 468 L856 554"/>
+<path d="M827 297 L827 340 M827 395 L827 468"/>
+</g>
+<!-- The west routes remain open at the upper gate y247..278 and lower gate y443..483. -->
+<g id="thresholds-and-incidents" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M598 244 l13 0 5 7 M599 280 l10 1 6 -6" stroke="#48433c" stroke-width="1.5"/>
+<path d="M605 446 l13 1 M605 480 l12 -2" stroke="#69655e" stroke-width=".9"/>
+<path d="M749 341 l8 -6 M749 372 l8 6" stroke="#6a655f" stroke-width="1.1"/>
+<path d="M652 346 q15 -10 31 -7 M643 359 q16 -7 27 -5" stroke="#8f8981" stroke-width=".75"/>
+<path d="M673 379 l5 -5 9 3 3 6 -8 5 -8 -4Z" stroke="#635c53" stroke-width=".9"/>
+<path d="M676 385 l9 -4 M666 392 l4 -1" stroke="#8f8981" stroke-width=".65"/>
+<path d="M447 358 C456 354 463 357 469 353 C480 348 490 354 496 360 C492 368 480 373 467 370 C456 372 449 367 447 358 Z" stroke="#888078" stroke-width=".9"/>
+<path d="M433 340 l8 -4 8 4 -1 7 -9 2 Z M513 327 l9 -3 5 5 -3 8 -9 -1 Z M478 324 l5 -3 7 6 -3 4 -8 -1 Z" stroke="#777269" stroke-width=".9"/>
+<path d="M782 357 q8 -4 15 3 M784 367 q8 -3 16 3" stroke="#888078" stroke-width=".8"/>
+<path d="M892 337 l14 1 4 10 -4 8 -14 0 Z" stroke="#77746e" stroke-width=".7"/>
+</g>
+</svg>

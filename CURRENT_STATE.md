@@ -1,5 +1,25 @@
 # Current state
 
+Updated: 2026-12-05 (experiment 122)
+
+## Current experiment: 122 | The Court Inside the Fold
+
+[**View editable whole-map SVG**](experiments/122-the-court-inside-the-fold/map.svg) · [Uninked study](experiments/122-the-court-inside-the-fold/uninked.svg) · [Rejected open hall](experiments/122-the-court-inside-the-fold/rejected-open-hall.svg) · [Adversarial evaluation](experiments/122-the-court-inside-the-fold/EVALUATION.md)
+
+**What changed:** Read CURRENT_STATE.md, decision 0003 and evaluation 121. Inspected 121's previously rendered image and fetched its actual SVG. Examined the exact source contours of 041 and 042 and original Dyson Logos cave maps. Instead of yet another freestanding fragment, reused 041's actual whole-map approach silhouette and its traversable fissure, then redrew its western sanctuary joint: two separated stone faces make an east-facing sheltered white court behind an offset masonry threshold. Drew the southern ledge, roof shoulder, hatching fields and wall together. Rejected an inflated rock bulb after uninked inspection, then a no-cove open-hall alternative. Rendered the retained full SVG and enlarged local detail, criticized the lashes and wide doorway, revised and inspected the exact final drawing.
+
+**What failed:** The rock engraving remains too like crossed rulers and occasional comb teeth, especially on the roof; large surrounding rock fields are still essentially undrawn, making this substantially less complete than 041. The resting lip still reads more as a symbol than a bodily usable surface. The room risks being an annex to masonry rather than the map's living center. The full 041/042 fine engravings were consulted as original sources but not freshly rasterized, so whole-map comparison is qualified.
+
+**Dyson Logos lens:** branching and room discovery improve over 121, but geological craft/ink and incidental specificity fall below 041 and original maps. **Christopher Alexander lens:** a more genuinely bounded positive resting floor than 121; inadequate nested integration and material inhabitation. Neither artist personally judged the work.
+
+**Verdict: a more promising local positive room inside 041's full-scale composition, not a stronger finished map. Do not promote. 041 remains the strongest whole map; 042 the branching foil.**
+
+**Next:** Strengthen the ledge and entry as one real inhabitable volume without pictograms; test closer engraving at actual printed size, and consider abandoning this court if it cannot be made part of the larger whole. No engineering.
+
+The original seven-day hourly schedule and expiration remain unchanged.
+
+---
+
 Updated: 2026-12-05 (experiment 121)
 
 ## Current experiment: 121 | The Widening Behind the Pinch
