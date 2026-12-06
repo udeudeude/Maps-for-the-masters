@@ -1,5 +1,23 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 139)
+
+## Current experiment: 139 | The North Rest and the Framed Gate
+
+[**Editable drawing**](experiments/139-the-north-rest-and-the-framed-gate/map.svg) · [Uninked silhouette](experiments/139-the-north-rest-and-the-framed-gate/uninked.svg) · [Adversarial evaluation](experiments/139-the-north-rest-and-the-framed-gate/EVALUATION.md)
+
+**What changed:** Read current state, design-not-engineering decision and the 138 evaluation. Examined 138's actual rendered drawing and exact SVG, consulted original 041/042 vector sources and original Dyson Logos maps. Drew and rendered two materially different east thresholds, a blind bent screen and an open framed gateway. Rejected the first for its arbitrary hooked wall; retained the second as the less contrived prospect toward the apse. Redrew the two western stone shoulders to make a more deliberate arrival turn. A new small north partition protects the resting shelf within the courtyard rather than attaching another pod outside it. Drew distinct manually placed ink fields on the central bank, inspected the full rendering, removed mechanical lower hatches and softened two stone teeth, then rendered and inspected the exact final SVG. Both 041 and 042 remain untouched.
+
+**What failed:** The central bank is still a band of marks rather than a convincingly engraved geological volume. The court continues to look largely vacant; shortening the stone teeth did not turn its western side into a genuinely embracing boundary. East gateway legibility is better but still not a compelling sequence. The full fine-engraved 041 and 042 sources were examined as vectors, not freshly rasterized. Neither Dyson Logos nor Christopher Alexander judged this work. **139 is not promoted; 041 remains the strongest complete map, 042 the branching comparator.**
+
+**Next design move:** Change architectural substance, not ink density: explore two genuinely different floor levels and a non-axial transition between a western rock-backed landing and the eastern sanctuary, drawing the section/threshold first. Reject uninked unless its positive spaces are convincing. Do not add generic symbols to save a weak court.
+
+Existing hourly pilot schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 138)
 
 ## Current experiment: 138 | The Stone Antechapel Between Two Arrivals
