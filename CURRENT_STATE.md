@@ -1,5 +1,23 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 140)
+
+## Current experiment: 140 | The Sideways Ascent
+
+[**Editable SVG**](experiments/140-the-sideways-ascent/map.svg) · [Uninked drawing](experiments/140-the-sideways-ascent/uninked.svg) · [Adversarial evaluation](experiments/140-the-sideways-ascent/EVALUATION.md)
+
+**What changed:** Read current state, design decision 0003 and evaluation 139. Inspected the actual 139 and 138 rendered drawings, original 041/042 vector files and original Dyson Logos reference maps. Tested a frontal stair, then a sideways ascent; rejected the axial stair and extraneous upper/lower annexes. Drew and rendered a rock-backed landing with an incised rest ledge, narrower upper arrival, traversable fissure, lower approach, stair climbing sideways into a smaller raised eastern sanctuary and composed bank shadows. Critically inspected the first inked candidate, removed an overly continuous black band, reduced repetitive cuts, and replaced glyph-like interior marks. Re-rendered and visually inspected the exact final SVG.
+
+**What failed:** The major architectural problem persists: the western landing is still more passage apron than protected center; the upper sanctuary still looks like a generic blank room. Dark stone fields have more tonal hierarchy than 139, but are angular and artificial; the level change is insufficiently expressed in inhabitable floor. Full 041/042 engraved maps were examined as sources, not freshly rasterized; do not claim exact fine-grain visual comparison. Neither named artist personally judged this work. **No promotion: 041 remains strongest complete map; 042 remains branching foil.**
+
+**Next:** Keep the *sideways ascent* only as a hypothesis. At 041's actual western rock/masonry junction draw two **adjacent positive floor centers** rather than a linear landing and box. Make the change in height visible through a meaningful sheltered overlook, screen or threshold. Reject uninked if the protected lower floor is still only a circulation strip. No geometry engines, optimization or new tests.
+
+Seven-day hourly schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 139)
 
 ## Current experiment: 139 | The North Rest and the Framed Gate
