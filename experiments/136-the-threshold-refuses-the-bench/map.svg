@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1305" height="1014" viewBox="530 206 435 338">
+<title>136: The Court Holds the Threshold, revised engraved study</title>
+<rect x="530" y="206" width="435" height="338" fill="white"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- Two approach corridors, the crooked open fissure and a thick intervening stone bank. -->
+<g stroke="#25231f" stroke-width="2.25">
+<path d="M530 214 L545 212 558 218 575 216 590 225 608 229 620 243 631 241 642 250"/>
+<path d="M530 297 Q546 293 560 299 L575 295 M611 300 L626 299 Q639 306 650 311 L665 315 Q674 318 683 328"/>
+<path d="M530 438 L546 435 559 441 577 436 582 437 M610 438 L627 440 Q644 437 660 442 L672 437"/>
+<path d="M530 515 L545 518 564 513 578 518 597 515 614 516 636 512 652 516 671 510"/>
+<path d="M642 250 L642 260 M642 282 L646 306"/>
+<path d="M671 443 L666 459 M666 489 L671 510"/>
+<!-- The rock shoulder is not a room; it is the wall of the larger court. -->
+<path d="M683 328 Q689 337 683 348 L676 355 668 353 Q655 360 660 370 L669 378 Q676 384 668 393 L662 403 Q670 410 669 420 L673 434 672 437"/>
+</g>
+<!-- Sanctuary walls remain shared with the rock; main court remains an L-shaped positive floor. -->
+<g stroke="#24221f" stroke-width="2.6">
+<path d="M683 328 L691 318 716 305 739 292 778 292 M802 292 L893 292 906 305 906 331"/>
+<path d="M906 373 L906 416 M906 442 L906 530 895 540 686 540 671 526 671 505"/>
+<path d="M671 461 L673 435"/>
+<!-- Shared north wall defines the first subsidiary room; court begins beneath. -->
+<path d="M720 316 L725 345 763 348 M791 348 L876 348 876 321"/>
+<!-- East living room shares a long wall, its entry returned toward the court, not just a door symbol. -->
+<path d="M874 381 L874 414 863 426 838 426 M808 426 L789 426 781 420"/>
+<!-- Lower service room is genuinely inside the total south wall. -->
+<path d="M743 464 L777 464 M811 464 L874 464 874 447"/>
+<path d="M777 466 L777 490 M777 510 L777 539 M853 466 L853 485 M853 504 L853 539"/>
+<path d="M906 317 Q932 327 938 348 Q942 370 921 386 L906 390" stroke-width="2.2"/>
+</g>
+<!-- A floor edge and a short folded retaining masonry return define a seated place inside the court, not an attached bay. -->
+<g stroke="#33302a" stroke-width="1.75">
+<path d="M670 422 L691 421 701 414 714 410 728 411 744 414"/>
+<path d="M672 432 L686 429 697 429 711 425"/>
+<path d="M728 371 L736 381 734 400"/>
+<path d="M744 414 L756 414 764 407"/>
+</g>
+<g stroke="#817d73" stroke-width=".85">
+<path d="M674 417 L688 415 699 406 714 403 730 405"/>
+<path d="M683 428 l4 5 M702 428 l3 5"/>
+<path d="M762 341 l0 12 M792 342 l0 12 M773 459 l0 10 M809 459 l0 10"/>
+</g>
+<!-- A traversable fissure crosses the living bank, one shoulder hiding the exit from the other. -->
+<g id="crossable-fissure" stroke="#24221f" stroke-width="2.05">
+<path d="M575 295 Q580 307 572 318 L572 333 Q581 345 576 359 L583 373 580 389 Q591 402 588 417 L582 437"/>
+<path d="M611 300 Q607 317 599 328 L603 344 Q594 359 603 376 L600 389 Q610 400 606 417 L610 438"/>
+</g>
+<!-- Off-center, inset resting floor occupies the court itself and has two nested subsidiary places. -->
+<g id="court-crosswalls" stroke="#292723" stroke-width="2.1">
+<path d="M725 345 L724 368 742 369 761 378 769 388 M770 409 L759 425"/>
+<path d="M679 454 L711 453 730 445 754 444 775 450"/>
+<path d="M798 370 L813 370 822 380 M822 409 L821 426"/>
+</g>
+<g id="paved-steps-and-boundaries" stroke="#79756d" stroke-width=".9">
+<path d="M672 424 L689 420 699 418 M673 436 L685 434 699 433"/>
+<path d="M715 441 l3 5 M735 444 l1 5 M753 442 l0 4"/>
+<path d="M741 380 l13 3 M743 385 l12 4 M744 390 l10 4"/>
+<path d="M790 377 l12 0 M790 414 l14 0"/>
+</g>
+<!-- Architecturally subordinate rooms, rather than tokens in an empty courtyard. -->
+<g id="inhabited-incidents" stroke="#555047" fill="none" stroke-linejoin="round">
+<path d="M746 310 L750 326 761 334 780 334 788 325 787 312" stroke-width="1.15"/>
+<path d="M755 315 L761 327 775 329 781 321" stroke-width=".7"/>
+<path d="M877 371 L889 371 896 377 894 394 884 400 875 395" stroke-width="1.3"/>
+<path d="M881 377 l7 0 3 5 -3 10 -8 2" stroke-width=".75"/>
+<path d="M794 485 L825 485 M794 492 L821 492 M797 510 L822 510 M800 517 L824 517" stroke-width="1"/>
+<path d="M859 480 L866 480 M859 510 L865 510" stroke-width=".75"/>
+<path d="M833 389 L841 380 850 383 851 394 839 401 832 396 Z" stroke-width="1.35"/>
+<path d="M836 391 L841 385 847 388 M839 397 l6 -2" stroke-width=".72"/>
+</g>
+<!-- Ink composed along distinct planes of the bank, leaving the traversable fissure and both approach floors white. -->
+<g id="upper-arch-edge" fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <g stroke="#282622" stroke-width=".75">
+  <path d="M535 296 l-5 9 M540 295 l-3 10 M545 294 l-4 14 M550 295 l-5 12"/>
+  <path d="M563 300 l-5 13 M568 298 l-7 15 M573 297 l-9 13 M612 301 l-6 12 M618 302 l-7 12 M626 305 l-6 12 M633 306 l-8 16"/>
+  <path d="M646 309 l-6 12 M651 312 l-7 12 M659 315 l-8 10 M669 318 l-10 9"/>
+ </g>
+ <g stroke="#6b665c" stroke-width=".48"><path d="M537 306 l7 -4 M556 311 l8 -4 M611 315 l7 -3 M627 321 l7 -6 M644 324 l9 -5 M660 331 l8 -6"/></g>
+ <path d="M541 308 l8 -3 M552 309 l7 2 M616 315 l9 -4 M641 322 l7 -2 M654 326 l8 -4" stroke="#282622" stroke-width=".43"/>
+</g>
+<g id="fissure-inner-edges" fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <g stroke="#272521" stroke-width=".75">
+ <path d="M576 311 l-9 -5 M573 321 l-11 -4 M572 329 l-11 0 M575 338 l-11 5 M578 349 l-10 6 M576 360 l-11 4 M582 374 l-13 3 M581 390 l-11 6 M584 400 l-11 8 M587 414 l-12 8 M583 432 l-9 5"/>
+ <path d="M608 311 l9 -6 M601 324 l10 -5 M601 333 l10 -3 M601 343 l12 6 M598 356 l9 5 M604 375 l12 2 M605 389 l13 4 M610 404 l12 2 M609 415 l10 9 M610 431 l10 7"/>
+ </g>
+ <g stroke="#696257" stroke-width=".52"><path d="M564 310 l5 4 M561 334 l7 -3 M567 364 l5 4 M574 398 l8 -4 M572 427 l9 -5 M613 324 l-4 7 M615 348 l-8 1 M617 377 l-8 2 M625 413 l-7 1"/></g>
+ <path d="M568 315 l-13 2 M570 321 l-14 5 M560 330 l-5 6 M572 374 l-13 5 M578 402 l-13 6 M620 316 l8 4 M621 326 l7 7 M619 341 l9 6 M622 384 l10 6 M624 417 l10 7" stroke="#25231f" stroke-width=".45"/>
+</g>
+<g id="stone-court-junction" fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <g stroke="#211f1d" stroke-width=".85">
+ <path d="M682 330 l-10 8 M686 338 l-13 10 M678 353 l-11 1 M672 355 l-12 -2 M660 364 l-12 -5 M663 371 l-10 4 M670 378 l-11 8 M666 392 l-14 5 M663 403 l-13 3 M669 411 l-10 7 M671 426 l-12 8 M670 435 l-11 7"/>
+ </g>
+ <g stroke="#554e45" stroke-width=".67"><path d="M671 338 l-8 13 M667 352 l-9 7 M653 361 l-7 8 M648 369 l11 5 M653 389 l10 4 M652 406 l11 5 M650 416 l10 2 M654 433 l8 -6"/></g>
+ <path d="M672 348 l-9 -7 M658 357 l-10 4 M653 372 l-8 6 M658 384 l-8 9 M659 404 l-8 5 M653 422 l-7 8" stroke="#29251f" stroke-width=".49"/>
+ <path d="M673 344 l-14 6 M665 357 l-15 5 M663 373 l-12 5 M659 395 l-15 4 M661 417 l-14 3" stroke="#29251f" stroke-width=".45"/>
+</g>
+<g id="underbank-dark-fields" fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <g stroke="#2f2c26" stroke-width=".67">
+  <path d="M541 438 l-7 -12 M548 437 l-4 -12 M555 439 l-2 -12 M565 438 l3 -13 M575 437 l8 -14 M611 438 l6 -12 M626 440 l9 -13 M640 438 l10 -12 M659 442 l7 -13"/>
+  <path d="M542 515 l-4 9 M555 516 l-3 12 M567 516 l2 10 M580 516 l5 10 M596 516 l7 9 M615 517 l7 9 M643 513 l8 9"/>
+ </g>
+ <g stroke="#756e63" stroke-width=".5"><path d="M535 427 l9 8 M565 428 l11 9 M610 426 l7 8 M626 428 l6 8 M642 430 l7 5 M549 526 l7 -4 M593 522 l6 -4"/></g>
+</g>
+<!-- A few irregular fissures and embedded stone seams. Do not make a uniform decorative field. -->
+<g id="rock-strata" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#625c50" stroke-width=".72">
+ <path d="M534 342 Q543 335 550 338 L559 333"/>
+ <path d="M536 350 Q544 342 552 345 L561 340"/>
+ <path d="M546 382 l13 -7 7 3 M542 388 l17 -7 11 4"/>
+ <path d="M622 331 l11 3 6 -6 M624 338 l10 2 10 -7"/>
+ <path d="M624 380 l9 -9 7 2 7 -8 M628 387 l12 -10 8 3"/>
+ <path d="M615 418 l12 -10 11 4 7 -9 M620 423 l10 -9 8 4"/>
+ <path d="M536 405 l9 -6 10 3 M546 413 l13 -7 8 3"/>
+</g>
+<g stroke="#2f2d28" stroke-width=".65">
+ <path d="M540 363 l8 -4 9 3 M545 370 l7 -3 8 5"/>
+ <path d="M627 350 l8 -7 6 2 M635 358 l6 -6 9 3 M626 396 l9 -7 8 3"/>
+ <path d="M548 418 l9 -4 M550 424 l12 -5 M639 403 l8 -4"/>
+</g>
+<g stroke="#26241f" stroke-width=".48">
+<path d="M548 359 l-9 9 M554 359 l-9 10 M560 363 l-9 10 M627 346 l-7 7 M634 348 l-8 11 M641 352 l-9 10"/>
+<path d="M628 394 l-8 7 M637 391 l-8 11 M644 390 l-9 13 M551 406 l-8 9 M557 408 l-8 11 M563 410 l-6 9"/>
+</g>
+</g>
+<!-- Small distinct masonry strokes mark repair seams, with the rooms readable as white floors. -->
+<g id="masonry-joints" fill="none" stroke="#827a6c" stroke-width=".6" stroke-linecap="round">
+ <path d="M734 293 l3 9 M750 291 l1 10 M833 291 l-1 9 M868 291 l-2 10 M905 312 l-10 0 M905 328 l-9 2"/>
+ <path d="M904 453 l-9 -2 M905 477 l-10 0 M904 514 l-10 -2 M876 539 l0 -9 M841 539 l2 -10 M801 539 l-1 -9 M721 539 l0 -10 M687 538 l4 -9"/>
+ <path d="M725 343 l10 -2 M747 347 l3 -9 M870 347 l-9 -6 M871 414 l-8 -5 M776 463 l-5 -9 M812 464 l5 -9"/>
+</g>
+</g></svg>
