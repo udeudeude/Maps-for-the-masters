@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="966" viewBox="0 0 1100 690">
+<title>130 | The Room Above the Crossroads</title>
+<desc>Original hand-drawn natural rock and masonry cartography. Two western arrivals converge below a three-sided room reached by a secondary turn. Separately editable contour, incision, hatching and masonry paths.</desc>
+<rect width="1100" height="690" fill="white"/>
+<g id="main-contours" fill="none" stroke="#282622" stroke-linecap="round" stroke-linejoin="round">
+<path id="upper-west-roof" stroke-width="2.75" d="M28 160 Q53 157 76 163 L99 158 Q124 167 147 160 L170 163 195 155 220 159 Q241 153 260 158 L286 152 309 159 Q337 153 361 162 L385 164 408 173 Q433 170 457 184 L479 196 Q498 204 511 220 L533 230 Q549 243 572 262"/>
+<path id="middle-northwest" stroke-width="2.7" d="M28 279 Q49 273 67 277 L92 272 114 279 Q140 272 165 276 L191 270 Q220 280 243 276 L272 274 Q303 282 326 279 L347 281"/>
+<path id="middle-northeast" stroke-width="2.7" d="M375 284 L398 293 416 303 Q434 312 453 329 L475 340 492 355 Q513 374 542 389 L562 403"/>
+<path id="middle-southwest" stroke-width="2.8" d="M28 484 Q56 480 81 484 L107 477 128 480 152 475 Q178 481 204 474 L230 479 252 473 280 478 Q306 473 330 473 L359 469 382 465"/>
+<path id="middle-southeast" stroke-width="2.8" d="M415 458 L445 450 Q475 442 500 432 L527 424 Q553 416 573 408"/>
+<path id="lower-route-bottom" stroke-width="2.8" d="M28 612 Q56 609 83 613 L113 608 142 614 165 610 Q197 614 220 612 L249 608 Q281 610 304 604 L333 601 Q366 606 393 596 L415 586 438 574 Q455 553 475 544 L496 527 Q516 511 540 503 L560 494"/>
+<path id="fissure-west-wall" stroke-width="2.15" d="M347 281 Q344 304 352 323 L363 344 369 367 381 386 384 401 375 422 377 444 382 465"/>
+<path id="fissure-east-wall" stroke-width="2.1" d="M375 284 Q379 304 390 324 L399 340 405 362 411 381 403 398 400 423 405 447 415 458"/>
+<path id="pocket-west-wall" stroke-width="2.95" d="M572 262 Q567 280 582 301 Q591 318 611 322 L639 328 Q650 330 663 334 L678 340"/>
+<path id="pocket-arched-head" stroke-width="3.0" d="M572 262 Q578 228 600 211 L616 192 Q631 176 653 175 L682 171 704 163 Q724 160 740 167 L769 172 Q793 178 802 196 L811 219 Q818 236 803 250 L790 264 Q778 276 760 278 L748 278"/>
+<path id="pocket-east-sill" stroke-width="2.7" d="M748 278 Q749 299 735 313 L719 334"/>
+<path id="rock-to-masonry" stroke-width="2.65" d="M804 250 Q821 274 828 294 L833 331 Q856 351 884 357"/>
+<path id="south-rock-top" stroke-width="2.8" d="M567 496 Q579 479 602 468 Q617 451 638 445 Q654 441 672 443 Q694 452 718 449 Q738 448 761 435 Q780 424 797 410 L815 401 Q829 417 841 437 Q856 455 875 476"/>
+<path id="south-rock-bottom" stroke-width="2.0" d="M571 609 Q597 603 618 597 L645 586 Q666 578 686 571 L709 557 Q734 548 749 529 L772 515 Q794 499 811 486"/>
+<path id="east-rock-shoulder" stroke-width="2.1" d="M826 293 Q809 314 810 335"/></g>
+<g id="sanctuary-masonry" fill="none" stroke="#292723" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M884 357 L907 357 L907 323 L1053 323 L1053 588 L875 588 L875 497" stroke-width="3.1"/>
+<path d="M890 368 L917 368 L917 334 L1042 334 L1042 578 L886 578 L886 500" stroke-width="1.65"/>
+<path d="M875 497 L875 476 M886 500 L886 482" stroke-width="2.6"/>
+<path d="M884 357 L884 373 M907 357 L907 373" stroke-width="1.8"/>
+<path d="M947 334 L947 410 L917 410 M947 454 L947 578" stroke-width="2.35"/>
+<path d="M958 334 L958 409 M958 457 L958 578" stroke-width="1.1"/>
+<path d="M947 410 L947 454 M958 409 L958 457" stroke="white" stroke-width="6"/>
+<path d="M945 411 L958 411 M945 453 L958 453" stroke-width="1.7"/>
+<path d="M1006 345 l0 25 M1006 392 l0 16 M1006 490 l0 21 M989 531 l11 0" stroke="#918b82" stroke-width="1"/>
+<path d="M909 356 l-14 0 M910 373 l-13 0 M915 539 l-28 0 M968 580 l0 8 M1004 580 l0 8 M1039 540 l12 0" stroke-width="1.1"/>
+</g>
+</svg>
