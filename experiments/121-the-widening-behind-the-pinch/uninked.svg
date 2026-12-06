@@ -23,12 +23,13 @@
 <g id="west-sanctuary" fill="none" stroke="#2a2926" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square">
 <path d="M582 298 L589 272 589 215 606 202 696 202 712 213 834 213"/>
 <path d="M582 298 L598 309 598 321 M598 351 L598 369 621 384 621 440"/>
-<path d="M583 379 L587 407 594 444 606 454 833 454"/>
+<path d="M583 379 L587 407 594 444 606 454 642 454 M671 454 L833 454"/>
 <path d="M620 384 L671 384 689 397 834 397"/>
-<path d="M620 440 L681 440 M708 440 L834 440"/>
+<path d="M620 440 L647 440 M708 440 L834 440"/>
 <path d="M648 203 L648 257 M648 282 L648 309 716 309 716 385"/>
 <path d="M716 309 L765 309 M790 309 L834 309"/>
 <path d="M716 384 L716 454"/>
+<path d="M642 448 v12 M671 448 v12" stroke-width="1.2"/>
 </g>
 <g id="masonry-second-lines" fill="none" stroke="#938b7f" stroke-width="0.9" stroke-linecap="square">
 <path d="M593 271 l5 -9 0 -41 10 -9 89 0 M601 380 L612 388 612 438 M594 422 l8 19 8 5 216 0"/>
