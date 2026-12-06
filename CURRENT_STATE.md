@@ -1,5 +1,27 @@
 # Current state
 
+Updated: 2026-12-05 (experiment 123)
+
+## Current experiment: 123 | The Ledge Behind the Turn
+
+[**Direct editable whole-map drawing**](experiments/123-the-ledge-behind-the-turn/map.svg) · [Uninked study](experiments/123-the-ledge-behind-the-turn/uninked.svg) · [Adversarial evaluation](experiments/123-the-ledge-behind-the-turn/EVALUATION.md)
+
+**What changed:** Read the governing decision and evaluation 122; visually inspected 122's actual full engraving and the current candidate at whole-map and enlarged cove scale. Examined 041 and 042's SVG sources, and Dyson Logos's original *Travellers Caves* and *Cold Caves*. Reworked the cove and adjacent sanctuary west wall as a single drawn neighborhood: the southern arrival bends around unequal rock shoulders into an inhabitable candidate court, with an offset eastern masonry threshold and a rock-rooted resting shelf. The northern arrival remains separate. Rendered the uninked draft and successive inked revisions, criticized and rejected a canoe-like ledge and a subsequent diving-board ledge, anchored the final terrace into the high stone brow, and inspected the final whole SVG. Published art verified by exact blob `1268a59fc828d30d3fa68046486989739e3e1f66`.
+
+**What failed:** The court is still too much a widened corridor. The ledge still reads as drawn sectional architecture rather than a convincing bodily place. Rock engraving remains crossed sticks and awkward teeth; the west is largely empty. The sanctuary rooms are generic boxes. 041 still has much more wholeness and material finish; 042 retains more exploratory branching. Full 041 and 042 engraving source was read but the complete SVGs were not freshly rasterized, so the fine visual comparison remains qualified.
+
+**Dyson Logos lens:** Better readable lower entrance turn, insufficient rock-specific engraving, environmental incidents and layered mystery. **Christopher Alexander lens:** Clearer threshold sequence and somewhat more attached resting stone, but inadequate positive center, nested scale and living whole. Neither artist personally judged the work.
+
+**Verdict: unpromoted diagnostic. 041 remains best complete map; 042 remains the branching foil.**
+
+**Next:** Stop small shelf refinements. At whole-map size, try one large revised sanctuary shape that bends into the cove itself; first judge the architectural floor and approach before any ink. If the protected room cannot become a primary center, discard it rather than accumulate detail. Design, not engineering.
+
+Existing seven-day hourly schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-05 (experiment 122)
 
 ## Current experiment: 122 | The Court Inside the Fold
