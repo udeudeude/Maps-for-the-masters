@@ -1,5 +1,23 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 133)
+
+## Current experiment: 133 | The Court Becomes a Room
+
+[**View exact editable SVG close study**](experiments/133-the-court-becomes-a-room/map.svg) · [Adversarial evaluation](experiments/133-the-court-becomes-a-room/EVALUATION.md)
+
+**What changed:** Read the project state, design-not-engineering decision and evaluation 132 first; inspected the latest 132 source and 041/042 original vector sources and published Dyson Logos cave drawings. Hand-drew a focused sanctuary-court experiment **at 041's actual architectural coordinates**, with stone shoulders, two openings, joined southern gallery and multiple distinct ink fields. Rendered and visually inspected three iterations; rejected the enclosing oval/vessel and a hooked entry-wall mistake. The final locally rendered exact editable SVG is published, with its Git blob confirmed identical. The best complete original 041 and branching alternative 042 are unaltered.
+
+**What failed:** The central court reads like a broad vacant room organized around a small well emblem, not a powerful resting place. New stone engraving has more internal structure but still looks meshed and schematic, and the southern gallery is an ordinary annex. This fragment cannot outperform 041 as a full map. Exact completed full engravings of 132/041/042 were inspected as vectors, not freshly rasterized, so close image comparison remains qualified. Neither Dyson Logos nor Christopher Alexander personally judged it. **No promotion.**
+
+**Next design move:** In 041's full composition, draw a thick, shared rock-and-masonry threshold with a specific protected floor corner before adding wells, steps, or symbolic furniture. Reject unless the uninked center is visibly inhabitable. No geometry engines or test suites.
+
+Existing hourly schedule and seven-day expiration are unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 132)
 
 ## Current experiment: 132 | The Court Takes the Rock In
