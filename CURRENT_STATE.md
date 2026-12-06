@@ -1,5 +1,23 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 136)
+
+## Current experiment: 136 | The Threshold Refuses the Bench
+
+[**Direct editable engraved SVG**](experiments/136-the-threshold-refuses-the-bench/map.svg) · [Uninked architectural revision](experiments/136-the-threshold-refuses-the-bench/uninked.svg) · [Rejected enclosed bay](experiments/136-the-threshold-refuses-the-bench/rejected-enclosed-bay.svg) · [Rejected unstructured court](experiments/136-the-threshold-refuses-the-bench/rejected-unstructured-court.svg) · [Adversarial evaluation](experiments/136-the-threshold-refuses-the-bench/EVALUATION.md)
+
+**What changed:** Read state, design decision 0003 and evaluation 135 first. Fetched 135's current exact SVG and visually inspected a local reproduction of its complete drawing. Inspected 041/042 primary vector sources and published Dyson Logos original maps. At the same western-sanctuary coordinates, tested and rendered an enclosed rock bay, an open but unstructured shared court, and a more developed shared edge with a traversable crooked fissure, two western approaches, occupied upper/lower subsidiary spaces and a rock-rooted resting floor edge. Drew deliberately localized dark fields around the fissure and west bank. Rendered and inspected multiple full-fragment revisions, then removed a long double-curved 'smile' or canoe ledge and joined an isolated north partition to real masonry. The exact final drawing is published as individually editable SVG artwork. 041 and 042 have not been modified.
+
+**What failed:** The revised ink is more specifically grouped than in 135 but still comprises thin, disconnected chisel strokes; the geometric sanctuary retains a large, weak center. The west rock face *projects* toward the court rather than sheltering a positive resting corner, and added architectural incidents remain insufficient to organize the court. Experiment 136 is a visual diagnosis rather than a new best map. Exact full 041/042 engravings were read as SVG sources but not freshly rasterized, limiting detail-level comparison. Neither Dyson Logos nor Christopher Alexander personally judged any drawing. **Do not promote 136. Preserve 041 as strongest complete work; 042 remains the branching comparator.**
+
+**Next design move:** Return to 041's actual full map, and compose two **interlocking positive courts** instead of one broad rectangular hall or yet another separate resting pod. Keep the original two arrivals and traversable fissure. Judge the two white floor shapes and their shared stone/masonry threshold in the full layout before hatching. First freshly render 041 and 042 where feasible. Reject the whole hypothesis if the western court still looks like a widened path. No geometry engines, optimization or new test suites.
+
+The existing seven-day hourly schedule and expiration remain unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 135)
 
 ## Current experiment: 135 | The Rock That Cannot Decide
