@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 141)
+
+## Current experiment: 141 | The Court Between Opposing Shoulders
+
+[**View editable SVG**](experiments/141-the-court-between-opposing-shoulders/map.svg) · [Uninked drawing](experiments/141-the-court-between-opposing-shoulders/uninked.svg) · [Adversarial evaluation](experiments/141-the-court-between-opposing-shoulders/EVALUATION.md)
+
+**What changed:** Read this state, decision 0003, and 140 evaluation. Visually inspected exact 140 rendering, read 041/042 original vectors and looked at original Dyson Logos cave engravings. Drew competing western cove and opposed-shoulder court silhouettes; rejected a nested pod and an open funnel. Developed an entry whose northern rock headland and opposing south mass form a broader, lower resting court with an embedded ledge, ending at an offset stair to the raised eastern sanctuary. Rendered and inspected first engraved result, rejected its fence-like roof hatches and uniform crossed scratches, then replaced them with discrete geological shadow patches and varied broken fractures. Rendered and inspected revised source, verified published exact SVG. The 041/042 originals remain untouched.
+
+**What failed:** The bank is still too unconvincingly rendered, with shallow plaid hatch patches and broad undifferentiated stone. The western resting floor is more enclosed than 140 but still looks like a widened route rather than an exceptional positive center; the built sanctuary remains an insufficiently related generic room. **No promotion:** 041 remains strongest complete map; 042 remains the branching comparator. I examined their actual vector sources but could not freshly render their complete detailed engravings. Neither Dyson Logos nor Christopher Alexander personally judged any drawing.
+
+**Next:** Stop inventing small reduction diagrams of the whole site. Select the actual detailed 041 rock/masonry joint at a useful close scale; use its complete engraved context while revising a single shared threshold, then judge drawing-to-drawing at the same scale. Design, not engineering. Keep the seven-day hourly schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 140)
 
 ## Current experiment: 140 | The Sideways Ascent
