@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>125 | The Rest Beyond the Court</title>
+<desc>Original hand-composed architectural alternative. Two separate western rock approaches and crooked walkable fissure lead to a compressed stone vestibule. Rather than putting a symbol of rest in the corridor cove, the protected resting plane is established in the eastern apse beyond a formed courtyard and a second threshold. The western rock shoulders, their hatching, and the west sanctuary wall are drawn as one joint.</desc>
+<rect width="1000" height="640" fill="white"/><g xmlns="http://www.w3.org/2000/svg" id="inherited-approach-silhouette-from-041" fill="none" stroke="#22211e" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 208 L49 208 64 205 80 207 Q95 199 111 201 L126 198 144 201 Q157 194 173 199 L194 199 209 201 226 204 240 210 254 215 Q270 232 287 232 L303 230 319 227 Q340 218 357 208 L374 199 390 192 403 181 Q421 172 435 164 L449 156 Q463 154 474 160 L493 161 505 170 Q514 181 517 187 L533 191 541 204 558 209 570 216 583 225 596 229"/>
+<path d="M26 284 L47 284 62 286 80 283 Q95 287 110 284 L129 286 142 283 159 284 177 286 Q192 281 207 286 L223 285 238 288 248 285"/>
+<path d="M294 295 L305 296 320 304 337 310 352 319 366 336 377 350 391 360 407 371 423 385 440 396 456 400 472 398 487 391 504 379 517 365 531 348 542 328 551 312 561 298 573 294 589 292 601 293"/>
+<path d="M248 285 L244 298 251 311 250 321 260 333 256 343 269 357 266 368 279 383 276 397 290 413 289 429 302 444"/>
+<path d="M294 295 L293 309 302 318 299 332 312 344 307 358 322 374 318 388 332 404 327 418 341 435 343 447"/>
+<path d="M27 455 L47 452 60 454 Q80 447 95 450 L117 449 133 447 153 451 171 451 188 453 205 450 Q219 452 234 449 L251 452 Q271 447 289 450 L300 444"/>
+<path d="M343 447 L359 444 370 442 386 444 401 438 418 439 433 433 449 434 462 430 474 434 492 435 510 433 525 436 542 438 555 436 575 439 593 441 608 443"/>
+<path d="M27 519 L46 517 59 518 Q73 511 88 515 L105 512 119 515 137 510 Q153 514 168 509 L183 513 202 512 218 515 Q234 513 249 517 L269 516 283 520 305 518 Q325 522 339 517 L354 520 373 516 391 520 407 517 Q421 519 436 516 L457 519 474 515 490 515 503 512 521 515 536 511 553 515 569 510 587 514 604 510"/>
+</g>
+
+<g id="western-vestibule-and-two-real-rock-shoulders" fill="none" stroke="#221f1b" stroke-linecap="round" stroke-linejoin="round">
+<!-- Upper rock shoulders is massive; the cove is a passing vestibule, NOT another bed. -->
+<path d="M599 292 Q614 293 628 298 L639 307 Q644 315 638 325 L631 333 Q625 342 630 351 L630 367 Q626 382 619 390 L619 404 Q619 423 607 441" stroke-width="2.9"/>
+<!-- Long angled cleavage links the rock shoulder to the upper entry, then dies into the bedrock. -->
+<path d="M627 301 Q644 301 653 308 L674 311 Q686 311 692 308 L703 303 Q718 300 728 305" stroke-width="2.25"/>
+<path d="M630 332 Q643 327 653 329 Q667 335 677 331 L704 321 Q719 319 729 325" stroke-width="1.18" stroke="#766d61"/>
+<path d="M634 349 Q646 342 664 347 M645 357 Q662 355 682 349" stroke-width=".86" stroke="#9a8e80"/>
+<!-- Lower rock rises into a solid *terrace* instead of an isolated crescent or hook. -->
+<path d="M608 440 Q625 441 641 435 Q657 433 674 431 L699 425 Q719 421 739 419" stroke-width="2.9"/>
+<path d="M648 458 Q664 455 681 450 Q697 448 708 440 Q725 430 741 425" stroke-width="2.6"/>
+<path d="M641 466 Q665 463 683 456 M706 451 l16 -9" stroke-width=".85" stroke="#746b60"/>
+<!-- A small white fork above the long southern passage permits a genuine return to the west court. -->
+<path d="M617 453 L621 463 M617 473 L623 484" stroke-width="1.2" stroke="#a0968a"/>
+<path d="M646 432 l4 -7 8 -3 M630 368 l-5 8 m6 10 -6 6 M701 303 l5 7" stroke-width=".83" stroke="#8d8174"/>
+</g>
+<g id="sanctuary-recomposed-around-one-quiet-eastern-center" fill="none" stroke="#25221e" stroke-width="2.95" stroke-linecap="square" stroke-linejoin="miter">
+<!-- Unequal northern rooms, retaining 041's sequence of displaced roofs. -->
+<path d="M621 230 L621 154 634 142 750 142 767 151 819 151 828 159 898 159 905 176 905 278"/>
+<path d="M621 230 L607 234 604 245 M604 273 L609 282 619 289"/>
+<path d="M751 144 L751 203 M751 227 L751 281 M826 156 L826 203 M826 229 L826 277"/>
+<path d="M751 281 L774 281 M800 281 L840 281 M867 281 L905 281"/>
+<!-- The stone west-face becomes an oblique entrance hall, not a cliff plus box. -->
+<path d="M728 305 L740 313 744 329 M744 349 L751 352 M751 373 L752 401 757 418 771 432"/>
+<!-- Outer court held by south and west sides, southern gate displaced toward the quiet side. -->
+<path d="M771 432 L780 446 800 452 845 452 M869 452 L905 452"/>
+<path d="M739 419 L749 417 L757 418" stroke-width="2.4"/>
+<!-- Counterpart north wall makes a substantial, almost square built courtyard. -->
+<path d="M781 304 L826 304 M855 304 L905 304"/>
+<path d="M781 304 L773 313 773 339 M773 363 L773 398 781 405"/>
+<path d="M781 405 L781 423"/>
+<!-- The quiet eastern apse is OFF the principal path, reached through a narrow inward door. -->
+<path d="M905 278 L928 287 Q954 302 962 338 Q965 362 956 385 Q948 410 924 422 L905 426 905 452"/>
+<path d="M905 304 L905 347 M905 376 L905 426"/>
+<!-- lower southern range: access from south is maintained; no closure across its western approach -->
+<path d="M607 484 L613 496 613 541 629 554 890 554 905 544 905 452"/>
+<path d="M691 452 L691 487 M691 512 L691 553"/>
+<path d="M784 453 L784 486 M784 512 L784 553 M851 453 L851 554"/>
+<!-- The north rooms overlook the larger court; these are two deliberately different door widths. -->
+<path d="M826 281 L826 304 M895 278 L895 304"/>
+</g>
+<g id="thresholds-stone-planes-and-inhabited-particulars" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- Pair of thick jambs emphasize the western turn: crossing is a choice, not a straight tunnel. -->
+<path d="M744 344 L754 349 L750 355 L744 351 M751 371 L761 368 L760 374 L751 377" stroke="#332d26" stroke-width="1.3"/>
+<path d="M758 351 l9 4 M760 370 l8 -4" stroke="#81786c" stroke-width=".85"/>
+<!-- A raised limestone dais *built into the apse*, with full-floor depth and a narrow step down. -->
+<path d="M911 351 L923 351 M911 371 L923 371" stroke="#413a33" stroke-width="1.25"/>
+<path d="M916 352 L916 371" stroke="#95897b" stroke-width=".68"/>
+<path d="M925 335 Q940 332 949 344 M951 384 Q942 401 926 400" stroke="#95897b" stroke-width=".57"/>
+<path d="M944 362 l9 2 0 10 -9 2" stroke="#71685d" stroke-width=".9"/>
+<!-- Southern court opening is a proper threshold. -->
+<path d="M845 446 l0 12 M869 446 l0 12" stroke="#454038" stroke-width=".95"/>
+<!-- One offset, worn octagonal well: the court, not a scattered object collection, commands the floor. -->
+<path d="M827 369 L841 356 862 360 873 377 869 393 849 402 829 396 822 382Z" stroke="#4f473d" stroke-width="1.45"/>
+<path d="M831 375 L844 363 860 366 867 378 863 387 849 393 834 389 830 382Z" stroke="#8b8074" stroke-width=".8"/>
+<path d="M824 378 l-7 2 M855 356 l2 -7 M873 391 l7 4" stroke="#91877b" stroke-width=".9"/>
+<!-- A pair of worn thresholds where the natural court meets the built floor. -->
+<path d="M765 382 l13 -2 M765 388 l14 -1" stroke="#a49b8b" stroke-width=".75"/>
+<path d="M628 389 q9 3 14 0 M640 409 q11 0 18 -7" stroke="#a09889" stroke-width=".78"/>
+<path d="M658 388 l4 -3 M675 382 l4 -4" stroke="#82766a" stroke-width=".63"/>
+<!-- Small, unlike floor fragments: live space has happened, but the details do not fill it. -->
+<path d="M675 341 l8 -3 7 5 -5 5 -8 -1Z M643 391 l7 -2 6 3 -2 7 -8 -1Z" stroke="#8b8176" stroke-width=".72"/>
+<path d="M877 414 l10 -3 7 4 -5 7 -11 -1Z" stroke="#91867a" stroke-width=".8"/>
+<path d="M896 485 l-7 4 -9 -3 1 -7 10 0Z M735 507 l11 -2 7 5 -6 5 -9 -2Z" stroke="#8a8076" stroke-width=".7"/>
+<!-- A rough bedding seam below the southern cliff, unlike formal paving in the court. -->
+<path d="M658 449 q15 -3 21 -12 M689 443 l11 -4 M707 435 l15 -5" stroke="#867b6d" stroke-width=".63"/>
+</g></svg>
