@@ -1,5 +1,23 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 137)
+
+## Current experiment: 137 | The Rock Between Two Courts
+
+[**Detailed editable SVG artwork**](experiments/137-the-rock-between-two-courts/map.svg) · [Whole-map structural view](experiments/137-the-rock-between-two-courts/whole-context.svg) · [Uninked study](experiments/137-the-rock-between-two-courts/uninked.svg) · [Adversarial evaluation](experiments/137-the-rock-between-two-courts/EVALUATION.md)
+
+**What changed:** Read the state, design decision and 136 evaluation. Visually inspected 136's actual drawing, studied 041 and 042's primary vector sources and freshly rendered faithful *structural-outline-only* reductions of them, and consulted published Dyson Logos cave maps. At 041's western-sanctuary coordinates made and rendered three competing two-court silhouettes; rejected the attached nose, disconnected pinch and soft twin-bean configuration, then redrew a shared rock shoulder and two offset courts, with corrected western approaches, a traversable fissure, an entry turn, a resting hollow, and localized editable engraved hatches. Rendered the uninked and inked study and inspected the whole-map structural view. Removed the worst ink confusion from the lower approach, re-rendered and inspected the retained exact SVG, and verified its published Git blob. The original 041/042 sources remain unchanged.
+
+**What failed:** The two areas still act as largely vacant adjacent polygons, not mutually supporting positive courts. The protected niche still reads as a smooth thumb-shaped bulge, the eastern chamber offers no spatial purpose, and the two wall stubs between them fail to make a meaningful architectural threshold. Hatching pools in mechanical pleats near the western rock bank, not convincing geological drawing. Full **engraved** 041/042 raster comparisons are not available; only their structural outlines were freshly rendered. Neither Dyson Logos nor Christopher Alexander personally judged the drawing. **No promotion: 041 remains the best complete map; 042 remains the branching comparator.**
+
+**Next design move:** Abandon abstract two-court diagramming. As uninked drawing, form *one* concrete rock-backed resting/standing place with consequential northern and southern boundaries, a bent arrival and a meaningful orientation toward the apse. Reject it before adding ink if it is again a pod, smile or vessel. Only adapt it into 041 if the whole-map composition gains a convincing center. Continue judging visible art, not commits, strokes or technical complexity.
+
+The existing seven-day hourly schedule and expiration remain unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 136)
 
 ## Current experiment: 136 | The Threshold Refuses the Bench
