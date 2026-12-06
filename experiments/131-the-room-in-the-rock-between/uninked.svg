@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1050" viewBox="0 0 1100 700">
+<title>131 B | Room Excavated in the Middle Wall</title>
+<desc>Original structural drawing. A quiet refuge is hollowed from the rock itself between two western arrivals and shares a thick rock-and-masonry boundary with a sanctuary court.</desc>
+<rect width="1100" height="700" fill="white"/>
+<g stroke="#22211f" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- Upper approach and roof -->
+<path id="north-roof" stroke-width="3.1" d="M26 174 55 173 72 168 95 174 118 169 142 170 166 164 188 171 213 166 234 168 259 164 285 174 302 171 Q341 175 367 182 L393 191 417 203 433 215 Q457 224 483 232 L502 246 523 254 541 261 Q556 276 577 279 L607 276 Q631 279 648 290 L670 294 695 303 Q726 319 748 323"/>
+<!-- upper approach lower bank, leaving a clear white navigable corridor -->
+<path id="upper-bank" stroke-width="3.1" d="M26 299 L54 295 83 302 103 298 127 303 148 296 174 301 200 298 226 304 247 301 272 304 294 306 Q319 303 334 311 L365 328 388 340 412 343 Q440 351 462 341 L482 325 504 316 520 324 543 336 571 332 594 341 615 338 Q647 339 670 342 L700 338 731 349 753 354"/>
+<!-- fissure open from upper bank to south, visibly distinct from upper corridor -->
+<path id="fissure-left" stroke-width="2.65" d="M294 306 287 320 296 337 295 352 309 368 309 384 326 400 322 417 337 431 340 451 354 478"/>
+<path id="fissure-right" stroke-width="2.65" d="M334 311 329 322 337 341 336 357 349 374 347 394 363 410 363 424 376 440 379 458 388 475"/>
+<!-- Lower west corridor; middle bank is genuinely continuous -->
+<path id="south-bank" stroke-width="3.2" d="M26 482 Q47 479 68 485 L89 478 112 485 134 480 156 481 178 476 207 483 228 478 252 480 Q285 474 311 482 L333 479 356 488 382 486 408 494 Q430 496 457 488 L488 479 511 482 Q538 496 565 500 L590 494 Q620 498 648 497 L676 506 Q699 509 719 504 L749 512 772 508"/>
+<path id="lower-floor" stroke-width="3.2" d="M26 616 55 615 76 620 99 613 120 622 141 618 166 623 187 617 213 620 236 615 258 620 282 615 308 618 Q332 620 352 617 L382 618 Q409 613 433 610 Q468 603 487 582 Q508 568 534 562 L561 549 594 543 Q625 540 653 545 Q686 545 714 551 L747 549 772 539"/>
+<!-- The resting chamber is excavated inside the continuous rock bank, NOT an appended pod -->
+<path id="hollow-north" stroke-width="3.4" d="M592 398 593 383 Q605 370 622 374 L644 363 668 365 685 371 711 367 727 374 744 380 Q752 389 753 411"/>
+<path id="hollow-west" stroke-width="3.4" d="M592 398 585 418 590 437 601 451 615 456"/>
+<path id="hollow-south" stroke-width="3.4" d="M615 456 638 468 659 465 677 474 698 469 720 472 737 462 750 461 753 444"/>
+<!-- exact break y402 to 445 at east; entrance reaches sanctuary west wall -->
+<path id="hollow-north-return" stroke-width="3.2" d="M753 411 765 409 776 407 786 396"/>
+<path id="hollow-south-return" stroke-width="3.2" d="M753 444 765 448 776 451 786 456"/>
+<!-- northern rock actually used as masonry's western enclosure -->
+<path id="west-wall-above" stroke-width="4" d="M748 323 767 329 788 333 799 318 818 315"/>
+<path id="west-wall-middle" stroke-width="4" d="M786 396 792 384 792 369"/>
+<path id="west-wall-below" stroke-width="4" d="M786 456 791 473 793 484"/>
+<path id="west-wall-lower" stroke-width="4" d="M772 508 789 515 799 532 818 538"/>
+<!-- sanctuary has irregular actual shared wall, not independent right-side rectangle -->
+<path id="court-north" stroke-width="4" d="M818 315 818 263 846 259 870 262 894 256 930 263 964 259 992 265 1025 262 1049 268"/>
+<path id="court-east-and-floor" stroke-width="4" d="M1049 268 1048 584 1025 587 997 583 969 587 938 583 916 585 889 580 860 585 833 571 818 538"/>
+<path id="court-north-inner" stroke-width="1.15" d="M829 317 829 274 845 270 871 272 895 267 928 274 963 270 994 276 1036 279"/>
+<path id="court-inner-east-and-floor" stroke-width="1.15" d="M1036 279 1034 570 1022 574 996 571 969 575 940 570 916 574 890 567 861 573 843 562"/>
+<!-- one subordinate east cell integrated with the court, the opening is a gap, not a token line -->
+<path id="east-cell-top" stroke-width="3.3" d="M933 271 933 355"/>
+<path id="east-cell-bottom" stroke-width="3.3" d="M933 414 934 572"/>
+<path id="chamber-wall" stroke-width="2" d="M944 367 957 367 963 359 992 360 1011 380 1012 408 997 426 965 425 954 416 943 416"/>
+</g>
+</svg>

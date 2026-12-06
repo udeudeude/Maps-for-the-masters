@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1050" viewBox="0 0 1100 700">
+<title>131 | The Room in the Thickness: uninked</title>
+<desc>Architectural exploratory drawing: two unequal western arrivals, a crooked intervening fissure, and a resting room carved as a recess in the shared stone and sanctuary wall.</desc>
+<rect width="1100" height="700" fill="white"/>
+<g stroke="#22211f" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- northern stone; entry path open to the west -->
+<path id="north-roof" stroke-width="3.1" d="M28 182 Q47 181 63 184 L82 177 104 183 126 179 147 183 166 177 190 179 208 175 224 180 243 174 268 179 293 177 318 184 337 184 Q359 189 379 196 Q403 200 420 215 L442 231 Q460 243 481 245 L505 247 Q531 252 547 268 Q566 282 582 289"/>
+<path id="upper-entry-lower-bank" stroke-width="2.9" d="M28 298 L63 296 89 301 109 298 139 302 158 294 179 300 207 297 231 302 255 299 281 304 305 303 Q329 300 347 316 L365 337 Q382 353 404 365 L438 374 Q457 375 475 365 L499 351 Q516 343 537 342 L564 347"/>
+<!-- narrow split in the mountain stone, not a crossing line -->
+<path id="fissure-north-bank" stroke-width="2.9" d="M305 304 Q298 319 310 337 L320 351 318 368 333 390 331 406 Q346 423 357 434 L373 457"/>
+<path id="fissure-south-bank" stroke-width="2.9" d="M342 310 Q338 324 350 342 L357 361 354 377 365 399 Q370 416 386 427 L397 446"/>
+<!-- lower passage, southwest rock shoulders -->
+<path id="lower-passage-roof" stroke-width="3" d="M28 474 Q47 471 64 475 L87 471 109 478 131 474 151 476 175 472 201 477 223 473 245 478 267 475 288 482 308 483 Q326 487 347 500 Q368 508 382 519 L410 531 Q441 539 466 520 L490 501 Q513 486 539 490 L566 495 Q588 505 607 498"/>
+<path id="lower-passage-floor" stroke-width="3" d="M28 610 Q53 608 73 615 L98 610 121 616 141 613 164 615 184 609 203 615 229 611 251 616 274 612 294 617 323 611 345 619 367 613 Q401 606 426 609 Q450 601 467 589 L492 566 Q508 556 524 551 L546 540 Q575 531 591 528 L615 534 Q647 542 677 536"/>
+<!-- joint formation: the north stone folds into the upper shared sanctuary wall -->
+<path id="upper-shoulder" stroke-width="3.35" d="M582 289 Q605 285 617 274 L639 261 Q664 257 686 263 L711 258 Q731 260 743 273 L757 285 Q774 298 783 311 L783 335"/>
+<!-- room NORTH edge carved into thick masonry-rock mass, shallow eccentric angle -->
+<path id="recess-north" stroke-width="3.5" d="M783 335 L759 331 746 325 724 321 708 322 698 328 681 326 670 338 645 344 639 355 622 357 609 369 601 385"/>
+<!-- room back shared natural flat with a small niche, away from travel -->
+<path id="recess-back" stroke-width="3.55" d="M601 385 L596 406 604 422 604 439 622 444 638 445"/>
+<!-- room southern shelf / shoulder occupies rock, not added object -->
+<path id="recess-south" stroke-width="3.55" d="M638 445 L657 445 673 441 686 445 699 458 715 469 737 479 765 482"/>
+<!-- this is the one side-threshold: a break in wall from 482 down to 508 -->
+<path id="wall-return-bottom" stroke-width="4" d="M783 515 L783 568 810 581 850 582"/>
+<!-- wall return above niche joins eastern architectural enclosure -->
+<path id="wall-return-top" stroke-width="4" d="M783 335 L804 347 L825 351 848 350"/>
+<!-- east sanctuary court wrapping left alcove; no freestanding rectangle on the right -->
+<path id="sanctuary-northern-wall" stroke-width="4" d="M848 350 L848 276 888 269 927 273 951 270 985 273 1013 278 1038 279"/>
+<path id="sanctuary-eastern-wall" stroke-width="4" d="M1038 279 L1038 601 1012 602 986 597 951 601 930 599 898 600 875 588"/>
+<path id="court-south" stroke-width="4" d="M850 582 L850 603 875 603"/>
+<path id="inner-court-north" stroke-width="2" d="M858 352 L858 289 891 284 925 288 953 285 985 288 1020 292"/>
+<path id="inner-court-east" stroke-width="2" d="M1020 292 L1020 584 992 582 967 585 940 584 914 585 890 581 871 574"/>
+<!-- inner room is a chapel, not adjacent generic box; alcove embraces its threshold -->
+<path id="chapel-wall-left" stroke-width="3.0" d="M935 291 L933 366 929 386"/>
+<path id="chapel-wall-left-bottom" stroke-width="3.0" d="M929 454 L931 506 933 584"/>
+<path id="chapel-apse" stroke-width="2.4" d="M937 391 L953 391 961 379 989 381 1004 398 1005 431 989 448 960 449 952 439 939 439"/>
+<!-- lower court retains route beyond room -->
+<path id="south-rock-joint" stroke-width="3.3" d="M677 536 Q696 527 718 527 Q746 532 767 517 L783 515"/>
+<!-- stone beyond western approaches -->
+
+</g>
+</svg>

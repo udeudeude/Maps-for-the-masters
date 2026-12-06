@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1050" viewBox="0 0 1100 700">
+<title>131 | The Room in the Rock Between</title>
+<desc>Original structural drawing. A quiet refuge is hollowed from the rock itself between two western arrivals and shares a thick rock-and-masonry boundary with a sanctuary court.</desc>
+<rect width="1100" height="700" fill="white"/>
+<g stroke="#22211f" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- Upper approach and roof -->
+<path id="north-roof" stroke-width="3.1" d="M26 174 55 173 72 168 95 174 118 169 142 170 166 164 188 171 213 166 234 168 259 164 285 174 302 171 Q341 175 367 182 L393 191 417 203 433 215 Q457 224 483 232 L502 246 523 254 541 261 Q556 276 577 279 L607 276 Q631 279 648 290 L670 294 695 303 Q726 319 748 323"/>
+<!-- upper approach lower bank, leaving a clear white navigable corridor -->
+<path id="upper-bank" stroke-width="3.1" d="M26 299 L54 295 83 302 103 298 127 303 148 296 174 301 200 298 226 304 247 301 272 304 294 306 Q319 303 334 311 L365 328 388 340 412 343 Q440 351 462 341 L482 325 504 316 520 324 543 336 571 332 594 341 615 338 Q647 339 670 342 L700 338 731 349 753 354"/>
+<!-- fissure open from upper bank to south, visibly distinct from upper corridor -->
+<path id="fissure-left" stroke-width="2.65" d="M294 306 287 320 296 337 295 352 309 368 309 384 326 400 322 417 337 431 340 451 354 478"/>
+<path id="fissure-right" stroke-width="2.65" d="M334 311 329 322 337 341 336 357 349 374 347 394 363 410 363 424 376 440 379 458 388 475"/>
+<!-- Lower west corridor; middle bank is genuinely continuous -->
+<path id="south-bank" stroke-width="3.2" d="M26 482 Q47 479 68 485 L89 478 112 485 134 480 156 481 178 476 207 483 228 478 252 480 Q285 474 311 482 L333 479 356 488 382 486 408 494 Q430 496 457 488 L488 479 511 482 Q538 496 565 500 L590 494 Q620 498 648 497 L676 506 Q699 509 719 504 L749 512 772 508"/>
+<path id="lower-floor" stroke-width="3.2" d="M26 616 55 615 76 620 99 613 120 622 141 618 166 623 187 617 213 620 236 615 258 620 282 615 308 618 Q332 620 352 617 L382 618 Q409 613 433 610 Q468 603 487 582 Q508 568 534 562 L561 549 594 543 Q625 540 653 545 Q686 545 714 551 L747 549 772 539"/>
+<!-- The resting chamber is excavated inside the continuous rock bank, NOT an appended pod -->
+<path id="hollow-north" stroke-width="3.4" d="M592 398 593 383 Q605 370 622 374 L644 363 668 365 685 371 711 367 727 374 744 380 Q752 389 753 411"/>
+<path id="hollow-west" stroke-width="3.4" d="M592 398 585 418 590 437 601 451 615 456"/>
+<path id="hollow-south" stroke-width="3.4" d="M615 456 638 468 659 465 677 474 698 469 720 472 737 462 750 461 753 444"/>
+<!-- exact break y402 to 445 at east; entrance reaches sanctuary west wall -->
+<path id="hollow-north-return" stroke-width="3.2" d="M753 411 765 409 776 407 786 396"/>
+<path id="hollow-south-return" stroke-width="3.2" d="M753 444 765 448 776 451 786 456"/>
+<!-- northern rock actually used as masonry's western enclosure -->
+<path id="west-wall-above" stroke-width="4" d="M748 323 767 329 788 333 799 318 818 315"/>
+<path id="west-wall-middle" stroke-width="4" d="M786 396 792 384 792 369"/>
+<path id="west-wall-below" stroke-width="4" d="M786 456 791 473 793 484"/>
+<path id="west-wall-lower" stroke-width="4" d="M772 508 789 515 799 532 818 538"/>
+<!-- sanctuary has irregular actual shared wall, not independent right-side rectangle -->
+<path id="court-north" stroke-width="4" d="M818 315 818 263 846 259 870 262 894 256 930 263 964 259 992 265 1025 262 1049 268"/>
+<path id="court-east-and-floor" stroke-width="4" d="M1049 268 1048 584 1025 587 997 583 969 587 938 583 916 585 889 580 860 585 833 571 818 538"/>
+<path id="court-north-inner" stroke-width="1.15" d="M829 317 829 274 845 270 871 272 895 267 928 274 963 270 994 276 1036 279"/>
+<path id="court-inner-east-and-floor" stroke-width="1.15" d="M1036 279 1034 570 1022 574 996 571 969 575 940 570 916 574 890 567 861 573 843 562"/>
+<!-- one subordinate east cell integrated with the court, the opening is a gap, not a token line -->
+<path id="east-cell-top" stroke-width="3.3" d="M933 271 933 355"/>
+<path id="east-cell-bottom" stroke-width="3.3" d="M933 414 934 572"/>
+<path id="chamber-wall" stroke-width="2" d="M944 367 957 367 963 359 992 360 1011 380 1012 408 997 426 965 425 954 416 943 416"/>
+</g>
+<g id="upper-roof-separated-fans" fill="none" stroke="#3b3934" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 168 l-9 -21" stroke-width="1.5"/>
+<path d="M63 172 l-10 -29" stroke-width="1.2"/>
+<path d="M74 169 l-8 -20" stroke-width="0.85"/>
+<path d="M87 174 l-3 -16" stroke-width="1.25"/>
+<path d="M94 173 l6 -23" stroke-width="1"/>
+<path d="M104 171 l11 -20" stroke-width="1.4"/>
+<path d="M128 169 l-7 -19" stroke-width="1.15"/>
+<path d="M137 170 l-1 -26" stroke-width="1.15"/>
+<path d="M144 169 l9 -22" stroke-width="0.9"/>
+<path d="M162 166 l-3 -15" stroke-width="1.1"/>
+<path d="M194 168 l-7 -26" stroke-width="1.4"/>
+<path d="M204 165 l-2 -19" stroke-width="0.75"/>
+<path d="M213 166 l8 -28" stroke-width="1.4"/>
+<path d="M230 167 l9 -19" stroke-width="1.1"/>
+<path d="M261 164 l-7 -17" stroke-width="0.9"/>
+<path d="M267 166 l2 -23" stroke-width="1.3"/>
+<path d="M276 174 l9 -18" stroke-width="0.8"/>
+<path d="M297 171 l-3 -19" stroke-width="1.05"/>
+<path d="M319 176 l7 -21" stroke-width="1.15"/>
+<path d="M342 174 l-4 -22" stroke-width="1.35"/>
+<path d="M355 177 l7 -19" stroke-width="0.7"/>
+<path d="M382 187 l-3 -25" stroke-width="1.1"/>
+<path d="M397 194 l6 -24" stroke-width="1.3"/>
+<path d="M415 200 l10 -22" stroke-width="1.25"/>
+<path d="M436 218 l-2 -22" stroke-width="1.25"/>
+<path d="M448 220 l12 -17" stroke-width="0.9"/>
+<path d="M471 227 l8 -22" stroke-width="1.4"/>
+<path d="M493 243 l15 -23" stroke-width="1"/>
+<path d="M506 249 l17 -17" stroke-width="1.3"/>
+<path d="M530 255 l8 -22" stroke-width="1.2"/>
+<path d="M546 272 l21 -22" stroke-width="1.4"/>
+<path d="M564 275 l3 -19" stroke-width="0.9"/>
+<path d="M580 280 l13 -23" stroke-width="1.35"/>
+<path d="M604 275 l-4 -25" stroke-width="1.3"/>
+<path d="M616 280 l6 -19" stroke-width="0.85"/>
+<path d="M630 283 l12 -18" stroke-width="1.1"/>
+<path d="M654 291 l8 -22" stroke-width="1.4"/>
+<path d="M670 292 l12 -16" stroke-width="0.95"/>
+<path d="M689 301 l14 -20" stroke-width="1.2"/>
+<path d="M711 308 l9 -17" stroke-width="1.35"/>
+<path d="M731 317 l16 -17" stroke-width="1.1"/>
+</g>
+<g id="roof-structural-crossings" fill="none" stroke="#59564e" stroke-linecap="round" stroke-linejoin="round">
+<path d="M53 150 l19 14" stroke-width="0.85"/>
+<path d="M83 158 l18 9" stroke-width="0.85"/>
+<path d="M187 155 l20 12" stroke-width="0.75"/>
+<path d="M210 151 l25 14" stroke-width="0.85"/>
+<path d="M250 157 l18 9" stroke-width="0.7"/>
+<path d="M336 169 l25 9" stroke-width="0.85"/>
+<path d="M416 179 l22 13" stroke-width="0.8"/>
+<path d="M470 213 l23 12" stroke-width="0.65"/>
+<path d="M536 244 l20 11" stroke-width="0.8"/>
+<path d="M572 254 l18 18" stroke-width="0.75"/>
+<path d="M628 262 l25 16" stroke-width="0.8"/>
+<path d="M680 278 l21 14" stroke-width="0.8"/>
+<path d="M706 293 l17 13" stroke-width="1"/>
+</g>
+<g id="upper-bank-outer-ink" fill="none" stroke="#3b3934" stroke-linecap="round" stroke-linejoin="round">
+<path d="M52 301 l-10 14" stroke-width="1.05"/>
+<path d="M62 302 l-6 19" stroke-width="1.35"/>
+<path d="M77 300 l6 17" stroke-width="1.1"/>
+<path d="M98 302 l-8 18" stroke-width="1.05"/>
+<path d="M117 303 l-1 25" stroke-width="1.15"/>
+<path d="M143 297 l8 18" stroke-width="0.8"/>
+<path d="M174 303 l-5 16" stroke-width="1.35"/>
+<path d="M194 299 l6 17" stroke-width="1"/>
+<path d="M226 304 l-5 22" stroke-width="1.25"/>
+<path d="M247 301 l5 19" stroke-width="0.8"/>
+<path d="M269 304 l-2 22" stroke-width="1.3"/>
+<path d="M280 304 l9 13" stroke-width="0.8"/>
+<path d="M398 341 l-8 19" stroke-width="1.15"/>
+<path d="M411 344 l-2 20" stroke-width="1.2"/>
+<path d="M425 347 l7 21" stroke-width="1"/>
+<path d="M455 344 l8 17" stroke-width="1.3"/>
+<path d="M478 329 l8 18" stroke-width="1"/>
+<path d="M501 317 l1 16" stroke-width="1.2"/>
+<path d="M523 329 l3 18" stroke-width="0.9"/>
+</g>
+<g id="fissure-slab-hatching" fill="none" stroke="#3b3934" stroke-linecap="round" stroke-linejoin="round">
+<path d="M286 320 l-18 8" stroke-width="1.35"/>
+<path d="M296 336 l-15 7" stroke-width="0.9"/>
+<path d="M291 350 l-20 5" stroke-width="1.25"/>
+<path d="M309 367 l-17 10" stroke-width="1.25"/>
+<path d="M307 383 l-18 4" stroke-width="0.9"/>
+<path d="M327 400 l-18 6" stroke-width="1.1"/>
+<path d="M319 415 l-21 4" stroke-width="1.4"/>
+<path d="M336 433 l-17 7" stroke-width="0.8"/>
+<path d="M342 449 l-20 3" stroke-width="1.2"/>
+<path d="M355 474 l-14 14" stroke-width="1"/>
+<path d="M337 324 l15 -11" stroke-width="1.15"/>
+<path d="M341 343 l17 -9" stroke-width="1.3"/>
+<path d="M350 375 l21 -8" stroke-width="1.2"/>
+<path d="M357 396 l15 -11" stroke-width="1.4"/>
+<path d="M365 417 l22 -3" stroke-width="1.05"/>
+<path d="M379 459 l13 -6" stroke-width="1.25"/>
+<path d="M362 347 l-12 -15" stroke-width="0.75"/>
+<path d="M383 419 l-13 -11" stroke-width="0.75"/>
+</g>
+<g id="rock-above-resting-room" fill="none" stroke="#3b3934" stroke-linecap="round" stroke-linejoin="round">
+<path d="M557 341 l12 25" stroke-width="1.5"/>
+<path d="M566 341 l6 29" stroke-width="1.3"/>
+<path d="M576 340 l2 26" stroke-width="1.1"/>
+<path d="M587 342 l1 30" stroke-width="1.25"/>
+<path d="M596 344 l6 21" stroke-width="1"/>
+<path d="M608 342 l9 25" stroke-width="1.35"/>
+<path d="M622 341 l7 27" stroke-width="1.1"/>
+<path d="M636 339 l11 30" stroke-width="1.35"/>
+<path d="M653 340 l9 23" stroke-width="1.2"/>
+<path d="M668 341 l13 24" stroke-width="1.35"/>
+<path d="M683 338 l13 29" stroke-width="1.25"/>
+<path d="M701 339 l8 27" stroke-width="1.1"/>
+<path d="M715 343 l13 28" stroke-width="1.4"/>
+<path d="M730 348 l6 21" stroke-width="1"/>
+<path d="M744 349 l3 30" stroke-width="1.4"/>
+<path d="M569 353 l15 9" stroke-width="0.85"/>
+<path d="M591 354 l17 13" stroke-width="0.85"/>
+<path d="M618 352 l16 15" stroke-width="0.75"/>
+<path d="M648 356 l17 11" stroke-width="0.9"/>
+<path d="M679 348 l17 16" stroke-width="0.8"/>
+<path d="M710 351 l15 17" stroke-width="0.85"/>
+</g>
+<g id="rock-under-resting-room" fill="none" stroke="#3b3934" stroke-linecap="round" stroke-linejoin="round">
+<path d="M570 462 l-13 22" stroke-width="1.25"/>
+<path d="M583 462 l-10 24" stroke-width="1.4"/>
+<path d="M595 470 l0 16.38" stroke-width="1.1"/>
+<path d="M609 471 l5 16.38" stroke-width="1.35"/>
+<path d="M624 471 l6 15.75" stroke-width="1.1"/>
+<path d="M641 473 l14 16.38" stroke-width="1.15"/>
+<path d="M659 472 l10 13.23" stroke-width="1.3"/>
+<path d="M676 470 l17 16.38" stroke-width="1.2"/>
+<path d="M694 474 l10 13.86" stroke-width="1.15"/>
+<path d="M711 470 l15 15.12" stroke-width="1.4"/>
+<path d="M728 479 l11 14.49" stroke-width="1.25"/>
+<path d="M745 480 l12 14.49" stroke-width="1.2"/>
+<path d="M571 475 l18 13" stroke-width="0.85"/>
+<path d="M607 483 l19 8.19" stroke-width="0.85"/>
+<path d="M643 484 l20 7.56" stroke-width="0.9"/>
+<path d="M675 485 l21 5.67" stroke-width="0.9"/>
+<path d="M715 488 l15 7.56" stroke-width="0.8"/>
+</g>
+<g id="rock-behind-resting-niche" fill="none" stroke="#3b3934" stroke-linecap="round" stroke-linejoin="round">
+<path d="M545 386 l-18 -6" stroke-width="1.2"/>
+<path d="M549 395 l-27 -3" stroke-width="1.5"/>
+<path d="M550 405 l-22 4" stroke-width="1.3"/>
+<path d="M547 414 l-27 8" stroke-width="1.5"/>
+<path d="M550 426 l-21 8" stroke-width="1.1"/>
+<path d="M551 438 l-23 13" stroke-width="1.3"/>
+<path d="M565 452 l-22 12" stroke-width="1.05"/>
+<path d="M535 391 l-13 9" stroke-width="0.8"/>
+<path d="M527 418 l20 13" stroke-width="0.8"/>
+<path d="M535 433 l24 12" stroke-width="0.95"/>
+</g>
+<g id="lower-bank-overflow" fill="none" stroke="#3b3934" stroke-linecap="round" stroke-linejoin="round">
+<path d="M64 480 l-8 -13" stroke-width="1.15"/>
+<path d="M75 484 l-2 -17" stroke-width="1.1"/>
+<path d="M90 479 l7 -17" stroke-width="1.25"/>
+<path d="M118 483 l1 -16" stroke-width="0.9"/>
+<path d="M150 479 l-6 -15" stroke-width="1.2"/>
+<path d="M159 482 l7 -20" stroke-width="1.1"/>
+<path d="M197 483 l-8 -16" stroke-width="1.1"/>
+<path d="M223 478 l4 -16" stroke-width="1.3"/>
+<path d="M261 480 l10 -17" stroke-width="1.05"/>
+<path d="M303 481 l2 -16" stroke-width="1.2"/>
+<path d="M400 493 l-5 -17" stroke-width="1.25"/>
+<path d="M429 496 l1 -22" stroke-width="1.4"/>
+<path d="M455 490 l7 -18" stroke-width="1.1"/>
+<path d="M481 482 l-8 -16" stroke-width="0.9"/>
+<path d="M516 488 l12 -18" stroke-width="1.3"/>
+<path d="M540 494 l3 -18" stroke-width="1"/>
+</g>
+<g id="bottom-rock-bands" fill="none" stroke="#3b3934" stroke-linecap="round" stroke-linejoin="round">
+<path d="M54 617 l-7 20" stroke-width="1.5"/>
+<path d="M62 618 l2 22" stroke-width="1"/>
+<path d="M78 620 l8 27" stroke-width="1.2"/>
+<path d="M96 617 l-9 19" stroke-width="1.15"/>
+<path d="M121 623 l-6 26" stroke-width="1.2"/>
+<path d="M136 619 l5 18" stroke-width="0.85"/>
+<path d="M165 623 l-5 20" stroke-width="1.5"/>
+<path d="M185 617 l8 25" stroke-width="1.05"/>
+<path d="M205 621 l7 18" stroke-width="1.15"/>
+<path d="M238 617 l-8 27" stroke-width="1.2"/>
+<path d="M257 620 l2 21" stroke-width="0.85"/>
+<path d="M279 617 l6 29" stroke-width="1.3"/>
+<path d="M314 620 l1 22" stroke-width="1.1"/>
+<path d="M334 617 l8 23" stroke-width="1.2"/>
+<path d="M380 618 l-6 25" stroke-width="1.1"/>
+<path d="M413 613 l13 26" stroke-width="1.2"/>
+<path d="M445 607 l10 20" stroke-width="1.3"/>
+<path d="M477 590 l17 21" stroke-width="1.1"/>
+<path d="M508 572 l17 21" stroke-width="1.4"/>
+<path d="M540 558 l10 23" stroke-width="0.95"/>
+<path d="M568 547 l8 22" stroke-width="1.2"/>
+<path d="M590 546 l12 22" stroke-width="1.3"/>
+<path d="M616 541 l9 20" stroke-width="1.1"/>
+<path d="M648 546 l13 19" stroke-width="1.25"/>
+<path d="M671 547 l10 24" stroke-width="1.1"/>
+<path d="M713 552 l9 24" stroke-width="1.3"/>
+<path d="M744 552 l7 21" stroke-width="1.2"/>
+</g>
+<g id="stippled-rock-grain" fill="none" stroke="#656158" stroke-linecap="round" stroke-linejoin="round">
+<path d="M522 378 l2 -1" stroke-width="0.8"/>
+<path d="M537 362 l-1 3" stroke-width="0.9"/>
+<path d="M546 468 l1 2" stroke-width="0.7"/>
+<path d="M617 369 l3 -1" stroke-width="0.8"/>
+<path d="M663 369 l2 -2" stroke-width="0.9"/>
+<path d="M683 474 l3 0" stroke-width="0.7"/>
+<path d="M697 489 l2 -3" stroke-width="0.8"/>
+<path d="M734 376 l3 -2" stroke-width="0.75"/>
+<path d="M579 476 l2 1" stroke-width="0.7"/>
+<path d="M735 481 l4 -1" stroke-width="0.85"/>
+<path d="M383 475 l3 -1" stroke-width="0.7"/>
+<path d="M367 477 l-1 3" stroke-width="0.75"/>
+<path d="M306 447 l3 2" stroke-width="0.9"/>
+</g>
+<g id="resting-place-ledge-carved-in-west-stone" fill="none" stroke="#5d5952" stroke-linecap="round" stroke-linejoin="round">
+<path d="M566 399 l17 -6" stroke-width="0.9"/>
+<path d="M566 405 l18 -5" stroke-width="1"/>
+<path d="M567 412 l13 -3" stroke-width="0.8"/>
+<path d="M563 430 l14 4" stroke-width="0.9"/>
+<path d="M570 440 l17 7" stroke-width="0.9"/>
+<path d="M581 446 l19 3" stroke-width="0.8"/>
+</g>
+<g id="quarried-ledge-and-court-details" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<!-- A short irregular stone bench is physically tied to the west chamber contour; not a floating oval. -->
+<path d="M588 416 l18 -6 12 7 -1 18 -25 8 M595 416 l5 19 16 -2" stroke="#55534e" stroke-width="1.35"/>
+<path d="M602 418 l12 2 M600 438 l13 -1" stroke="#8a8882" stroke-width=".7"/>
+<!-- Three threshold cuts identify the step from the court into the rock room. -->
+<path d="M760 413 l25 2 M760 422 l26 2 M763 432 l25 2" stroke="#4d4943" stroke-width="1.15"/>
+<path d="M773 405 l-2 36 M785 399 l-2 58" stroke="#aaa59b" stroke-width=".7" stroke-dasharray="2 5"/>
+<!-- A few distinctly architectural signs instead of a generic blank box. -->
+<path d="M845 297 l7 -4 8 4 0 10 -8 6 -7 -4 Z M881 295 l6 -6 8 2 3 10 -8 6 -9 -4 Z" stroke="#57534c" stroke-width="1.3"/>
+<path d="M847 302 l8 2 M886 296 l6 2" stroke="#77746e" stroke-width=".7"/>
+<path d="M870 473 l20 -8 12 8 -4 18 -16 5 -14 -9 Z M875 476 l14 -6 9 5 -5 12 -12 5 -9 -6 Z" stroke="#625e57" stroke-width="1.1"/>
+<path d="M953 392 l15 -9 18 -1 12 11 M955 414 l14 8 24 -1" stroke="#7d7870" stroke-width=".9"/>
+<path d="M963 389 l-2 22 M975 384 l0 38 M986 387 l2 30" stroke="#99938a" stroke-width=".6"/>
+<path d="M806 364 l10 0 M806 391 l10 1 M807 470 l12 3 M815 519 l-2 12" stroke="#666159" stroke-width="1.0"/>
+<path d="M830 538 l10 -6 M844 551 l14 3 M872 573 l6 -13 M922 577 l2 -9 M975 579 l0 -9" stroke="#aaa69f" stroke-width=".75"/>
+<path d="M869 427 l12 -3 M880 435 l11 -3 M854 439 l10 -2 M863 449 l6 -2" stroke="#a3a097" stroke-width=".75"/>
+</g>
+</svg>

@@ -1,5 +1,25 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 131)
+
+## Current experiment: 131 | The Room in the Rock Between
+
+[**View exact editable SVG**](experiments/131-the-room-in-the-rock-between/map.svg) · [Uninked study](experiments/131-the-room-in-the-rock-between/uninked.svg) · [Rejected attached-pod alternative](experiments/131-the-room-in-the-rock-between/rejected-attached-pocket.svg) · [Adversarial evaluation](experiments/131-the-room-in-the-rock-between/EVALUATION.md)
+
+**What changed:** Read the governing state, decision 0003 and evaluation 130; visually inspected 130's actual rendering and 127's freshly rendered source, revisited 041/042's original vector content, and studied published Dyson Logos originals. Drew and rejected a westward bent sanctuary wall that made another attached pod. Redrew an entirely different central-rock hypothesis: the protected room is excavated inside the bank separating two western arrivals and opens laterally to the sanctuary, with a traversable fissure. Deepened and shortened an initial tunnel-shaped chamber, reworked its local hatch fields, rendered and examined the exact final editable SVG. Preserved 041 and 042 unchanged.
+
+**What failed:** The new chamber still reads as an oblong vessel, its ledge is not a convincing occupation, the exterior hatches form repetitive spikes, and the rectangular sanctuary remains spatially foreign to the natural center. That last fault, more than density of ink, is decisive. Neither Dyson Logos nor Christopher Alexander personally judged it. 041/042 complete engraved versions were read as vector sources but not freshly rasterized, so their image-detail comparison remains qualified.
+
+**Verdict:** 131 not promoted. 041 is still the best complete drawing; 042 remains the branching foil. The accumulating failure to supersede 041 is evidence against the current habit of inventing new isolated full-neighborhood maps, not a reason to produce more technical machinery.
+
+**Next:** Make a genuine *in-place* local revision of 041's western sanctuary/rock wall and court, judging the uninked shared enclosure first. Reject any new pod, floating ledge, or generic annex; compare with both whole-map predecessors. No geometry engines or new tests.
+
+Original hourly seven-day pilot schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 130)
 
 ## Current experiment: 130 | The Room Above the Crossroads
