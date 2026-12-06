@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1050" viewBox="0 0 1100 700">
+<title>127 | The Cloister Quarried from the Hill (revised uninked spatial study)</title>
+<desc>Original uninked drawing: two western approaches, a narrow fissure, and a sanctuary around a positive cloister court carved into the live rock. All paths remain individually editable.</desc>
+<rect width="1100" height="700" fill="white"/>
+<g id="rock-coasts" fill="none" stroke="#24211e" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+<!-- Upper west passage and natural roof of cave-cloister: varying profiles rather than one repeated curve -->
+<path id="upper-rock-roof" d="M24 218 Q45 220 63 213 L87 216 Q104 207 122 212 L146 209 Q165 214 182 204 Q207 209 225 203 Q247 209 264 200 Q287 205 308 200 Q332 195 346 202 Q370 199 389 192 Q410 194 433 187 Q451 181 465 186 Q484 180 501 190 L519 195 Q531 211 550 210 Q569 215 589 228 Q606 231 626 244 Q639 246 652 254 L676 255 Q699 246 716 236 Q736 223 757 224 Q773 214 786 221 Q804 214 815 225 Q833 222 844 232 Q870 240 888 250 Q911 255 925 266 Q952 277 969 289"/>
+<!-- South face of upper western passage turning into protective overhang; opening not sealed -->
+<path id="north-bank-rim" d="M24 325 Q52 324 70 329 L92 326 Q115 332 135 325 L157 327 Q182 322 202 326 L225 320 Q244 324 265 314 Q289 311 308 304 L326 292 Q348 296 365 309 Q381 323 391 342 Q398 352 414 355 Q431 361 447 373 Q463 380 480 369 L499 354 Q512 345 528 348 Q543 357 557 357 Q568 352 575 335 Q582 322 601 314"/>
+<!-- Shared lower face of middle bank, sheltering lower west route. -->
+<path id="middle-bank-south" d="M24 492 Q50 492 73 489 L93 493 Q118 487 140 492 Q167 487 185 493 Q208 487 230 493 L245 488 Q265 495 283 482 L308 467 Q320 451 336 451 Q349 447 361 461 L387 482 Q402 490 426 492 L447 487 Q470 481 492 488 Q520 496 536 485 Q558 476 576 474 Q592 463 608 460 L624 451 Q630 440 638 433"/>
+<!-- South edge of lower route into hill -->
+<path id="lower-west-bank" d="M24 601 L49 596 70 601 Q92 592 111 596 L132 592 Q156 599 177 594 L197 600 Q217 593 241 596 L266 591 Q282 600 306 594 L333 601 Q355 593 379 602 L402 597 Q428 606 449 598 L472 601 Q493 594 515 601 L537 594 Q556 599 578 597 Q595 601 612 600"/>
+<!-- Rock projection that receives the west gate, curving to expose court; not a terminating finger -->
+<path id="inner-brow" d="M601 314 Q618 306 633 321 Q644 331 640 350 L626 370"/>
+<!-- Rock southern shoulder curls around a transverse low terrace -->
+<path id="southern-fold" d="M637 433 Q646 444 654 448"/>
+<!-- Low north court wall in live rock: unequal cut, breaks for passage into upper cell -->
+<path id="north-court-incision" d="M671 328 Q695 319 712 321 L731 317 M764 317 L778 317 803 323 Q819 320 835 329"/>
+<!-- East rock faces embracing far side sanctuary -->
+<path id="eastern-apse-rock" d="M968 289 Q983 299 983 312 Q1002 315 1016 333 Q1031 352 1032 376 Q1047 392 1045 417 Q1052 444 1042 461 Q1046 483 1032 498 Q1028 513 1009 517 Q991 527 972 524"/>
+</g>
+<!-- Crooked but human-walkable fissure; open both ends, differentiated bank faces -->
+<g id="fissure" fill="none" stroke="#27231f" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M223 321 Q217 336 226 350 L238 366 233 388 245 403 242 422 252 437 267 455 283 482"/>
+<path d="M266 314 Q258 329 267 347 L279 360 274 378 287 397 282 417 294 430 307 449 308 467"/>
+</g>
+<!-- Rock-cut cloister: court floor is the primary room, with graded, inhabited edges -->
+<g id="courtyard-edges" fill="none" stroke="#27231f" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="3.6" d="M650 430 Q654 447 670 458 L693 470 725 475 755 472 791 480 Q820 473 834 465 L853 446 Q868 430 875 414 M876 386 Q868 361 858 347 L835 329"/>
+<path stroke-width="1.75" d="M665 433 Q682 454 710 461 L748 461 787 467 Q816 459 836 445 Q856 427 861 417 M861 382 Q857 369 845 356"/>
+<!-- south stone ambulatory with two deliberately unequal low vaults -->
+<path stroke-width="3.8" d="M646 493 L668 495 Q684 490 703 502 L708 503 M737 506 Q746 500 765 506 L785 510 M810 510 Q828 507 845 496"/>
+<path stroke-width="2.2" d="M667 511 L667 558 Q680 569 701 570 L722 559 L731 541 L731 510 M768 513 L769 560 785 567 805 563 824 548 826 508"/>
+<!-- North side upper rooms carved under overhang, with offset openings to court -->
+<path stroke-width="3.8" d="M666 255 Q663 275 664 298 L671 328 M835 329 Q846 316 842 298 L843 249"/>
+<path stroke-width="2.4" d="M664 288 Q685 282 700 283 L721 276 Q742 282 763 275 Q784 277 807 285 L842 298"/>
+<path stroke-width="2.3" d="M744 277 L744 307 M744 322 L744 335"/>
+<!-- eastern cell with a small apse, reached through offset pair of gates -->
+<path stroke-width="4.2" d="M878 349 L910 352 Q928 358 939 362 M907 387 L920 387 M878 438 L911 435 Q933 433 943 440"/>
+<path stroke-width="3.5" d="M941 363 L963 358 981 365 999 385 1007 406 1000 428 982 443 958 446 943 440"/>
+<path stroke-width="1.7" d="M952 369 L976 372 990 390 995 405 987 426 969 438"/>
+<!-- southern entry into ambulatory; bent through gate rather than directly across center -->
+<path stroke-width="4.2" d="M612 600 L635 585 L634 543 L650 526"/>
+<path stroke-width="4.2" d="M635 483 L635 510 M635 537 L636 557"/>
+<!-- eastern shoulder + outer retaining wall, partly cut rather than rigid rectangular silhouette -->
+<path stroke-width="4.2" d="M847 496 Q869 498 890 505 L908 515 Q925 519 946 519 L972 524 M847 497 L851 543 L882 550 Q908 557 933 551 L958 540 Q970 531 972 524"/>
+</g>
+<!-- The western upper arrival turns behind the brow into the westmost ambulatory; thin reveal wall, not an obstruction -->
+<g id="western-thresholds" fill="none" stroke="#24211e" stroke-linecap="round">
+<path stroke-width="4" d="M602 314 Q592 332 596 346 L607 365"/>
+<path stroke-width="2.4" d="M607 365 L617 375"/>
+<path stroke-width="3.5" d="M575 335 Q565 361 578 384 L592 393"/>
+<!-- a modest, integral seat just under north west brow (not a freestanding pictogram) -->
+<path stroke-width="1.55" d="M644 430 L653 431 M650 433 L660 434"/>
+</g>
+<g id="cut-threshold-steps" fill="none" stroke="#5c544a" stroke-width="1.2" stroke-linecap="round">
+<path d="M724 321 L724 331 M731 322 L731 333"/>
+<path d="M764 320 L763 332 M770 323 L769 330"/>
+<path d="M710 488 Q717 489 730 490 M711 493 L730 494"/>
+<path d="M784 490 L809 491 M785 497 L805 499"/>
+<path d="M884 389 L901 391 M883 416 L905 414"/>
+</g>
+<!-- Four uneven rock piers and a rough shallow spring cut into court's north-east quadrant -->
+<g id="court-details" fill="none" stroke="#36312b" stroke-width="1.65" stroke-linejoin="round">
+<path d="M690 350 L698 346 705 351 703 361 695 364 688 358 Z M820 352 L826 347 833 352 831 360 824 363 818 358 Z M700 439 L709 436 714 442 710 450 700 450 695 445 Z M815 440 L824 437 829 443 823 451 815 450 811 446 Z"/>
+<path d="M765 387 Q776 377 787 381 Q795 383 793 392 Q789 400 779 400 Q765 399 763 393 Z"/>
+<path d="M767 389 Q776 383 785 387 Q792 392 783 396" stroke="#88817a" stroke-width=".9"/>
+</g>
+</svg>
