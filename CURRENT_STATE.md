@@ -1,5 +1,23 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 125)
+
+## Current experiment: 125 | The Rest Beyond the Court
+
+[**Direct editable SVG**](experiments/125-the-rest-beyond-the-court/map.svg) · [Uninked study](experiments/125-the-rest-beyond-the-court/uninked.svg) · [Adversarial evaluation](experiments/125-the-rest-beyond-the-court/EVALUATION.md)
+
+**Design hypothesis and work:** Read this state, decision 0003 and 124's criticism; reviewed the exact 124 source and its earlier exact rendered proof, freshly rendered 122 and 123, read 041/042 original SVGs and criticism, and visually studied Dyson Logos originals. After repeated failed resting coves, tested a contrary spatial idea: keep the western cove as a turning vestibule and put the quiet resting floor beyond the built courtyard in the eastern apse. Redrew the two west rock shoulders, southern closure, masonry return, court entrance and apse as one whole-map composition, retaining the two separate western arrivals and traversable fissure. Rendered uninked and inked candidates; rejected the spear-shaped rock strip, disconnected jamb shapes and symbolic apse crescents; revised and inspected the exact final SVG. Verified the committed artwork's Git blob against that rendered file (`8eea75f25b34358de6bccd5825084924d4a8b65f`).
+
+**What failed:** The alternative strengthens the intended approach → turn → court → quiet-room hierarchy but the actual eastern apse remains too blank to signify inhabited rest, the south rock seam too linear, the middle-bank engraving mechanical, and the western approaches largely undrawn. The drawing does not exceed 041's finish or architectural wholeness. This contrary hypothesis was tested fairly and **not promoted**. 042 retains richer exploratory branching. Full 041/042 engraved SVGs were inspected as source but not freshly rasterized, qualifying close fine-grained comparison. Neither Dyson Logos nor Christopher Alexander personally judged the work.
+
+**Next artistic move:** Stay in 041's complete composition. Before adding ink, redraw a single full-scale stone-and-masonry neighborhood into an unmistakably positive, inhabitable center without another symbolic bench; assess both routes and the whole. Reject if it is not visibly better. No geometry engines, hydraulic models, numerical optimization or test suites.
+
+The original hourly seven-day pilot and expiration remain unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-05 (experiment 124)
 
 ## Current experiment: 124 | The Fold Enters the Sanctuary
