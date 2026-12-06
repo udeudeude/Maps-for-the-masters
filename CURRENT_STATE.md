@@ -1,5 +1,23 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 135)
+
+## Current experiment: 135 | The Rock That Cannot Decide
+
+[**Direct editable ink SVG**](experiments/135-the-rock-that-cannot-decide/map.svg) · [Shallow edge](experiments/135-the-rock-that-cannot-decide/shallow-uninked.svg) · [Deep fold](experiments/135-the-rock-that-cannot-decide/folded-uninked.svg) · [Restrained uninked](experiments/135-the-rock-that-cannot-decide/terraced-uninked.svg) · [Adversarial evaluation](experiments/135-the-rock-that-cannot-decide/EVALUATION.md)
+
+**What changed:** Read project state, the governing design decision, and evaluation 134 first. Read the exact latest 134 vector source and inspected its actual rendered image. Examined 041/042 vector sources and relevant original Dyson Logos maps. At 041's western sanctuary scale, drew and rasterized two opposed resting edges and a third restrained alternative. The long shallow ledge turned into a canoe; the deep back became a snout; both were rejected uninked. Engraved the restrained third with manually placed, independent stone marks arranged in local fracture and shadow fields, then inspected the exact rendered artifact. Verified the published SVG blob matches the local rasterized file. All previous experiments and 041/042 remain untouched.
+
+**What failed:** Despite a better differentiated rock field and an explicit east threshold, the protected floor still behaves like a protruding polygonal bay against a largely blank court. The bedrock step is a pictogram, and the hatching still reads as separate mechanical slash marks rather than convincing stone. The locally best of the three is not a demonstrable improvement on 134's architecture, and far from a stronger whole map than 041. The complete engraved 041/042 maps were read as vector sources, not freshly rasterized; no unsupported fine-grained comparison. Neither Dyson Logos nor Christopher Alexander personally judged the drawings. **Do not promote 135. Keep 041 as strongest complete drawing and 042 as branching foil.**
+
+**Next design move:** Stop inventing standalone little western rooms. Within the *whole* sanctuary court, create a genuinely inhabitable corner whose natural and built enclosure also forms two subsidiary spaces. Judge its uninked shape in relation to both approaches and 041/042 before engraving. Render full 041/042 comparator engravings when feasible. No engineering diversion.
+
+The existing seven-day pilot schedule and expiration remain unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 134)
 
 ## Current experiment: 134 | A Door Under the Borrowed Rock
