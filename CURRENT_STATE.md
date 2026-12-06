@@ -1,5 +1,23 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 142)
+
+## Current experiment: 142 | The Wall Has a Back
+
+[**View directly: editable SVG focused fragment**](experiments/142-the-wall-has-a-back/map.svg) · [Adversarial evaluation](experiments/142-the-wall-has-a-back/EVALUATION.md)
+
+**What changed:** Read the project state, design decision 0003, and 141 evaluation. Inspected the actual rendered 141 artwork; examined the primary 041/042 SVG contour and architectural paths, and original Dyson Logos cave maps. Returned to the *specific west rock/masonry junction coordinates* of 041 instead of another reduced full-map diagram. Drew, rendered, visually criticized and revised four alternatives. Rejected a false solid-rock island and a circular pod; replaced a wide comb-engraved bay with a more open white threshold floor, a shallow resting shelf cut into the northern shoulder, two offset masonry openings, and three interrupted hand-composed hatch fields. The exact final SVG was rendered and inspected; it is editable vector artwork.
+
+**What failed:** The remaining positive floor still looks more like a widening of circulation than a distinct inhabitable place. Northern stone hatching is too sparse and mechanical; the shelf remains overly schematic, and the eastern chapel remains compositionally unresponsive to the western rock. The full detailed 041/042 engraved maps were examined as source text, not newly rendered as complete images. This is a focused fragment, **not** proof that it improves the full map. Neither artist personally judged it. **No promotion. 041 remains the strongest complete drawing; 042 remains the branching comparator; both originals are untouched.**
+
+**Next:** Try a smaller, genuinely enclosed western threshold room sharing a substantial masonry boundary with the eastern chapel; keep the northern resting edge out of the traffic line. Reject the uninked room if it is still only a corridor flare. Obtain an exact visual rendering of 041's complete engraving before claiming any whole-map improvement. Work as a cartographer and designer, not an engineer.
+
+The existing seven-day hourly schedule and expiration remain unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 141)
 
 ## Current experiment: 141 | The Court Between Opposing Shoulders
