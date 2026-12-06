@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="950" viewBox="548 216 430 347">
+<title>133 | The Court Becomes a Room</title>
+<desc>A hand-composed close study in the actual architectural coordinates of map 041: the western rock shoulders and the sanctuary's west boundary, a narrowed arrival, a generous still court, and a south gallery formed as part of the same enclosure. All ink is editable vector paths.</desc>
+<rect x="548" y="223" width="430" height="340" fill="white"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<!-- Natural approach: upper and lower mouths cut past a shared high stone shoulder -->
+<g id="stone-contours" stroke="#26241f">
+<path d="M549 229 Q559 224 573 232 L583 227 595 230 604 238 613 237 621 226" stroke-width="2.4"/>
+<path d="M550 289 Q565 292 575 288 L585 293 594 290 604 298 Q611 302 619 299 L624 308" stroke-width="2.8"/>
+<path d="M550 438 L566 434 579 441 Q594 438 607 443 L619 440 Q629 445 638 441" stroke-width="2.7"/>
+<path d="M549 511 Q567 507 576 515 L589 510 607 516 620 512 Q629 518 642 516" stroke-width="2.6"/>
+<path d="M624 300 Q634 303 640 310 L644 323 638 337 Q630 348 631 359 Q634 369 627 376 L617 388 Q612 396 622 403 L636 413 Q642 423 638 441" stroke-width="3.3"/>
+<path d="M636 441 Q627 447 625 458 M628 483 Q636 489 638 500 L642 516" stroke-width="2.5"/>
+<path d="M557 317 Q569 313 582 319 L591 314 604 321 Q612 326 619 337" stroke="#786f64" stroke-width="1.0"/>
+<path d="M556 421 Q580 419 596 427 L606 421 620 424" stroke="#746d63" stroke-width="1.05"/>
+<path d="M557 495 Q576 488 594 498 L608 494 625 501" stroke="#706a60" stroke-width=".9"/>
+</g>
+<!-- Hatch groups are discrete stone planes, neither a continuous sunburst nor a decorative halo. -->
+<g id="rock-engraving" stroke="#34312c">
+<path d="M557 224 l-7 -8 M565 230 l-4 -15 M574 229 l3 -18 M584 228 l8 -18 M595 232 l8 -15 M606 233 l11 -11 M615 237 l13 -8" stroke-width="1.05"/>
+<path d="M555 294 l-7 13 M565 292 l-5 18 M572 293 l0 16 M584 298 l4 17 M592 296 l8 17 M606 302 l11 15" stroke-width="1.1"/>
+<path d="M582 304 l-11 13 M592 301 l-12 15 M601 306 l-11 15 M613 313 l-15 11" stroke="#736b5f" stroke-width=".7"/>
+<path d="M629 308 l14 -11 M634 315 l17 -7 M642 325 l17 -2 M638 337 l16 1 M630 349 l17 6 M634 363 l15 5 M625 379 l13 12 M620 393 l17 5 M633 408 l13 -4 M639 424 l16 3" stroke-width="1.15"/>
+<path d="M643 306 l8 1 5 7 M650 313 l11 3 M646 339 l9 4 M640 352 l12 6 M641 386 l9 9 M648 418 l12 4" stroke="#81796f" stroke-width=".68"/>
+<path d="M553 436 l-7 15 M565 437 l-6 18 M574 441 l-1 17 M587 443 l7 17 M599 441 l10 16 M611 444 l13 13 M625 446 l9 13" stroke-width="1.16"/>
+<path d="M558 455 l12 -11 M575 456 l12 -11 M592 461 l12 -10 M612 456 l10 -7" stroke="#6e665c" stroke-width=".73"/>
+<path d="M558 510 l-9 16 M570 512 l-5 17 M582 514 l2 15 M594 515 l6 16 M611 518 l9 12 M631 519 l12 12" stroke-width="1.07"/>
+<path d="M559 532 l12 -13 M587 534 l14 -12 M620 533 l11 -8" stroke="#777066" stroke-width=".7"/>
+<g id="central-rock-grain" stroke="#34312a" stroke-width=".98">
+<!-- Diagonal bedding cuts form three discrete engravings, following the bank, never the void. -->
+<path d="M553 313 l12 -14 M559 328 l18 -23 M571 337 l20 -25 M582 344 l22 -24 M597 349 l19 -19 M610 356 l19 -17 M554 351 l14 -18 M566 363 l19 -20 M578 375 l22 -26 M590 389 l21 -24 M605 399 l18 -20"/>
+<path d="M563 317 l14 9 M580 325 l16 9 M598 339 l15 8 M613 349 l13 7 M567 356 l12 8 M586 367 l15 10 M601 383 l13 8" stroke-width=".7"/>
+<path d="M550 387 l19 13 M558 399 l16 11 M574 406 l16 11 M590 410 l19 11 M608 413 l13 10 M553 417 l15 9 M574 425 l10 6"/>
+<path d="M563 386 l-2 16 M580 396 l-3 16 M597 404 l-4 18 M614 409 l-4 14 M552 420 l-2 9 M574 429 l-4 10" stroke-width=".7"/>
+<!-- A fracture track changes orientation abruptly across the hill's internal bedding. -->
+<path d="M561 367 l13 1 10 -9 12 4 9 -10 11 7 M559 373 l17 0 10 -8 11 5 13 -10 M564 379 l14 0 10 -6 9 4" stroke-width=".74"/>
+<path d="M616 335 l7 14 M621 341 l6 13 M624 358 l7 12 M621 380 l9 12 M621 398 l10 11" stroke-width="1.08"/>
+</g>
+<g id="stone-in-shared-wall" stroke="#49443b" stroke-width=".9">
+<path d="M650 322 l8 -13 M656 328 l10 -14 M666 332 l7 -12 M651 335 l14 -4 M641 408 l14 8 M648 401 l17 8 M650 421 l17 6 M658 432 l15 8"/>
+<path d="M655 318 l6 5 M665 315 l6 6 M643 415 l7 4 M656 424 l10 5" stroke="#6b645a" stroke-width=".7"/>
+</g>
+</g>
+<!-- The sanctuary is an exchange between geology and masonry, not a rectangular box pasted onto the hill. -->
+<g id="load-bearing-edges" stroke="#1c1b19" stroke-width="3.6">
+<path d="M621 223 L621 245 M621 279 L621 290"/>
+<path d="M641 315 L675 316 685 305 729 305"/>
+<path d="M757 305 L813 305 839 293 902 293"/>
+<path d="M902 293 L902 374 M902 417 L902 544 888 552 653 552"/>
+<path d="M646 524 L645 542 653 552"/>
+<!-- Western threshold: a broad but sharply articulated arrival, turned into the open court -->
+<path d="M675 316 L675 340 M675 391 L675 427"/>
+<!-- Southern courtyard wall is interrupted by a true entry into a subordinate, protected gallery -->
+<path d="M697 464 L743 464 M807 464 L850 464 871 445 871 420"/>
+<!-- East side recedes into a protected shallow chapel with real doorway -->
+<path d="M871 380 L871 310"/>
+<path d="M742 464 L742 492 M742 521 L742 551"/>
+<path d="M824 464 L824 489 M824 519 L824 551"/>
+</g>
+<!-- small thresholds: opposed jambs are drawn in relation to actual passages -->
+<g id="jambs" stroke="#787269" stroke-width="1">
+<path d="M664 340 l22 0 M664 391 l22 0 M743 458 l0 12 M807 458 l0 12 M864 380 l15 0 M864 420 l15 0"/>
+<path d="M736 489 l12 0 M736 521 l12 0 M818 489 l12 0 M818 519 l12 0"/>
+<path d="M672 337 l0 8 M672 387 l0 8 M868 379 l0 8 M868 414 l0 7"/>
+</g>
+<!-- Deliberately *positive* resting floor: quiet, deep, non-circulatory end of the court. -->
+<g id="court-center" stroke="#44413a">
+<!-- Courtyard deliberately remains clear. An irregular well and its graded paving settle the place. -->
+<path d="M773 360 l18 -5 19 6 6 14 -4 17 -16 9 -21 -5 -9 -15 z" stroke="#514d46" stroke-width="1.65"/>
+<path d="M779 367 l12 -4 12 3 5 10 -3 11 -12 6 -12 -3 -6 -9z" stroke="#a19b91" stroke-width=".95"/>
+<path d="M790 372 l8 -2 5 7 -3 6 -7 2 -5 -5z" stroke="#777066" stroke-width=".88"/>
+<path d="M763 348 l-6 -4 -14 0 M811 350 l8 -4 14 3" stroke="#a59e94" stroke-width=".69"/>
+<path d="M751 415 l-16 5 1 7 M813 416 l13 2 6 -5" stroke="#aba59a" stroke-width=".72"/>
+<path d="M720 355 l10 -3 M716 395 l8 1 M832 383 l12 -1" stroke="#b7b0a5" stroke-width=".68"/>
+<!-- A ground-level landing is physically married to the southern boundary, not a floating bench. -->
+<path d="M752 461 Q760 453 775 453 L801 455 Q810 457 817 462" stroke="#827b70" stroke-width=".86"/>
+<path d="M752 456 l-3 -7 M763 455 l-2 -8 M790 455 l0 -8 M811 460 l4 -8" stroke="#aaa196" stroke-width=".8"/>
+</g>
+<!-- The south gallery wraps the court, making the refuge a nested place, not a road junction. -->
+<g id="southern-gallery" stroke="#37352f">
+<path d="M756 475 L804 475 M755 482 L806 482" stroke-width=".9"/>
+<path d="M753 491 L761 491 M800 491 L809 491 M754 520 L809 520" stroke="#a8a195" stroke-width=".8"/>
+<path d="M751 539 L810 539" stroke="#b2ab9e" stroke-width=".72"/>
+<path d="M765 496 l7 -2 8 2 -1 6 -12 0 z M792 506 l7 -2 7 3 -1 6 -11 0z" stroke="#aaa195" stroke-width=".7"/>
+</g>
+<!-- Right apse, keeps a counterpoint to the principal court and suggests continuation -->
+<g id="apse" stroke="#35332e">
+<path d="M902 310 Q930 320 934 344 Q940 369 921 388 L902 393" stroke-width="2.7"/>
+<path d="M912 331 q11 11 10 25 M922 371 q-6 11 -17 14" stroke="#8f887c" stroke-width=".9"/>
+<path d="M911 344 l7 -4 M916 368 l8 -1" stroke="#9f958a" stroke-width=".77"/>
+</g>
+</g>
+</svg>
