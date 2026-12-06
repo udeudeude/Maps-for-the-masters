@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 580" width="1500" height="1012">
+<title>121 | The Widening Behind the Pinch | selective ink</title>
+<desc>An original editable west-sanctuary drawing of two unequal embracing rock faces. An entry pinch opens into a positive resting floor. A short passable fissure and lower route remain.</desc>
+<rect width="860" height="580" fill="white"/>
+<g id="bedrock-edges" stroke="#232320" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path id="north-face" d="M18 151 L41 151 61 157 79 150 103 153 124 148 151 153 181 153 204 159 230 157 253 165 278 172 Q296 172 310 182 L334 186 354 199 378 211 Q391 225 403 240 L417 252 427 270 430 287 Q430 298 441 302 L451 300 464 291 478 277 490 272 505 273 517 284 525 292 537 296 553 288 568 290 582 298"/>
+<path id="middle-face" d="M18 340 L47 341 70 337 90 341 117 338 143 344 169 341 188 344 M230 353 L251 358 274 361 295 367 Q319 373 338 365 L359 353 381 344 398 334 411 328 428 329 Q440 332 450 342 L461 355 L471 359 480 352 486 349 518 351 534 358 546 368 541 379 557 376 573 369 583 379"/>
+<path id="lower-face" d="M18 441 L44 439 69 446 91 443 115 449 141 444 161 448 182 446 M219 453 L238 455 260 451 287 453 313 450 336 455 356 451 382 453 402 449 431 452 457 448 478 450 500 444 527 448 548 447 580 449"/>
+<path id="far-south" d="M18 521 L45 518 67 523 90 516 117 521 143 517 168 521 193 515 219 520 245 517 270 522 296 517 325 522 347 518 372 524 397 516 425 521 447 517 472 522 498 516 525 521 554 516 581 523"/>
+</g>
+<!-- White walking fissure connects both approaches, rather than an ink decoration on rock. -->
+<g id="walking-cleft" stroke="#292723" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M188 344 l-7 11 9 14 -5 14 12 15 -6 13 13 16 -5 11 12 15"/>
+<path d="M230 353 l-6 14 9 14 -5 13 10 14 -5 14 11 14 -6 12 1 7"/>
+</g>
+<!-- The lower rock makes a bed-height thickening within its contour, not a separate oval or furniture pictogram. -->
+<g id="resting-shelf" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M480 352 L489 360 525 361 541 373" stroke="#554e46" stroke-width="1.15"/>
+<path d="M490 361 L489 367 524 369 541 379" stroke="#a19b90" stroke-width="0.8"/>
+<path d="M491 350 l-2 8 M524 354 l-1 8" stroke="#776f65" stroke-width="0.85"/>
+</g>
+<g id="selective-fold-engraving" fill="none" stroke-linecap="round">
+<g id="undercut-darkness" fill="#2b2924" stroke="none">
+<path d="M395 232 Q409 247 417 252 L428 270 430 286 424 276 412 255Z"/>
+<path d="M408 329 Q424 325 435 335 L444 347 436 343 Q425 332 408 329Z"/>
+<path d="M561 376 l14 -8 8 11 -4 7 -6 -9Z"/>
+</g><g id="roof-inclined-rock-plates" stroke="#33302a" stroke-width="0.75">
+<path d="M355 199 l10 -12"/>
+<path d="M363 206 l17 -18"/>
+<path d="M371 210 l17 -19"/>
+<path d="M380 215 l17 -16"/>
+<path d="M388 223 l17 -14"/>
+<path d="M395 233 l16 -12"/>
+<path d="M405 243 l14 -12"/>
+<path d="M410 252 l12 -9"/>
+<path d="M419 268 l15 -10"/>
+<path d="M425 282 l15 -5"/>
+<path d="M427 292 l10 -2"/>
+<path d="M365 191 l28 5"/>
+<path d="M373 200 l23 6"/>
+<path d="M390 206 l19 6"/>
+<path d="M398 221 l26 5"/>
+<path d="M408 231 l17 4"/>
+<path d="M412 240 l20 6"/>
+<path d="M425 262 l19 -4"/>
+<path d="M438 292 l17 -8"/>
+<path d="M452 298 l13 -13"/>
+<path d="M466 289 l14 -18"/>
+</g>
+<g id="underbank-interlocked-strata" stroke="#34322d" stroke-width="0.8">
+<path d="M338 365 l2 14"/>
+<path d="M348 360 l7 18"/>
+<path d="M358 355 l9 18"/>
+<path d="M369 349 l9 21"/>
+<path d="M379 345 l11 17"/>
+<path d="M391 338 l12 20"/>
+<path d="M401 334 l13 17"/>
+<path d="M413 329 l12 20"/>
+<path d="M422 331 l11 17"/>
+<path d="M433 335 l7 19"/>
+<path d="M444 346 l4 18"/>
+<path d="M455 355 l-1 17"/>
+<path d="M347 374 l28 0"/>
+<path d="M357 379 l24 -1"/>
+<path d="M379 372 l19 1"/>
+<path d="M390 366 l28 -3"/>
+<path d="M406 357 l25 -5"/>
+<path d="M420 346 l16 -2"/>
+<path d="M437 364 l20 5"/>
+<path d="M448 376 l23 0"/>
+<path d="M465 384 l25 -5"/>
+</g>
+<g id="cove-south-rock-shadow" stroke="#3e3a32" stroke-width="0.75">
+<path d="M546 369 l7 18"/>
+<path d="M552 376 l12 16"/>
+<path d="M560 377 l16 13"/>
+<path d="M569 374 l14 12"/>
+<path d="M578 369 l14 6"/>
+<path d="M543 386 l24 4"/>
+<path d="M553 395 l28 1"/>
+<path d="M560 401 l21 0"/>
+<path d="M567 408 l18 -3"/>
+<path d="M568 413 l19 -4"/>
+<path d="M571 378 l11 -8"/>
+<path d="M576 386 l12 -8"/>
+<path d="M579 398 l11 -8"/>
+</g>
+<g id="masonry-contact" stroke="#696157" stroke-width="0.65">
+<path d="M577 295 l-4 -10"/>
+<path d="M579 297 l-1 -14"/>
+<path d="M585 301 l-2 -11"/>
+<path d="M590 306 l8 -5"/>
+<path d="M588 375 l-3 10"/>
+<path d="M592 380 l-4 14"/>
+<path d="M599 384 l4 -9"/>
+<path d="M585 388 l-8 7"/>
+<path d="M589 398 l12 -6"/>
+</g>
+</g>
+<!-- Bent, rootlike masonry junction. One doorway faces the chamber, not the approach. -->
+<g id="west-sanctuary" fill="none" stroke="#2a2926" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square">
+<path d="M582 298 L589 272 589 215 606 202 696 202 712 213 834 213"/>
+<path d="M582 298 L598 309 598 321 M598 351 L598 369 621 384 621 440"/>
+<path d="M583 379 L587 407 594 444 606 454 833 454"/>
+<path d="M620 384 L671 384 689 397 834 397"/>
+<path d="M620 440 L681 440 M708 440 L834 440"/>
+<path d="M648 203 L648 257 M648 282 L648 309 716 309 716 385"/>
+<path d="M716 309 L765 309 M790 309 L834 309"/>
+<path d="M716 384 L716 454"/>
+</g>
+<g id="masonry-second-lines" fill="none" stroke="#938b7f" stroke-width="0.9" stroke-linecap="square">
+<path d="M593 271 l5 -9 0 -41 10 -9 89 0 M601 380 L612 388 612 438 M594 422 l8 19 8 5 216 0"/>
+<path d="M604 314 l8 0 M604 355 l8 0 M627 390 l37 0"/>
+</g>
+<!-- Subsidiary inhabitation details. -->
+<g id="floor-incidents" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M548 333 l7 -4 8 3 2 7 -8 4 -8 -3 Z" stroke="#746d63" stroke-width="1"/>
+<path d="M545 349 q9 -3 19 1 M542 354 q10 -4 21 -1" stroke="#9d978c" stroke-width="0.85"/>
+<path d="M494 319 l3 -2 M519 323 l5 -3 M533 358 l4 0" stroke="#b3ab9f" stroke-width="0.8"/>
+</g>
+</svg>
