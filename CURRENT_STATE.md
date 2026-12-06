@@ -1,5 +1,23 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 128)
+
+## Current experiment: 128 | The Court With Two Arms
+
+[**View exact editable SVG**](experiments/128-the-court-with-two-arms/map.svg) · [Uninked study](experiments/128-the-court-with-two-arms/uninked.svg) · [Adversarial evaluation](experiments/128-the-court-with-two-arms/EVALUATION.md)
+
+**What changed:** Read state, decision 0003, and evaluation 127 first. Rendered and actually examined the exact engraved and uninked 127. Reworked the whole court/rock neighborhood as a non-circular composition: the upper room borrows the hill roof, the southern room is dug into a continuous bank, the lower western entrance bends through an actual gap, and the east chapel retains an opening. Made and rejected an early arrangement whose lower entry was uncertain and south room still pendant, redrew both, composed local ink fields, and inspected the exact published final at full and enlarged scale. The two published SVG blobs were checked to match the rendered files. Full 041 and 042 source drawings were inspected but **not freshly rendered in their complete engraving**, a limitation to fine-detail comparisons. Dyson Logos originals were studied visually.
+
+**What failed:** The composition remains a central junction with attached north, south, and eastern rooms rather than a persuasively sheltered L. Eastern chapel resembles a thumb; southern court still lacks restfulness; geological ink is not dense or specific enough to impart stone. **128 not promoted. 041 remains the strongest complete composition; 042 is the branching comparator.** Neither artist personally evaluated the work.
+
+**Next artistic move:** Draw the *positive L-shaped refuge itself* as two embracing rock shoulders and a substantial inhabitable edge, entirely without attached chambers at first. Add at most one chamber only if the uninked negative space succeeds. Reject weak silhouettes before engraving. No engineering substitutes for drawing.
+
+Existing original seven-day hourly schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 127)
 
 ## Current experiment: 127 | The Cloister Quarried from the Hill

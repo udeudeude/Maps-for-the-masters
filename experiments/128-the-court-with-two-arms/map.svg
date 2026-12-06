@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1650" height="1050" viewBox="0 0 1100 700">
+<title>128 | The Court With Two Arms</title>
+<desc>Original editable architectural ink study: two western arrivals and a traversable fissure enter a non-circular court with unlike arms; northern, eastern and southern rooms share its actual wall edges.</desc>
+<rect width="1100" height="700" fill="white"/>
+<g id="rock-coasts" fill="none" stroke="#24211e" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+<!-- Upper west passage and natural roof of cave-cloister: varying profiles rather than one repeated curve -->
+<path id="upper-rock-roof" d="M24 218 Q45 220 63 213 L87 216 Q104 207 122 212 L146 209 Q165 214 182 204 Q207 209 225 203 Q247 209 264 200 Q287 205 308 200 Q332 195 346 202 Q370 199 389 192 Q410 194 433 187 Q451 181 465 186 Q484 180 501 190 L519 195 Q531 211 550 210 Q569 215 589 228 Q606 231 626 244 Q639 246 652 254 L676 255 Q699 246 716 236 Q736 223 757 224 Q773 214 786 221 Q804 214 815 225 Q833 222 844 232 Q870 240 888 250 Q911 255 925 266 Q952 277 969 289"/>
+<!-- South face of upper western passage turning into protective overhang; opening not sealed -->
+<path id="north-bank-rim" d="M24 325 Q52 324 70 329 L92 326 Q115 332 135 325 L157 327 Q182 322 202 326 L225 320 Q244 324 265 314 Q289 311 308 304 L326 292 Q348 296 365 309 Q381 323 391 342 Q398 352 414 355 Q431 361 447 373 Q463 380 480 369 L499 354 Q512 345 528 348 Q543 357 557 357 Q568 352 575 335 Q582 322 601 314"/>
+<!-- Shared lower face of middle bank, sheltering lower west route. -->
+<path id="middle-bank-south" d="M24 492 Q50 492 73 489 L93 493 Q118 487 140 492 Q167 487 185 493 Q208 487 230 493 L245 488 Q265 495 283 482 L308 467 Q320 451 336 451 Q349 447 361 461 L387 482 Q402 490 426 492 L447 487 Q470 481 492 488 Q520 496 536 485 Q558 476 576 474 Q592 463 608 460 L624 451 Q630 440 638 433"/>
+<!-- South edge of lower route into hill -->
+<path id="lower-west-bank" d="M24 601 L49 596 70 601 Q92 592 111 596 L132 592 Q156 599 177 594 L197 600 Q217 593 241 596 L266 591 Q282 600 306 594 L333 601 Q355 593 379 602 L402 597 Q428 606 449 598 L472 601 Q493 594 515 601 L537 594 Q556 599 578 597 Q595 601 612 600"/>
+<!-- Rock projection that receives the west gate, curving to expose court; not a terminating finger -->
+<path id="inner-brow" d="M601 314 Q620 306 635 319 Q648 331 648 346 L636 365"/>
+<!-- Rock southern shoulder curls around a transverse low terrace -->
+<path id="southern-fold" d="M638 433 Q647 448 661 456"/>
+<!-- Low north court wall in live rock: unequal cut, breaks for passage into upper cell -->
+<path id="north-court-incision" d="M649 347 Q663 343 677 350 L703 352 M737 331 L742 309 M855 319 L871 320"/>
+<!-- East rock faces embracing far side sanctuary -->
+<path id="eastern-apse-rock" d="M968 289 Q983 299 983 312 Q1002 315 1016 333 Q1031 352 1032 376 Q1047 392 1045 417 Q1052 444 1042 461 Q1046 483 1032 498 Q1028 513 1009 517 Q991 527 972 524"/>
+</g>
+<!-- Crooked but human-walkable fissure; open both ends, differentiated bank faces -->
+<g id="fissure" fill="none" stroke="#27231f" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M223 321 Q217 336 226 350 L238 366 233 388 245 403 242 422 252 437 267 455 283 482"/>
+<path d="M266 314 Q258 329 267 347 L279 360 274 378 287 397 282 417 294 430 307 449 308 467"/>
+</g>
+<!-- Rock-cut cloister: court floor is the primary room, with graded, inhabited edges -->
+<!-- The bent court's L-shaped floor is the center, its edges shared with chambers. -->
+<g id="courtyard-edges" fill="none" stroke="#27231f" stroke-linecap="round" stroke-linejoin="round">
+<!-- North edge of western arm, carved unevenly along the descending bluff. -->
+<path stroke-width="3.5" d="M634 366 Q654 359 668 364 L689 360 Q706 366 722 363 L741 365 L741 333"/>
+<path stroke-width="1.4" d="M657 376 Q680 371 705 376 L732 373"/>
+<!-- North room: its foot IS the court's north enclosing edge; a real open doorway. -->
+<path stroke-width="3.9" d="M741 333 Q738 305 747 282 Q751 264 744 230 M849 334 Q852 296 855 273 L856 238"/>
+<path stroke-width="4.0" d="M742 333 L779 333 M812 335 L849 334"/>
+<path stroke-width="1.6" d="M753 273 Q774 263 797 268 L824 276 Q838 289 839 305"/>
+<!-- Court's eastern vertical wall, broken by the door to the eastern sanctuary. -->
+<path stroke-width="4.2" d="M849 334 Q858 346 861 367 L859 388 M862 420 L864 463 Q856 474 842 479"/>
+<path stroke-width="1.55" d="M839 344 Q846 354 848 366 M851 431 L853 457"/>
+<!-- Southern court edge steps around a stone tongue, enclosing the west arm without a loop. -->
+<path stroke-width="3.6" d="M642 433 Q650 451 663 456 M697 467 L709 471 L723 485 M767 486 L782 485 Q803 491 817 483 L842 479"/>
+<path stroke-width="1.45" d="M697 460 Q708 463 714 466 M783 474 L811 472"/>
+<!-- A single south chamber excavated under a shared thick wall, not two pendant teeth. -->
+<path stroke-width="3.7" d="M706 473 Q699 495 702 513 L699 541 719 559 753 567 779 561 805 536 809 486"/>
+<path stroke-width="1.7" d="M718 504 L715 537 732 548 754 552 778 545 795 528"/>
+<!-- Court south doorway: interrupted lintel in actual passage, short worn steps. -->
+<path stroke-width="2.2" d="M725 478 L731 487 M761 487 L768 481"/>
+<!-- Eastern subsidiary chapel occupies live rock; shared west wall has a broad aperture. -->
+<path stroke-width="3.8" d="M862 388 L892 388 L911 374 L934 370 L955 376 974 389 987 412 983 431 965 448 935 452 904 443 861 420"/>
+<path stroke-width="1.6" d="M909 388 L930 384 952 390 967 408 968 427 950 440"/>
+<!-- The lower western approach bends behind the rock shoulder into an actual gap in the court. -->
+<path stroke-width="3.8" d="M612 600 L623 588 Q634 567 634 546 Q641 518 663 495 L676 479"/>
+<!-- The south chamber is cut INTO a continuous bank rather than hung from the court. -->
+<path stroke-width="3.2" d="M689 601 Q704 602 724 609 L752 614 Q775 606 795 611 L818 604 Q838 592 843 571 L853 550"/>
+<!-- Southern rock wall rejoined at east, thickened with paired cut edge. -->
+<path stroke-width="4" d="M843 480 L853 510 Q875 524 897 520 L925 525 Q947 525 972 524 M853 510 L854 550 Q878 559 905 552 L930 550 Q953 540 972 524"/>
+</g>
+<!-- The western upper arrival turns behind the brow into the westmost ambulatory; thin reveal wall, not an obstruction -->
+<!-- Western threshold turns into the L instead of a circular amphitheater. -->
+<g id="western-thresholds" fill="none" stroke="#24211e" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="3.6" d="M601 315 Q589 328 593 343 L605 360"/>
+<path stroke-width="2.4" d="M604 360 L615 375"/>
+<path stroke-width="3.3" d="M575 335 Q564 359 578 383 L591 395"/>
+<!-- Built jamb begins only where stone ends; lower access remains open. -->
+<path stroke-width="3.1" d="M636 367 L632 386"/>
+<path stroke-width="2.5" d="M637 429 L644 436"/>
+</g>
+<g id="cut-threshold-steps" fill="none" stroke="#756b61" stroke-width="1.05" stroke-linecap="round">
+<path d="M784 329 l1 11 M791 330 l1 12 M808 333 l0 9"/>
+<path d="M867 393 l16 0 M866 399 l12 1 M866 415 l13 -1"/>
+<path d="M735 483 l0 14 M742 483 l0 12 M754 484 l1 11"/>
+</g>
+<!-- Four uneven rock piers and a rough shallow spring cut into court's north-east quadrant -->
+<!-- Irregular court paving/wear, a little spring remnant, and a continuous rock-rooted resting shelf. -->
+<g id="court-details" fill="none" stroke="#514941" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="1.3" d="M763 407 Q772 402 782 404 Q795 405 797 415 Q793 422 779 422 Q766 421 763 413 Z"/>
+<path stroke="#918a82" stroke-width=".75" d="M767 410 Q777 406 788 412 M773 417 Q783 419 791 415"/>
+<!-- stone thickness becomes a wide terrace embedded in southern shared wall -->
+<path stroke-width="1.5" d="M706 467 Q723 461 738 468 L760 470 777 466"/>
+<path stroke-width=".75" stroke="#71685e" d="M710 466 L710 457 M720 465 L721 459 M771 468 L774 460"/>
+<path stroke-width=".75" stroke="#a29a8e" d="M694 393 q9 4 18 0 M703 398 q6 3 12 0 M812 447 l12 -3 M815 453 l14 -5"/>
+</g>
+<g id="roof-distant-ink" fill="none" stroke="#34312b" stroke-width=".94" stroke-linecap="round">
+<path d="M38 215 l-8 -14"/><path d="M46 217 l-6 -12"/><path d="M64 212 l-5 -15"/><path d="M69 212 l-5 -11"/>
+<path d="M94 209 l-7 -16"/><path d="M100 208 l-6 -12"/><path d="M107 211 l-5 -10"/>
+<path d="M153 207 l-3 -18"/><path d="M159 208 l-5 -12"/><path d="M165 211 l-4 -7"/>
+<path d="M196 205 l-4 -16"/><path d="M202 206 l-4 -11"/><path d="M209 204 l-2 -7"/>
+<path d="M245 204 l1 -19"/><path d="M252 203 l-3 -12"/><path d="M258 201 l-1 -8"/>
+<path d="M285 203 l-1 -14"/><path d="M291 201 l-2 -10"/><path d="M300 201 l-4 -9"/>
+<path d="M334 199 l4 -19"/><path d="M340 198 l3 -12"/><path d="M348 198 l2 -8"/>
+<path d="M376 194 l5 -16"/><path d="M382 194 l3 -11"/><path d="M389 191 l5 -13"/>
+<path d="M422 190 l6 -17"/><path d="M429 188 l7 -14"/><path d="M438 184 l6 -15"/>
+<path d="M454 184 l9 -16"/><path d="M460 185 l11 -13"/><path d="M465 187 l6 -8"/>
+<path d="M479 185 l11 -14"/><path d="M487 187 l9 -13"/><path d="M495 188 l7 -10"/>
+<path d="M522 197 l14 -14"/><path d="M528 203 l16 -14"/><path d="M537 210 l14 -12"/>
+<path d="M549 211 l17 -14"/><path d="M557 213 l15 -10"/><path d="M568 215 l16 -11"/>
+<path d="M581 220 l18 -10"/><path d="M589 226 l16 -11"/><path d="M601 229 l16 -10"/>
+<path d="M616 240 l16 -10"/><path d="M624 240 l14 -8"/><path d="M635 246 l12 -9"/>
+<path d="M652 254 l6 -13"/><path d="M659 255 l8 -10"/><path d="M670 257 l5 -8"/>
+</g>
+<g id="roof-inner-cut" fill="none" stroke="#756b60" stroke-width=".72" stroke-linecap="round">
+<path d="M70 196 l17 2"/><path d="M87 188 l13 1"/><path d="M113 191 l12 0"/>
+<path d="M178 189 l19 -2"/><path d="M190 193 l17 -2"/><path d="M214 187 l16 -5"/>
+<path d="M274 184 l18 -3"/><path d="M289 179 l16 -4"/><path d="M311 183 l14 -6"/>
+<path d="M361 171 l16 -4"/><path d="M371 168 l11 -2"/><path d="M402 173 l19 -8"/>
+<path d="M419 170 l16 -7"/><path d="M437 164 l17 -4"/><path d="M451 161 l14 -3"/>
+<path d="M491 170 l16 -8"/><path d="M510 185 l14 -13"/><path d="M528 186 l14 -11"/>
+<path d="M559 189 l16 -6"/><path d="M572 197 l19 -7"/><path d="M594 199 l15 -8"/>
+<path d="M615 211 l16 -5"/><path d="M635 218 l14 -4"/>
+</g>
+<g id="middle-bank-upper-incisions" fill="none" stroke="#292722" stroke-width="1.02" stroke-linecap="round">
+<path d="M76 330 l8 16"/><path d="M84 326 l9 19"/><path d="M92 326 l8 13"/>
+<path d="M146 326 l9 21"/><path d="M154 326 l9 14"/><path d="M165 326 l9 20"/>
+<path d="M204 327 l9 18"/><path d="M213 323 l12 19"/><path d="M222 321 l10 14"/>
+<path d="M270 315 l9 20"/><path d="M279 311 l12 24"/><path d="M289 309 l14 26"/><path d="M298 308 l9 16"/>
+<path d="M310 304 l11 17"/><path d="M316 299 l12 19"/><path d="M326 293 l11 17"/>
+<path d="M353 299 l-7 23"/><path d="M360 304 l-8 16"/><path d="M369 310 l-8 15"/>
+<path d="M382 325 l-12 20"/><path d="M388 338 l-9 19"/><path d="M395 346 l-9 17"/>
+<path d="M410 359 l-15 19"/><path d="M417 360 l-10 16"/><path d="M425 366 l-8 11"/>
+<path d="M450 371 l-15 23"/><path d="M457 378 l-13 18"/><path d="M464 381 l-10 15"/>
+<path d="M484 367 l-15 23"/><path d="M489 365 l-10 17"/><path d="M500 355 l-12 21"/>
+<path d="M520 348 l-4 22"/><path d="M529 348 l-7 17"/><path d="M539 353 l-7 16"/>
+<path d="M563 353 l-5 22"/><path d="M569 345 l-10 19"/>
+</g>
+<g id="middle-bank-oblique-crosscuts" fill="none" stroke="#555047" stroke-width=".8" stroke-linecap="round">
+<path d="M278 333 l24 -8"/><path d="M283 341 l23 -8"/><path d="M293 348 l20 -10"/><path d="M302 352 l16 -8"/>
+<path d="M326 326 l28 -11"/><path d="M333 334 l28 -13"/><path d="M344 343 l25 -13"/>
+<path d="M356 361 l27 -14"/><path d="M366 372 l27 -12"/><path d="M375 378 l25 -11"/>
+<path d="M397 393 l31 -15"/><path d="M401 402 l22 -10"/><path d="M407 411 l20 -10"/>
+<path d="M451 402 l26 -11"/><path d="M456 413 l24 -12"/><path d="M469 420 l22 -9"/>
+<path d="M490 388 l26 -17"/><path d="M497 402 l19 -12"/><path d="M507 412 l20 -12"/>
+<path d="M522 380 l18 -13"/><path d="M536 382 l18 -14"/>
+<path d="M328 396 l31 16"/><path d="M338 389 l28 18"/><path d="M348 385 l30 16"/>
+<path d="M367 411 l23 18"/><path d="M375 405 l21 19"/><path d="M382 402 l21 17"/>
+<path d="M414 423 l25 15"/><path d="M423 417 l29 15"/><path d="M433 409 l24 16"/>
+<path d="M460 447 l27 -19"/><path d="M472 451 l24 -19"/><path d="M489 456 l22 -15"/>
+</g>
+<g id="lower-bank-rim" fill="none" stroke="#332e27" stroke-width="1.02" stroke-linecap="round">
+<path d="M37 488 l-8 16"/><path d="M44 489 l-5 11"/><path d="M61 490 l-3 9"/>
+<path d="M109 491 l-8 14"/><path d="M117 490 l-4 16"/><path d="M125 489 l-2 10"/>
+<path d="M184 493 l-6 16"/><path d="M192 493 l-8 12"/><path d="M203 491 l-4 12"/>
+<path d="M249 486 l-10 22"/><path d="M256 490 l-7 15"/><path d="M268 487 l-9 14"/>
+<path d="M291 478 l-8 23"/><path d="M298 473 l-8 19"/><path d="M306 469 l-6 18"/>
+<path d="M334 450 l-11 -20"/><path d="M343 454 l-10 -22"/><path d="M352 456 l-7 -16"/>
+<path d="M378 476 l-12 -22"/><path d="M383 480 l-8 -17"/><path d="M392 484 l-9 -13"/>
+<path d="M414 490 l-6 -20"/><path d="M426 491 l-4 -19"/><path d="M432 489 l-2 -13"/>
+<path d="M467 481 l-4 -15"/><path d="M475 481 l-6 -13"/><path d="M484 484 l-3 -13"/>
+<path d="M514 494 l-1 -17"/><path d="M520 494 l-4 -11"/><path d="M528 489 l-6 -10"/>
+<path d="M548 481 l3 -18"/><path d="M558 479 l6 -17"/><path d="M567 479 l7 -16"/>
+<path d="M583 462 l12 -19"/><path d="M590 458 l12 -14"/><path d="M599 457 l9 -10"/>
+</g>
+<g id="fissure-crystal-flakes" fill="none" stroke="#736b61" stroke-width=".87" stroke-linecap="round">
+<path d="M227 350 l-15 10"/><path d="M231 362 l-13 13"/><path d="M232 386 l-14 7"/>
+<path d="M240 404 l-17 8"/><path d="M241 419 l-14 10"/><path d="M249 434 l-15 11"/>
+<path d="M267 457 l-12 14"/><path d="M286 478 l-8 12"/>
+<path d="M262 339 l18 -8"/><path d="M271 356 l15 -8"/><path d="M277 373 l17 -8"/>
+<path d="M283 388 l16 -5"/><path d="M284 413 l17 -8"/><path d="M294 428 l17 -7"/>
+<path d="M310 448 l13 -7"/>
+</g>
+<g id="lower-route-engraving" fill="none" stroke="#38332b" stroke-width="1.08" stroke-linecap="round">
+<path d="M54 602 l-6 16"/><path d="M62 598 l-4 13"/><path d="M72 599 l-1 11"/>
+<path d="M135 596 l-9 21"/><path d="M143 596 l-7 16"/><path d="M151 598 l-4 11"/>
+<path d="M245 596 l-8 18"/><path d="M252 595 l-5 13"/><path d="M261 593 l-2 11"/>
+<path d="M352 596 l-4 20"/><path d="M360 599 l-5 15"/><path d="M371 597 l-4 10"/>
+<path d="M465 600 l1 20"/><path d="M472 601 l2 15"/><path d="M482 600 l1 11"/>
+<path d="M551 598 l6 19"/><path d="M559 595 l5 13"/><path d="M567 597 l7 14"/>
+<path d="M590 599 l8 17"/><path d="M597 599 l9 13"/>
+</g>
+
+
+
+
+
+<g id="quarried-cells-and-paving" fill="none" stroke="#827970" stroke-width=".77" stroke-linecap="round">
+<path d="M680 281 l-3 -12"/><path d="M688 283 l-3 -14"/><path d="M698 282 l-1 -10"/>
+<path d="M786 276 l1 -12"/><path d="M792 279 l3 -12"/><path d="M806 284 l3 -11"/>
+<path d="M698 322 l-1 13"/><path d="M707 322 l1 12"/><path d="M715 321 l2 10"/>
+<path d="M807 320 l4 13"/><path d="M814 323 l7 11"/>
+<path d="M691 554 l-5 10"/><path d="M702 557 l-2 10"/><path d="M711 554 l1 8"/>
+<path d="M788 558 l-2 8"/><path d="M797 556 l2 10"/><path d="M805 549 l4 11"/>
+<path d="M960 374 l7 -5"/><path d="M974 379 l8 -6"/><path d="M982 388 l8 -5"/>
+<path d="M956 432 l5 7"/><path d="M968 434 l4 9"/>
+</g>
+<g id="stone-undercut-shadows" fill="none" stroke="#24221f" stroke-width="1.55" stroke-linecap="round">
+<path d="M378 353 l9 4 8 1"/><path d="M395 363 l8 4 10 1"/>
+<path d="M459 373 l9 4 11 -5"/><path d="M481 368 l8 -8"/>
+<path d="M322 453 l10 -4 8 1"/><path d="M347 450 l8 5 8 9"/>
+<path d="M604 313 l6 -4 9 1"/><path d="M630 316 l8 6"/>
+<path d="M650 431 l8 16 9 7"/><path d="M670 458 l13 8"/>
+<path d="M852 446 l8 -12 9 -10"/><path d="M866 420 l6 -12"/>
+</g>
+<g id="fracture-pocket-shadows" fill="none" stroke="#332f2b" stroke-linecap="round" stroke-width="1.2">
+<path d="M337 331 l15 28"/><path d="M342 332 l15 28"/><path d="M348 333 l14 27"/><path d="M353 337 l13 24"/>
+<path d="M336 339 l32 7"/><path d="M341 346 l32 7"/><path d="M348 353 l23 8"/>
+<path d="M412 382 l20 20"/><path d="M417 382 l21 21"/><path d="M424 385 l18 20"/>
+<path d="M407 391 l31 -1"/><path d="M409 397 l32 -1"/><path d="M412 402 l24 -1"/>
+<path d="M492 398 l18 -14"/><path d="M496 404 l20 -17"/><path d="M501 408 l19 -17"/>
+<path d="M489 401 l18 12"/><path d="M496 397 l19 12"/>
+<path d="M576 466 l15 -13"/><path d="M581 466 l16 -14"/><path d="M588 462 l16 -12"/>
+<path d="M575 460 l22 5"/><path d="M582 455 l22 5"/>
+<path d="M876 505 l13 19"/><path d="M882 507 l13 18"/><path d="M889 510 l13 16"/><path d="M874 517 l23 -9"/><path d="M877 524 l23 -12"/>
+</g>
+<!-- Ink is composed by stone bearing: narrow black pockets change direction at folds. -->
+<g id="bent-cloister-shadow-pockets" fill="none" stroke="#3b342c" stroke-linecap="round" stroke-linejoin="round">
+<!-- the rock overhang above the court, small wavering cuts rather than a comb -->
+<path stroke-width="1.6" d="M670 253 l-9 -9 m12 10 l-5 -11 m15 8 l-7 -16 M696 242 l-8 -14 m16 12 l-7 -12"/>
+<path stroke-width=".9" d="M688 229 l12 -8 m-9 11 l17 -11 M709 240 l9 -17 M724 229 l10 -12 M731 229 l10 -14"/>
+<path stroke-width="1.4" d="M800 222 l4 -15 m2 17 l8 -19 m-6 23 l13 -16 M827 229 l13 -12 M839 233 l12 -13"/>
+<path stroke-width=".9" d="M806 215 l17 4 m-14 -9 l16 4 M840 217 l16 8 m-19 -14 l13 5"/>
+<!-- shadow in the shoulder behind the western gate: clustered oblique incision -->
+<path stroke-width="1.6" d="M617 311 l13 -14 m-6 19 l18 -14 m-10 19 l16 -10 M639 335 l17 -7 M635 345 l15 3"/>
+<path stroke-width=".9" d="M629 301 l17 4 m-14 3 l14 5 M642 328 l15 -8 M636 349 l13 9 M630 358 l15 12"/>
+<!-- undercut at the court's lower western mouth -->
+<path stroke-width="1.6" d="M642 447 l-15 16 m21 -12 l-16 21 m24 -16 l-11 19 m26 -11 l-7 20"/>
+<path stroke-width=".85" d="M631 461 l17 -15 m-15 23 l18 -16 M647 477 l16 -17 m-10 22 l17 -14"/>
+<!-- irregularly dense stone wedge below built wall and just east of lower cell -->
+<path stroke-width="1.5" d="M834 489 l-6 20 m12 -16 l-2 16 m9 -9 l5 16 M857 513 l11 12 M860 520 l12 11"/>
+<path stroke-width=".86" d="M825 508 l17 -8 M830 514 l21 -12 M844 517 l20 -9 M846 525 l17 -9 M862 526 l18 -5"/>
+<!-- eastern outer mass: cross-bearing shifts at a joint instead of going all around -->
+<path stroke-width="1.4" d="M967 295 l16 -15 m-11 21 l17 -13 M991 316 l21 -11 M1006 324 l18 -8"/>
+<path stroke-width=".9" d="M986 287 l12 7 m-9 0 l15 6 M1012 312 l15 9 M1008 320 l15 11"/>
+<path stroke-width="1.4" d="M1032 383 l17 -6 M1036 393 l20 -2 M1043 410 l18 3"/>
+<path stroke-width=".85" d="M1038 379 l10 12 M1045 387 l12 10 M1040 411 l15 8"/>
+<path stroke-width="1.5" d="M1033 487 l15 12 M1028 498 l9 15 M1019 508 l9 17"/>
+<path stroke-width=".9" d="M1022 496 l22 8 m-23 -2 l18 9"/>
+</g>
+<g id="quarried-arch-engraving" fill="none" stroke="#645a50" stroke-linecap="round" stroke-width=".85">
+<path d="M743 279 l-14 -4 M744 271 l-12 -9 M744 248 l-10 -13 M743 235 l-8 -10"/>
+<path d="M855 269 l16 -8 M857 282 l13 -4 M853 300 l17 -2"/>
+<path d="M703 537 l-13 2 M707 553 l-12 12 M718 564 l-6 16"/>
+<path d="M781 567 l5 13 M793 557 l9 15 M803 540 l12 13"/>
+<path d="M909 373 l-3 -15 M919 370 l1 -14 M941 372 l4 -13 M957 375 l8 -13"/>
+<path d="M982 393 l14 -8 M987 405 l16 -4 M986 432 l15 9"/>
+<path d="M874 514 l-8 18 M882 521 l-4 17 M896 521 l-1 17"/>
+</g>
+<!-- Stone ink at three distinct scales: the field is dark only where a wall bears weight. -->
+<g id="south-rock-quarry-ink" fill="none" stroke-linecap="round">
+<path stroke="#26231f" stroke-width="1.25" d="M695 582 l10 -18 m-1 21 l15 -19 m-4 22 l16 -15 M727 588 l14 -12 M742 585 l9 -11 M758 585 l12 -13 M775 586 l10 -12 M798 581 l9 -12 M817 570 l10 -17"/>
+<path stroke="#52493f" stroke-width=".8" d="M699 587 l23 -9 m-18 15 l26 -11 M714 594 l25 -12 m-9 15 l22 -13 M749 594 l18 -12 m-10 17 l27 -15 M780 593 l25 -17 m-17 18 l25 -20"/>
+<path stroke="#35302a" stroke-width="1.05" d="M714 607 l-12 -16 m20 15 l-11 -17 M737 608 l-7 -21 M749 609 l-6 -15 M780 606 l9 -19 M795 606 l12 -17 M812 602 l13 -21 M830 592 l10 -19"/>
+<path stroke="#777067" stroke-width=".62" d="M699 598 l20 -6 m-13 12 l16 -5 M740 604 l19 -11 M770 604 l18 -12 M792 600 l19 -9 M829 583 l17 -14"/>
+</g>
+<g id="upper-brow-bedrock-pockets" fill="none" stroke-linecap="round">
+<path stroke="#332e29" stroke-width="1.15" d="M682 265 l12 -18 m-6 23 l17 -21 M701 276 l16 -17 M713 281 l15 -18 M724 290 l12 -17 M724 305 l11 -14"/>
+<path stroke="#514a40" stroke-width=".9" d="M688 255 l21 -9 M697 261 l22 -8 M708 274 l20 -9 M715 286 l22 -9 M708 295 l19 -5"/>
+<path stroke="#292724" stroke-width="1.25" d="M688 300 l16 10 m-9 -16 l19 10 M710 303 l20 8 M719 310 l17 5 M728 325 l12 7"/>
+</g>
+<g id="west-entry-earthcuts" fill="none" stroke="#584e44" stroke-width=".87" stroke-linecap="round">
+<path d="M621 584 l-15 3 M625 573 l-17 0 M631 558 l-19 -3 M634 545 l-17 -5 M637 532 l-13 -11"/>
+<path d="M634 562 l-17 -12 M631 571 l-18 -13 M625 578 l-16 -9"/>
+<path d="M658 481 l-8 -16 M667 484 l-8 -16 M675 474 l-7 -14"/>
+</g>
+
+</svg>
