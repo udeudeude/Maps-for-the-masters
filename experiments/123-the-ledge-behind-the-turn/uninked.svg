@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1024" viewBox="0 0 1000 640">
+<title>123 | The Ledge Behind the Turn</title>
+<desc>West sanctuary and protected rock court redrawn together. The lower approach turns around the stone shoulder to reach a sheltered resting ledge and a diagonal sanctuary threshold; the upper approach retains its own entrance.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g id="inherited-approach-silhouette-from-041" fill="none" stroke="#22211e" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 208 L49 208 64 205 80 207 Q95 199 111 201 L126 198 144 201 Q157 194 173 199 L194 199 209 201 226 204 240 210 254 215 Q270 232 287 232 L303 230 319 227 Q340 218 357 208 L374 199 390 192 403 181 Q421 172 435 164 L449 156 Q463 154 474 160 L493 161 505 170 Q514 181 517 187 L533 191 541 204 558 209 570 216 583 225 596 229"/>
+<path d="M26 284 L47 284 62 286 80 283 Q95 287 110 284 L129 286 142 283 159 284 177 286 Q192 281 207 286 L223 285 238 288 248 285"/>
+<path d="M294 295 L305 296 320 304 337 310 352 319 366 336 377 350 391 360 407 371 423 385 440 396 456 400 472 398 487 391 504 379 517 365 531 348 542 328 551 312 561 298 573 294 589 292 601 293"/>
+<path d="M248 285 L244 298 251 311 250 321 260 333 256 343 269 357 266 368 279 383 276 397 290 413 289 429 302 444"/>
+<path d="M294 295 L293 309 302 318 299 332 312 344 307 358 322 374 318 388 332 404 327 418 341 435 343 447"/>
+<path d="M27 455 L47 452 60 454 Q80 447 95 450 L117 449 133 447 153 451 171 451 188 453 205 450 Q219 452 234 449 L251 452 Q271 447 289 450 L300 444"/>
+<path d="M343 447 L359 444 370 442 386 444 401 438 418 439 433 433 449 434 462 430 474 434 492 435 510 433 525 436 542 438 555 436 575 439 593 441 608 443"/>
+<path d="M27 519 L46 517 59 518 Q73 511 88 515 L105 512 119 515 137 510 Q153 514 168 509 L183 513 202 512 218 515 Q234 513 249 517 L269 516 283 520 305 518 Q325 522 339 517 L354 520 373 516 391 520 407 517 Q421 519 436 516 L457 519 474 515 490 515 503 512 521 515 536 511 553 515 569 510 587 514 604 510"/>
+</g>
+<g id="court-rock-natural-edges" fill="none" stroke="#221f1c" stroke-linecap="round" stroke-linejoin="round">
+<!-- The upper mass is broad, with shallow stratified ledges, rather than a pointed tongue. -->
+<path d="M600 293 C610 297 619 300 627 305 L638 312 647 319 651 329 647 341 642 351 Q636 361 638 372 C641 386 639 398 630 414 Q624 427 608 443" stroke-width="2.5"/>
+<!-- Overhang returns behind the resting floor: three nonparallel planes and one clean undercut. -->
+<path d="M627 305 Q649 309 663 311 Q681 316 691 309 Q706 301 721 303" stroke-width="2.05"/>
+<!-- Top and riser of a bedrock shelf, rooted into the western face. Its long thin floor is the rest, not a separate object. -->
+<path d="M647 338 Q663 334 678 338 Q692 341 707 336 L718 334" stroke-width="1.4"/>
+<path d="M638 360 Q650 356 663 356 Q690 361 709 355 L719 348" stroke-width="1.7"/>
+<path d="M719 348 Q717 332 721 303" stroke="#5b534b" stroke-width="1.02"/>
+<path d="M649 342 q17 -4 28 -2 m-8 12 q24 5 39 -2" stroke="#988d80" stroke-width=".56"/>
+<path d="M639 360 l-6 9 M717 348 l6 3" stroke-width="1.08"/>
+<!-- Unequal southern shoulder, broken by a real opening from the LOWER approach. -->
+<path d="M700 424 Q717 422 728 416 L740 405 745 397" stroke-width="2.35"/>
+<path d="M702 430 Q723 430 739 415" stroke="#7a716a" stroke-width=".8"/>
+<path d="M651 427 Q660 424 670 423" stroke-width="1.9"/>
+<path d="M654 437 Q667 432 677 431" stroke="#736d65" stroke-width=".85"/>
+<!-- Threshold floor formed between broken shoulders, deliberately not drawn as a doorway icon. -->
+<path d="M672 443 Q683 435 692 435" stroke="#a59b8b" stroke-width=".62"/>
+<path d="M693 413 Q696 405 702 399" stroke="#8e877d" stroke-width=".62"/>
+</g>
+
+<g id="masonry-which-completes-the-court" fill="none" stroke="#24211e" stroke-width="3.15" stroke-linecap="square" stroke-linejoin="miter">
+<!-- Upper sanctuary and two outer perimeter wings, retained at 041's scale. -->
+<path d="M620 224 L620 154 633 142 751 142 769 152 820 152 830 161 900 161 906 179 906 273"/>
+<path d="M620 224 L606 232 603 247 M603 278 L610 286 620 294"/>
+<path d="M609 483 L616 497 616 545 631 555"/>
+<path d="M906 273 L931 282 Q956 300 955 341 Q958 380 932 399 L907 407 L907 545 889 557 631 555"/>
+<path d="M754 145 L754 203 M754 227 L754 267 M827 158 L827 215 M827 242 L827 267"/>
+<path d="M728 300 L751 299 M777 299 L825 299 844 288 906 288"/>
+<path d="M754 267 L754 297 M827 267 L827 288"/>
+<!-- A short, substantial west wall at the returning fold, not a detached screen. -->
+<path d="M759 301 L759 346 M759 364 L759 412 742 431 732 434"/>
+<!-- Glancing entry into the sanctuary, not in line with the southern approach. -->
+<path d="M759 346 L770 352 M770 360 L759 364" stroke-width="2.3"/>
+<!-- The resting court is reachable from the lower arrival without crossing a rock bank. -->
+<path d="M732 434 L738 452 750 460 763 460"/>
+<path d="M700 458 L700 485 M700 511 L700 555"/>
+<path d="M763 460 L856 460 874 443 874 411 M874 386 L874 300"/>
+<path d="M783 460 L783 494 M783 521 L783 555 M856 460 L856 555"/>
+<path d="M828 299 L828 340 M828 394 L828 460"/>
+</g>
+
+<g id="thresholds-and-small-inhabitation-evidence" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<!-- threshold bits and soft floor time, no pictographic bench -->
+<path d="M600 246 l10 0 6 5 M600 279 l9 1 7 -6" stroke="#5e574c" stroke-width=".95"/>
+<path d="M607 443 l11 2 M607 483 l12 -3" stroke="#6d675f" stroke-width=".85"/>
+<path d="M765 347 l8 -4 M764 363 l9 6" stroke="#60584e" stroke-width="1"/>
+<path d="M672 366 q9 -5 18 -4 M692 383 q9 -3 18 -1 M670 398 q7 -4 13 -4" stroke="#aba49a" stroke-width=".64"/>
+<path d="M728 380 l4 -3 5 3 -2 4 -6 1Z M720 391 l2 -1 M738 395 l3 -3" stroke="#8e897d" stroke-width=".67"/>
+<path d="M447 358 C456 354 463 357 469 353 C480 348 490 354 496 360 C492 368 480 373 467 370 C456 372 449 367 447 358 Z" stroke="#888078" stroke-width=".9"/>
+<path d="M433 340 l8 -4 8 4 -1 7 -9 2 Z M513 327 l9 -3 5 5 -3 8 -9 -1 Z M478 324 l5 -3 7 6 -3 4 -8 -1 Z" stroke="#777269" stroke-width=".9"/>
+<path d="M787 361 q8 -4 15 3 M786 371 q8 -3 16 3 M890 338 l13 1 3 10 -4 8 -13 -1Z" stroke="#888078" stroke-width=".8"/>
+</g>
+</svg>
