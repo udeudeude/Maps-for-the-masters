@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1080" viewBox="0 0 780 540">
+<title>126 | The Western Court Without a Bench</title>
+<desc>A close-scale original west sanctuary study. Two separate western rock approaches, a walkable crooked fissure and an original stone-and-masonry joint. The proposed resting place is a positive floor behind a rock turning, held between the southern quarry face and the returned sanctuary wall, with no freestanding bench. Distinct editable ink paths.</desc>
+<rect width="780" height="540" fill="white"/>
+<!-- The topographic ground, drawn large enough for the rock ink to have character. -->
+<g id="rock-outlines" fill="none" stroke="#201d1a" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round">
+<path id="upper-cliff" d="M18 163 Q40 164 56 159 L78 153 Q97 152 111 151 L136 154 Q154 145 171 147 Q193 140 210 146 Q227 141 242 151 L260 155 Q277 166 286 175 Q298 178 311 178 Q331 187 346 197 Q360 204 382 207 L407 214"/>
+<path id="upper-arrival-bank" d="M18 251 Q47 252 70 249 L95 253 Q113 250 130 257 L143 256"/>
+<path id="crooked-fissure-northern-lip" d="M143 256 l-5 12 8 13 -2 14 9 13 0 14 10 13 -1 12"/>
+<path id="crooked-fissure-southern-lip" d="M170 264 l-4 14 8 12 -1 15 12 13 0 13 11 14 0 12"/>
+<path id="middle-bank-upper" d="M170 264 Q187 266 198 275 Q212 281 224 294 L243 304 Q255 307 268 300 Q279 297 288 283 Q299 266 313 252 Q329 237 347 237 L364 241"/>
+<path id="middle-bank-lower" d="M196 357 Q213 360 232 364 L251 370 Q273 370 293 364 Q305 357 311 346 L318 335"/>
+<path id="lower-route-outer" d="M18 482 Q41 477 61 480 L88 474 Q106 480 121 474 Q135 476 155 472 L178 477 Q201 471 225 471 L254 475 Q272 469 288 475 L311 469 Q333 473 351 469 L379 470 406 468"/>
+<path id="lower-route-inner" d="M18 385 Q41 384 63 381 L91 383 Q113 381 132 384 Q148 380 160 374 L175 369 Q184 360 194 358"/>
+<!-- The lower rock shoulder is not a detachable slab: it rises from the same middle bank. -->
+<path id="lower-rock-shoulder" d="M318 335 Q315 349 324 359 Q324 375 338 386 Q350 396 365 397 Q383 396 393 401"/>
+<path id="lower-rock-underbed" d="M310 416 Q339 418 361 422 Q380 426 400 427 L418 433"/>
+<!-- Upper rock shoulder and resting recess: two unequal faces, a blind turn, a white sheltered center. -->
+<path id="upper-shoulder" d="M364 241 Q380 245 388 259 L394 277 Q389 293 379 300 Q371 307 370 321"/>
+<path id="upper-rock-visor" d="M389 260 Q405 254 422 260 Q441 264 457 257 Q469 254 481 261" stroke-width="2.15"/>
+<!-- The resting plane is a wide portion of the upper bedrock, integral with the roof. -->
+<path id="southern-enclosure-face" d="M365 397 Q386 394 401 404 Q412 408 421 408 L438 416" stroke-width="2"/>
+<path id="broken-quarry-bed" d="M376 413 Q387 411 396 416 M411 421 l9 -1" stroke-width=".8" stroke="#6c6154"/>
+
+</g>
+<!-- Masonry is individual, unequal, and thicker than cliff outlines. -->
+<g id="sanctuary-masonry-and-court" fill="none" stroke="#26211c" stroke-width="3.35" stroke-linecap="square" stroke-linejoin="miter">
+<path id="upper-built-envelope" d="M428 214 L428 142 445 126 557 126 569 137 626 137 640 149 715 149 722 169 722 253"/>
+<path id="upper-threshold" d="M428 214 L414 218 411 227 M411 250 L416 258 428 264"/>
+<path d="M557 126 L557 190 M557 214 L557 261 M635 145 L635 193 M635 216 L635 266"/>
+<!-- The western sanctuary wall returns into stone, makes a chamber wall rather than a separate screen. -->
+<path id="returned-west-wall" d="M481 261 L495 266 501 279 501 313 M501 352 L501 409 518 422 540 431"/>
+<path id="door-jambs" d="M501 313 l12 9 M514 344 l-13 8" stroke-width="2.35"/>
+<path id="north-court" d="M481 261 L530 260 M551 260 L636 260 651 250 722 250"/>
+<path d="M635 266 L635 304 M635 334 L635 374"/>
+<!-- Enclosing court is slightly tapered and undivided. The floor, not the doors, is dominant. -->
+<path id="east-apse" d="M722 253 L740 263 Q757 285 759 320 Q763 349 746 372 L722 383 722 453 705 466 553 466"/>
+<path id="south-perimeter" d="M406 468 L419 482 442 489 553 489 553 466"/>
+<path d="M540 431 L556 449 580 456 617 456 M640 456 L675 453 704 453 722 453"/>
+<path d="M722 253 L722 320 M722 348 L722 383"/>
+<!-- Secondary southern arrival and its smaller boundary rooms, three distinct proportions. -->
+<path d="M419 482 L419 444 408 433 M443 489 L443 440 M493 489 L493 439 M553 489 L553 466"/>
+</g>
+<!-- Particular floor and threshold wear, not a set of floating cartoon symbols. -->
+<g id="inhabited-edges" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M397 285 Q418 281 436 286 M409 297 q14 -2 21 0" stroke="#9a8c7c" stroke-width=".7"/>
+<path d="M380 332 Q392 329 404 332 M412 371 Q427 368 436 370" stroke="#a09789" stroke-width=".73"/>
+<path d="M532 290 Q540 284 550 288 M550 428 Q563 426 571 422 M683 428 l13 -2" stroke="#9e9386" stroke-width=".68"/>
+<path d="M499 314 l7 5 M501 353 l10 -6 M545 429 l8 9 M641 451 l10 3" stroke="#807468" stroke-width=".9"/>
+<path d="M360 386 l6 -4 6 4 M379 397 l7 -5 8 5 M475 266 l4 -8" stroke="#887c6e" stroke-width=".7"/>
+<!-- Incised stone fragments embedded in the bank. -->
+<path d="M237 315 l7 -4 9 4 -2 7 -9 2 -6 -3Z M284 337 l8 -3 5 6 -4 5 -8 -1Z" stroke="#7d756b" stroke-width=".77"/>
+<!-- Architectural jambs show thickness, not decorative forked ticks. -->
+<path d="M414 227 l12 2 m-13 20 l13 -3 M516 323 l-7 6 M514 344 l-7 -4" stroke="#75695e" stroke-width=".88"/>
+</g>
+<!-- A small number of concentrated, fully editable engraving families: cut only within solid stone. -->
+<g id="upper-geological-hatch"/>
+<g id="fissure-and-middle-bank-ink"/>
+<g id="visored-cove-hatch-fields"/>
+<g id="lower-outer-rock-strata"/>
+</svg>

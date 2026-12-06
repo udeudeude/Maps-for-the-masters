@@ -1,5 +1,25 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 126)
+
+## Current experiment: 126 | The Western Court Without a Bench
+
+[**Direct editable SVG**](experiments/126-the-western-court-without-a-bench/map.svg) · [Uninked drawing](experiments/126-the-western-court-without-a-bench/uninked.svg) · [Rejected ledge](experiments/126-the-western-court-without-a-bench/rejected-floating-ledge.svg) · [Adversarial evaluation](experiments/126-the-western-court-without-a-bench/EVALUATION.md)
+
+**What changed:** Read this state, decision 0003 and experiment 125's evaluation first. Studied the exact 125, 041 and 042 SVG sources, actual previously rendered 123/124 maps, and relevant original Dyson Logos maps. Rejected two conventional whole-map revisions whose western space remained a widened passage. Made a larger, original, fully editable west-sanctuary neighborhood with separate western approaches, a traversable crooked fissure, a stone brow, returned masonry and deliberate rock-ink fields. Rendered and examined the uninked drawing and successive engraved variations. Rejected a canoe-shaped floating ledge and then an equally unsatisfactory projecting stone shelf, leaving the positive floor itself as the proposed resting center. Rendered and inspected the exact final SVG.
+
+**What failed:** The court is still visibly exposed, neither rock shoulder embraces it, and the adjacent architecture remains diagrammatic. Geological hatching retains spiky lashes and fingernail-shaped shadow; varied marks have not yet created convincing stone. The drawing is not a better composition than 041. 042 remains the richer branching alternative. Full engraved 125, 041 and 042 sources were read but not freshly rasterized, so detailed side-by-side comparison remains qualified. Neither Dyson Logos nor Christopher Alexander personally judged the work.
+
+**Verdict: no promotion; preserve 041 as best complete map.** The bench-free experiment was stronger than its two rejected variants, but not convincing as an architectural center.
+
+**Next:** Stop iterating the small cove. Return to the full 041 composition and redraw the entire natural-and-built neighborhood around a truly positive court, including the neighboring chambers rather than accessory ledges. Test a rock-cut cloister instead of a freestanding rectangular sanctuary. Render 041 and 042 completely for visual comparison when available; judge the new idea uninked before engraving, and reject it if it still reads as circulation widening.
+
+The existing hourly seven-day schedule and expiration remain unchanged. No engineering models, numerical optimization or new test suites.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 125)
 
 ## Current experiment: 125 | The Rest Beyond the Court
