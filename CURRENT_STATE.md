@@ -1,5 +1,25 @@
 # Current state
 
+Updated: 2026-12-05 (experiment 120)
+
+## Current experiment: 120 | The Recess Behind the Double Turn
+
+[**Direct editable SVG drawing**](experiments/120-the-recess-behind-the-double-turn/map.svg) · [Uninked design](experiments/120-the-recess-behind-the-double-turn/uninked.svg) · [Rejected scattered ink](experiments/120-the-recess-behind-the-double-turn/rejected-scattered-ink.svg) · [Adversarial evaluation](experiments/120-the-recess-behind-the-double-turn/EVALUATION.md)
+
+**What changed:** Inspected 119's exact-source visual and read its evaluation, decision 0003, and previous state. Reviewed 041 and 042 actual vector contours and original Dyson Logos maps. Drew a substantial 041-scale western rock/masonry neighborhood: enlarged concealed cove behind a strongly folded central shoulder, offset sanctuary passage, incised rock shelf, both western approaches and crooked fissure. Rendered and inspected an uninked composition, rejected a scattering-style ink pass, then rendered and inspected contour-rooted hatching. Removed a conspicuous black shadow spike on final critique.
+
+**What failed:** The central stone tip remains too rounded and fingerlike. Roof ink still has an eyelash rhythm; the sitting shelf looks more like stairs than bodily accommodation. The north built wing is diagrammatic and does not fully belong to the rock. These faults remain in the published drawing. The previous 041 whole composition still has greater wholeness and engraving; 042 retains richer branching. 041/042's full detailed engraved files were examined as SVG sources but not freshly rasterized in full.
+
+**Dyson Logos lens:** Better contour-directed ink than the rejected random fields, but below the exemplar's geological specificity and crisp local incident. **Christopher Alexander lens:** The refuge has more positive floor and concealment, but still lacks a convincing nested resting center. Neither artist personally judged the work.
+
+**Verdict: no promotion. Keep 041 as strongest full composition and 042 as foil.** 120 is a local original drawing study, not an accepted replacement.
+
+**Next:** Recompose the oversized nose as two unequal stone faces and draw a truly inhabitable ledge in the enlarged cove, then assess whole-map integration before hatching. Be prepared to reject the cove. DESIGN, NOT ENGINEERING.
+
+Existing hourly seven-day pilot schedule and expiration unchanged.
+
+---
+
 Updated: 2026-12-05 (experiment 119)
 
 ## Current experiment: 119 | The Hall Behind the Bent Gate

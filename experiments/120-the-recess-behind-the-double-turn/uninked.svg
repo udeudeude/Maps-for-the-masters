@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="205 125 660 454">
+<title>120 | The Recess Behind the Double Turn | editable original ink drawing</title>
+<desc>Experimental original hand-composed SVG dungeon fragment in the west sanctuary neighborhood. The cove, a diagonal stone fold, two approach routes, crooked fissure, stone-cut sleeping platform, and constructed threshold are drawn together. Study only: 041 remains retained.</desc>
+<rect x="199" y="112" width="700" height="480" fill="white"/>
+<defs>
+<clipPath id="northern-stone"><path d="M200 125 H870 V161 L850 161 830 161 820 152 769 152 751 142 633 142 621 154 621 226 616 240 623 250 635 256 645 266 644 273 631 278 621 274 611 270 602 266 605 254 602 244 596 230 583 225 570 216 558 209 541 204 533 191 517 187 505 170 493 161 474 160 449 156 435 164 403 181 390 192 374 199 357 208 319 227 287 232 270 232 254 215 240 210 226 204 200 199Z"/></clipPath>
+<clipPath id="central-stone"><path d="M200 283 L238 288 248 285 294 295 320 304 352 319 377 350 407 371 440 396 456 400 472 398 504 379 531 348 542 328 561 298 573 294 589 292 604 297 Q612 302 607 318 L594 336 Q573 356 578 375 Q587 395 611 402 Q632 403 648 391 L661 375 682 370 703 359 L720 351 L641 381 628 397 615 418 611 443 575 439 542 438 510 433 474 434 433 433 401 438 370 442 343 447 300 444 289 450 251 452 200 450Z"/></clipPath>
+<clipPath id="southern-stone"><path d="M200 513 L249 517 269 516 283 520 305 518 339 517 354 520 373 516 391 520 407 517 436 516 457 519 474 515 490 515 503 512 521 515 536 511 553 515 569 510 587 514 604 510 616 511 L646 527 646 585 H200Z"/></clipPath>
+</defs>
+
+<g id="site-rock-contours" fill="none" stroke="#201f1c" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round">
+<path id="north-approach-roof" d="M205 200 L226 204 240 210 254 215 Q270 232 287 232 L303 230 319 227 Q340 218 357 208 L374 199 390 192 403 181 Q421 172 435 164 L449 156 Q463 154 474 160 L493 161 505 170 Q514 181 517 187 L533 191 541 204 558 209 570 216 583 225 596 230"/>
+<path id="north-rock-overhang" d="M596 230 Q606 232 612 245 L624 254 635 257 Q645 261 646 270 Q643 278 631 278 L618 274 610 271"/>
+<path id="middle-west-bank" d="M205 284 L223 285 238 288 248 285 M294 295 L305 296 320 304 337 310 352 319 366 336 377 350 391 360 407 371 423 385 440 396 456 400 472 398 487 391 504 379 517 365 531 348 542 328 551 312 561 298 573 294 589 292 604 297 Q613 302 607 318 L594 336 Q573 356 578 375 Q587 395 611 402 Q632 403 648 391 L661 375 Q678 376 694 367 L720 351"/>
+<path id="lower-west-bank" d="M205 450 L251 452 Q271 447 289 450 L300 444 M343 447 L359 444 370 442 386 444 401 438 418 439 433 433 449 434 462 430 474 434 492 435 510 433 525 436 542 438 555 436 575 439 593 441 608 443"/>
+<path id="lower-stone-bank" d="M205 513 L218 515 Q234 513 249 517 L269 516 283 520 305 518 Q325 522 339 517 L354 520 373 516 391 520 407 517 Q421 519 436 516 L457 519 474 515 490 515 503 512 521 515 536 511 553 515 569 510 587 514 604 510"/>
+</g>
+<!-- A white walking fissure actually divides the central stone. -->
+<path id="traversable-fissure" d="M248 285 L244 298 251 311 250 321 260 333 256 343 269 357 266 368 279 383 276 397 290 413 289 429 302 444 L319 449 343 447 341 435 327 418 332 404 318 388 322 374 307 358 312 344 299 332 302 318 293 309 294 295 Z" fill="white"/>
+<g id="fissure-contours" stroke="#21201c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path d="M248 285 L244 298 251 311 250 321 260 333 256 343 269 357 266 368 279 383 276 397 290 413 289 429 302 444"/>
+<path d="M294 295 L293 309 302 318 299 332 312 344 307 358 322 374 318 388 332 404 327 418 341 435 343 447"/>
+</g>
+<!-- The oblique fold is a bedrock return, not a planted wall or false fork. -->
+<g id="carved-cove-boundary" fill="none" stroke="#201f1b" stroke-linecap="round" stroke-linejoin="round">
+
+<path stroke-width="2.2" d="M608 444 Q609 422 611 402"/>
+<path stroke-width="1.2" stroke="#78746b" d="M617 434 Q618 419 620 408 M641 395 Q654 392 660 382 M697 370 L715 358"/>
+</g>
+<!-- The western sanctuary wall takes its bearing from the fold, not a rectangular grid. -->
+<g id="jointed-masonry" fill="none" stroke="#24221e" stroke-linecap="square" stroke-linejoin="miter">
+<path stroke-width="4.0" d="M621 226 L621 154 633 142 751 142 769 152 820 152 830 161 855 161"/>
+<path stroke-width="3.8" d="M646 270 L659 254 677 248 695 253 715 265 754 265"/>
+<path stroke-width="3.8" d="M754 265 L754 282 M754 318 L754 385"/>
+<path stroke-width="3.5" d="M720 351 L739 359 754 385 754 435"/>
+<path stroke-width="4.0" d="M608 443 L611 478 621 500 L621 546 633 554 855 554"/>
+<path stroke-width="3.3" d="M621 226 L633 226 L640 240"/>
+<path stroke-width="3.2" d="M754 265 L802 265 M831 265 L855 265 M754 385 L807 385 823 398 855 398"/>
+<path stroke-width="3.2" d="M754 435 L798 435 M823 435 L855 435 M802 265 L802 219 M802 193 L802 151"/>
+<path stroke-width="3.0" d="M700 385 L700 423 M700 453 L700 501 M700 524 L700 552 M754 385 L754 435"/>
+<path stroke-width="1.1" stroke="#827d75" d="M628 214 L628 168 636 151 748 151 M665 261 L678 258 694 263 708 273 M747 330 L747 378 M761 393 L803 393 M630 494 L630 541 637 545 846 545"/>
+</g>
+<!-- A bedrock platform is given visible horizontal area, front face, and approach steps. -->
+<g id="resting-platform" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<!-- Edge is opened into the central stone as a broad flat-backed, stepped resting recess. -->
+<path d="M585 366 Q596 358 607 361 L627 365 640 373" stroke="#4a463e" stroke-width="2.0"/>
+<path d="M582 373 L600 372 Q619 372 639 380" stroke="#6d655b" stroke-width="1.35"/>
+<path d="M582 384 L600 383 622 387 640 392" stroke="#262520" stroke-width="1.95"/>
+<path d="M596 360 l2 11 M627 367 l-2 7 M604 372 l-2 11 M632 382 l-1 8" stroke="#797167" stroke-width="1.0"/>
+<path d="M587 386 L591 391 M615 391 L616 397 M636 394 L639 398" stroke="#49463f" stroke-width=".75"/>
+</g>
+<!-- Carved passage stone, a spring, and a few landforms; avoid clutter on the positive floor. -->
+<g id="cove-incidents" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path stroke="#5a5850" stroke-width="1.35" d="M681 292 l7 -6 9 3 2 6 -9 5 -10 -2 Z M684 290 l10 3"/>
+<path stroke="#b4aaa0" stroke-width=".8" d="M684 292 q-4 2 -5 7 M676 284 l-4 -4 M693 295 l5 1"/>
+<path stroke="#6e6b62" stroke-width=".85" d="M701 319 q9 -5 17 0 M698 326 q12 -6 22 1 M704 332 q8 -3 17 1"/>
+<path stroke="#9a9488" stroke-width=".8" d="M668 328 l10 -2 M728 337 l8 -1"/>
+</g>
+<!-- Doorjamb stones and quarry bed joint. -->
+<g id="threshold-dressing" fill="none" stroke="#4b473f" stroke-linecap="round">
+<path stroke-width="2.2" d="M648 281 l8 3 6 -3 M630 306 l7 2 4 -4 M748 284 l13 0 M748 315 l13 0"/>
+<path stroke-width="1" d="M651 258 l6 4 M666 256 l-1 8 M681 252 l-2 9 M701 261 l-3 8 M715 267 l-3 9 M738 266 l0 9 M741 361 l-5 5 M745 373 l-5 4"/>
+</g>
+</svg>
