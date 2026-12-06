@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="950" viewBox="530 206 435 338">
+<title>135: The Rock That Cannot Decide</title><desc>Original manually designed rock and masonry fragment, all contours and marks independently editable.</desc>
+<rect x="530" y="206" width="435" height="338" fill="white"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g id="western-approach-faces" stroke="#252321" stroke-width="2.3">
+ <path d="M528 207 L544 210 559 206 576 213 589 218 600 228 610 230 620 221"/>
+ <path d="M529 292 Q544 290 561 295 L577 291 593 294 609 296 623 301 635 315"/>
+ <path d="M529 440 L548 439 561 435 575 440 592 438 608 440 622 445 633 441"/>
+ <path d="M529 512 L545 515 562 510 578 514 595 510 610 515 626 513 639 516"/>
+ <path d="M619 223 L619 247 M619 279 L619 293" />
+ <path d="M633 440 L630 452 M630 488 L633 504 639 516" />
+</g>
+<!-- The upper passage approaches behind a projecting stone shoulder. -->
+<g id="sanctuary-outer-wall" stroke="#252321" stroke-width="2.5">
+ <path d="M648 307 L676 301 698 291 740 291 M768 291 L821 291 840 288 899 288 899 330"/>
+ <path d="M899 374 L899 413 M899 436 L899 534 883 542 650 542 640 534 639 521"/>
+ <path d="M667 439 L694 439 M718 439 L851 439 869 422 869 416"/>
+ <path d="M869 380 L869 313"/>
+ <path d="M791 446 L791 481 M791 503 L791 542 M849 446 L849 473 M849 492 L849 542"/>
+</g>
+<g id="court-architectural-incidents" stroke="#918b82" stroke-width=".75">
+ <path d="M690 435 l0 9 M719 435 l0 9 M785 481 l11 0 M785 503 l11 0 M844 473 l10 0 M844 492 l10 0"/>
+ <path d="M869 377 l10 0 M869 420 l10 0 M820 313 l8 -2 M817 426 l8 -2" />
+</g>
+<!-- East apse and service rooms preserve the structural context of the sanctuary. -->
+<path d="M899 311 Q927 319 930 345 Q933 369 919 384 L899 390" stroke="#252321" stroke-width="2.1"/>
+<path d="M912 337 q6 13 5 24 M911 379 l-7 7" stroke="#9a9489" stroke-width=".7"/>
+
+<!-- Neither a freestanding bench nor a closed pod: a tapering quarry pocket made by two shared boundaries. -->
+<g id="quarried-rock-face" stroke="#272420" stroke-width="2.55">
+ <path d="M635 315 Q645 326 640 334 L630 339 Q614 343 616 354 L613 365 619 374 630 380 627 390 Q635 397 635 408 L638 424 632 441"/>
+</g>
+<g id="turned-wall" stroke="#25221f" stroke-width="2.5">
+ <path d="M635 315 L663 315 684 305 702 307 719 321 723 337 724 349"/>
+ <path d="M718 377 L716 391 700 401 676 409 650 410 635 408"/>
+ <!-- Screen forms a shallow room-within-court without isolating this positive floor. -->
+ <path d="M759 337 L774 337 787 324"/>
+</g>
+<!-- A stepped terrace is cut into natural stone, deliberately not a floating object. -->
+<g id="rock-seat-as-contour" fill="none" stroke="#787268" stroke-width=".75">
+ <path d="M636 341 L630 344 627 355 629 367 640 376"/>
+ <path d="M633 344 L624 349 622 365 633 378" stroke-width=".5"/>
+ <path d="M636 341 l-3 7 M640 376 l-7 2"/>
+</g>
+<g id="threshold" stroke="#666056" stroke-width=".65"><path d="M718 346 l12 0 M711 377 l14 2 M724 342 l2 11 M718 374 l-2 9"/></g>
+
+<!-- Ink follows stratification and fracture, with a narrow shadow seam at the exposed face. -->
+<g id="north-bank-shadow" fill="none" stroke="#24221f" stroke-width=".67">
+<path d="M539 293 l-2 8 M545 292 l-4 13 M552 294 l-4 10 M558 295 l-3 8 M568 293 l0 10 M572 295 l3 12 M581 293 l3 9 M588 294 l6 10 M596 296 l7 11 M606 298 l7 10 M615 299 l6 9 M624 303 l7 10" />
+<path d="M541 302 l-2 5 M558 303 l-4 8 M567 304 l0 7 M585 304 l3 5 M598 305 l5 8 M617 310 l7 10 M630 317 l4 8" stroke="#615b52" stroke-width=".45"/>
+<path d="M543 297 l6 4 M560 301 l7 2 M575 302 l9 5 M594 302 l8 5 M612 305 l6 5 M626 310 l6 6" stroke="#514c44" stroke-width=".5" />
+</g>
+<g id="living-face-shadow" fill="none" stroke="#292620" stroke-width=".85">
+<path d="M639 322 l-8 8 M638 327 l-12 8 M634 332 l-11 7 M631 338 l-11 9 M625 341 l-12 8 M620 345 l-12 9 M618 351 l-12 11 M616 360 l-13 9 M614 369 l-12 8 M617 376 l-11 9 M624 380 l-10 9 M627 387 l-8 10 M632 393 l-10 8 M632 400 l-11 9 M636 412 l-9 10 M636 421 l-10 8 M633 432 l-10 7"/>
+<path d="M635 326 l-6 11 M630 338 l-8 12 M620 355 l-7 9 M620 376 l-10 10 M626 390 l-9 8 M629 404 l-8 8 M629 418 l-6 8" stroke="#5c564c" stroke-width=".64" />
+<path d="M627 334 l4 4 M617 347 l5 4 M607 362 l6 5 M611 377 l5 3 M618 393 l6 4 M620 412 l5 4" stroke="#5c544b" stroke-width=".49"/>
+</g>
+<!-- The rock has bedding and a few fractured pockets, not an all-over regular texture. -->
+<g id="jointed-bedrock" fill="none" stroke="#736a5f" stroke-width=".7">
+<path d="M548 314 Q569 311 581 319 L594 316 604 321 M554 321 Q570 318 580 324 L589 322"/>
+<path d="M555 391 L566 385 575 389 585 380 595 385 M551 399 l15 -8 11 3 13 -8"/>
+<path d="M561 352 l8 -7 9 2 7 -5 M575 356 l7 -3 6 5 10 -8"/>
+<path d="M563 410 l8 2 8 -5 11 3 10 -6 M558 414 l14 3 8 -5 10 3"/>
+<path d="M586 333 l8 -5 8 4 M546 374 l9 -7 7 2 M571 429 l9 -3 7 3"/>
+</g>
+<g id="fissure-hatch-pockets" fill="none" stroke="#302c26" stroke-width=".65">
+<path d="M570 349 l7 -5 M576 352 l7 -5 M585 351 l7 -5 M570 357 l7 -5 M580 360 l8 -6 M588 360 l7 -6" />
+<path d="M556 377 l9 -6 M565 380 l8 -7 M573 381 l8 -6 M562 383 l7 -4"/>
+<path d="M582 399 l8 -6 M590 402 l9 -8 M598 400 l8 -5 M588 406 l7 -5 M599 407 l7 -6"/>
+<path d="M579 345 l4 3 M591 355 l3 3 M563 375 l4 2 M587 399 l5 4 M603 400 l5 3" stroke="#8b8377" stroke-width=".47"/>
+</g>
+<g id="lower-bank-shadow" fill="none" stroke="#25221e" stroke-width=".73">
+<path d="M539 439 l-2 -8 M545 438 l-3 -9 M553 437 l0 -11 M561 437 l4 -8 M572 441 l5 -13 M579 439 l7 -11 M591 439 l8 -10 M603 439 l7 -10 M612 442 l10 -11 M626 444 l5 -9"/>
+<path d="M554 429 l-5 -6 M571 429 l2 -5 M593 430 l6 -7 M615 432 l6 -8 M630 434 l4 -9" stroke="#746c61" stroke-width=".5"/>
+<path d="M543 512 l-2 10 M553 511 l-3 10 M566 512 l0 9 M578 511 l4 12 M590 513 l5 8 M602 512 l7 10 M618 513 l6 9"/>
+</g>
+<!-- Isolated chisel-size darks articulate changes of rock plane. -->
+<g id="stone-facets" fill="none" stroke="#5f574c" stroke-width=".5">
+<path d="M603 340 l6 -3 4 4 M609 353 l-7 7 M607 383 l5 5 M628 410 l-8 4 M609 430 l6 -5"/>
+<path d="M565 327 l10 4 M551 359 l4 -4 M592 379 l8 3 M582 415 l9 -2 M595 420 l6 -4"/>
+</g>
+</g></svg>
