@@ -1,5 +1,23 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 138)
+
+## Current experiment: 138 | The Stone Antechapel Between Two Arrivals
+
+[**Direct editable SVG drawing**](experiments/138-the-stone-antechapel-between-two-arrivals/map.svg) · [Uninked geometry](experiments/138-the-stone-antechapel-between-two-arrivals/uninked.svg) · [Adversarial evaluation](experiments/138-the-stone-antechapel-between-two-arrivals/EVALUATION.md)
+
+**What changed:** Read current state, design decision 0003, evaluation 137. Fetched 137's exact SVG, recreated its exact visible vector source locally and visually examined the rendered close study; read 041/042 original sources and examined published Dyson Logos original cave maps. Hand-drew and rendered an elongated rock-backed antechapel; rejected the canoe-shaped silhouette even after widening it. Replaced it with a square east-facing place in the actual 041 western sanctuary neighborhood: two west arrivals and fissure retained, natural upper and lower shoulders connected to the new room's masonry, a northern rock-backed resting slab, a continuous south gallery and a relationship to the eastern apse. Drew deliberately separated hatching and laminar fractures, rendered and looked at both whole-map and enlarged images, then reduced regular pleats and eliminated a dangling southern cell. The published 138 Git blob matches the exact source used for the inspected final rasterization; structural-only version also published. Neither 041 nor 042 has been changed.
+
+**What failed:** The eastward threshold remains simply an oversized doorway between two stubs; white floor of the antechapel is intelligible but not yet an exceptionally alive center. The resting slab is architectural but diagrammatic. The hatching still reads as fragmented geometric scratching, not the geological dark-and-light grammar of Dyson Logos. Fresh complete engraved rasterizations of 041/042 were not possible, limiting fine-grained comparisons. Neither artist personally judged the drawing. **Do not promote 138. 041 remains the strongest complete artwork; 042 the branching comparator.**
+
+**Next design move:** Keep 138's approximate square floor as a *question*, not a solution. Draw two starkly different eastern thresholds within it, bent screen versus broad framed opening, to generate a genuine nested sequence toward the apse. Judge both uninked against the complete map first. Reject both if the room is still merely a blank box. Improve the rock's layered ink only if the architecture passes. Avoid the repeated habit of compensating for poor floor shapes with more hatch lines.
+
+The existing hourly seven-day schedule and expiration remain unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 137)
 
 ## Current experiment: 137 | The Rock Between Two Courts
