@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 134)
+
+## Current experiment: 134 | A Door Under the Borrowed Rock
+
+[**Direct editable SVG artwork**](experiments/134-the-door-under-the-borrowed-rock/map.svg) · [Adversarial evaluation](experiments/134-the-door-under-the-borrowed-rock/EVALUATION.md)
+
+**What changed:** Read the existing state, design decision 0003 and evaluation 133; inspected 133's actual rendered drawing, reviewed 041's primary contours as a rendered whole-map structural comparator and read 041/042 originals as SVG sources. Revisited published Dyson Logos maps. Drew a west sanctuary/rock fragment at 041's coordinates, constructed a three-sided off-route cove directly in the shared stone and masonry, placed an east-side doorway with an opposing sightline baffle, integrated a small bedrock shelf, and deliberately grouped stone hatch fields. Rendered, enlarged, skeptically inspected and revised the drawing. Rejected a floating nose-shaped shelf and disconnected rock/wall edges, then corrected those structural flaws. 041/042 sources and originals remain untouched.
+
+**What failed:** The cove now actually closes on three sides, but its masonry still feels geometric and its shelf resembles a short step more than a place to rest. The courtyard east of it remains an exposed, undifferentiated void; rock ink is thinner and less convincing than Dyson's engraving. 041's full detailed engraving was not freshly rasterized and the new drawing is only a focused fragment. Neither Dyson Logos nor Christopher Alexander personally judged it. **No promotion: 041 remains the best complete drawing, 042 the branching comparator.**
+
+**Next design move:** Draw two opposing floor-edge designs within this actual 041 architectural neighborhood, one a long usable ledge made from the floor/rock joint, the other a folded rock-backed niche. Compare them uninked and reject the one that still reads as a pod or attachment. No geometry engines or test suites. The original hourly schedule and expiration remain unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 133)
 
 ## Current experiment: 133 | The Court Becomes a Room

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="950" viewBox="530 206 435 338">
+<title>134 - A Door Under the Borrowed Rock</title>
+<desc>Original stone and masonry study at the 041 sanctuary coordinates. A resting cove held by the existing west face and a returned masonry wall; a concealed lateral doorway leads away from court traffic. All contours individually editable.</desc>
+<rect x="530" y="206" width="435" height="338" fill="white"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<!-- Persistent two western approaches and rock mass -->
+<g id="natural-faces" stroke="#25231f" stroke-width="2.4">
+<path d="M528 206 L543 210 557 209 568 214 579 221 591 227 602 230 613 230 621 222"/>
+<path d="M529 293 Q545 290 562 295 L579 292 598 294 610 297 623 303 633 313"/>
+<path d="M529 439 L548 438 562 436 574 440 590 438 603 440 615 444 629 439 640 441"/>
+<path d="M529 512 L545 514 563 509 577 515 594 511 610 514 621 510 638 515"/>
+<!-- This is one thick rock bank, not a separate cove outline. -->
+<path d="M632 313 Q643 322 648 333 L643 343 Q640 348 650 356 L653 370 647 383 L667 383 668 395 643 401 L635 414 Q632 420 638 428 L633 440" stroke-width="3.1"/>
+<path d="M638 441 Q637 449 631 456 M626 487 l7 15 5 13" stroke-width="2.8"/>
+<path d="M555 311 Q574 307 590 316 L605 314 620 324" stroke="#928b81" stroke-width=".8"/>
+<path d="M551 419 Q574 423 589 420 L604 428 620 424" stroke="#8d8579" stroke-width=".9"/>
+</g>
+<!-- Engraving made of short directional incisions in solid stone, gathered into separate clusters. -->
+<g id="hatch-fields" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<g id="upper-raw-edge" stroke="#2d2b27" stroke-width=".82">
+<path d="M539 293 l-2 7 M547 294 l-3 10 M554 293 l0 7 M563 294 l2 9 M574 293 l1 9 M582 293 l4 8 M591 294 l5 8 M600 296 l6 8 M610 299 l5 9 M617 301 l6 9 M627 307 l6 8"/>
+<path d="M546 300 l-1 6 M562 298 l-2 8 M581 301 l-2 8 M598 303 l-2 8 M616 310 l-2 8 M629 315 l-2 9" stroke="#7c756a" stroke-width=".62"/>
+<path d="M555 302 l7 3 M578 301 l7 4 M604 307 l8 5 M620 315 l7 5" stroke="#676259" stroke-width=".58"/>
+</g>
+<g id="vertical-grain" stroke="#2c2924" stroke-width=".89">
+<path d="M637 319 l-7 6 M641 326 l-8 8 M642 336 l-9 7 M638 344 l-9 6 M644 354 l-9 8 M647 364 l-9 6 M641 378 l-9 7 M643 391 l-8 7 M636 404 l-8 7 M631 417 l-8 5 M632 427 l-9 5"/>
+<path d="M625 322 l-4 7 M632 334 l-6 7 M625 347 l-6 8 M634 360 l-8 8 M626 374 l-7 6 M631 388 l-7 7 M617 406 l-8 7 M617 421 l-4 8" stroke="#676156" stroke-width=".67"/>
+<path d="M636 327 l4 3 M633 351 l5 3 M625 380 l5 4 M617 399 l5 4" stroke="#868078" stroke-width=".55"/>
+</g>
+<g id="fragments-in-the-core" stroke="#39352f" stroke-width=".8">
+<path d="M572 337 l7 -5 M579 342 l8 -7 M586 344 l8 -6 M594 345 l7 -4 M579 352 l7 -6 M585 354 l7 -5 M594 355 l7 -6"/>
+<path d="M559 371 l7 -6 M569 372 l8 -7 M576 375 l7 -6 M583 379 l8 -5 M590 378 l5 -5"/>
+<path d="M589 401 l9 -6 M598 402 l7 -6 M606 403 l7 -5 M598 409 l8 -5 M608 413 l7 -5"/>
+<path d="M570 328 l6 3 M583 337 l5 3 M591 358 l7 5 M562 377 l6 3 M605 405 l8 3" stroke="#9a9388" stroke-width=".56"/>
+<path d="M570 364 l10 -4 9 3 9 -7 M574 369 l10 -4 7 2 9 -6" stroke="#888178" stroke-width=".58"/>
+</g>
+<g id="lower-raw-edge" stroke="#2b2925" stroke-width=".79">
+<path d="M539 437 l-1 -9 M546 437 l-2 -8 M554 435 l-1 -8 M562 436 l1 -9 M570 436 l2 -7 M578 438 l4 -9 M590 438 l4 -8 M599 439 l6 -10 M610 441 l5 -9 M620 444 l6 -9 M629 442 l5 -7"/>
+<path d="M549 429 l5 -3 M567 426 l5 -2 M585 427 l8 -5 M606 430 l5 -5 M626 430 l5 -7" stroke="#81796d" stroke-width=".62"/>
+<path d="M540 512 l-1 9 M550 512 l-2 8 M563 510 l1 9 M576 513 l2 7 M590 511 l4 8 M605 513 l5 9 M622 512 l5 8"/>
+</g>
+<g id="occasional-flaking" stroke="#777167" stroke-width=".55">
+<path d="M557 315 l5 3 7 -2 M580 318 l6 4 4 -2 M593 387 l5 -4 5 1 M613 356 l4 -4 7 1"/>
+<path d="M557 407 l7 -3 4 2 M572 408 l5 -4 M579 398 l6 -1 3 -5"/>
+</g>
+</g>
+<!-- The contour forces a narrow white entrance, then masonry returns around the blind room. -->
+<g id="structural-masonry" stroke="#1d1b19" stroke-width="3.2">
+<path d="M621 224 L621 247 M621 280 L621 293"/>
+<path d="M647 312 L681 300 692 293 741 293 M769 293 L821 293 839 289 899 289"/>
+<path d="M899 289 L899 374 M899 417 L899 534 886 542 650 542"/>
+<path d="M640 522 L641 534 650 542"/>
+<!-- The rock is the west wall of a quieter, non-circulatory pocket. -->
+<path d="M648 333 L678 323 695 323 744 323 744 345 M744 376 L744 409 668 409 635 414"/>
+<!-- A masonry nib obstructs immediate sight into the cove, without closing the door. -->
+<path d="M772 352 L789 352 803 338"/>
+<!-- The court's south return and attached chambers are subsidiary, not center markers. -->
+<path d="M659 439 L693 439 M721 439 L850 439 871 423 871 419"/>
+<path d="M871 382 L871 311"/>
+<path d="M789 445 L789 479 M789 504 L789 541"/>
+<path d="M846 445 L846 470 M846 494 L846 541"/>
+</g>
+<!-- The western white floor beyond the rock finger has enough depth to inhabit. -->
+<g id="quarried-floor" stroke="#5c554a">
+<path d="M646 389 L665 388 M648 396 L665 396" stroke="#8d867a" stroke-width=".69"/>
+<path d="M679 334 l9 0 M679 402 l6 1 M701 337 l9 -2" stroke="#a9a297" stroke-width=".6"/>
+</g>
+<!-- The turn is a real threshold: two different jambs and a short opposed wall. -->
+<g id="doors-and-stone-seams" stroke="#676158" stroke-width=".85">
+<path d="M738 345 L752 345 M738 376 L752 376 M744 342 l2 9 M744 372 l2 9"/>
+<path d="M692 434 L692 445 M721 434 L721 445 M868 379 L878 379 M868 420 L878 420"/>
+<path d="M784 479 l10 0 M784 504 l10 0 M841 470 l10 0 M841 494 l10 0"/>
+<path d="M664 323 l5 -7 M674 326 l6 -9 M663 407 l8 5"/>
+</g>
+<!-- Small evidence of occupation, restrained: the cove needs no ornamental emblem. -->
+<g id="quiet-floor" stroke="#b4ada3" stroke-width=".65">
+<path d="M703 350 l6 -2 M711 388 l9 1 M693 369 l4 3 M690 348 l-4 3"/>
+<path d="M810 408 l12 -3 M815 423 l9 1 M826 318 l7 -2"/>
+</g>
+<!-- Recessed chapel at east, not a graphic bubble. -->
+<g id="eastern-end" stroke="#292723">
+<path d="M899 306 Q924 316 928 338 Q936 364 921 386 L899 391" stroke-width="2.4"/>
+<path d="M912 333 q6 10 6 21 M917 371 l-10 11" stroke="#9a9489" stroke-width=".75"/>
+</g>
+</g>
+</svg>
