@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="930" viewBox="440 244 520 310">
+<title>152 B | The sanctuary as a forked nave</title><desc>Radical competing uninked architectural hypothesis: a long diagonal split within the sanctuary, no western cove partition.</desc>
+<rect x="440" y="244" width="520" height="310" fill="white"/>
+<g stroke="#1c1b1a" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M438 293 Q467 291 482 296 Q507 286 523 301 Q530 308 534 319 C546 344 570 338 586 319 Q600 300 615 310 L622 319" stroke-width="2.5"/>
+<path d="M438 427 Q470 422 497 417 Q526 406 545 413 Q570 418 586 429 Q603 441 620 428" stroke-width="2.6"/>
+<path d="M620 300 L620 359 M620 412 L620 438" stroke-width="3"/>
+<path d="M628 298 L628 356 M628 413 L628 440" stroke-width=".8"/>
+<!-- A small concealed side floor occurs because rock turns backward, not a drawn U. -->
+<path d="M555 335 Q566 329 580 329 L595 336 Q603 341 609 356" stroke-width="1.5"/>
+<path d="M583 366 Q600 364 615 371" stroke-width="1.9"/>
+<!-- Hall splits around a long oblique wall; upper gallery opens to a side shrine. -->
+<path d="M635 372 Q651 351 684 347 Q702 345 728 354 Q753 365 769 380 Q785 394 798 401" stroke-width="2.8"/>
+<path d="M640 380 Q660 361 686 357 Q704 359 722 368 L785 411" stroke-width=".9"/>
+<path d="M698 303 L698 333 M698 423 L698 451" stroke-width="3"/>
+<path d="M705 305 L755 296 812 290 907 289" stroke-width="2.2"/>
+<path d="M907 277 Q947 288 955 324 Q960 364 907 391 L907 540 L888 553 858 552" stroke-width="2.7"/>
+<path d="M699 451 L730 467 L821 467 848 451" stroke-width="2.1"/>
+<path d="M809 399 Q823 393 833 382 L849 354 Q858 340 870 338" stroke-width="1.9"/>
+<path d="M801 411 Q817 406 829 397 L848 372" stroke-width=".85"/>
+<path d="M795 416 Q813 438 830 445 Q844 455 854 452" stroke-width="1.7"/>
+<path d="M867 321 L881 321 883 344 M867 405 L886 421" stroke-width="1.5"/>
+<!-- Built recess in the north wall is off-route but visual; no central pedestal -->
+<path d="M753 296 L752 320 Q760 332 777 331 L795 321 796 293" stroke-width="1.8"/>
+<path d="M755 316 L777 326 793 316" stroke-width=".6"/>
+</g>
+</svg>
