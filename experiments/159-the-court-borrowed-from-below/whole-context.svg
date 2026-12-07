@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="960" viewBox="0 0 1000 640">
+<title>159 | The Court Borrowed from Below</title>
+<desc>Original ink drawing of an asymmetrical sanctuary, shelter, southern viewing room and a spring that crosses their shared threshold. Individually editable hand-composed paths. Unpromoted drawing study.</desc>
+<rect x="0" y="0" width="1000" height="650" fill="white"/>
+<g id="existing-approaches" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#272724" stroke-width="2.2">
+ <path d="M515 365 Q532 349 542 331 L552 310 563 298 580 293 595 296 608 292"/>
+ <path d="M510 434 L529 437 541 437 555 441 575 437 592 440 606 440"/>
+ <path d="M547 282 L563 286 574 284 591 286 608 285 620 290"/>
+ <path d="M605 486 L615 498 617 545"/>
+</g>
+<g stroke="#201f1d" stroke-width="3.7">
+ <path d="M620 292 L608 285 604 273 M604 246 L621 226 621 159"/>
+ <path d="M621 159 L636 143 751 143 770 151 821 151 833 161 900 161 907 180 907 274"/>
+ <path d="M908 275 Q934 289 948 320 959 350 946 380 933 403 909 410"/>
+ <path d="M909 410 L909 542 889 556 631 555 617 545"/>
+ <path d="M755 144 L755 203 M755 226 L755 268 M827 158 L827 217 M827 241 L827 267"/>
+</g>
+</g>
+<g id="159-south-terrace-and-shelter" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- A rough north shoulder advances as a shelter, but does not close into an oval. -->
+<path d="M604 294 L621 296 633 293 646 301 659 303 670 312 684 314 698 325 710 326 721 334 727 346 724 356 716 360 702 355 691 357" stroke="#262522" stroke-width="3.1"/>
+<path d="M691 357 L682 364 675 367" stroke="#544c43" stroke-width="1.45"/>
+<!-- The quiet west resting sill is quarried from the base of the actual shoulder. -->
+<path d="M632 325 Q649 329 668 333 L687 340 679 352 Q654 346 633 341 L629 336 Z" stroke="#35322d" stroke-width="2.2"/>
+<path d="M633 332 Q652 334 682 345" stroke="#86796a" stroke-width="1.0"/>
+<path d="M639 342 L641 345 M658 347 L660 351 M674 352 L675 355" stroke="#6b6358" stroke-width="0.9"/>
+<!-- West entry is pinched then turns along a low stone cheek. -->
+<path d="M609 438 L631 438 650 434 665 427 682 429 695 419" stroke="#252421" stroke-width="4.1"/>
+<path d="M617 377 L626 387 642 391 659 387 673 387" stroke="#38332e" stroke-width="2.55"/>
+<path d="M689 386 L689 371 682 364" stroke="#38332e" stroke-width="2.4"/>
+<path d="M634 384 L653 382 M635 393 L651 392" stroke="#7f7465" stroke-width="0.9"/>
+<!-- High north/east perimeter is punctuated; avoid the old semicircular spring outline. -->
+<path d="M771 298 L791 298 808 292 830 292 846 288 907 288" stroke="#22211f" stroke-width="3.7"/>
+<path d="M830 294 L830 317 840 324" stroke="#302b27" stroke-width="2.0"/>
+<path d="M906 338 L894 342 883 340 872 350 861 353 855 365" stroke="#302b27" stroke-width="2.7"/>
+<!-- A rift is attached to the edge, rather than a floating symbol. -->
+<path d="M902 374 L890 383 881 388 876 399 867 407 862 420" stroke="#39342d" stroke-width="2.3"/>
+<path d="M897 374 L883 379 877 387 867 390" stroke="#776b60" stroke-width="1.05"/>
+<!-- The western end of the court is opened completely; focus turns toward the southeast landing. -->
+<path d="M721 472 L739 472 752 461 768 454 788 455" stroke="#23221f" stroke-width="3.45"/>
+<!-- Opposite side of the terrace: stepped masonry and a southeast wall return. -->
+<path d="M844 455 L856 453 871 443 881 430 889 429 907 429" stroke="#252320" stroke-width="4.05"/>
+<path d="M740 471 L740 554 M862 454 L862 554" stroke="#24221e" stroke-width="3.9"/>
+<path d="M740 514 L754 514 M783 514 L808 514 M835 514 L862 514" stroke="#2d2b26" stroke-width="2.8"/>
+<!-- Sanctuary and southern inhabited room share a broad sacramental platform. -->
+<path d="M752 459 L767 450 786 446 798 444 M819 447 L837 450 846 455" stroke="#35322d" stroke-width="2.65"/>
+<path d="M765 461 L784 455 M824 455 L843 459" stroke="#827467" stroke-width="1.05"/>
+<path d="M768 464 L768 470 M779 462 L779 469 M831 460 L831 469" stroke="#73695e" stroke-width="0.95"/>
+<!-- A slit in the quarried threshold gathers water instead of displaying a separate basin. -->
+<path d="M798 444 L797 430 804 422 806 416" stroke="#34302a" stroke-width="1.75"/>
+<path d="M819 447 L816 436 820 431 817 425" stroke="#34302a" stroke-width="1.55"/>
+<path d="M801 437 L814 441 M803 429 L815 432 M808 423 l4 4" stroke="#978775" stroke-width="0.85"/>
+<!-- Southern chamber shares the broad steps, revealing its occupation and elevation. -->
+<path d="M783 473 L790 474 M826 473 L836 473 M788 484 L798 483 M817 484 L831 484" stroke="#75685c" stroke-width="0.95"/>
+<path d="M791 496 L802 496 M814 496 L829 496" stroke="#908273" stroke-width="0.85"/>
+<!-- The south room is not empty: a small side gallery and an internal stone seat. -->
+<path d="M763 538 L763 529 778 529 M823 528 L846 528 846 538" stroke="#544a40" stroke-width="1.7"/>
+<path d="M776 540 L805 540" stroke="#9a8d80" stroke-width="0.9"/>
+<!-- Scale and orientation cues are restrained hand cuts. -->
+<path d="M700 400 l6 -3 7 2 M739 383 l6 -1 5 2 M781 380 l7 -3 M825 358 l4 -2 5 2 M739 446 l4 -1" stroke="#a19b91" stroke-width="0.9"/>
+</g><g id="159-engraving" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<!-- The upper rock uses three separate, deliberately unequal fields: fractured beds, dense blind tip, and sparse far shoulder. -->
+<g stroke="#383530" stroke-width="1.35">
+<path d="M583 282 L575 272 M588 283 L581 274 M598 285 L591 269 M609 286 L604 274"/>
+<path d="M617 289 L613 276 M626 291 L621 281 M632 292 L630 282"/>
+<path d="M646 299 L640 288 M650 301 L646 288 M663 305 L658 294"/>
+<path d="M675 312 L668 302 M681 313 L678 303 M692 323 L685 310"/>
+<path d="M706 328 L695 318 M711 332 L704 317 M720 340 L709 324"/>
+<path d="M726 350 L714 338 M726 354 L714 348"/>
+</g>
+<g stroke="#696258" stroke-width="0.8">
+<path d="M586 276 L592 273 M616 274 L621 275 M623 281 L632 279 M647 290 L654 290"/>
+<path d="M659 294 L671 298 M674 302 L687 300 M690 311 L701 309 M703 321 L709 315"/>
+<path d="M713 327 L720 329 M705 334 L715 336 M694 326 L706 330"/>
+</g>
+<!-- A small localized black closure at the blind rock end, not a uniform comb. -->
+<g stroke="#22211e" stroke-width="1.9">
+<path d="M721 343 L714 340 M723 349 L716 344 M725 352 L718 352 M724 355 L716 358"/>
+</g>
+<!-- Spring-rift hatch has a different orientation from the western roof, preserving the white runnel. -->
+<g stroke="#48413a" stroke-width="1.0">
+<path d="M905 372 L919 361 M903 381 L920 371 M896 384 L906 371"/>
+<path d="M885 391 L901 390 M879 398 L897 399 M872 411 L889 413"/>
+<path d="M860 425 L873 437 M867 425 L883 437 M880 427 L893 439"/>
+</g>
+<g stroke="#777067" stroke-width="0.65">
+<path d="M920 378 L928 372 M916 394 L927 387 M894 410 L908 408 M876 444 L891 440"/>
+</g>
+<!-- Lower cliff gets oblique cuts shorter near the human-inhabited landing. -->
+<g stroke="#625a50" stroke-width="0.9">
+<path d="M614 455 L606 462 M626 447 L617 454 M644 446 L636 452 M663 436 L654 444"/>
+<path d="M692 424 L687 435 M714 469 L708 477 M733 470 L725 481"/>
+</g>
+<!-- Three light seam lines keep the terrace masonry subordinate to the spring. -->
+<path d="M752 464 L771 456 M850 460 L858 466 M840 473 L853 479" stroke="#8b8072" stroke-width="0.8"/>
+</g></svg>
