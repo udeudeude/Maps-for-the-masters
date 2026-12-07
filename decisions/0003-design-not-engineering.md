@@ -16,3 +16,13 @@ The user's governing direction: "This is not an engineering job. This is a desig
 
 ## Next cycle
 Study the most recent actual map visually. Compose a substantially better small fragment as original editable SVG, concentrating on relationships between stone, path, spring, threshold, and constructed enclosure. Compare it visibly with its predecessor and reject weak changes.
+
+## Standing method revision (2026-12-07): Critique first, draw in response
+
+**Every session begins with adversarial visual criticism of the previous THREE attempts, before any new drawing.** Read their evaluations and render/actually look at their committed SVGs, not just descriptions. Review each through separate Dyson Logos and Christopher Alexander lenses; compare recurring failures and check them against the best earlier whole-map drawing (041), the branching comparator (042), and relevant original Logos maps. Neither artist personally judges the work.
+
+**Before drawing**, identify the highest-consequence criticisms shared across those attempts and state a specific visual hypothesis: which failures will this drawing correct, by what architectural or ink decision, and what visible evidence would show actual improvement? Make the subsequent substantial, editable SVG revision or focused study deliberately answer those criticisms, rather than continue an inherited design direction on momentum alone.
+
+**Criticism must cause redrawing within the same session.** Render and inspect the exact SVG, critique it against the original named failures, and materially revise or reject it when they persist. Do not displace unresolved critique into the next session as if a closing evaluation were progress. Accept only visible advances; retain earlier stronger drawings. Record a succinct **criticism -> drawing decision -> observed outcome** account, explicitly noting recurring failures still unsolved.
+
+This order supersedes the older 'Next cycle' wording above. Artistic design, not engineering, remains governing throughout.
