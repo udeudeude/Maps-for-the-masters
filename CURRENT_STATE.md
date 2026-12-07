@@ -1,3 +1,9 @@
+# Standing design sequence (revised 2026-12-07)
+
+**Criticism precedes drawing, in every session.** First visually inspect the actual SVGs and evaluations of the previous **three** attempts. Critique each through distinct Dyson Logos and Christopher Alexander lenses, identify the recurring and most consequential unresolved weaknesses, and compare with studies 041/042 and relevant original Logos maps. **Only then** state which exact criticisms the next drawing aims to overcome, make that drawing, render and inspect it, materially revise or reject it if the identified weaknesses persist. In the evaluation record **criticism -> drawing decision -> observed outcome**, not just end-of-session criticism. Preserve 041 as current strongest complete comparator unless a visible improvement proves otherwise. See [decision 0003](decisions/0003-design-not-engineering.md). The hourly task's schedule and expiration are unchanged.
+
+---
+
 # Current state
 
 Updated: 2026-12-07 (experiment 163)
