@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1470" height="1080" viewBox="480 230 294 216">
+<title>150 | The Turn Under the Living Stone</title>
+<desc>Original hand-composed editable ink fragment at 041's western sanctuary wall: the blind shoulder, an off-route resting cove, a carved rock screen rooted in the thick masonry threshold, and the west sanctuary porch. A focused drawing study, not a promoted whole map.</desc>
+<rect x="480" y="230" width="294" height="216" fill="white"/>
+<defs>
+ <clipPath id="upper"><path d="M472 224 H687 V305 L677 305 Q667 313 654 305 Q647 298 640 289 Q627 270 608 274 Q591 276 585 291 Q580 304 578 313 Q572 327 556 326 Q544 323 536 309 Q523 291 501 294 L470 299 Z"/></clipPath>
+ <clipPath id="lower"><path d="M469 418 Q498 418 521 406 Q538 400 552 391 Q563 386 575 392 Q590 401 604 407 Q618 418 635 420 Q654 422 683 424 V451 H469 Z"/></clipPath>
+ <clipPath id="screen"><path d="M597 354 Q617 350 634 338 Q654 326 668 336 L678 339 678 361 Q658 367 642 373 Q622 377 607 368 Z"/></clipPath>
+</defs>
+<g id="rock-cut-architecture" fill="none" stroke="#1e1c19" stroke-linejoin="round" stroke-linecap="round">
+<!-- One upper boundary cut into a profound fold, never a separate circular pod. -->
+<path d="M480 298 Q495 294 508 296 Q525 299 534 311 Q546 327 560 325 Q576 325 579 308 Q586 284 598 277 Q613 269 627 279 Q639 286 648 298 Q661 311 672 305" stroke-width="2.15"/>
+<path d="M480 417 Q503 416 522 407 Q536 400 550 392 Q560 385 572 389 Q584 395 593 402 Q612 414 626 419 Q643 423 675 423" stroke-width="2.35"/>
+<!-- The stone screen shares an actual root with the sanctuary wall; it protects the resting alcove. -->
+<path d="M676 339 Q659 330 647 335 Q630 347 613 353 L597 354" stroke-width="2.3"/>
+<path d="M597 354 Q601 367 617 373 Q634 378 650 371 L677 361" stroke-width="2.0"/>
+<path d="M640 294 Q655 302 666 299" stroke="#757067" stroke-width=".56"/>
+<path d="M598 281 Q602 287 596 297 M578 304 Q576 317 565 322" stroke="#777167" stroke-width=".65"/>
+<path d="M533 397 Q548 390 554 381 M568 383 Q590 390 604 400 M630 426 Q646 428 659 426" stroke="#6c675e" stroke-width=".65"/>
+<!-- A narrow actual turn in front of the blind shoulder: room to enter, then room to remain. -->
+<path d="M575 326 q-5 11 -1 18 M580 344 q7 8 15 7" stroke="#4e4941" stroke-width="1"/>
+</g>
+<g id="shadow-in-cracks" fill="#23211e" stroke="none">
+<path d="M529 306 Q545 327 559 327 Q571 328 578 314 Q572 331 559 332 Q543 329 529 306 Z"/>
+<path d="M582 308 Q586 286 599 279 Q613 268 628 280 Q611 273 602 281 Q590 290 582 308 Z"/>
+<path d="M637 290 Q651 304 665 306 L673 305 Q660 313 650 302 Z"/>
+<path d="M532 402 Q551 390 557 389 Q565 382 577 393 Q561 388 552 399 Z"/>
+<path d="M594 403 Q610 417 627 419 L646 423 Q621 426 611 419 Z"/>
+<path d="M632 347 Q654 329 677 339 L680 343 Q660 335 642 352 Z"/>
+</g>
+<!-- Rock hatching is composed as neighboring oriented engravings inside solid stone, with pauses and irregular meeting lines. -->
+<g id="north-rock-engraving" fill="none" stroke="#26241f" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#upper)">
+<path stroke-width=".70" d="M483 295 l4 -6 M488 293 l5 -7 M493 293 l4 -5 M499 293 l4 -6 M505 294 l6 -6 M511 295 l4 -5 M518 299 l5 -7 M524 302 l4 -6 M530 308 l5 -7 M535 314 l5 -7 M541 319 l5 -7 M546 322 l4 -6 M551 324 l5 -7 M557 325 l3 -6 M562 323 l5 -8 M568 320 l4 -8 M573 315 l4 -7"/>
+<path stroke-width=".58" d="M486 286 l5 -7 M492 285 l4 -6 M500 284 l5 -7 M508 287 l5 -6 M516 291 l6 -8 M524 295 l5 -7 M531 301 l5 -8 M541 306 l4 -7 M549 310 l5 -7 M556 314 l5 -7 M564 309 l4 -8 M571 304 l4 -9"/>
+<path stroke-width=".55" d="M485 290 l-6 -3 M491 291 l-5 -4 M496 289 l-7 -4 M506 290 l-7 -4 M514 296 l-6 -4 M521 300 l-8 -5 M532 305 l-6 -3 M539 311 l-7 -4 M547 318 l-7 -4 M555 320 l-7 -3 M564 319 l-7 -4 M570 311 l-6 -4"/>
+<path stroke-width=".72" d="M576 297 l-6 -6 M574 288 l-5 -6 M569 287 l-5 -6 M560 289 l-4 -7 M555 291 l-6 -7 M549 295 l-5 -8 M546 299 l-6 -8 M541 299 l-6 -7 M536 301 l-6 -8"/>
+<path stroke-width=".64" d="M579 293 l-4 -6 M583 289 l-4 -7 M585 285 l-5 -7 M591 279 l-5 -6 M597 274 l-5 -6 M605 272 l-3 -7 M611 274 l3 -7 M618 274 l3 -7 M625 279 l3 -7 M634 285 l3 -7 M642 293 l4 -7 M650 298 l4 -7 M656 300 l5 -7 M664 302 l4 -6 M672 305 l4 -6"/>
+<path stroke-width=".56" d="M589 271 l5 -6 M594 267 l5 -6 M601 265 l5 -6 M607 265 l5 -6 M616 267 l5 -6 M623 270 l5 -7 M630 275 l5 -6 M637 281 l6 -7 M645 288 l5 -7 M651 291 l5 -7 M659 296 l6 -6"/>
+<path stroke-width=".55" d="M589 275 l-7 -2 M596 270 l-6 -3 M604 269 l-6 -2 M611 270 l-5 -3 M618 273 l-6 -2 M627 278 l-6 -3 M635 283 l-5 -4 M643 290 l-6 -3 M650 294 l-5 -3 M660 301 l-5 -3 M668 304 l-5 -3"/>
+<path stroke-width=".43" d="M499 277 l6 -3 M514 280 l7 -2 M527 287 l5 -2 M541 277 l4 -5 M558 274 l4 -5 M583 261 l7 -3 M609 253 l8 -4 M630 259 l7 -2 M649 268 l7 -2 M660 280 l5 -3"/>
+</g>
+<g id="south-rock-engraving" fill="none" stroke="#25231f" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#lower)">
+<path stroke-width=".72" d="M483 419 l5 6 M489 419 l5 7 M495 418 l5 7 M501 416 l5 7 M507 415 l6 8 M513 413 l5 6 M519 410 l6 8 M525 407 l5 8 M531 403 l6 8 M537 401 l5 8 M543 397 l5 7 M550 391 l5 8 M555 389 l6 8 M562 388 l5 8 M568 391 l5 7 M575 393 l5 7 M582 398 l5 7 M589 400 l5 8"/>
+<path stroke-width=".60" d="M481 429 l5 6 M488 427 l5 7 M495 425 l5 7 M502 424 l5 7 M509 421 l5 7 M516 418 l6 7 M524 416 l5 8 M531 413 l5 7 M538 409 l5 7 M545 405 l5 7 M552 403 l5 7 M560 401 l5 7 M568 402 l5 8 M576 406 l6 7 M585 411 l5 7"/>
+<path stroke-width=".52" d="M487 425 l-6 3 M496 425 l-6 3 M506 420 l-6 3 M514 419 l-6 4 M522 416 l-6 4 M530 413 l-6 4 M538 412 l-6 4 M546 407 l-6 4 M554 405 l-6 3 M563 399 l-5 4 M572 401 l-5 4 M580 408 l-5 4"/>
+<path stroke-width=".69" d="M596 405 l-4 8 M602 409 l-4 8 M608 414 l-5 8 M615 417 l-5 8 M622 421 l-5 7 M629 423 l-5 8 M636 423 l-4 8 M644 425 l-5 8 M652 426 l-5 7 M659 427 l-4 8 M666 427 l-5 9 M673 425 l-5 9"/>
+<path stroke-width=".55" d="M596 413 l-4 7 M603 418 l-4 6 M611 421 l-4 7 M619 425 l-4 7 M627 430 l-4 6 M635 428 l-4 8 M643 429 l-5 8 M651 431 l-4 8 M658 432 l-4 7 M666 434 l-5 8 M672 432 l-5 8"/>
+<path stroke-width=".55" d="M596 419 l5 3 M606 422 l5 4 M616 425 l5 4 M624 427 l5 4 M633 430 l5 4 M644 433 l5 4 M655 432 l5 4 M665 434 l5 4"/>
+<path stroke-width=".43" d="M480 444 l8 -3 M501 442 l6 -4 M523 441 l7 -3 M544 431 l7 -4 M563 434 l5 -4 M586 440 l8 -3 M608 438 l7 -3 M632 441 l7 -4 M656 441 l7 -3"/>
+</g>
+<g id="screen-engraving" fill="none" stroke="#24221e" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#screen)">
+<path stroke-width=".65" d="M601 358 l5 -6 M607 359 l5 -6 M613 357 l5 -6 M619 353 l5 -6 M625 349 l5 -6 M632 345 l5 -6 M639 341 l5 -5 M646 339 l5 -5 M654 337 l5 -5 M662 337 l5 -5 M671 338 l5 -5"/>
+<path stroke-width=".62" d="M603 365 l5 -5 M609 369 l5 -6 M617 370 l5 -7 M625 369 l4 -6 M633 370 l5 -8 M642 369 l5 -8 M650 365 l6 -6 M657 361 l5 -6 M667 357 l5 -6"/>
+<path stroke-width=".5" d="M613 362 l-5 -3 M624 363 l-5 -3 M635 359 l-5 -3 M645 353 l-6 -3 M655 348 l-6 -3 M663 343 l-5 -3 M673 347 l-5 -3"/>
+</g>
+<!-- Four distinct fault breaks far from the accessible floor, giving the ink mass geology rather than mere whiskers. -->
+<g id="faults" fill="none" stroke="#69635a" stroke-linejoin="round" stroke-linecap="round" stroke-width=".65">
+<path d="M490 260 l13 -8 9 3 5 -5 M535 274 l10 -5 12 5 10 -7 M595 246 l12 -7 15 3 M643 266 l15 -4 8 5"/>
+<path d="M493 440 l10 -6 15 5 M574 440 l10 -8 14 4"/>
+</g>
+<!-- Built wall shares its two anchor points with living rock and solid tongue. Door interrupts only where traversable. -->
+<g id="carved-and-built-threshold" fill="none" stroke="#24211e" stroke-linejoin="round" stroke-linecap="round">
+<path d="M675 304 L675 360 M675 390 L675 423" stroke-width="3.5"/>
+<path d="M685 302 L685 360 M685 390 L685 421" stroke-width="2.2"/>
+<path d="M675 304 L685 302 M675 423 L685 421" stroke-width="1.8"/>
+<path d="M674 317 l11 -3 M674 326 l11 1 M675 402 l10 -4 M676 413 l9 1" stroke="#888177" stroke-width=".65"/>
+<!-- A readable offset gate turns right across a short change in level. -->
+<path d="M674 360 l10 1 M674 390 l10 1 M671 367 l13 1 M671 377 l13 1 M671 386 l13 1" stroke-width="1.2"/>
+<!-- The eastern vestibule is made by one continuous rock-rooted wall, a small room to stand, not unattached arcs. -->
+<path d="M685 303 Q702 294 715 307 Q728 319 730 335 L730 350" stroke-width="2.65"/>
+<path d="M685 422 Q708 424 721 407 Q732 397 731 386" stroke-width="2.7"/>
+<path d="M693 311 Q709 305 720 321 M692 414 Q715 415 722 390" stroke="#736d63" stroke-width=".7"/>
+<!-- Reciprocating sitting place on the chapel side, built into the north wall. -->
+<path d="M707 303 Q707 315 709 327 L721 330" stroke-width="1.65"/>
+<path d="M703 311 l8 3 m-8 7 l8 2" stroke="#776d63" stroke-width=".62"/>
+<path d="M730 350 l13 2 M731 386 l13 3 M741 352 L742 388" stroke-width="1.1"/>
+</g>
+<!-- A real ledge: its back belongs to the quarried northern wall and its face is reachable from the bay. -->
+<g id="resting-ledge" fill="none" stroke="#26231f" stroke-linecap="round" stroke-linejoin="round">
+<path d="M596 284 L602 286 622 289 628 296 626 302 Q613 299 596 296 Z" fill="white" stroke-width="1.45"/>
+<path d="M596 296 Q608 295 625 302 M603 286 l-2 10 M621 289 l-2 9" stroke="#777168" stroke-width=".75"/>
+<path d="M602 287 L618 291" stroke="#24211e" stroke-width=".78"/>
+</g>
+<g id="floor-fractures" fill="none" stroke="#908a80" stroke-linejoin="round" stroke-linecap="round" stroke-width=".62">
+<path d="M535 340 l11 -3 9 3 M545 363 l9 5 13 -2 M598 378 l13 -1 7 5 M633 392 l13 -2 M704 372 l9 2"/>
+</g>
+</svg>
