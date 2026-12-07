@@ -1,3 +1,17 @@
+# Current state: drawing apprenticeship | Ink study 003
+
+Updated: 2026-12-07
+
+[**Direct editable SVG: one small fractured cavern-wall study**](studies/ink/003-fractured-shoulder-engraving/study.svg) · [Critique and visual references](studies/ink/003-fractured-shoulder-engraving/EVALUATION.md)
+
+**Whole-map production is STILL PAUSED. This study has NOT earned promotion.** Visually examined original Dyson Logos *Travellers Caves*, *Heart of Darkling: The Cold Caves*, and *Gnarsh's Domain*, and compared with the actual previous study 001 and 002 raster drawings. Their relevant properties vary: a continuous interlocking field in the Travellers, much finer contact texture around the Cold Caves' openings, and rock/built-floor contrast in Gnarsh's Domain.
+
+Redrew the fragment six times and rendered/inspected the visual progression. The final original SVG has finer, closer-spaced hatch groups and substantially more neighboring connections than 001 or 002, but their repeated two-angle rhythm still creates a decorative fabric, not convincing stone. Its broken headland still looks like a geometrized ridge with black wedges attached. **Artistic verdict: limited technical mark improvement, fundamental aesthetic failure persists.** The exact final committed Git blob `573fb0d15f9dd33dc3f53582da159995c9f0b600` was freshly rendered and inspected.
+
+**Next:** Do not add ink or enlarge the study. Focus on just a 70–100-unit portion; draw a convincing irregular rock contour first, then a small number of genuinely changing, *continuous* ink groups. Break the automatic-looking alternation of two directions. Reopen at least two actual Logos maps before drawing. Keep studies 041/042 untouched and the existing task timing/count/expiration unchanged.
+
+---
+
 # Current state: drawing apprenticeship | Ink study 002
 
 Updated: 2026-12-07
