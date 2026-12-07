@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="930" viewBox="440 244 520 310">
+<title>152 A | Three rooms with one shared wall</title><desc>Original sanctuary-scale exploratory drawing, in study 041 source coordinates. Uninked spatial hypothesis.</desc>
+<rect x="440" y="244" width="520" height="310" fill="white"/>
+<g fill="none" stroke="#1d1b19" stroke-linecap="round" stroke-linejoin="round">
+<!-- Strong existing continuous rock forms reorganized as an approach, not isolated pods. -->
+<path d="M438 293 Q467 291 482 296 Q507 286 523 301 Q530 308 534 319 C546 344 570 338 586 319 Q600 300 615 310 L622 319" stroke-width="2.6"/>
+<path d="M438 427 Q470 422 497 417 Q526 406 545 413 Q570 418 586 429 Q603 441 620 428" stroke-width="2.7"/>
+<path d="M619 429 Q633 438 651 445 L691 456 Q712 463 731 465" stroke-width="1.35"/>
+<!-- An off-route west room behind a substantial stone end: not simply a bench in traffic. -->
+<path d="M549 346 Q555 353 562 353 L585 353 Q602 354 609 361 L619 362" stroke-width="2.25"/>
+<path d="M549 346 Q544 338 548 332 Q552 326 561 325" stroke-width="1.7"/>
+<path d="M561 325 Q570 321 581 321" stroke-width="1.4"/>
+<path d="M555 328 L557 333 Q575 326 589 328 L598 333 L599 336" stroke-width="1.35"/>
+<!-- Rock-protected western seat: second worked edge recessed from main floor. -->
+<path d="M557 334 Q572 330 585 333 L594 338 M560 338 Q579 333 592 341" stroke-width=".65"/>
+<!-- Original-location continuous western sanctuary jamb, with deliberately displaced double gateway. -->
+<path d="M620 300 L620 341 Q621 345 626 348 L635 348" stroke-width="3"/>
+<path d="M620 417 L620 435 L646 444" stroke-width="3.05"/>
+<path d="M627 299 L627 338 M628 426 L628 438" stroke-width=".9"/>
+<!-- A room that catches the turn: west threshold carries north wall into a long backed gallery. -->
+<path d="M635 348 Q648 342 665 342 L686 348 Q698 352 703 361" stroke-width="1.9"/>
+<path d="M637 410 Q661 418 684 410 L698 401" stroke-width="1.9"/>
+<!-- Second genuine threshold x698, with an opening that does not align with west entry -->
+<path d="M698 302 L698 364 M698 404 L698 451" stroke-width="3.35"/>
+<path d="M705 305 L705 361 M705 407 L705 449" stroke-width=".85"/>
+<!-- Great inner room: attached north gallery, deep east wall, lower counteredge. -->
+<path d="M705 305 L750 301 771 290 810 290 M837 290 L904 290" stroke-width="2.25"/>
+<path d="M907 276 Q938 280 947 300 Q962 330 947 356 Q935 382 906 385" stroke-width="2.75"/>
+<path d="M906 385 L906 542 L884 552 857 552" stroke-width="2.6"/>
+<path d="M701 450 L720 468 741 468 M757 468 L834 468 Q852 469 861 454 L874 438" stroke-width="2.4"/>
+<!-- The open court gets weight from a diagonal rocky south-east shoulder, not an interior platform. -->
+<path d="M906 450 Q886 441 876 452 Q865 461 863 474 Q860 488 847 499 L828 509 Q805 517 783 512 Q768 505 760 490" stroke-width="2.5"/>
+<!-- Quarried terrace is integral to this southeast shoulder and oriented across courtyard. -->
+<path d="M868 466 Q858 475 852 488 Q838 503 816 504" stroke-width=".8"/>
+<path d="M864 473 Q850 490 837 496 M859 478 L846 492" stroke-width=".65"/>
+<!-- East end is a protected destination inside irregular masonry, not a glyph. -->
+<path d="M863 310 L875 310 875 343 Q868 356 859 360 Q844 364 826 359" stroke-width="1.8"/>
+<path d="M829 356 Q826 351 830 347 Q840 338 854 335" stroke-width=".75"/>
+<path d="M874 370 Q878 376 879 383 Q881 397 871 407" stroke-width="1"/>
+</g>
+<g fill="none" stroke="#77736b" stroke-width=".68" stroke-linecap="round">
+<path d="M639 373 l14 -2 M639 380 l12 -1 M640 387 l10 -1"/>
+<path d="M713 381 l8 2 M713 389 l8 2 M713 397 l8 1"/>
+<path d="M742 400 q5 -5 11 -4 q6 1 8 5 M742 400 q11 6 20 0"/>
+<path d="M734 441 l10 -2 M746 446 l9 -2 M758 451 l10 -4"/>
+</g>
+</svg>
