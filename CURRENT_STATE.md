@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-07 (experiment 156)
+
+## Current experiment: 156 | The Borrowed Bay Without a Second Wall
+
+[**Direct editable SVG**](experiments/156-the-borrowed-bay-without-a-second-wall/map.svg) · [Uninked study](experiments/156-the-borrowed-bay-without-a-second-wall/uninked.svg) · [Rejected engraved strip](experiments/156-the-borrowed-bay-without-a-second-wall/rejected-banded-stone.svg) · [Adversarial evaluation](experiments/156-the-borrowed-bay-without-a-second-wall/EVALUATION.md)
+
+**What changed:** Read governing state, design decision and 155 evaluation. Examined the actual 155 vector and rendered its graphic geometry; compared 041/042 vector sources and Dyson Logos original maps. Drawn and rendered three alternative uninked arrangements and a fourth engraved shared-wall study. Rejected the first engravings' false hatched rock bar, leaving a continuous south white floor and the original masonry as the meaningful boundary; rendered and examined the revision. The upper room retains a small ledge/overlook while the sanctuary receives a broader blind-entry western bay. Neither artist personally judged the drawing.
+
+**What failed:** The north ridge still looks like paired corrugated arches with regular hatch teeth, not convincing stone. The upper-room edge is weakly inhabited, the resting shelf still a graphic mark, and the sanctuary's spring remains isolated in a large residual hall. **No promotion: 041 remains strongest whole map, 042 branching comparator, both unchanged.** Complete fine engraved 041/042 art has still not been freshly rendered; source comparison is not a full engraving comparison.
+
+**Next design move:** The repeated tiny cove is becoming a dead end. Compose the western refuge and the main spring court together as unequal, spatially interdependent places within 041's fully inhabited architectural hierarchy. Consider a substantial change of level or a diagonal shared edge. Reject empty halls at the uninked stage rather than putting more ink around them. No technical optimization or new tests; keep the existing schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-07 (experiment 155)
 
 ## Current experiment: 155 | The Wall That Became a Pod
