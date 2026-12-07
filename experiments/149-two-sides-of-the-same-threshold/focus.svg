@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="960" viewBox="515 216 355 247"><title>149 | Two Sides of the Same Threshold</title><desc>Original editable black ink architectural study. A secluded western rock rest, shared worked wall, enclosed east gallery, and sanctuary, drawn as interacting positive places.</desc>
+<rect x="370" y="175" width="625" height="390" fill="white"/>
+<g id="living-rock-contours" fill="none" stroke="#24211e" stroke-linecap="round" stroke-linejoin="round">
+<path d="M370 215 L391 214 417 209 435 212 455 207 468 210 490 209 Q514 212 532 223 L547 228 Q568 235 576 244 L585 249 Q595 260 603 272 Q611 273 617 267 Q628 263 643 261 L662 262 Q679 260 699 252" stroke-width="2.45"/>
+<path d="M603 272 Q598 281 597 288 Q590 299 598 308 Q594 319 608 327 Q618 336 642 337 L650 342" stroke-width="2.2"/>
+<path d="M370 416 Q388 413 404 416 L434 414 450 418 Q472 414 496 406 Q520 395 534 378 Q545 357 553 348 Q559 340 570 348 L583 353 Q596 365 609 371 Q628 382 646 373 L658 367" stroke-width="2.85"/>
+<path d="M370 497 Q392 502 413 492 L430 494 Q448 487 468 491 L501 483 537 479" stroke-width="1.2"/>
+<!-- Secondary geological strata are limited to the exterior stone, not the floor. -->
+<path d="M476 199 Q512 200 538 215 M552 214 Q574 223 587 242 M617 252 Q641 246 670 252" stroke="#777168" stroke-width=".65"/>
+<path d="M470 426 Q505 417 522 394 M537 400 Q548 382 550 366 M595 386 Q618 405 644 398" stroke="#746e65" stroke-width=".65"/>
+<path d="M535 214 q10 1 15 10 M579 238 l9 10 M639 251 q-9 5 -16 5 M529 390 q7 -11 11 -22 M603 378 l9 7 M624 382 l7 10" stroke-width=".75" stroke="#555049"/>
+</g>
+<g id="sanctuary-outer-envelope" fill="none" stroke="#282521" stroke-linejoin="round" stroke-linecap="round">
+<path d="M699 252 L735 235 773 229 807 229 Q832 215 851 223 L885 239 920 239 938 252 943 270 943 322 Q960 334 968 355 Q975 391 944 412 L944 462 924 485 778 486" stroke-width="3"/>
+<path d="M944 412 Q959 393 960 367 M943 317 l-5 -8" stroke="#69635c" stroke-width=".9"/>
+<!-- lower gate's heavy return frames the arrival into the sanctuary -->
+<path d="M720 404 L720 449 Q733 470 750 479 L778 486 M734 406 L734 446 Q748 462 764 466 L778 470" stroke-width="3.2"/>
+<path d="M719 450 L734 446 M735 457 L746 450 M755 469 l8 -6" stroke="#625a53" stroke-width=".8"/>
+<!-- far apse, spatially subordinate to the nearer sanctuary center -->
+<path d="M869 294 Q900 292 913 314 Q930 338 921 382 Q918 412 888 430 Q872 440 853 433" stroke-width="1.7"/>
+<path d="M879 313 Q903 320 906 347 L906 379 Q897 402 874 405 Q864 406 855 402" stroke-width="1.1"/>
+<path d="M931 342 Q919 349 917 362 M913 394 l14 -11" stroke="#797168" stroke-width=".65"/>
+<!-- sanctuary east ritual dais is only lightly annotated -->
+<path d="M878 340 Q888 342 891 353 L889 370 Q883 379 869 378 Q863 372 863 359 Q866 346 878 340Z" stroke-width="1"/>
+<path d="M874 352 l9 2 M868 363 l14 2" stroke="#777168" stroke-width=".55"/>
+</g>
+<g id="western-protected-rest" fill="none" stroke="#292622" stroke-linecap="round" stroke-linejoin="round">
+<!-- The rock ledge turns inward. There is a human-length resting shelf, not an isolated symbol. -->
+<path d="M608 278 Q622 278 635 274 L657 273 674 278" stroke-width="1.65"/>
+<path d="M613 282 Q623 286 632 282 L657 280 670 283" stroke="#777168" stroke-width=".67"/>
+<path d="M627 292 l6 -5 M645 286 l10 -4 M662 286 l7 -3" stroke="#736c63" stroke-width=".62"/>
+<!-- A lower rock shoulder conceals entry to the quiet cove from the south. -->
+<path d="M650 342 Q652 350 662 356 M658 367 Q673 373 689 384" stroke-width="2"/>
+<path d="M654 348 l8 6 M670 371 l12 3" stroke="#716b62" stroke-width=".65"/>
+</g>
+<g id="shared-wall-and-sheltered-east-bay" fill="none" stroke="#272420" stroke-linecap="round" stroke-linejoin="round">
+<!-- The wall is one wall: west cave shelter and east room's back, with a splayed overlook. -->
+<path d="M699 252 L699 289 M699 322 L699 340 L681 339" stroke-width="3.8"/>
+<path d="M714 245 L714 283 M714 327 L730 337 L732 364" stroke-width="2"/>
+<!-- Oblique splayed standing window looks to the small inner sanctuary instead of the blank hall. -->
+<path d="M699 289 L713 299 729 299 M699 322 L714 310 732 311" stroke-width="1.6"/>
+<path d="M717 298 Q724 293 732 296 M716 310 l10 5" stroke="#7e746a" stroke-width=".67"/>
+<!-- Sanctuary's western room is a real bay, with a roof, an end wall and a southern release. -->
+<path d="M730 251 Q753 246 775 249 L800 254 Q816 262 822 281 L822 318" stroke-width="2.4"/>
+<path d="M741 260 Q769 258 791 273 L799 283" stroke="#756d63" stroke-width=".66"/>
+<path d="M821 318 Q836 334 830 352" stroke-width="2.1"/>
+<!-- low west facing stone seat, securely against the wall, facing the well and the apse -->
+<path d="M744 327 Q747 336 756 340 L766 339 M743 335 Q747 345 755 350 L768 349" stroke-width="1.45"/>
+<path d="M748 341 l-2 5 M757 344 l1 5" stroke="#6b655c" stroke-width=".7"/>
+<!-- The small floor's east lip consists of three worn descending treads. -->
+<!-- spring-head niche receives the direction of the western view -->
+<path d="M776 283 Q783 278 791 284 L796 299 Q790 310 780 309 Q769 302 772 292Z" stroke-width="1.55"/>
+<path d="M782 288 q8 -1 8 7 q-1 6 -7 7 M782 303 q-3 5 -9 6" stroke="#8a8075" stroke-width=".75"/>
+<!-- principal entrance is offset farther south; it need not cross the quiet bay -->
+<path d="M720 365 L720 375 M734 370 L734 389" stroke-width="2.3"/>
+<path d="M720 375 l-10 10 M734 389 l-8 -6" stroke-width=".82"/>
+</g>
+<g id="subordinate-pavement-marks" fill="none" stroke="#8a8277" stroke-linecap="round" stroke-width=".62">
+<path d="M765 313 l13 -2 M792 317 l8 -5 M750 365 l12 -2 M807 411 l11 3 M839 441 l9 5"/>
+<path d="M790 436 l11 -5 M925 417 l-10 4"/>
+</g><g id="stone-shoulder-shadows" fill="#272420">
+<path d="M533 222 Q554 225 573 241 L599 267 602 274 Q584 254 571 252 Q556 239 533 224Z"/>
+<path d="M608 273 Q622 261 644 261 L662 262 Q641 264 626 269Z"/>
+<path d="M680 259 L698 251 699 254 684 263Z"/>
+<path d="M533 380 Q546 355 553 348 Q559 340 567 346 Q557 347 549 361 L541 378Z"/>
+<path d="M586 357 Q613 383 637 374 L646 373 Q623 387 608 376Z"/>
+</g>
+<g id="western-roof-engraving" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- Direction changes around the bending northern shoulder. The white gaps are intentional. -->
+<path d="M513 214 l-5 12 M519 215 l-8 14 M530 222 l-7 10 M542 226 l-8 15 M547 232 l-5 7" stroke="#2f2c28" stroke-width=".87"/>
+<path d="M558 229 l-7 13 M565 234 l-9 15 M574 236 l-8 15 M581 248 l-7 10 M589 251 l-6 8" stroke="#24211e" stroke-width=".93"/>
+<path d="M599 254 l-9 13 M610 251 l-6 11 M617 249 l-8 12 M625 249 l-9 11 M642 251 l-5 10" stroke="#302b26" stroke-width=".88"/>
+<path d="M661 249 l-6 9 M669 249 l-6 9 M684 246 l-3 9 M691 243 l-3 8" stroke="#24211d" stroke-width=".84"/>
+<path d="M555 225 l11 7 M572 244 l9 4 M612 255 l7 2 M669 252 l10 -4" stroke="#787066" stroke-width=".52"/>
+<path d="M544 217 l5 4 M596 238 l7 7 M648 244 l8 -3" stroke="#625c53" stroke-width=".65"/>
+</g>
+<g id="western-south-scarp-engraving" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M518 401 l10 6 M529 391 l10 10 M539 377 l10 11 M546 365 l11 12" stroke="#302a25" stroke-width=".93"/>
+<path d="M555 360 l10 12 M563 356 l12 15 M578 363 l11 13 M586 368 l8 10" stroke="#2f2b26" stroke-width=".89"/>
+<path d="M600 379 l6 11 M612 384 l7 13 M624 382 l8 13 M638 383 l7 10 M658 384 l10 8" stroke="#2b2623" stroke-width=".95"/>
+<path d="M521 416 l9 3 M548 386 l9 4 M569 376 l10 3 M598 393 l8 6 M621 402 l9 2 M648 393 l9 4" stroke="#8a8075" stroke-width=".58"/>
+<path d="M512 408 l7 4 M539 403 l9 3 M576 383 l4 4 M635 397 l7 3" stroke="#554d46" stroke-width=".7"/>
+</g>
+<g id="deliberate-stone-accents" fill="none" stroke="#82776b" stroke-linecap="round" stroke-linejoin="round" stroke-width=".68">
+<path d="M612 299 l-5 5 M624 325 l10 4 M657 315 l7 -5 M669 330 l8 1 M707 270 l5 -3 M703 337 l9 -2 M721 430 l9 -1 M737 461 l10 -3"/>
+<path d="M791 233 l9 0 M844 225 l12 4 M930 253 l8 7 M930 462 l-7 2 M797 482 l11 1"/>
+</g>
+<g id="southern-wing-of-inner-vestibule" fill="none" stroke="#282521" stroke-linecap="round" stroke-linejoin="round">
+<path d="M777 468 Q792 456 798 440 Q801 424 812 417 Q820 411 831 409" stroke-width="2.45"/>
+<path d="M789 461 Q797 449 801 439 Q810 423 820 421" stroke="#7a7168" stroke-width=".65"/>
+<path d="M782 463 l8 -5 M798 442 l6 -4" stroke="#70685e" stroke-width=".63"/>
+<!-- Frame the change of level by treads across the space between two opposing room edges. -->
+<path d="M810 365 Q823 365 834 369 M807 378 Q823 376 838 380 M810 391 Q825 389 839 393" stroke-width="1.34"/>
+</g>
+</svg>
