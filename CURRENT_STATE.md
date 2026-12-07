@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-07 (experiment 155)
+
+## Current experiment: 155 | The Wall That Became a Pod
+
+[**Direct editable inspected SVG**](experiments/155-the-wall-that-became-a-pod/map.svg) · [Uninked geometry](experiments/155-the-wall-that-became-a-pod/uninked.svg) · [Adversarial evaluation](experiments/155-the-wall-that-became-a-pod/EVALUATION.md)
+
+**What changed:** Read CURRENT_STATE, design decision 0003, evaluation 154; fetched latest art and full 041/042 source files, and inspected original Dyson Logos cave maps. Worked at 041's actual shared upper-room/sanctuary wall, not an invented wall. Drew and rendered two contrasting uninked arrangements (arched recess and diagonal cleft), rejected their architectural failure, and drew a third composition in which a substantial rock belt contains a resting chamber. Rendered and visually criticized its first engraving, redrew hatch fields to remain within stone, moved a colliding furnishing, then closed an accidental second entrance and rooted the lower pier. Rendered and visually inspected the **exact** final editable SVG in enlarged and whole context. Neither artist personally judged it.
+
+**What failed:** The new chamber is legible but looks like a **concentric stone egg**, a self-contained pod inserted between two rooms, rather than an inhabitable shared edge that strengthens *both*. The old upper room sacrifices floor and the sanctuary stays an empty hall. Ledge marks are nearly parallel lines; stone hatching is better directed but repetitive. Structural source tracings of 041/042 were rendered, **not complete engraved comparators**; full engravings could not be freshly rasterized. **No promotion. 041 strongest whole map, 042 branching comparator, both untouched.**
+
+**Next design move:** Abandon oval capsules and repeated curled coves. Work subtractively with the genuine upper-room and sanctuary partition, retaining a blunt supporting pier and a spacious asymmetrical inner bay. Require the altered edge to enrich both adjacent white floors or reject it before ink. Obtain complete rendered 041 and 042 if possible. No engineering, models, optimization or new tests. Existing hourly schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-07 (experiment 154)
 
 ## Current experiment: 154 | The Bay Approached from Within

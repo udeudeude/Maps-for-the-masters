@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="960" viewBox="0 0 1000 640">
+<title>155 | The stone that belongs to two rooms</title>
+<desc>Original editable pen drawing exploring a resting chamber carved into a new substantial shared rock-and-masonry band at the inherited 041 coordinates. Not a proposed replacement for 041.</desc>
+<rect width="1000" height="640" fill="white"/>
+<g fill="none" stroke="#2c2925" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.25">
+
+<path d="M26 208 L49 208 64 205 80 207 Q95 199 111 201 L126 198 144 201 Q157 194 173 199 L194 199 209 201 226 204 240 210 254 215 Q270 232 287 232 L303 230 319 227 Q340 218 357 208 L374 199 390 192 403 181 Q421 172 435 164 L449 156 Q463 154 474 160 L493 161 505 170 Q514 181 517 187 L533 191 541 204 558 209 570 216 583 225 596 229"/>
+<path d="M26 284 L47 284 62 286 80 283 Q95 287 110 284 L129 286 142 283 159 284 177 286 Q192 281 207 286 L223 285 238 288 248 285"/>
+<path d="M294 295 L305 296 320 304 337 310 352 319 366 336 377 350 391 360 407 371 423 385 440 396 456 400 472 398 487 391 504 379 517 365 531 348 542 328 551 312 561 298 573 294 589 292 601 293"/>
+<path d="M248 285 L244 298 251 311 250 321 260 333 256 343 269 357 266 368 279 383 276 397 290 413 289 429 302 444"/>
+<path d="M294 295 L293 309 302 318 299 332 312 344 307 358 322 374 318 388 332 404 327 418 341 435 343 447"/>
+<path d="M27 455 L47 452 60 454 Q80 447 95 450 L117 449 133 447 153 451 171 451 188 453 205 450 Q219 452 234 449 L251 452 Q271 447 289 450 L300 444"/>
+<path d="M343 447 L359 444 370 442 386 444 401 438 418 439 433 433 449 434 462 430 474 434 492 435 510 433 525 436 542 438 555 436 575 439 593 441 608 443"/>
+<path d="M27 519 L46 517 59 518 Q73 511 88 515 L105 512 119 515 137 510 Q153 514 168 509 L183 513 202 512 218 515 Q234 513 249 517 L269 516 283 520 305 518 Q325 522 339 517 L354 520 373 516 391 520 407 517 Q421 519 436 516 L457 519 474 515 490 515 503 512 521 515 536 511 553 515 569 510 587 514 604 510"/>
+
+</g>
+<g fill="none" stroke="#1c1b19" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M621 226 L621 154 633 142 751 142 769 152 820 152 830 161 900 161 906 179 906 273"/>
+<path d="M621 226 L606 233 603 247"/>
+<path d="M603 278 L609 286 618 298"/>
+<path d="M608 483 L616 497 616 545 631 555"/>
+<path d="M906 273 L931 282 Q956 300 955 341 Q958 380 932 399 L907 407"/>
+<path d="M907 407 L907 545 889 557 631 555"/>
+<path d="M754 145 L754 203 M754 227 L754 267 746 278"/>
+<path d="M827 158 L827 215 M827 242 L827 267"/>
+<path d="M778 297 L825 297 845 288 906 288"/>
+<path d="M740 468 L854 468 873 450 873 419 M873 385 L873 301"/>
+<path d="M616 432 L680 432 691 447 691 495 M691 517 L691 555"/>
+<path d="M774 468 L774 496 M774 520 L774 554 M856 468 L856 554"/>
+<path d="M754 267 L754 294 M827 267 L827 288"/>
+<path d="M608 430 L608 407 M608 364 L608 380"/>
+<path d="M608 483"/>
+<path d="M605 431 L595 438 593 448 M593 477 L600 485 616 488"/>
+<path d="M598 244 l11 0 6 8 M598 282 l11 0 7 -8"/>
+
+</g>
+
+<g fill="none" stroke="#44413d" stroke-width="1.35">
+<path d="M758 352 l15 -9 19 3 12 15 -2 17 -16 12 -22 -3 -12 -14 Z"/>
+<path d="M766 354 l12 -5 15 7 4 15 -12 12 -15 -4 -10 -12 Z M769 369 q9 -8 19 1" stroke="#77726b" stroke-width=".7"/>
+<path d="M762 318 h27 v9 h-27 Z M768 327 v4 M785 327 v4" stroke-width=".75"/>
+<path d="M887 332 l22 0 6 14 -5 15 -23 0 Z" stroke-width=".9"/>
+</g>
+
+<g fill="none" stroke="#24211e" stroke-linecap="round" stroke-width="2.25">
+<path d="M517 365 L531 348 542 328 551 312 561 298 573 294 589 292 601 293"/>
+<path d="M510 433 L525 436 542 438 555 436 575 439 593 441 608 443"/>
+</g>
+
+<g id="shared-stone-belt" fill="none" stroke="#211e1a" stroke-linejoin="round" stroke-linecap="round">
+<!-- Northern face presses into the upper western chamber, creating a lower sheltered corner in that room. -->
+<path d="M618 281 L630 274 641 261 660 254 672 247 Q688 242 699 247 L714 252 727 268 738 276 746 279" stroke-width="3.5"/>
+<!-- Two rock shoulders descend to make the western threshold almost blind from the approach. -->
+<path d="M618 298 L618 336 633 340 645 351 663 354 681 361 700 358 710 350 715 340" stroke-width="3.5"/>
+<path d="M736 327 738 313 742 302 746 297" stroke-width="3.4"/>
+<!-- The new white cave pocket is subtracted from the stone band. Different upper and lower walls. -->
+<path d="M644 304 L645 291 653 279 668 270 687 269 701 276 710 290 710 303 704 314" stroke-width="2.25"/>
+<path d="M644 304 L643 312 644 318" stroke-width="2.25"/>
+<path d="M691 332 L676 336 662 332 650 327 644 318" stroke-width="2.25"/>
+<!-- This cut is a *route through stone*, not a double pen line closed at the end. -->
+<path d="M704 314 Q707 320 713 324" stroke-width="2.25"/>
+<path d="M691 332 Q702 337 707 347" stroke-width="2.25"/>
+<!-- Instead of 041's old straight x698 internal wall, the western junction is carried by the lower shoulder. -->
+<path d="M715 340 L706 349 698 358 698 372 M698 406 L700 450 722 468" stroke-width="3.7"/>
+<!-- Stands supporting original outer west side and lower access remain intact. -->
+<path d="M618 336 L618 364 608 380" stroke-width="3.6"/>
+</g>
+<g id="chamber-stone-stages" stroke="#675e53" stroke-width=".78" fill="none" stroke-linecap="round">
+<!-- A worked bench is formed by two distinct LEVELS of the existing stone, not an object with legs. -->
+<path d="M652 288 L674 285 690 286"/>
+<path d="M654 294 L676 292 691 293"/>
+<!-- route descends from resting chamber toward sanctuary, never crossing rock solid -->
+<path d="M700 316 l4 5 M696 321 l5 6" stroke-width="1"/>
+</g>
+
+
+<g id="ink-fields-revised" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<!-- North-facing stone edge, unevenly nested cuts set WITHIN the band, not floating outward. -->
+<g stroke="#3a342e" stroke-width=".78">
+<path d="M625 278 l4 6 M631 274 l2 8 M638 266 l5 7 M646 260 l5 6 M657 255 l3 7"/>
+<path d="M668 251 l1 8 M680 248 l2 8 M691 246 l3 10 M705 250 l-2 8"/>
+<path d="M718 257 l-6 8 M729 270 l-9 4"/>
+<path d="M631 282 l4 3 M645 270 l4 3 M660 258 l-1 5 M693 254 l3 5"/>
+</g>
+<!-- Knapped black wedges in only three intervals; the white floor takes precedence. -->
+<g stroke="#171614" stroke-width="1.2"><path d="M639 266 l3 7 M686 245 l3 10 M724 265 l-8 9"/></g>
+<!-- Below the pocket, strokes travel up into the stone from the south contour. -->
+<g stroke="#37322c" stroke-width=".8">
+<path d="M624 338 l3 -9 M635 343 l3 -10 M648 350 l2 -10 M660 354 l1 -9"/>
+<path d="M675 359 l2 -13 M690 360 l-1 -11 M704 354 l-3 -10 M710 349 l-5 -7"/>
+<path d="M634 339 l5 -5 M657 350 l3 -7 M678 355 l4 -7 M696 354 l2 -8"/>
+</g>
+<g stroke="#1c1a17" stroke-width="1.12"><path d="M641 347 l2 -13 M680 360 l3 -12 M705 352 l-4 -10"/></g>
+<!-- The pocket's inner face stays mostly white. Etch sparse fractures into stone only. -->
+<g stroke="#665e53" stroke-width=".5">
+<path d="M648 287 l-2 -5 M659 276 l-1 -5 M689 271 l4 -6 M706 290 l5 -2"/>
+<path d="M648 323 l-3 6 M661 332 l-2 8 M688 334 l4 8"/>
+</g>
+<!-- Worked floor: the ledge is one close horizontal plane with a single fall-off into cavity. -->
+<path d="M654 291 l27 -2 12 1" stroke="#5d544a" stroke-width=".65"/>
+<path d="M655 292 l1 3 M686 290 l1 4" stroke="#8d8275" stroke-width=".5"/>
+</g>
+
+</svg>
