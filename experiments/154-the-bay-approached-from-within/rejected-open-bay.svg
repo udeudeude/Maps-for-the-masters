@@ -63,7 +63,7 @@
 <path d="M620 374 l2 6 M626 376 l1 7 M633 377 l3 6 M641 374 l2 6 M648 370 l2 6 M656 371 l1 5" stroke="#34302b" stroke-width=".78"/>
 <path d="M630 380 l5 -3 M644 380 l6 -5 M656 375 l4 -4" stroke="#696158" stroke-width=".45"/>
 <!-- A thin carved shadow ties bench to stone instead of floating symbol -->
-<path d="M630 334 l2 11 M638 350 l3 4 M648 351 l2 3 M659 349 l3 3" stroke="#75695f" stroke-width=".57"/>
+<path d="M630 334 l2 11 M638 350 l3 4 M648 351 l2 3 M659 349 l3 3" stroke="#75695f" stroke-width=".56"/>
 <!-- a quiet broken floor sign is preferable to a carpet of glyphs -->
 <path d="M679 362 l6 -2 M666 386 l4 -2 M730 411 l8 -1" stroke="#aaa49c" stroke-width=".45"/>
 </g>
