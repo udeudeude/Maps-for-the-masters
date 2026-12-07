@@ -15,3 +15,10 @@ The user and assistant agree that the visible drawings have shown no convincing 
 Source reference: [Dyson Logos, *The Travellers Caves* (2018)](https://dysonlogos.blog/2018/09/20/the-travellers-caves/), whose interlocking ink fields reveal a level of geological craft the current exercises have not attained. Neither Dyson Logos nor Christopher Alexander has judged our drawings.
 
 Use the existing hourly schedule only as available; its cadence, count and expiration remain unchanged.
+
+
+## Regular study of actual Logos drawings (added 2026-12-07)
+
+**At the start of every drawing session, open and examine at least two contrasting published Dyson Logos maps, including an enlarged detail of natural-rock engraving; rotate references instead of relying on one favorite.** Compare their concrete visible features with the exact currently retained SVG. Record three specific observations and one clear difference between the originals before drawing. Use those observations to direct the next small fragment revision. Revisiting the same generic list of principles without reopening and looking at his maps does **not** count.
+
+Use [the original-map visual-language reference notebook](../research/DYSON_LOGOS_VISUAL_LANGUAGE.md), including the artist's own crosshatching instructions, as a guide to what to look for. The recurrent craft standard is an intelligible heavy wall edge, short *interlocking groups* of unequal marks that create credible rock, contrasting open floors and controlled irregularity. His published maps vary substantially; do not turn any single period's hatching into a rigid formula. Keep the work independent and editable, with no copied tracing or enlarged composition until fragment quality is visibly better.
