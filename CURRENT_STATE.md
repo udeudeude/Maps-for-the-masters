@@ -1,3 +1,23 @@
+# Current state: experiment 166 | The Unbuilt Cloister at the Stone Seam
+
+Updated: 2026-12-07
+
+[**Direct viewable editable SVG**](experiments/166-the-unbuilt-cloister-at-the-stone-seam/map.svg) · [Critique-first evaluation](experiments/166-the-unbuilt-cloister-at-the-stone-seam/EVALUATION.md)
+
+**Verdict: NO PROMOTION.** Inspected the actual 163, 164 and 165 retained renderings, read their evaluations, and judged each through distinct Logos and Alexander lenses **before drawing**. Reviewed original published Dyson Logos maps and the original SVG contours and masonry of 041 and 042; additionally rendered and inspected faithful *structural-only tracings* of their important lines. Their complete fine engravings were not freshly rendered and are **not** claimed to have been inspected as full rasters.
+
+**Recurring failures:** adjacent stone and masonry fail to gather a human place; spring/rest features become emblems; isolated or crossed hatches lack geological weight; nearly horizontal halls are too obvious and empty.
+
+**Hypothesis:** Instead of 165's isolated rock island, root a stone buttress against the western sanctuary wall to form two staggered thresholds and carve a nested resting edge that belongs to both the geology and the built place. Judge the white-floor arrangement before ink.
+
+**Actual drawing and criticism-driven changes:** Drawn and rendered A (discarded capsule), B (discarded parallel halls), C (redrawn close-focus seam), D (rejected round protrusion and fence-like engraving), and E (reworked cove silhouette, redrew all hatch fields, reframed and inspected). The committed original editable SVG was rendered and visually inspected from exact matching bytes; verified Git blob `6e79101b23d06b48338cd96bddbaca9f978d9733`.
+
+**Visible result:** The central rock is no longer a floating egg; it connects materially to the wall and its two openings. But its stone cuts are still crossed sticks, the upper hollow remains an icon, and the mansion-sized sanctuary remains uninhabited. The large passage still reads as transit. **This is not better than 041 or 042.** Neither named artist personally judged the work.
+
+**Next:** Critique 164–166 first. Abandon parallel galleries feeding a rectangular shell. Draw a single compelling *inhabited sanctuary room with a thick, shaped entry* before drawing its rocky approach. Preserve 041 as best complete map, 042 as branching comparator. No engineering, numeric optimization or tests. Do not change hourly schedule, count or expiration.
+
+---
+
 # Current state: experiment 165 | The Cove Cut into the Stone Island
 
 Updated: 2026-12-07
