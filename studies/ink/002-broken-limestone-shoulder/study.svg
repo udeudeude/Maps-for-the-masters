@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="350" viewBox="0 75 540 225">
+<title>Stonecraft 002, revision C: the broken limestone shoulder, hand-engraved</title>
+<desc>An original study of a single short cave wall, where the short angled hatch clusters interlock as a continuous area rather than radiating from the contour.</desc>
+<rect width="540" height="350" fill="white"/>
+<!-- Heavy boundary of open navigable floor (below) and rock (above). -->
+<g id="limestone-contour" fill="none" stroke="#111" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-8 239 Q13 231 28 237 L41 236 57 227 75 226 89 216 107 215 124 218 135 209 142 192 155 180 170 184 185 202 196 209 207 212 224 224 243 224 257 215 267 201 278 200 297 209 313 224 325 224 344 215 359 209 377 215 391 213 403 201 412 199 431 210 443 224 458 225 473 236 490 239 513 235 548 236"/>
+</g>
+<!-- Noncontinuous shadow wedges are integrated at tight bends, not a regular thick halo. -->
+<g id="joined-shadow" fill="#111">
+<path d="M123 218 135 209 142 192 155 180 169 184 182 199 169 189 154 187 147 196 140 213 132 221Z"/>
+<path d="M207 212 224 224 243 224 254 218 248 231 220 229Z"/>
+<path d="M257 215 267 201 278 200 297 209 312 224 298 213 279 206 270 208 262 220Z"/>
+<path d="M388 213 403 201 412 199 431 210 440 222 429 214 412 205 398 217Z"/>
+<path d="M439 221 457 225 473 236 490 239 475 242 463 238 454 229Z"/>
+</g>
+<!-- Close stone, lower-left: overlapping short groups of unlike directions; there are no repeated pattern fills. -->
+<g id="wall-weave-left" fill="none" stroke="#181818" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+<path d="M2 185 l18 21 M7 180 l18 20 M12 177 l18 21"/>
+<path d="M28 193 l-16 20 M33 197 l-15 20 M38 201 l-12 16 M42 205 l-12 17"/>
+<path d="M25 172 l17 18 M31 169 l19 20 M37 167 l20 19 M43 168 l19 20"/>
+<path d="M61 188 l-16 21 M65 193 l-17 20 M70 196 l-15 19"/>
+<path d="M64 166 l17 19 M69 161 l19 20 M75 158 l19 20"/>
+<path d="M94 179 l-17 21 M98 184 l-16 20 M102 188 l-15 20 M106 193 l-13 18"/>
+<path d="M97 153 l17 19 M102 148 l19 21 M108 144 l19 22 M114 144 l19 20"/>
+<path d="M134 171 l-17 25 M139 175 l-15 23 M144 179 l-15 22"/>
+<path d="M132 150 l20 19 M139 146 l19 22 M145 143 l19 20"/>
+<path d="M161 169 l-16 20 M165 172 l-15 20 M170 176 l-13 19 M174 180 l-11 19"/>
+<path d="M13 214 l15 17 M19 208 l16 19 M25 208 l16 18"/>
+<path d="M49 213 l-13 17 M54 210 l-11 18 M58 208 l-9 17"/>
+<path d="M64 219 l14 11 M70 215 l16 12 M75 212 l17 12"/>
+<path d="M96 214 l-12 17 M100 211 l-10 16 M104 208 l-9 17"/>
+<path d="M118 198 l14 16 M124 194 l14 16 M129 190 l12 16"/>
+<path d="M151 201 l-11 19 M155 199 l-9 19 M159 195 l-8 20"/>
+<path d="M168 191 l14 15 M174 193 l14 15 M179 196 l13 14"/>
+<path d="M193 203 l-13 18 M198 205 l-10 19 M203 208 l-9 17"/>
+<path d="M12 148 l16 17 M19 143 l15 17 M25 140 l15 17"/>
+<path d="M45 143 l-13 17 M49 145 l-11 17 M53 146 l-10 17"/>
+<path d="M61 136 l15 20 M67 131 l18 20 M74 130 l17 21"/>
+<path d="M90 144 l-11 18 M96 144 l-9 18 M100 143 l-7 17"/>
+<path d="M117 123 l16 17 M123 119 l16 16 M129 117 l16 17"/>
+<path d="M150 134 l-13 21 M155 134 l-10 20 M160 135 l-10 20"/>
+<path d="M177 142 l15 15 M184 141 l15 17 M190 140 l14 17"/>
+<path d="M206 160 l-13 19 M212 165 l-13 21 M218 169 l-11 20"/>
+<path d="M172 117 l16 20 M178 114 l16 20 M184 112 l15 19"/>
+<path d="M207 120 l-12 21 M212 122 l-11 20 M216 125 l-10 18"/>
+<path d="M6 163 l-15 18 M13 166 l-17 17"/>
+<path d="M7 128 l-10 16 M13 124 l-11 19"/>
+</g>
+<!-- Continuous uneven middle pack: end angles of one group invite the next at 50–65 degrees. -->
+<g id="wall-weave-middle" fill="none" stroke="#171717" stroke-width="1.7" stroke-linecap="round">
+<path d="M210 195 l17 17 M217 191 l17 19 M223 188 l16 19 M229 187 l15 16"/>
+<path d="M241 201 l-15 20 M246 204 l-13 19 M251 207 l-11 18"/>
+<path d="M242 173 l19 18 M248 171 l19 19 M255 169 l20 18 M261 169 l19 18"/>
+<path d="M277 186 l-17 20 M282 190 l-16 20 M286 194 l-13 18 M291 197 l-11 20"/>
+<path d="M284 166 l19 18 M291 164 l19 19 M298 164 l19 18"/>
+<path d="M313 184 l-15 21 M319 188 l-14 20 M325 193 l-12 20"/>
+<path d="M326 171 l19 19 M332 169 l19 19 M339 170 l17 20"/>
+<path d="M354 193 l-15 22 M360 195 l-14 22 M366 198 l-12 19 M373 198 l-10 20"/>
+<path d="M374 175 l18 19 M381 173 l17 20 M389 173 l16 19"/>
+<path d="M401 194 l-14 18 M407 194 l-13 18 M413 196 l-12 19"/>
+<path d="M219 155 l17 20 M226 153 l17 19 M233 151 l17 20"/>
+<path d="M252 151 l-13 19 M258 150 l-13 18 M264 153 l-12 17"/>
+<path d="M273 137 l18 21 M279 134 l19 21 M286 134 l19 19"/>
+<path d="M310 148 l-14 19 M315 150 l-12 20 M322 151 l-11 21"/>
+<path d="M332 141 l18 20 M339 139 l18 21 M345 138 l19 22"/>
+<path d="M367 156 l-12 18 M372 157 l-12 18 M377 159 l-11 19"/>
+<path d="M388 138 l17 20 M394 137 l18 18 M400 137 l18 20"/>
+<path d="M421 158 l-13 21 M426 160 l-13 20 M431 161 l-11 19"/>
+<path d="M231 119 l18 19 M237 117 l18 19 M243 117 l17 19"/>
+<path d="M267 112 l-12 20 M273 113 l-12 19 M277 114 l-10 19"/>
+<path d="M299 112 l17 20 M305 110 l18 20 M311 109 l18 19"/>
+<path d="M338 115 l-13 18 M343 115 l-12 19 M348 117 l-11 17"/>
+<path d="M357 120 l15 20 M362 119 l17 19 M369 118 l17 20"/>
+<path d="M392 110 l-12 18 M398 111 l-12 19 M404 113 l-10 19"/>
+<path d="M217 93 l12 16 M222 89 l12 16 M229 88 l12 16"/>
+<path d="M286 93 l15 16 M294 92 l16 16 M301 91 l16 16"/>
+<path d="M354 97 l15 16 M361 95 l15 16 M367 95 l15 15"/>
+</g>
+<!-- Right shoulder: density grows toward bend; upper edge of mass keeps air gaps. -->
+<g id="wall-weave-right" fill="none" stroke="#181818" stroke-width="1.65" stroke-linecap="round">
+<path d="M422 186 l19 20 M430 184 l18 21 M437 183 l18 19"/>
+<path d="M456 201 l-14 20 M461 204 l-12 21 M465 209 l-11 19"/>
+<path d="M462 177 l18 20 M469 175 l18 19 M477 175 l17 19"/>
+<path d="M497 195 l-16 21 M502 198 l-14 23 M508 200 l-13 23"/>
+<path d="M504 176 l20 20 M511 172 l20 21 M519 173 l19 20"/>
+<path d="M526 203 l-14 24 M532 207 l-13 24 M538 212 l-12 23"/>
+<path d="M443 153 l16 20 M450 150 l18 20 M457 150 l18 19"/>
+<path d="M480 157 l-15 20 M486 156 l-13 21 M491 157 l-12 21"/>
+<path d="M500 137 l18 19 M506 136 l18 19 M513 137 l17 20"/>
+<path d="M527 153 l-13 18 M533 156 l-12 19 M540 159 l-12 17"/>
+<path d="M438 118 l17 20 M445 116 l18 20 M452 117 l18 19"/>
+<path d="M479 121 l-14 20 M484 122 l-12 20 M491 124 l-12 20"/>
+<path d="M510 112 l16 20 M517 109 l17 22 M524 109 l18 20"/>
+<path d="M429 94 l12 15 M435 91 l13 14 M441 91 l14 15"/>
+<path d="M471 98 l-12 18 M476 99 l-12 18 M481 99 l-11 17"/>
+<path d="M499 92 l13 18 M506 90 l13 19 M512 90 l14 17"/>
+<path d="M449 230 l14 7 M452 232 l13 7 M458 233 l11 8"/>
+<path d="M383 224 l16 8 M386 226 l13 10 M392 226 l12 10"/>
+</g>
+<!-- Revision C: independently drawn bridge bunches. These lie between the larger bundles, concentrating a continuous woven value near the wall, not scattered gestures. -->
+<g id="bridged-stone-mesh" fill="none" stroke="#181818" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+<!-- very-left dense join -->
+<path d="M1 197 l13 15 M5 193 l13 14 M9 190 l14 14"/>
+<path d="M20 206 l-12 13 M24 208 l-10 15 M27 211 l-10 16"/>
+<path d="M35 189 l15 14 M39 187 l15 13 M43 184 l15 13"/>
+<path d="M52 202 l-12 15 M56 205 l-11 13 M60 207 l-10 12"/>
+<path d="M70 194 l13 14 M74 191 l13 14 M79 191 l12 12"/>
+<path d="M88 206 l-9 14 M92 206 l-10 14 M96 203 l-10 13"/>
+<path d="M105 178 l16 17 M110 174 l15 17 M116 174 l13 15"/>
+<path d="M124 211 l-9 13 M128 209 l-9 14 M132 205 l-9 13"/>
+<path d="M12 175 l14 14 M16 174 l14 14 M21 173 l13 14"/>
+<path d="M35 164 l-10 14 M38 166 l-9 14 M42 168 l-8 14"/>
+<path d="M55 172 l14 13 M60 171 l13 12 M65 171 l13 13"/>
+<path d="M81 163 l-10 14 M85 162 l-9 14 M89 165 l-9 12"/>
+<path d="M115 158 l14 13 M119 155 l14 12 M124 155 l15 14"/>
+<path d="M136 184 l-12 14 M140 187 l-11 13 M144 188 l-9 13"/>
+<!-- hillside: tight notched shoulder where dark contact grows into hatch -->
+<path d="M149 161 l13 15 M154 158 l14 13 M160 157 l13 12"/>
+<path d="M174 171 l-12 15 M177 174 l-12 14 M181 177 l-10 13"/>
+<path d="M184 180 l13 15 M189 178 l13 16 M194 179 l12 15"/>
+<path d="M205 194 l-12 14 M209 197 l-10 14 M213 200 l-9 12"/>
+<path d="M210 175 l14 15 M215 173 l13 14 M220 173 l14 13"/>
+<path d="M234 187 l-11 15 M238 190 l-11 13 M241 192 l-11 13"/>
+<path d="M241 155 l15 12 M246 155 l15 13 M251 153 l14 14"/>
+<path d="M268 170 l-10 15 M273 172 l-10 15 M278 175 l-10 14"/>
+<path d="M284 203 l14 13 M289 202 l13 14 M294 202 l13 13"/>
+<path d="M310 211 l-10 12 M313 215 l-10 10 M317 217 l-8 9"/>
+<path d="M313 169 l14 15 M318 166 l16 16 M323 167 l15 15"/>
+<path d="M337 184 l-11 15 M342 188 l-10 15 M346 191 l-11 15"/>
+<path d="M353 174 l14 15 M358 172 l14 15 M363 170 l14 15"/>
+<path d="M377 194 l-10 15 M382 195 l-10 15 M386 198 l-9 14"/>
+<path d="M393 181 l12 15 M397 179 l14 14 M402 178 l14 15"/>
+<path d="M415 202 l-12 14 M420 202 l-10 16 M424 205 l-10 15"/>
+<!-- upper cluster joins, not isolated dashes -->
+<path d="M177 127 l13 14 M182 126 l14 15 M187 126 l13 14"/>
+<path d="M196 151 l-10 13 M199 151 l-10 14 M203 154 l-10 13"/>
+<path d="M224 142 l12 14 M228 141 l13 13 M233 139 l13 15"/>
+<path d="M248 130 l-11 15 M251 133 l-10 13 M256 135 l-9 13"/>
+<path d="M283 123 l14 14 M288 124 l12 14 M293 124 l13 13"/>
+<path d="M308 138 l-9 15 M313 138 l-9 15 M317 139 l-8 13"/>
+<path d="M341 130 l13 13 M346 129 l13 14 M351 129 l13 14"/>
+<path d="M365 142 l-10 14 M370 142 l-9 14 M375 144 l-9 14"/>
+<path d="M406 142 l12 15 M411 141 l13 14 M416 141 l12 14"/>
+<path d="M432 170 l-12 15 M437 169 l-12 15 M442 170 l-11 16"/>
+<!-- western front meets the raised east shoulder -->
+<path d="M451 190 l14 14 M456 190 l13 15 M461 189 l12 15"/>
+<path d="M479 209 l-11 15 M483 211 l-10 14 M487 214 l-9 14"/>
+<path d="M492 174 l14 15 M497 174 l14 14 M502 172 l13 15"/>
+<path d="M513 197 l-11 14 M517 199 l-11 15 M520 202 l-11 14"/>
+<path d="M480 137 l12 16 M485 134 l14 16 M490 134 l14 15"/>
+<path d="M454 139 l-10 14 M458 141 l-10 14 M463 143 l-10 13"/>
+</g>
+<!-- A few gritty shallow fractures in the stone, distinct from the hatch network -->
+<g id="fissure-notations" stroke="#111" stroke-width="1.35" stroke-linecap="round" fill="none">
+<path d="M104 125 l-4 -6 -5 -1 M162 98 l-4 -9 M205 95 l4 -7 M331 91 l-4 -8 M412 110 l3 -7 M503 79 l-2 -8"/>
+<path d="M113 238 l4 -2 M183 225 l5 2 M286 232 l3 3 M378 236 l5 -2 M449 248 l3 3"/>
+</g>
+</svg>
