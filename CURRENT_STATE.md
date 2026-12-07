@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-07 (experiment 161)
+
+## Current experiment: 161 | The Quarried Sill and Western Return
+
+[**View directly editable inspected SVG**](experiments/161-the-quarried-sill-and-western-return/map.svg) · [Adversarial evaluation](experiments/161-the-quarried-sill-and-western-return/EVALUATION.md)
+
+**What changed:** Read state, governing design decision 0003 and 160 evaluation; inspected 160's actual raster and SVG, checked 041/042 complete SVG source and relevant published Dyson Logos cave originals. Drew and visually inspected four uninked hypotheses, rejected three with badly defined room centers, then explored an enlarged integrated stone-sill/actual masonry-wall composition. Built separate hand-composed northern, southern and eastern hatch fields; rendered, criticized and revised the first arrow-like engraving. A third hearth-and-black-shadow attempt was rendered and rejected as pictographic clutter. The exact retained second engraved SVG was rendered, inspected and checked against the GitHub blob SHA `49e13395622e765914f278e3b438aeaf52e7eb9c`. Neither Dyson Logos nor Christopher Alexander personally judged it.
+
+**What failed:** The enlarged western cove is now open and readable but is still a long largely empty room; carved sills do not establish a compelling human center. Masonry is more legible, but remains a straight divider between two insufficiently related spaces. Hand-chosen ink cuts still look mechanical and the eastern court is residual space. No promotion. **041 remains the strongest complete work; 042 the branching comparator.** Their complete fine engravings were read as source but **not freshly rasterized**; comparison is still limited.
+
+**Next design move:** Stop treating bigger rooms and more hatch marks as improvement. Rework the original 041 rock/masonry *joint itself* as an inhabitable shared threshold that strengthens both the western refuge and the sanctuary, including the occupied southern rooms. Evaluate the white floors first. Preserve 041 and 042 untouched; no geometry engines, hydraulic models, numerical optimization or new tests. Keep existing hourly schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-07 (experiment 160)
 
 ## Current experiment: 160 | The Hollow Behind the Descending Headland
