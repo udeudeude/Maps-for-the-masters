@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 147)
+
+## Current experiment: 147 | The Quarried Shoulder, Still Not a Room
+
+[**Direct editable SVG fragment**](experiments/147-the-quarried-shoulder-still-not-a-room/map.svg) · [Uninked spatial structure](experiments/147-the-quarried-shoulder-still-not-a-room/uninked.svg) · [Adversarial visual criticism](experiments/147-the-quarried-shoulder-still-not-a-room/EVALUATION.md)
+
+**What changed:** Read this state, design decision 0003 and evaluation 146; visually inspected the actual rendered 146 and Dyson Logos originals. Examined 041/042 original SVG vectors and 041's actual west sanctuary coordinate paths. Drew and rendered broad context and several independent ink studies. Rejected broad diagrammatic plans, 1,000-plus scratch rain and artificial dense checkerboard crosshatching. Drew a more compact rock-backed shelf, continuous northern shoulder and lower scarp, and thicker worked gate cheeks; composed selective shadows and short directional fractures. Rendered, looked at and retained the exact editable final fragment. Its original counterpart and 042 are untouched.
+
+**What failed:** The entry still passes by a bench rather than arriving at a real protected refuge. The wall now has physical thickness, but neither side becomes a persuasive center. Rock engraving is cleaner, not yet convincingly geological. The complete detailed 041 and 042 SVG sources were inspected but **not freshly rendered**, limiting whole-map visual comparison. Neither named artist personally judged the work. **No promotion; 041 remains strongest complete drawing, 042 the branching comparator.**
+
+**Next design move:** Draw two truly different whole-context, uninked spatial propositions within the actual 041 drawing: (1) an inhabitable thickness joining the sanctuary and a westward refuge; (2) remove the western masonry boundary and let the rock shoulder itself organize the sanctuary entry. Reject both if either is merely a passage plus a bench. Do not spend another cycle making prettier hatches on an uninhabitable room. Design, not engineering. Existing hourly schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 146)
 
 ## Current experiment: 146 | The Blind Headland and the Missing Refuge

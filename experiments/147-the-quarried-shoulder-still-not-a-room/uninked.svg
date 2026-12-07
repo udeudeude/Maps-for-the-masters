@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1224" height="1056" viewBox="511 224 255 220">
+<title>147 | The Quiet in the Quarried Shoulder | uninked structural comparison</title>
+<desc>Original editable western sanctuary wall fragment at the source coordinates of study 041. A sheltering rock shoulder, a quiet quarried bench, and two solid masonry cheeks; sparse, compositionally directed pen strokes rather than automated crosshatch. Exploratory diagnostic only.</desc>
+<rect x="511" y="224" width="255" height="220" fill="white"/>
+<defs>
+<clipPath id="roof-stone"><path d="M505 210 L695 210 695 290 674 295 Q661 295 652 286 Q644 279 634 284 Q623 286 610 298 Q595 310 580 307 Q567 306 563 296 Q555 284 544 281 L521 278 504 284 Z"/></clipPath>
+<clipPath id="under-stone"><path d="M500 365 Q522 359 539 362 L551 362 Q566 362 579 375 Q587 382 594 382 L611 374 Q624 378 632 391 L642 408 Q648 416 657 423 L681 429 694 465 500 465 Z"/></clipPath>
+</defs>
+<g id="primary-ink-contours">
+<path d="M511 279 Q523 273 535 278 L545 278 Q556 282 562 295 Q567 306 579 307 Q592 309 608 299 L625 288 Q634 279 646 283 L656 292 Q664 297 675 297" stroke="#201f1c" stroke-width="2.25" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M528 273 Q547 267 559 281 M565 289 Q568 300 583 300 M600 294 Q615 278 630 278 M654 286 Q667 285 680 289" stroke="#78746c" stroke-width=".62" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M511 363 Q523 361 535 363 L550 359 Q563 362 572 371 Q581 381 592 382 Q601 383 611 376 Q624 376 632 392 L643 413 Q652 423 665 428" stroke="#22211e" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M515 369 l18 2 M546 365 Q559 368 567 380 M586 387 l12 3 M614 385 q13 8 17 22 M642 416 l10 9" stroke="#79756e" stroke-width=".67" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M529 254 L541 248 550 252 556 247 M581 264 L592 269 602 265 M640 255 l9 -2 9 4" stroke="#615d56" stroke-width=".75" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M538 402 l15 -8 10 6 M574 411 l9 8 16 -6 M609 436 l13 -3 7 5" stroke="#69635a" stroke-width=".72" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="shared-masonry-thickness">
+<path d="M662.5 295.5 Q671 300 682.5 305 L682.5 339 L687 350 L677.5 352 662.5 344 Z" fill="#fff" stroke="#24221e" stroke-width="2.25" stroke-linejoin="round"/><path d="M662.5 376 L677.5 371 687 377 682.5 389 682.5 419 695.5 430 674 431 662.5 419 Z" fill="#fff" stroke="#24221e" stroke-width="2.25" stroke-linejoin="round"/><path d="M663 344 L678 352 687 350 M663 376 L678 371 687 377" stroke="#26231f" stroke-width="2.75" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M678 352 Q670 362 678 371" stroke="#8d867c" stroke-width=".8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M683 343 l11 4 M683 386 l13 -5" stroke="#676057" stroke-width=".78" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M658 315 l11 1 M658 328 l11 0 M657 403 l11 -1 M662 417 l12 -3 M682 314 l8 2 M680 409 l12 -2" stroke="#807a72" stroke-width=".68" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M674 295 L693 286 717 285 Q725 282 732 276 L766 276" stroke="#1d1c19" stroke-width="2.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M674 431 Q700 437 720 438 L766 438" stroke="#1d1c19" stroke-width="3.15" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M706 283 L707 317 M706 340 L705 370" stroke="#25231f" stroke-width="2.45" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M707 398 L707 436" stroke="#25231f" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M688 399 Q702 397 714 402 L730 408" stroke="#39352f" stroke-width="1.65" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M691 407 Q704 404 711 408 L725 416" stroke="#7e786e" stroke-width=".9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M727 285 L727 316 736 327 M729 401 L729 436" stroke="#282621" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M747 287 l13 0 M745 434 l13 0" stroke="#817b72" stroke-width=".75" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M665 307 l13 4 M668 322 l11 2 M666 338 l13 3" fill="none" stroke="#746c62" stroke-width="0.8" stroke-linecap="round"/><path d="M666 389 l12 -3 M666 404 l12 -3 M670 420 l14 1" fill="none" stroke="#746c62" stroke-width="0.8" stroke-linecap="round"/><path d="M672 312 l0 7 M677 328 l0 6" fill="none" stroke="#746c62" stroke-width="0.8" stroke-linecap="round"/><path d="M671 397 l0 5 M673 410 l0 7" fill="none" stroke="#746c62" stroke-width="0.8" stroke-linecap="round"/></g>
+<g id="walled-resting-place">
+<path d="M579 314 Q592 316 609 307 L625 296 Q637 289 648 295" stroke="#302e28" stroke-width="1.5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M585 324 Q603 322 615 313 Q632 304 645 307" stroke="#504a42" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M586 341 Q600 338 615 336 L623 335" stroke="#38342e" stroke-width="1.9" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M586 346 Q605 343 620 341" stroke="#a39c91" stroke-width=".7" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M628 334 l17 3 M631 341 l14 2 M635 347 l11 2" stroke="#686157" stroke-width="1.0" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M571 351 Q581 354 591 352" stroke="#8c857a" stroke-width=".63" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M615 359 l12 1 M621 366 l11 0" stroke="#928c82" stroke-width=".68" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M579 307 L579 314" fill="none" stroke="#61594f" stroke-width="1.05" stroke-linecap="round"/><path d="M645 293 l2 6 -2 8" fill="none" stroke="#61594f" stroke-width="1.05" stroke-linecap="round"/><path d="M587 317 l-3 7" fill="none" stroke="#61594f" stroke-width="1.05" stroke-linecap="round"/><path d="M586 339 Q603 334 615 333" fill="none" stroke="#36332f" stroke_width="1.15" stroke-linecap="round"/><path d="M594 343 Q607 341 619 337" fill="none" stroke="#726c63" stroke_width="0.62" stroke-linecap="round"/><path d="M625 329 L633 328" fill="none" stroke="#61584f" stroke_width="1.05" stroke-linecap="round"/></g>
+<g id="worn-floor-and-quoin-marks">
+<path d="M643 322 l8 -2" stroke="#706960" stroke-width=".67" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M648 327 l5 -1" stroke="#706960" stroke-width=".67" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M690 365 l11 -3" stroke="#706960" stroke-width=".67" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M736 351 l9 0" stroke="#706960" stroke-width=".67" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M724 419 l5 0" stroke="#706960" stroke-width=".67" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M711 425 l11 0" stroke="#706960" stroke-width=".67" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M558 338 l10 -1" stroke="#706960" stroke-width=".67" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>
