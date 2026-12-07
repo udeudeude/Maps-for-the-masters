@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1488" height="864" viewBox="456 250 496 288">
+<title>151 | The Unoccupied Threshold: architectural study</title>
+<desc>Source-coordinate hand-drawn architectural hypotheses at study 041's western sanctuary. Original editable paths, judged as uninked forms.</desc>
+<rect x="456" y="250" width="496" height="288" fill="white"/>
+<g id="existing-context-reference" fill="none" stroke="#49433d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".50">
+<path d="M907 277 L931 282 Q956 302 955 341 Q956 383 932 399 L907 407 L907 545"/>
+<path d="M907 545 L889 557 L631 555 M873 385 L873 301 M698 311 L698 372 M698 406 L700 450 L722 468 M740 468 L854 468 873 450 873 419"/>
+<path d="M754 267 L754 294 M827 267 L827 288 M778 297 L825 297 845 288 906 288"/>
+<path d="M618 432 L680 432 691 447 691 495 M774 468 L774 496 M856 468 L856 554"/>
+</g>
+<g id="land" fill="none" stroke="#262321" stroke-linecap="round" stroke-linejoin="round">
+<!-- Upper shoulder does not encircle the retreat. It bends in, providing an oblique roof. -->
+<path d="M462 299 C485 294 501 293 517 302 C532 309 540 323 552 326 C560 328 568 325 578 320 C590 315 598 306 609 306 L617 313" stroke-width="2.75"/>
+<!-- Resting place is behind a spur; circulation approaches its eastern blind side, not its far end. -->
+<path d="M568 368 Q583 361 596 357 L621 357" stroke-width="2.75"/>
+<path d="M568 368 Q569 381 582 387 Q595 393 607 392" stroke-width="2.1"/>
+<!-- The southern wall flares away from movement, permitting entry to widen. -->
+<path d="M462 422 Q485 423 510 414 Q527 407 541 398 Q554 389 566 394 Q579 399 590 408 Q601 419 620 425" stroke-width="2.8"/>
+<!-- The western sanctuary wall is NOT a continuous dead partition: roof and floor buttresses, single broad opening. -->
+<path d="M620 303 L620 341 M620 416 L620 432" stroke-width="4.2"/>
+<path d="M629 302 L629 332 M629 425 L629 435" stroke-width="2.4"/>
+<!-- Displaced rock buttress directly inside the sanctuary, creating a long off-axis west-facing place. -->
+<path d="M629 342 Q652 326 673 327 L691 340 Q696 349 709 351" stroke-width="2.4"/>
+<path d="M629 422 Q661 437 685 422 Q696 416 702 404" stroke-width="2.3"/>
+</g>
+<g id="worked-edges" fill="none" stroke="#3b3632" stroke-width="1.1" stroke-linecap="round">
+<path d="M556 316 Q577 307 595 299 L606 301 M557 319 Q576 313 595 305"/>
+<path d="M559 316 L557 320 M568 311 L567 316 M579 307 L577 312 M590 303 L589 308"/>
+<path d="M648 361 L677 365 M645 369 L679 373 M642 377 L679 381"/>
+<!-- Two small threshold treads, not a wall of parallel scratches. -->
+<path d="M629 387 L646 391 M629 395 L643 399"/>
+</g>
+</svg>

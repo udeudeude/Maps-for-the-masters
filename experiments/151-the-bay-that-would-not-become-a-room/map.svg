@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="1020" viewBox="480 267 261 184">
+<title>151 | The Seat Behind the Cut, first engraving</title>
+<desc>An original editable study of a carved western shelter and the actual pair of sanctuary thresholds near the coordinates of map 041. This tests two adjacent inhabitable spaces with unlike edges, not two decorative U-shaped features.</desc>
+<rect x="480" y="267" width="261" height="184" fill="#fff"/>
+<defs>
+<clipPath id="roof"><path d="M468 263 H745 V321 L700 323 685 315 668 324 644 321 629 329 Q619 331 609 320 Q600 312 589 317 L572 326 Q561 331 552 331 Q544 329 536 315 Q529 301 514 304 Q492 301 468 308 Z"/></clipPath>
+<clipPath id="scarp"><path d="M468 433 Q491 432 509 424 Q530 417 545 417 Q565 422 582 432 Q599 443 616 438 L625 431 659 446 745 447 V479 H468 Z"/></clipPath>
+<clipPath id="partition"><path d="M565 365 Q581 358 595 360 Q610 362 619 354 L631 352 630 388 619 385 Q601 377 585 380 L566 376 Z"/></clipPath>
+</defs>
+<!-- All three geology pieces have physically inhabited boundaries. -->
+<g id="rock-contour" fill="none" stroke="#1e1c1a" stroke-linecap="round" stroke-linejoin="round">
+<path d="M480 307 Q494 303 507 304 Q526 298 537 317 Q545 331 558 332 Q569 332 577 324 Q591 309 601 315 Q611 317 618 330 Q627 334 636 327 Q650 317 661 321 Q673 329 684 319" stroke-width="1.85"/>
+<path d="M480 433 Q502 429 516 422 Q532 414 547 417 Q561 421 575 429 Q594 441 607 442 Q620 443 629 439" stroke-width="1.95"/>
+<path d="M565 367 Q578 361 590 361 Q604 364 619 354" stroke-width="1.8"/>
+<path d="M565 376 Q579 378 592 375 Q606 372 620 387" stroke-width="1.7"/>
+<path d="M563 366 Q558 369 560 373 L565 376" stroke-width="1.15"/>
+<!-- 041 western wall reworked: retained northern and southern jambs, removed the enclosing middle. -->
+<path d="M620 298 L620 331 M620 389 L620 431" stroke-width="3.7"/>
+<path d="M629 297 L629 325 M629 396 L629 434" stroke-width="1.5"/>
+<path d="M620 298 L629 297 M620 431 L629 433" stroke-width="1.7"/>
+<!-- East opening is exactly at original 041's subsidiary threshold coordinate neighborhood. -->
+<path d="M698 311 L698 371 M698 407 L700 448" stroke-width="3.35"/>
+<path d="M704 311 L704 370 M704 409 L706 448" stroke-width="1.15"/>
+<!-- Short original north chapel arc and lower masonry return anchor the bay. -->
+<path d="M629 311 L666 311 679 301 697 301 M629 432 L671 432 690 450" stroke-width="2.0"/>
+</g>
+<!-- Stone seating is attached to the back boundary, and avoids the main traffic line. -->
+<g id="worked-shelf" fill="none" stroke="#3f3b35" stroke-linejoin="round" stroke-linecap="round">
+<path d="M569 325 Q583 310 596 313 L611 323" stroke-width="1"/>
+<path d="M571 328 Q586 317 597 318 L609 327" stroke-width=".7"/>
+<path d="M574 322 l-2 6 M582 317 l-1 7 M592 314 l1 6 M601 318 l2 7" stroke-width=".62"/>
+<!-- Raised asymmetrical sanctuary platform; a bay to occupy, rather than a blank vacant floor. -->
+<path d="M644 349 Q655 341 668 342 L682 351 680 366 665 374 645 368 Z" stroke-width=".95"/>
+<path d="M648 350 L648 365 664 370 M651 345 L666 347" stroke-width=".55"/>
+<path d="M638 389 l11 2 M638 396 l13 3 M639 403 l13 3" stroke-width=".9"/>
+<!-- Steps of the eastern threshold run across the travel direction, not a decorative comb. -->
+<path d="M687 376 l11 1 M685 384 l13 1 M686 392 l12 1 M687 400 l11 1" stroke-width=".8"/>
+</g>
+<!-- Ink concentrates on the concavities, not at one routine distance from every contour. -->
+<g id="deep-shadow" fill="#22201d">
+<path d="M530 309 Q540 326 551 334 Q563 336 574 325 Q566 342 550 339 Q539 335 530 309 Z"/>
+<path d="M578 323 Q589 307 601 315 Q614 319 618 330 Q610 321 599 318 Q589 315 578 323 Z"/>
+<path d="M575 430 Q592 443 608 442 L626 439 Q611 449 599 447 Q585 444 575 430 Z"/>
+<path d="M594 360 Q611 367 621 357 L629 352 629 359 Q614 373 594 360 Z"/>
+</g>
+<g id="upper-hatching" clip-path="url(#roof)" fill="none" stroke="#282521" stroke-linecap="round">
+<path stroke-width=".68" d="M486 305 l4 -8 M491 303 l5 -8 M497 302 l5 -7 M505 302 l4 -7 M512 304 l5 -8 M519 304 l6 -10 M524 308 l5 -8 M530 313 l6 -10 M536 320 l5 -9 M542 325 l5 -9 M548 329 l5 -7 M555 330 l3 -9 M561 329 l5 -9 M567 325 l5 -9 M576 320 l4 -9 M583 314 l4 -8"/>
+<path stroke-width=".45" d="M485 299 l-6 -2 M493 296 l-7 -4 M500 298 l-8 -4 M510 298 l-6 -4 M517 300 l-7 -5 M524 303 l-5 -3 M533 309 l-7 -4 M539 315 l-8 -4 M546 321 l-7 -5 M554 324 l-7 -5 M563 321 l-7 -4 M571 318 l-5 -3"/>
+<path stroke-width=".57" d="M542 300 l5 -6 M549 301 l6 -9 M556 302 l4 -10 M563 301 l4 -7 M570 302 l6 -9 M581 301 l5 -9 M588 305 l5 -11 M594 307 l5 -8 M600 309 l4 -7 M605 311 l6 -8 M612 316 l5 -9 M620 321 l5 -9 M628 325 l5 -9 M636 323 l5 -7 M645 317 l6 -8 M652 315 l6 -8 M660 317 l4 -8 M670 320 l4 -8 M678 318 l5 -7"/>
+<path stroke-width=".45" d="M550 291 l-6 -4 M559 288 l-7 -3 M569 290 l-6 -4 M575 292 l-6 -3 M583 290 l-8 -4 M592 295 l-6 -3 M598 297 l-6 -4 M608 300 l-5 -3 M617 305 l-8 -3 M624 308 l-7 -4 M635 310 l-6 -3 M647 307 l-7 -4 M657 306 l-6 -3 M666 307 l-8 -4"/>
+<path stroke="#6d675c" stroke-width=".46" d="M481 283 l10 -4 7 4 M517 287 l8 -6 10 3 M560 280 l10 -5 7 4 M598 282 l8 -6 12 4 M638 284 l11 -4 13 5"/>
+</g>
+<g id="lower-hatching" clip-path="url(#scarp)" fill="none" stroke="#2c2926" stroke-linecap="round">
+<path stroke-width=".66" d="M485 430 l4 7 M491 428 l5 8 M498 427 l5 8 M505 425 l4 7 M512 422 l6 8 M520 420 l5 8 M527 418 l5 8 M535 416 l5 8 M543 417 l4 7 M552 421 l4 8 M560 423 l5 9 M568 428 l5 9 M576 432 l5 8 M584 435 l5 10 M593 439 l5 9 M603 440 l4 8 M614 439 l4 7 M622 440 l6 8"/>
+<path stroke-width=".43" d="M488 437 l-7 4 M498 432 l-7 4 M507 431 l-6 4 M516 426 l-6 5 M526 425 l-7 5 M535 424 l-7 4 M544 425 l-6 4 M552 429 l-7 5 M560 430 l-7 5 M568 435 l-6 5 M577 441 l-7 5 M589 444 l-6 6 M602 449 l-6 4 M619 449 l-7 6"/>
+<path stroke="#655f57" stroke-width=".47" d="M482 450 l9 -4 8 3 M514 448 l9 -4 13 4 M546 449 l9 -3 8 6 M587 458 l13 -5 9 3 M620 456 l12 -6"/>
+</g>
+<g id="screen-hatching" clip-path="url(#partition)" fill="none" stroke="#292621" stroke-linecap="round">
+<path stroke-width=".55" d="M565 369 l5 -5 M571 369 l5 -6 M577 368 l5 -6 M584 367 l4 -6 M591 368 l5 -6 M598 368 l5 -7 M605 366 l5 -7 M612 363 l5 -7 M620 360 l5 -5 M625 356 l5 -5"/>
+<path stroke-width=".5" d="M573 375 l5 -5 M583 376 l4 -5 M593 373 l4 -5 M602 376 l5 -6 M612 380 l5 -6 M621 380 l5 -8"/>
+<path stroke-width=".4" d="M568 374 l-4 -2 M581 373 l-5 -2 M595 373 l-5 -3 M607 370 l-5 -3 M618 369 l-6 -3"/>
+</g>
+<!-- Minor chips and floor signs kept sparse to preserve the white, inhabitable spaces. -->
+<g id="quiet-signs" fill="none" stroke="#847f73" stroke-linecap="round" stroke-width=".5">
+<path d="M507 363 l5 -2 M520 384 l4 -3 M539 373 l5 -1 M547 401 l4 2 M634 418 l6 1 M655 423 l5 -3 M676 415 l5 -2 M712 425 l4 -4"/>
+<path d="M662 389 q4 -4 8 0 q3 4 -1 6 q-6 2 -9 -1"/>
+</g>
+</svg>

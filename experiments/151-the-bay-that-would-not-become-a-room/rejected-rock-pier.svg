@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1488" height="864" viewBox="456 250 496 288">
+<title>151 | The Unoccupied Threshold: architectural study</title>
+<desc>Source-coordinate hand-drawn architectural hypotheses at study 041's western sanctuary. Original editable paths, judged as uninked forms.</desc>
+<rect x="456" y="250" width="496" height="288" fill="white"/>
+<g id="existing-context-reference" fill="none" stroke="#49433d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity=".50">
+<path d="M907 277 L931 282 Q956 302 955 341 Q956 383 932 399 L907 407 L907 545"/>
+<path d="M907 545 L889 557 L631 555 M873 385 L873 301 M698 311 L698 372 M698 406 L700 450 L722 468 M740 468 L854 468 873 450 873 419"/>
+<path d="M754 267 L754 294 M827 267 L827 288 M778 297 L825 297 845 288 906 288"/>
+<path d="M618 432 L680 432 691 447 691 495 M774 468 L774 496 M856 468 L856 554"/>
+</g>
+<g id="land" fill="none" stroke="#262321" stroke-linecap="round" stroke-linejoin="round">
+<!-- Radical alternative: an open broad south court with asymmetrical rock island to redirect circulation. -->
+<path d="M462 295 Q507 291 529 311 Q546 335 568 333 Q589 330 610 309 L619 308" stroke-width="2.8"/>
+<path d="M462 432 C508 425 530 405 549 400 Q563 399 581 411 Q604 424 620 432" stroke-width="2.8"/>
+<!-- A quarried terrace hollowing INTO the north western rock, not an added cove wall. -->
+<path d="M531 310 Q534 295 550 287 Q571 280 585 292 Q593 300 595 309" stroke-width="2.3"/>
+<path d="M550 304 Q571 293 589 306 M553 312 Q571 300 589 311" stroke-width="1.2"/>
+<!-- Existing wall replaced by a rock-grown pier, crossing the room threshold asymmetrically. -->
+<path d="M619 308 Q631 328 639 349 Q646 366 651 375 Q659 384 676 387" stroke-width="3.0"/>
+<path d="M619 431 Q642 415 661 410 Q682 407 704 393" stroke-width="2.6"/>
+<path d="M617 431 L618 455 M618 481 L618 497" stroke-width="4"/>
+<!-- Interior east bank: a large terrace with an incidental pool, not a room made from stubs. -->
+<path d="M687 357 C704 351 729 355 739 373 C750 389 742 407 728 414" stroke-width="1.7"/>
+</g>
+<g id="worked-edges" fill="none" stroke="#3b3632" stroke-width="1.1" stroke-linecap="round"><path d="M622 396 L640 393 M623 404 L645 400 M624 412 L646 409"/></g>
+</svg>

@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-07 (experiment 151)
+
+## Current experiment: 151 | The Bay That Would Not Become a Room
+
+[**Editable diagnostic SVG**](experiments/151-the-bay-that-would-not-become-a-room/map.svg) · [Critical evaluation and rejected drawings](experiments/151-the-bay-that-would-not-become-a-room/EVALUATION.md)
+
+**What changed:** Read state, decision 0003, and evaluation 150; inspected the actual 150 render and inspected the original 041/042 source geometry. Located 041's genuine western walls near x620 and x698, not the invented x675 position of several previous studies. Compared published Dyson Logos cave maps. Drawn and inspected two source-scale uninked alternatives, one original inked candidate, and two skeptical revisions including a radical partition-free terrace. Each was rendered and actually looked at. All are original editable vector studies.
+
+**What failed:** The masonry version was a U, the geological version was a pod. The retained inked study isolated a pentagonal dais and an unrealistic leaf-like rock screen. Joining that dais to a wall made a sprawling unwanted arch; removing the screen reduced the resting place to decorative rainbow steps. No improvement over 041, and no promotion. Neither artist personally judged the work. 041 and 042 complete engravings have again not been newly rendered: this limits whole-map comparison and now merits explicit correction.
+
+**Next design move:** The cove cannot be judged in isolation. Render the *complete original engravings* of 041 and 042 first. Draw in the full 041 sanctuary, engaging the actual x620 and x698 nested thresholds and its large eastern floor, not another 200-unit crop. Let a genuinely inhabited sanctuary center reshape how the western resting place is approached; reject it uninked if still merely a feature beside a route. No engineering, geometry engines, hydraulic simulations, numerical optimization or new tests. Leave the existing hourly schedule and expiration alone.
+
+---
+
+# Current state
+
 Updated: 2026-12-07 (experiment 150)
 
 ## Current experiment: 150 | The Turn Under the Living Stone
