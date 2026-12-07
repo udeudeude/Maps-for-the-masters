@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="936" viewBox="370 150 615 400">
+<title>146 | The Waiting Place Cut Into the Upper Scarp</title>
+<desc>Original editable underground sanctuary drawing. Two separated approaches; a westward bend hidden under the north rock shoulder; a quarried resting ledge; one main court defined by an inhabited north and south gallery, with a shallow east apse. Deliberate hatch fields follow the geology.</desc>
+<defs><clipPath id="north-solid"><path d="M370 230 L389 222 Q406 212 419 214 L440 205 454 207 470 198 Q489 194 503 204 L518 218 518 203 Q524 188 540 184 Q557 182 566 198 L571 219 Q569 231 575 237 L590 252 598 270 604 303 L620 150 370 150 Z"/></clipPath></defs>
+<rect x="370" y="150" width="615" height="400" fill="#fff"/>
+<g id="north-scarp" fill="none" stroke="#211f1d" stroke-width="2.65" stroke-linejoin="round" stroke-linecap="round">
+<path d="M370 230 L389 222 Q406 212 419 214 L440 205 454 207 470 198 Q489 194 503 204 L518 218 518 203 Q524 188 540 184 Q557 182 566 198 L571 219 Q569 231 575 237 L590 252 598 270 604 303"/>
+<path d="M370 215 Q390 206 404 199 M439 194 Q461 188 481 190 M507 199 Q522 207 536 221" stroke="#6d685f" stroke-width=".65"/>
+</g>
+<g id="middle-rock" fill="none" stroke="#211f1d" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round">
+<path d="M370 350 Q385 352 404 354 L430 358 451 356 Q470 363 484 366 L504 374 Q519 368 530 350 Q536 332 547 325 Q561 312 575 314 L588 318 Q596 328 598 341 L607 355 Q621 366 633 381"/>
+<path d="M370 436 Q385 435 405 440 L426 437 Q449 441 461 436 L479 442 503 439 Q525 447 542 442 L561 447 583 447 Q601 451 612 454 L628 458"/>
+<path d="M536 336 Q550 322 561 321 M578 322 Q592 324 594 341 M501 363 L517 358" stroke="#625e57" stroke-width=".75"/>
+</g>
+<g id="lower-rock" fill="none" stroke="#211f1d" stroke-width="2.65" stroke-linejoin="round" stroke-linecap="round">
+<path d="M370 499 Q396 495 411 499 L432 493 450 497 Q468 489 490 496 L508 494 529 500 547 496 570 497 589 493 610 499 624 499"/>
+<path d="M395 505 l23 -1 M469 506 l30 -3 M543 507 l24 1" stroke="#79746d" stroke-width=".6"/>
+</g>
+<g id="shared-western-wall-and-north-gallery" fill="none" stroke="#171716" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="square">
+<!-- sanctuary perimeter grows out of rock at two different elevations -->
+<path d="M614 313 L636 312 643 303 643 279 657 268 702 268 717 260 827 260 840 273 896 273 904 283 904 339"/>
+<path d="M643 313 L643 351 M643 407 L643 469 655 481 903 481 912 469 912 426"/>
+<path d="M904 339 L927 346 Q943 363 944 385 Q946 412 930 425 L912 432"/>
+<path d="M653 314 L689 314 M713 314 L777 314 M799 314 L838 314" stroke-width="2.5"/>
+<path d="M654 434 L696 434 M720 434 L805 434 M831 434 L898 434" stroke-width="2.55"/>
+<path d="M700 268 L700 297 M700 322 L700 338 M827 261 L827 297 M827 325 L827 343" stroke-width="2.7"/>
+<path d="M702 434 L702 458 M702 479 L702 481 M819 434 L819 459 M819 475 L819 481" stroke-width="2.7"/>
+</g>
+<g id="low-west-wall-and-entry-turn" fill="none" stroke="#252320" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round">
+<!-- narrow entrance from lower passage: angled cheek then a true room -->
+<path d="M628 459 L641 463 M629 393 L643 405"/>
+<path d="M617 356 L632 365 M616 312 L630 313"/>
+<path d="M643 351 L659 366 668 366 M643 406 L659 390 668 390"/>
+<path d="M650 349 L662 354 M650 408 L662 402" stroke-width="1.35"/>
+</g>
+<g id="room-within-room-screen" fill="none" stroke="#23211e" stroke-linejoin="round" stroke-linecap="round">
+<!-- engaged north/south bays form a large central breathing court rather than a central object -->
+<path d="M690 345 L703 351 718 349 M804 350 L820 348 835 342" stroke-width="2.0"/>
+<path d="M690 414 L705 407 718 412 M803 412 L817 408 834 415" stroke-width="2.0"/>
+<path d="M857 331 L857 351 M857 414 L857 440" stroke-width="2.9"/>
+<path d="M879 343 L879 357 M879 405 L879 418" stroke-width="2.3"/>
+</g>
+<g id="north-listening-ledge" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<!-- The waiting place is chiselled into the roof: a protected white recess, not a chamber appended to the path. -->
+<path d="M526 204 Q539 193 554 201 L560 209 558 215 Q541 210 526 216 Z" stroke="#27241f" stroke-width="1.85"/>
+<path d="M530 205 Q540 200 550 205 M531 211 l19 -1 M553 207 l3 4" stroke="#746e66" stroke-width=".82"/>
+<path d="M524 225 Q528 233 525 239 M563 224 Q560 230 562 235" stroke="#888177" stroke-width=".72"/>
+<path d="M526 253 l7 -4 M545 251 l8 3" stroke="#938d84" stroke-width=".7"/>
+</g>
+<g id="choir-stone" fill="none" stroke="#34312d" stroke-linejoin="round" stroke-linecap="round">
+<path d="M881 367 Q899 361 916 375 Q924 384 917 397 L902 408 885 402" stroke-width="1.65"/>
+<path d="M896 373 L909 378 914 389 M885 395 L900 400" stroke-width=".8" stroke="#716d66"/>
+<path d="M742 351 L765 352 M739 416 L767 417" stroke="#9b968e" stroke-width=".65"/>
+<!-- solid stone returns at east side let the central place gather rather than splitting it -->
+<path d="M860 353 Q871 361 868 373 M860 403 Q871 397 868 389" stroke-width="1.55"/>
+</g>
+<g id="human-scale-marks" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M674 323 l9 -3 6 7 -6 7 -9 -2 Z M816 324 l9 -3 8 5 -3 7 -8 2 -6 -6 Z M678 426 l10 -4 7 5 -1 7 -9 3 -6 -6 Z" stroke="#777169" stroke-width=".82"/>
+<path d="M748 279 l12 0 M777 281 l11 -1 M731 468 l16 -1 M771 469 l13 1 M889 295 l9 -2" stroke="#918d85" stroke-width=".7"/>
+<path d="M874 379 l6 1 M875 393 l6 -2" stroke="#a39e95" stroke-width=".7"/>
+</g>
+<!-- Only the rock is engraved. Hatch directions are locally chosen, interrupted and unequal. -->
+<g id="north-roof-engraving" clip-path="url(#north-solid)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M394 211 l-8 -22 M401 212 l-5 -15 M407 213 l-2 -16 M415 212 l6 -24 M424 210 l9 -19 M433 207 l6 -17 M441 207 l5 -25 M451 205 l8 -23 M460 204 l6 -18 M474 197 l-2 -16 M481 197 l7 -15 M493 198 l13 -20" stroke="#24221f" stroke-width="1.6"/>
+<path d="M399 202 l-4 -12 M404 201 l-2 -8 M421 200 l4 -11 M437 197 l8 -23 M443 198 l6 -12 M456 193 l6 -15 M476 191 l8 -13 M484 193 l10 -18 M494 195 l13 -12 M510 208 l14 -13 M515 211 l17 -9 M532 230 l19 -17 M544 240 l19 -13" stroke="#272420" stroke-width="1.05"/>
+<path d="M482 185 l10 -21 M490 188 l15 -23 M499 191 l11 -13 M508 199 l19 -20 M519 211 l14 -13 M526 216 l16 -9 M538 229 l24 -18 M545 238 l16 -10 M561 257 l18 -12 M568 264 l15 -11 M577 269 l17 -10 M583 282 l17 -7" stroke="#34312b" stroke-width="1.7"/>
+<path d="M495 179 l13 3 M507 184 l12 5 M521 195 l12 8 M530 207 l11 9 M545 220 l12 5 M556 231 l12 8 M569 246 l9 3" stroke="#656056" stroke-width=".72"/>
+<path d="M519 185 l7 -7 M538 207 l9 -6 M561 238 l11 -6 M584 267 l10 -3 M589 277 l7 0" stroke="#211f1d" stroke-width=".85"/>
+</g>
+<g id="western-middle-bank-hatching" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M395 351 l-9 20 M403 353 l-9 17 M410 355 l-8 22 M420 357 l-11 19 M429 358 l-7 20 M441 358 l-10 21 M455 361 l-11 21 M465 361 l-11 25 M476 365 l-12 22 M488 368 l-9 20" stroke="#252320" stroke-width="1.25"/>
+<path d="M398 367 l-11 24 M405 375 l-8 16 M423 375 l-11 22 M438 377 l-12 26 M451 380 l-10 20 M466 385 l-13 24 M480 391 l-12 23 M492 380 l-16 26" stroke="#35312c" stroke-width="1.5"/>
+<path d="M510 374 l-12 26 M520 367 l-13 25 M528 352 l-11 23 M538 334 l-12 24 M549 325 l-6 16 M562 316 l-3 14 M575 315 l0 17 M590 325 l5 18 M604 356 l5 19" stroke="#211f1d" stroke-width="1.8"/>
+<path d="M517 395 l-8 15 M525 389 l-10 14 M535 385 l-8 16 M544 368 l-8 21 M550 358 l-6 19 M558 346 l-8 20 M564 339 l-5 13 M576 333 l-5 10" stroke="#5b554d" stroke-width=".85"/>
+<path d="M401 389 l-8 17 M409 397 l-9 17 M434 405 l-5 15 M446 405 l-6 16 M462 415 l-8 14 M477 417 l-11 13 M495 416 l-12 15 M525 415 l-10 17 M551 403 l-12 21 M558 422 l-11 13 M582 405 l-7 23 M592 419 l-6 14" stroke="#292723" stroke-width="1.12"/>
+<path d="M409 407 l16 7 M418 397 l13 8 M443 390 l10 6 M485 405 l9 3 M504 405 l12 -6 M532 411 l12 -6 M559 387 l13 3 M586 380 l11 6 M599 408 l10 -9" stroke="#6c665e" stroke-width=".76"/>
+</g>
+<g id="south-bank-shadow" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M393 499 l-7 15 M399 497 l-5 9 M408 498 l-10 21 M418 495 l-8 12 M431 495 l-9 20 M444 497 l-7 17 M451 495 l-6 10 M471 495 l-8 18 M480 496 l-11 17 M490 497 l-8 15 M502 494 l-6 12" stroke="#262420" stroke-width="1.25"/>
+<path d="M520 501 l-12 15 M532 501 l-10 17 M545 496 l-11 20 M554 497 l-10 17 M567 496 l-12 18 M580 495 l-12 22 M593 494 l-12 16 M603 499 l-9 18 M614 499 l-9 17" stroke="#2c2925" stroke-width="1.45"/>
+<path d="M417 511 l7 5 M456 515 l10 4 M502 510 l7 -5 M541 517 l8 5 M579 512 l10 4" stroke="#8b857d" stroke-width=".68"/>
+</g>
+</svg>

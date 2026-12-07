@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 146)
+
+## Current experiment: 146 | The Blind Headland and the Missing Refuge
+
+[**Direct view: focused original editable SVG**](experiments/146-the-blind-headland-and-the-missing-refuge/map.svg) · [Whole context](experiments/146-the-blind-headland-and-the-missing-refuge/whole-context.svg) · [Rejected southern cove](experiments/146-the-blind-headland-and-the-missing-refuge/rejected-south-bowl.svg) · [Rejected upper pod](experiments/146-the-blind-headland-and-the-missing-refuge/rejected-upper-pod.svg) · [Adversarial evaluation](experiments/146-the-blind-headland-and-the-missing-refuge/EVALUATION.md)
+
+**What changed:** Read current state, decision 0003, and evaluation 145; rendered and inspected actual 145, consulted the complete original 041/042 SVG sources and Dyson Logos original maps. Drew and visually inspected three independent positive-floor pairs, a full western wall/gallery redesign, a deep southern cut, an opposite blind headland, and an upper scarp pod. Rejected the pairs as attached white shapes, the southern cove as a smile, and the upper cut as another pod. Retained the blind-headland experiment only as a diagnostic, redrew its floating ledge as an edge-borne stone shelf, composed shorter localized hatch fields and rendered and inspected the final close-up. The whole-context source and rejected alternatives are preserved. The 041/042 original artworks are untouched.
+
+**What failed:** The headland screens a view but does not create a genuinely sheltered, inhabitable pause. The ink is more concentrated but still too regular, the chapel remains a schematic vacant hall, and the masonry threshold is a graphic gate, not a place. It is a local mark-making study, not a whole-map improvement. 041 remains strongest complete artwork; 042 remains branching comparator. The full original 041/042 SVG texts were studied but not freshly rendered as complete fine engravings. Neither named artist actually judged it. **No promotion.**
+
+**Next design move:** Abandon detached coves, floor blobs and blind noses. Work within 041's *real detailed* composition on a single substantial shared wall that gives the sanctuary a usable inner edge and gives the western approach an actual protected pause. Judge the coupled spaces in uninked drawing before engraving. If the plan lacks living structure, stop rather than decorate it. This is design, not engineering. Keep the existing hourly schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 145)
 
 ## Current experiment: 145 | The Stone That Swallowed the Room
