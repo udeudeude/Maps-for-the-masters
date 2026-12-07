@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1665" height="1185" viewBox="385 160 555 395">
+<title>144 | The Wall That Can Be Entered</title>
+<rect x="385" y="160" width="555" height="395" fill="white"/>
+<g id="stone-shores" fill="none" stroke="#211f1d" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+<!-- The upper continuous hill; the rock curls inward at the resting ledge -->
+<path d="M385 194 Q405 179 421 176 Q435 171 445 165 L458 166 Q478 154 491 165 L503 170 516 188 Q531 196 538 211 C548 228 557 250 571 264 L576 277 Q574 294 584 310 Q592 311 601 296 Q609 285 621 284 L625 296 L651 296 Q655 284 666 280"/>
+<!-- Low eastern-facing knuckle, continuous with the lower geological bank -->
+<path d="M385 360 C411 370 434 390 458 395 Q483 391 504 369 Q518 351 537 344 L548 345 Q566 350 571 363 Q577 387 596 399 Q622 413 648 409 L671 404"/>
+<!-- two western approaches, still possible choices for an explorer -->
+<path d="M385 440 L408 436 431 439 457 435 480 439 503 436 529 440 553 440 Q576 452 599 445 L618 432"/>
+<path d="M385 517 L414 513 439 515 460 512 487 518 513 513 537 515 560 512 579 516 598 514"/>
+</g>
+<!-- upper natural return protects rest out of traffic -->
+<path d="M584 310 Q591 325 592 342 L591 354" fill="none" stroke="#26231f" stroke-width="2.45" stroke-linecap="round"/>
+<!-- rock-hewn resting step, along the face, not a free-floating bench -->
+<g fill="none" stroke="#6e685e" stroke-linecap="round"><path d="M624 301 L653 301 M628 305 L647 305" stroke-width=".9"/><path d="M624 297 L625 303 M653 296 L652 304" stroke-width="1.05"/></g>
+<g id="a-shared-thick-wall" fill="none" stroke="#1c1a18" stroke-linecap="square" stroke-linejoin="miter">
+<!-- TWO masonry faces; a void broadens toward the chapel -->
+<path d="M672 280 L679 282 L679 301 M679 340 L679 370 M679 398 L679 406 L671 406" stroke-width="3.4"/>
+<path d="M716 282 L711 296 M711 347 L711 373 M711 399 L711 444" stroke-width="3.3"/>
+<!-- Splayed upper and lower embrasure flanks create a place within the thickness -->
+<path d="M679 301 L686 294 L696 297 L711 311" stroke-width="2.8"/>
+<path d="M679 340 L689 351 L698 352 L711 347" stroke-width="2.8"/>
+<!-- the rock-backed alcove has a partial enclosure; the turn remains explicit -->
+<path d="M591 354 L622 354 M647 354 L679 354" stroke-width="2.85"/>
+<!-- west/main passage and chapel are linked independently below -->
+<path d="M679 370 L679 398 M711 373 L711 399" stroke-width="1.5"/>
+</g>
+<g fill="none" stroke="#8b8478" stroke-width=".7"><path d="M683 306 L683 335 M706 313 L706 344 M688 350 l4 -4 M684 299 l6 4"/></g>
+<g id="sanctuary-outer-walls" stroke="#191816" fill="none" stroke-width="3.2" stroke-linejoin="miter" stroke-linecap="square">
+<!-- A chapel with two interrelated places rather than one blank polygon -->
+<path d="M716 282 L734 256 L832 256 L843 267 L902 267 L909 279 L909 301"/>
+<path d="M909 301 Q933 308 942 329 Q953 353 938 374 Q928 390 909 393 L909 437 L893 455 L748 455 L731 444 L716 444"/>
+<!-- the higher sanctuary has a framed processional center -->
+<path d="M757 267 L757 297 M757 320 L757 340" stroke-width="2.25"/>
+<path d="M833 267 L833 293 M833 316 L833 328" stroke-width="2.2"/>
+<path d="M746 396 L769 396 778 406 816 406" stroke-width="2.65"/>
+<!-- two thick cheeks hold the apse, leaving a carefully placed opening -->
+<path d="M866 318 L877 327 L877 398 L856 412" stroke-width="3"/>
+<path d="M748 455 L748 476 M817 455 L817 476" stroke-width="2.3"/>
+</g>
+<g id="chapel-floor-details" fill="none" stroke="#736f68" stroke-width=".85" stroke-linecap="round">
+<path d="M915 318 Q937 336 927 359 Q923 371 914 377"/>
+<path d="M879 340 L896 340 M879 345 L896 345 M879 351 L896 351"/>
+<path d="M758 304 L770 304 M820 303 L834 303 M778 429 l13 0 M832 426 l17 0 M851 278 l12 0"/>
+</g>
+</svg>

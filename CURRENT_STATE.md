@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 144)
+
+## Current experiment: 144 | The Wall That Can Be Entered
+
+[**Direct editable SVG study**](experiments/144-the-wall-that-can-be-entered/map.svg) · [Uninked candidate](experiments/144-the-wall-that-can-be-entered/uninked.svg) · [Straight embrasure, rejected](experiments/144-the-wall-that-can-be-entered/rejected-straight-embrasure.svg) · [Oblique dogleg, rejected](experiments/144-the-wall-that-can-be-entered/rejected-dogleg.svg) · [Adversarial evaluation](experiments/144-the-wall-that-can-be-entered/EVALUATION.md)
+
+**What changed:** Read this state, design decision 0003 and the latest evaluation 143. Visually inspected the rendered exact 143 and 142 studies, read the original detailed 041/042 vector sources, and examined published original Dyson Logos cave drawings. Redrew both western rock shoulders, an off-route resting ledge, the thick shared wall, and the adjacent chapel as one editable source-scale fragment. Drew, rendered and criticized two opposing alternatives: a wide straight embrasure that degenerated into a skinny passage, and a dogleg that became confused wall fragments. Retained a third architecture with a small standing window-place joining the retreat visually to a chapel-side oratory; engraved the stone selectively. Rendered and inspected it. Then drew and inspected a denser hatching and doubled masonry version, rejected it for scratchy congestion and rail-like walls, and retained the leaner earlier engraving. The published SVG matches the inspected source exactly. The 041 and 042 originals remain untouched.
+
+**What failed:** An inhabitable wall thickness proved insufficient by itself. The standing aperture is pinched, the oratory is a rectangular upper strip, the western retreat remains boxlike, and the central sanctuary floor is still too vacant. The rock needs better integrated geological ink, not more mechanically placed strokes. The full detailed engraved 041/042 sources were studied as vectors, **not freshly rendered completely**, so do not claim a whole-map victory. **144 is not promoted. 041 remains strongest complete map; 042 is the branching comparator.** Neither Dyson Logos nor Christopher Alexander personally judged the work.
+
+**Next design move:** Stop multiplying minor western rooms and passages. Return to 041's *complete inhabited sanctuary center* and test two fundamentally different whole-map positive-space sequences in uninked drawing. Let the larger chapel and western rock reshape one another; reject weak silhouettes before engraving. Do not replace artistic judgment with geometry engineering or code. Existing hourly schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 143)
 
 ## Current experiment: 143 | The Resting Room With a Borrowed View
