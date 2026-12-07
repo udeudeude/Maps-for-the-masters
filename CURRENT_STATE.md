@@ -6,6 +6,24 @@
 
 # Current state
 
+Updated: 2026-12-07 (experiment 164)
+
+## Current experiment: 164 | The Three Places Along a Bent Gate
+
+[**View actual editable SVG**](experiments/164-the-three-places-along-a-bent-gate/map.svg) · [Critique-first evaluation](experiments/164-the-three-places-along-a-bent-gate/EVALUATION.md)
+
+**Criticism before drawing:** Reopened the exact prior retained drawing images and SVG sources of 161, 162 and 163, read all three evaluations and governing decision, and examined original published Dyson Logos cave maps and full source files of 041/042. Each was criticized separately through Logos (fence hatching, insufficient geological weight, lost mystery) and Alexander (axial empty transit, thin thresholds, non-inhabitable centers). The shared highest-consequence failure was the unchanged long corridor with spring/rest symbols hung upon it. 041/042 full fine engravings were read as sources but not freshly rasterized, limiting detailed comparison.
+
+**What changed:** Stated the architectural hypothesis *before* drawing: side-entered northern spring terrace plus a genuinely excavated southern rest, joined through a descending rock-to-masonry gateway. Drew, rendered and visually inspected A (rejected floating balloon terrace and giant ink teeth), B (recomposed upper chamber and excavated lower rest), C (replaced geological engraving in all three fields), D (connected the descending rock shoulder to the actual western sanctuary wall and narrowed the gate), then removed a false black curl and inspected the exact raster-equivalent source committed as `map.svg` (Git blob `120af3bcb04957cc07a985ebfc07863e4bbefb87`). This is a deliberate change to floor geometry, not simply another ledge. Neither artist personally judged it.
+
+**What failed:** The northern chamber has a clover-like silhouette and the white central western transit floor is still too large, straight and inactive. The lower cove's inked rim still risks reading as a symbol. Hatching is shorter and better contained in rock but still too evenly spaced and sparse to approach the interlocking weight of Logos's originals. The eastern built enclosure remains underdeveloped. **No promotion. Preserve 041 as strongest whole map and 042 as more exploratory branching comparator, both untouched.**
+
+**Next design move:** First review the actual drawings and evaluations of 162, 163 and 164 with separate Logos/Alexander critiques. Then redraw the overlarge western transit zone and its connections to the two off-route floors, favoring a true branching contraction that makes each space strengthen the others. Do not repeat the little spring/bench emblem. No engineering, geometry engines, optimization, hydraulic models or test suites; existing task schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-07 (experiment 163)
 
 ## Current experiment: 163 | The Spring Before the Gate
