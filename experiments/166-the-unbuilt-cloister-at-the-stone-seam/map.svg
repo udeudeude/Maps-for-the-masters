@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1575" height="1113" viewBox="250 155 630 445">
+<title>166 C | The Unbuilt Cloister at the Stone Seam</title>
+<desc>Close original editable study of a cove and sanctuary wall drawn as a shared inhabitable threshold with two entrances, an off-axis sleeping ledge, and a crooked gallery.</desc>
+<rect width="880" height="660" fill="#fff"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- overhead rock moves into a deep, quiet carved recess, with a projecting protective shoulder -->
+<path d="M18 232 L43 230 64 229 84 224 105 228 128 222 149 224 170 220 Q191 225 213 222 L234 215 Q252 203 270 198 L291 189 308 193 328 188 Q346 195 360 206 L383 214 397 228 Q416 233 429 242 L446 248 Q459 254 472 265 L480 268 Q490 258 502 254 L519 252 533 263 Q543 276 537 292 L531 304 Q544 315 558 320 Q573 326 585 318 L605 304 Q622 304 640 312" stroke="#22211e" stroke-width="2.9"/>
+<!-- central stone landform touches the wall, defines upper and lower routes, and is not an island -->
+<path d="M18 348 L44 346 65 348 88 343 111 347 139 343 L161 345 Q185 340 205 344 L225 351 243 359 Q262 359 274 368 L287 379 301 393 Q314 405 329 411 L344 414 Q359 407 365 395 L375 384 Q386 372 400 373 L415 379 Q427 393 432 406 L442 415 Q451 426 470 425 L488 420 Q509 419 523 414 L542 409 Q560 406 573 407 L587 405 Q610 404 627 419 L646 429" stroke="#22211e" stroke-width="2.9"/>
+<!-- lower face of solid rock, folded back around a sheltered niche on the lower way -->
+<path d="M646 456 L627 458 Q616 465 607 469 L592 465 Q575 452 558 451 L544 453 Q527 468 511 474 L496 472 484 460 Q477 447 464 447 L450 457 432 469 Q418 481 400 480 L376 475 Q358 470 340 475 L323 478 Q301 473 284 476 L262 472 Q243 480 220 477 L195 480 Q175 475 150 479 L124 478 101 482 76 478 56 479 18 478" stroke="#22211e" stroke-width="2.9"/>
+<!-- lower natural rock turns upward at the edge of the southern entry -->
+<path d="M18 569 L46 563 71 568 95 561 120 565 146 560 170 565 197 559 223 558 246 561 Q275 556 293 562 L314 558 Q331 560 349 553 L371 552 Q397 548 411 534 L426 521 Q437 516 450 517 L466 527 Q475 534 488 542 L505 551 Q520 563 538 568 L558 564 Q580 557 597 555 L617 562 646 560" stroke="#22211e" stroke-width="2.8"/>
+<!-- outer masonry turns at shoulders, wall faces two real thresholds -->
+<g stroke="#181816" stroke-width="4.6">
+<path d="M640 312 L653 300 653 188 670 174 733 174 742 185 811 185 830 199 849 199 860 218 860 285"/>
+<path d="M860 285 Q879 302 878 326 Q878 347 860 360 L860 558 840 577 671 577 646 560"/>
+<path d="M640 312 L650 329 650 342"/>
+<path d="M650 376 L650 418 646 429"/>
+<path d="M646 456 L650 461 650 480"/>
+<path d="M650 514 L650 557 646 560"/>
+</g>
+<!-- cliff-side stone shelf is cut into the recess, does not float as furniture -->
+<path d="M532 280 Q523 294 505 302 L486 304 Q478 305 471 299" stroke="#292722" stroke-width="1.9"/>
+<path d="M542 301 Q541 317 530 325 L512 330 Q500 331 492 329" stroke="#746d60" stroke-width="1.05"/>
+<path d="M493 293 L508 290 519 283 M484 313 l14 1 13 -3" stroke="#333029" stroke-width="1.45"/>
+<path d="M492 315 l10 2 M497 320 l10 1" stroke="#655d53" stroke-width=".85"/>
+<!-- masonry opens obliquely around the rock into a porch and a pair of inhabited interiors -->
+<g stroke="#181816" stroke-width="3.7">
+<path d="M653 306 L715 306 726 316 784 316"/>
+<path d="M811 316 L860 316"/>
+<path d="M731 175 L731 239"/>
+<path d="M731 266 L731 304"/>
+<path d="M811 187 L811 251"/>
+<path d="M811 276 L811 314"/>
+<path d="M655 430 L721 430"/>
+<path d="M750 430 L805 430"/>
+<path d="M834 430 L859 430"/>
+<path d="M730 430 L730 480"/>
+<path d="M730 507 L730 576"/>
+<path d="M811 431 L811 480"/>
+<path d="M811 509 L811 577"/>
+</g>
+<!-- steps are along genuine lower entry; side door steps along upper entrance -->
+<g stroke="#514d45" stroke-width="1.2">
+<path d="M625 494 l20 3 M623 504 l21 2 M620 514 l19 3"/>
+<path d="M663 356 l31 0 M664 363 l30 0 M665 370 l26 0"/>
+</g>
+<!-- small inhabited signs, edges not isolated symbols -->
+<path d="M681 453 L707 453 M681 463 L708 463 M682 473 L702 473" stroke="#514a42" stroke-width="1.15"/>
+<path d="M761 461 Q778 451 791 461 L795 477 Q786 490 767 488" stroke="#60594f" stroke-width="1.1"/>
+<path d="M828 344 l18 -4 9 11 -3 15 -19 9 -10 -10 Z" stroke="#71685e" stroke-width="1.25"/>
+<!-- Individually drawn strata; intentionally concentrated against knuckles, not a continuous fringe -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- roof: distinct compressed interwoven stone faces and open breathing spaces -->
+<g stroke="#262521" stroke-width="1.04">
+<path d="M298 191 l13 -13 M305 197 l15 -14 M317 207 l16 -12 M322 202 l12 10 M337 193 l13 -10 M342 201 l14 -9 M351 209 l17 -9 M361 206 l15 -12 M371 200 l18 -12 M379 195 l13 10 M388 189 l12 -11 M405 200 l17 -14 M411 208 l19 -12 M422 205 l8 12 M430 213 l14 -13 M442 225 l13 -14 M452 229 l12 -10"/>
+<path d="M319 191 l-6 -6 M334 197 l-7 -9 M359 192 l8 8 M381 194 l8 11 M411 202 l9 7 M439 212 l7 8"/>
+<path d="M469 251 l11 -7 M477 258 l10 -11 M487 263 l12 -10 M494 254 l12 -11 M505 251 l12 -14 M515 246 l11 -10 M527 248 l13 -11 M538 255 l12 -10 M544 264 l16 -10 M546 275 l13 -8"/>
+</g>
+<g stroke="#77736b" stroke-width=".63">
+<path d="M302 206 l14 -11 M325 210 l15 -11 M359 214 l14 -8 M380 206 l18 -12 M410 210 l15 -12 M451 232 l12 -13 M478 267 l11 -10 M519 251 l11 -9"/>
+<path d="M346 203 l-5 -8 M387 199 l-4 -8 M427 210 l-5 -6 M478 251 l-5 -7 M540 252 l-6 -7"/>
+</g>
+<!-- dense wedge descends along right side of the undercut; small black spaces hold cuts together -->
+<g stroke="#292720" stroke-width="1.20">
+<path d="M548 242 l15 -6 M549 248 l19 -7 M550 253 l20 -7 M550 260 l18 -8 M548 266 l20 -9 M546 272 l18 -10 M543 280 l19 -10 M537 291 l21 -11 M531 301 l15 -8"/>
+<path d="M564 246 l11 7 M568 253 l10 7 M570 264 l8 8 M564 271 l9 8 M560 281 l9 8 M553 288 l8 10"/>
+</g>
+<!-- heavy middle-rock facets: distinct sets of diagonal planes, no roofline fence -->
+<g stroke="#282723" stroke-width="1.1">
+<path d="M331 409 l13 16 M339 411 l18 18 M347 414 l20 15 M361 418 l16 16 M382 413 l17 17 M390 418 l17 14 M410 419 l18 16 M434 426 l13 13 M445 432 l16 12 M465 436 l16 13 M485 435 l12 10"/>
+<path d="M337 430 l17 -12 M351 436 l21 -14 M369 443 l19 -15 M389 444 l18 -15 M408 445 l21 -17 M430 454 l19 -16 M453 451 l17 -14 M478 457 l16 -14 M495 459 l18 -17"/>
+<path d="M515 436 l14 13 M527 432 l19 15 M543 428 l19 16 M559 426 l21 17 M581 430 l17 15 M601 438 l13 14 M623 446 l11 11"/>
+<path d="M513 453 l19 -13 M531 460 l19 -13 M549 456 l16 -13 M563 460 l19 -14 M583 453 l20 -12 M607 460 l15 -11"/>
+</g>
+<g stroke="#77736c" stroke-width=".69">
+<path d="M347 426 l17 14 M368 425 l15 13 M394 427 l13 12 M430 437 l18 14 M463 442 l17 12 M501 439 l15 11 M539 434 l18 13 M576 439 l13 9 M618 450 l10 8"/>
+<path d="M353 432 l14 -9 M391 444 l16 -11 M443 446 l16 -13 M483 453 l17 -13 M527 448 l12 -10 M561 451 l16 -12 M605 456 l13 -9"/>
+</g>
+<!-- gently differing low facets occupy the *solid* southern bank -->
+<g stroke="#34312c" stroke-width="1.08">
+<path d="M335 579 l17 -12 M354 575 l19 -13 M378 574 l16 -13 M397 563 l16 -13 M423 548 l14 -12 M448 541 l13 -10 M475 546 l17 -8 M496 560 l16 -7 M523 570 l13 -8 M549 572 l14 -8 M579 568 l14 -11 M608 572 l16 -8"/>
+<path d="M356 574 l11 8 M388 567 l12 7 M409 553 l10 10 M444 536 l12 9 M486 550 l9 11 M533 566 l9 8 M588 561 l10 9"/>
+</g>
+</g>
+</g></svg>
