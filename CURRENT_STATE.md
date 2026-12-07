@@ -1,3 +1,17 @@
+# Current state: drawing apprenticeship | Ink study 002
+
+Updated: 2026-12-07
+
+**Direct editable artwork:** [Study 002: The Broken Limestone Shoulder](studies/ink/002-broken-limestone-shoulder/study.svg) · [visual criticism](studies/ink/002-broken-limestone-shoulder/EVALUATION.md)
+
+**Whole-map production remains paused.** After visually studying the original Dyson Logos *Travellers Caves* and *Grotto Beneath Lazuni Hill*, and his own crosshatching tutorial, three original treatments of one short cavern-wall fragment were drawn and rendered. A was rejected as a fence of large strokes; B produced short but detached V-shape bundles; C added hand-composed bridging groups and yielded a more continuous lower rock field. The exact committed C SVG was visually inspected in a fresh render, and its Git blob `de80d61a1ce073afe4f8aa60936977927b0a8fc3` matches the source used for that final render.
+
+**Verdict: partial improvement in stroke-group interlocking versus Study 001, but still insufficient artistic quality.** The repeated chevrons, detached high groups, periodic contour and pasted-on triangular shadows remain conspicuously mechanical. This is a practice record, **not** a map or a promoted success.
+
+**Next:** Keep studying contrasting original Logos maps; select one 70–100-unit area of the *same fragment*, redraw silhouette and engraving as one coherent irregular rocky mass, and reject more iterations of regular V-shaped textures. Preserve the earlier practice drawings as comparators. Neither artist has personally judged the work. Existing hourly schedule and expiration unchanged.
+
+---
+
 # Current state: drawing apprenticeship | Ink study 001
 
 Updated: 2026-12-07
