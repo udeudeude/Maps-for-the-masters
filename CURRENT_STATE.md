@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-07 (experiment 150)
+
+## Current experiment: 150 | The Turn Under the Living Stone
+
+[**Direct editable SVG art**](experiments/150-the-turn-under-living-stone/map.svg) · [Rejected masonry court](experiments/150-the-turn-under-living-stone/rejected-masonry-court.svg) · [Rejected rock-cut porch](experiments/150-the-turn-under-living-stone/rejected-rock-cut-porch.svg) · [Adversarial evaluation](experiments/150-the-turn-under-living-stone/EVALUATION.md)
+
+**What changed:** Read decision 0003, the current state and evaluation 149; visually inspected the actual rendered 149, examined the original 041/042 vector sources and published Dyson Logos cave maps. Drew and rendered two uninked rival sanctuary approaches and rejected both. Made a focused western stone-and-masonry drawing at 041 source coordinates: a folded upper rock shoulder, off-route quarried ledge, an elongated stone screen rooted in the sanctuary's western wall, turned gate and facing eastern porch. Rendered the first inked candidate, rejected its large mechanical hatches, enlarged the screen and redrew three localized short-stroke ink fields. Rendered and visually inspected the exact final committed SVG. Neither artist personally judged the work.
+
+**What failed:** Although the ink is now less comb-like and the stone tongue has a continuous root, it still reads as a floating graphic crescent. The supposed refuge is a place to pass through rather than a protected room; the inner chapel porch reads as two matching parentheses. Whole-space reciprocity remains weak. The complete detailed 041 and 042 sources were examined but their complete engravings were not freshly rasterized, limiting direct whole-image comparison. **No promotion. 041 remains the strongest complete drawing; 042 remains the branching comparator; both unchanged.**
+
+**Next design move:** Stop repeating the small cove-plus-U-shaped-porch pattern. Work subtractively *inside 041's actual complete composition*: open the western sanctuary wall to create a substantial, asymmetrical, inhabitable inner bay, with the western resting shelf concealed off the main approach. Decide whether the combined white floor is a genuine sequence of places before engraving anything. Abandon the shared-wall thesis if it fails again. No engineering, geometry engines, optimization or new test suites. Keep the existing hourly schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-07 (experiment 149)
 
 ## Current experiment: 149 | Two Sides of the Same Threshold
