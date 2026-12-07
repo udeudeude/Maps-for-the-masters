@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-07 (experiment 160)
+
+## Current experiment: 160 | The Hollow Behind the Descending Headland
+
+[**Direct inspected SVG**](experiments/160-the-hollow-behind-the-descending-headland/map.svg) · [Rejected open court](experiments/160-the-hollow-behind-the-descending-headland/rejected-open-court.svg) · [Uninked headland](experiments/160-the-hollow-behind-the-descending-headland/uninked-descending-headland.svg) · [Rejected first engraving](experiments/160-the-hollow-behind-the-descending-headland/rejected-heavy-engraving.svg) · [Evaluation](experiments/160-the-hollow-behind-the-descending-headland/EVALUATION.md)
+
+**What changed:** Read the governing state, design decision and 159 evaluation; inspected 159's actual rendered drawing and examined 041/042's original full SVG source and Dyson Logos published cave maps. Drew and raster-inspected two source-coordinate sanctuary layouts. Rejected the disconnected oval-water alternative; retained a descending rock headland that creates a more credible blind turn into the western refuge and an eastern court facing a southern loggia. In two inspected engraving versions, replaced broad barbed-wire cuts with smaller deliberately separated fields and moderated overweight contours. Neither artist personally judged the map.
+
+**What failed:** The refuge remains an open capsule with a furniture-like ledge; the large eastern court is still residual white space rather than a compelling place; the spring looks like divergent fissure lines instead of a spatial destination. The hatch fields are quieter, but the geological weight and rhythm remain insufficient. Full fine engravings of 041 and 042 were read as vectors **but not freshly rasterized**. **No promotion: 041 is still the best whole-map artwork and 042 the richer branching comparator.**
+
+**Next design move:** Stop the recurring cove-and-slit composition. Return to the fully inhabited original 041 architecture and test an actual large asymmetrical floor made by subtracting its western masonry. Explore whether reversing the primacy of western refuge and spring court creates a living sequence. Reject empty floors at the uninked stage, and prioritize a real full visual comparison of 041 and 042. No engineering, numerical optimization, simulations or new tests. Leave existing hourly cadence and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-07 (experiment 159)
 
 ## Current experiment: 159 | The Court Borrowed from Below

@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="930" viewBox="575 258 395 301">
+<title>160 | The Court Between the Resting Hollow and the Spring</title>
+<desc>Original source-coordinate sketch of a double sanctuary: a broad resting floor held behind a descending rock headland, an asymmetrical court on its far side and a southern terrace shared with an occupied chamber.</desc>
+<rect x="0" y="0" width="1000" height="650" fill="white"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<!-- 041 architectural reference envelope, partial, not the original engraving -->
+<g stroke="#1e1e1c" stroke-width="3.7">
+<path d="M603 278 L609 286 618 298 618 323 M618 351 L618 431 M618 445 L608 456 M608 483 L616 497 616 545 631 555"/>
+<path d="M906 273 L931 282 Q955 300 955 341 Q958 380 932 399 L907 407 L907 545 889 557 631 555"/>
+<path d="M754 267 L754 290 M827 267 L827 286"/>
+</g>
+<g stroke="#343330" stroke-width="1.8">
+<path d="M548 284 L561 286 578 283 593 285 608 284 620 290"/>
+<path d="M516 436 L542 438 563 439 583 440 608 443"/>
+</g>
+<!-- high northern bank is quarried, not a ceiling floating over the room -->
+<g stroke="#24231f" stroke-width="3.15">
+<path d="M618 306 L647 306 662 311 679 315 Q698 317 710 330 L721 347 717 360 Q724 371 723 388 Q727 403 718 414 L710 421"/>
+<path d="M742 336 Q757 329 766 335 L780 341 Q790 337 801 335 L818 340 835 333 Q852 337 863 352 L876 365"/>
+<path d="M754 296 L774 294 791 295 815 289 838 290 847 285 906 286"/>
+</g>
+<!-- the west cove: positive floor by subtracting a stone bank; legible turning approach from below -->
+<path d="M618 359 L630 352 Q642 342 654 339 Q670 335 683 343 L694 355 Q698 366 696 375 Q691 385 681 386" stroke="#25241f" stroke-width="2.7"/>
+<path d="M618 433 L647 433 659 431 Q672 428 686 427 L697 422" stroke="#242320" stroke-width="3.55"/>
+<path d="M685 392 Q692 395 691 402" stroke="#736b60" stroke-width="1.5"/>
+<!-- in the bedrock: a thick irregular ledge with a usable, nearly straight face, not a curled smile -->
+<path d="M628 366 Q648 354 666 356 L681 361 676 375 Q651 371 630 380 L626 375 Z" stroke="#332f29" stroke-width="2.1"/>
+<path d="M636 373 Q657 365 676 368" stroke="#8b8175" stroke-width=".8"/>
+<!-- north and east boundaries of the main court are one coherent geological mass, with deliberate interval -->
+<g stroke="#272622" stroke-width="2.95">
+<path d="M873 362 L884 357 889 348 906 343"/>
+<path d="M908 364 L898 367 889 375 891 387 884 398 881 412 870 428"/>
+</g>
+<!-- court's south edge includes a long stepped threshold to the occupied south room -->
+<g stroke="#24231f">
+<path d="M618 445 L646 446 664 443 680 448 700 449 717 459 742 460" stroke-width="3.7"/>
+<path d="M741 460 L753 455 Q768 453 779 449 L802 449 Q821 441 842 448 L856 457 Q867 462 880 457 L905 439" stroke-width="3.7"/>
+<path d="M759 465 L775 465 M840 458 L852 458" stroke-width="3.4"/>
+<path d="M777 468 L836 466 M781 476 L836 473 M788 482 L830 479" stroke="#6d665e" stroke-width="1.0"/>
+</g>
+<!-- basin cut is an aperture in east-bank rock, not a detached lake/egg -->
+<g stroke="#332f29">
+<path d="M885 374 Q877 378 871 388 L864 399 852 403 Q845 411 831 415 Q815 415 808 424 Q797 431 784 427" stroke-width="2.3"/>
+<path d="M883 401 Q873 415 862 425 L850 436 832 435 Q821 434 813 438" stroke-width="1.6"/>
+<path d="M798 425 Q808 422 820 423 Q833 427 843 421" stroke="#777067" stroke-width="1.0"/>
+</g>
+<!-- adjoining lower rooms, the one below the spring court deliberately opens as a loggia -->
+<g stroke="#242320" stroke-width="3.55">
+<path d="M700 451 L700 493 M700 516 L700 556"/>
+<path d="M757 466 L757 486 M757 512 L757 555"/>
+<path d="M854 459 L854 486 M854 508 L854 554"/>
+</g>
+<!-- two unequal places in south room, oriented toward court instead of a floating symbol -->
+<g stroke="#61584f" stroke-width="1.35">
+<path d="M773 521 L773 530 791 530 M823 530 L841 530 841 518"/>
+<path d="M778 538 L837 538"/>
+<path d="M714 471 L740 471 M714 479 L738 479"/>
+<path d="M877 483 L894 483 894 522 875 522"/>
+</g>
+<!-- modest floor incidence: two short cuts in place of symbolic arrows -->
+<g stroke="#938980" stroke-width=".7">
+<path d="M737 400 l11 -3 M763 374 l9 2 M765 432 l13 -1 M751 536 l-8 0 M890 437 l-10 2"/>
+</g>
+</g>
+<!-- Ink is assigned to the stone. Neither the refuge floor nor the gathering court is filled with decorative scratches. -->
+<g id="stone-engravings" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- Top of the west bank. Crossing bundles are discontinuous and vary in direction/size. -->
+<g stroke="#252420" stroke-width="1.04">
+<path d="M627 300 l-5 -12 M631 299 l-6 -15 M638 301 l-5 -11 M648 300 l-3 -10"/>
+<path d="M623 288 l12 10 M619 295 l10 7 M636 288 l9 9"/>
+<path d="M660 305 l-8 -15 M668 306 l-7 -9 M674 309 l-5 -15"/>
+<path d="M656 289 l13 7 M666 293 l12 9 M652 300 l9 5"/>
+<path d="M684 309 l6 -12 M693 318 l7 -16 M701 325 l8 -17"/>
+<path d="M687 309 l11 4 M696 316 l10 5 M701 310 l12 10"/>
+</g>
+<g stroke="#58534c" stroke-width="0.65">
+<path d="M617 296 l4 -11 M643 298 l3 -7 M655 305 l5 -12 M678 305 l8 -9 M685 319 l7 -11"/>
+<path d="M621 302 l13 3 M665 311 l10 0 M679 316 l9 -1 M712 323 l-5 9"/>
+</g>
+<!-- The blind supporting rock headland, dark at the turn, then dissolving into small angled cuts. -->
+<g stroke="#262521" stroke-width="1.4">
+<path d="M707 333 l12 -13 M710 343 l13 -14 M715 354 l13 -11"/>
+<path d="M713 330 l10 8 M716 342 l11 7 M719 352 l9 7"/>
+<path d="M722 367 l10 -12 M722 374 l12 -10 M727 390 l12 -8"/>
+<path d="M724 381 l10 6 M727 394 l9 8"/>
+<path d="M722 407 l13 -6 M719 413 l8 4 M708 420 l10 -3"/>
+</g>
+<g stroke="#706960" stroke-width=".65">
+<path d="M704 339 l7 -8 M703 353 l9 -2 M700 369 l9 0 M703 380 l12 -4 M719 399 l10 0"/>
+<path d="M712 407 l5 3 M720 384 l6 5 M712 422 l9 0"/>
+</g>
+<!-- Upper eastern stone: clustered cross-grain incisions interrupted by unmarked bearing rock. -->
+<g stroke="#24231f" stroke-width="1.02">
+<path d="M763 316 l-9 -15 M769 316 l-10 -17 M776 320 l-7 -12"/>
+<path d="M752 307 l16 4 M762 306 l14 8 M771 311 l11 7"/>
+<path d="M801 324 l9 -22 M807 326 l9 -20 M817 326 l8 -18"/>
+<path d="M794 312 l15 7 M808 306 l17 9 M804 318 l12 7"/>
+<path d="M841 322 l-7 -16 M849 329 l-8 -19 M857 335 l-6 -14"/>
+<path d="M834 309 l16 8 M847 312 l14 10 M856 318 l11 8"/>
+<path d="M879 341 l-9 -12 M883 350 l-6 -11 M887 337 l-7 -12"/>
+<path d="M871 330 l15 8 M878 328 l11 7"/>
+</g>
+<g stroke="#5e5a53" stroke-width=".63">
+<path d="M757 316 l-2 -7 M782 317 l-4 -11 M789 324 l8 -13 M823 320 l3 -11 M827 329 l9 -8 M855 340 l4 -9"/>
+<path d="M790 304 l11 3 M827 309 l10 5 M868 321 l7 5 M887 350 l8 1"/>
+</g>
+<!-- Narrow east bank; not a repeated fringe at uniform length or pitch. -->
+<g stroke="#252420" stroke-width="1.0">
+<path d="M911 310 l13 -7 M910 317 l18 -7 M908 327 l15 -2"/>
+<path d="M918 304 l5 13 M926 311 l4 12 M916 323 l8 8"/>
+<path d="M899 340 l12 -8 M901 345 l15 -3 M901 354 l17 -4"/>
+<path d="M911 336 l9 8 M915 348 l9 7 M910 357 l13 3"/>
+<path d="M903 375 l13 -7 M902 385 l17 -6 M903 392 l12 -2"/>
+<path d="M918 371 l5 11 M912 386 l9 7"/>
+</g>
+<g stroke="#655f55" stroke-width=".65">
+<path d="M935 305 l-5 12 M933 322 l-7 8 M928 339 l-6 6 M922 360 l-7 -1 M927 375 l-4 9"/>
+<path d="M893 370 l8 -3 M897 391 l9 -1 M897 406 l11 -7"/>
+</g>
+<!-- Darkened underside of the east rock shelf where the spring enters. -->
+<g stroke="#36342e" stroke-width="1.25">
+<path d="M883 403 l11 2 M880 410 l10 7 M874 417 l7 9 M871 428 l8 8"/>
+<path d="M862 428 l10 9 M853 438 l-1 9 M846 435 l-3 10"/>
+<path d="M877 390 l12 -3 M873 395 l13 -1"/>
+</g>
+<!-- Very sparing mineral detritus, smaller than the human ledge marks. -->
+<g stroke="#938f85" stroke-width=".44">
+<path d="M792 426 l-2 2 M801 435 l2 -2 M822 441 l3 -1 M838 439 l2 -3 M851 447 l3 -2"/>
+<path d="M635 389 l5 -1 M642 394 l-1 2 M654 405 l3 -1 M677 399 l2 -2"/>
+</g>
+</g>
+<!-- Three tiny floor marks imply scale and occupation without filling the court. -->
+<g fill="#34322e"><circle cx="768" cy="387" r=".8"/><circle cx="774" cy="384" r=".6"/><circle cx="761" cy="390" r=".65"/><circle cx="802" cy="390" r=".7"/><circle cx="808" cy="392" r=".45"/></g>
+</svg>

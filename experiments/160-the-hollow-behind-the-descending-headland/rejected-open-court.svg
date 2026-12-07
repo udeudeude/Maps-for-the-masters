@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="930" viewBox="575 258 395 301">
+<title>160 | The Court Made by Two Inhabited Edges - uninked proposal A</title>
+<desc>Uninked spatial composition in the real coordinate context of study 041. The western repose is entered by turning behind a stone buttress. A central irregular spring court connects a broad southern loggia and eastern fissure.</desc>
+<rect x="0" y="0" width="1000" height="650" fill="white"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- original thick sanctuary envelope and the incoming west passage, retained only as architecture -->
+<g stroke="#24231f" stroke-width="3.7">
+<path d="M603 278 L609 286 618 298 618 356 M618 443 L608 457 M608 483 L616 497 616 545 631 555"/>
+<path d="M906 273 L931 282 Q956 300 955 341 Q958 380 932 399 L907 407 L907 545 889 557 631 555"/>
+<path d="M754 267 L754 293 M827 267 L827 292"/>
+</g>
+<!-- west approach/crossing contour -->
+<g stroke="#292824" stroke-width="2.3">
+<path d="M510 435 L528 437 543 438 558 439 575 438 594 441 610 444"/>
+<path d="M548 284 L564 286 578 283 593 285 608 284 620 291"/>
+<path d="M573 295 L588 294 602 297"/>
+</g>
+<!-- top of sanctuary two real north rooms and a narrow lateral way -->
+<g stroke="#252421" stroke-width="3.5">
+<path d="M618 306 L642 306 655 311 675 312 695 320"/>
+<path d="M728 315 L753 298 789 298 812 293 846 287 905 288"/>
+<path d="M793 295 L793 317 807 324" stroke-width="2.2"/>
+</g>
+<!-- positive, broad quiet western cove in the actual wall: not a closed capsule -->
+<g stroke="#242421">
+<path d="M618 351 L632 345 646 342 Q662 332 677 336 Q690 340 695 351 Q699 361 691 370 L679 376 Q673 380 673 389" fill="none" stroke-width="3.25"/>
+<path d="M618 431 L631 431 646 427 Q660 427 668 420 L677 417" fill="none" stroke-width="3.3"/>
+<!-- blind rock cheek guards the repose from main court, opening on the south -->
+<path d="M681 385 Q698 384 707 393 L712 406 Q712 417 706 421" fill="none" stroke-width="4.2"/>
+<!-- rock-carved resting ledge, its depth distinct from a line on the floor -->
+<path d="M631 356 Q645 348 660 349 Q671 352 675 358 L671 369 Q649 364 635 374 L627 367 Z" fill="white" stroke="#2b2926" stroke-width="2"/>
+<path d="M633 365 Q651 356 670 362" stroke="#81786c" fill="none" stroke-width="1.0"/>
+</g>
+<!-- the sanctuary is not residual white floor: opposing stone walls and a raised occupied south edge -->
+<g stroke="#24231f" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<!-- northern shoulder encloses a pear-shaped central gathering place with one irregular turn -->
+<path d="M713 356 L724 352 735 354 Q749 362 758 351 L770 341 785 345 796 338 811 342 824 336 Q840 340 847 351 L862 363" stroke-width="3.2"/>
+<!-- eastern wall is low and not a round pond -->
+<path d="M906 338 L894 345 889 357 882 364 885 376 877 382 871 398 873 411 Q864 425 849 428" stroke-width="3.1"/>
+<!-- a southern bluff rises directly out of the occupied southern chamber's wall -->
+<path d="M618 438 L647 438 663 445 679 445 694 450 708 450 722 458 741 459" stroke-width="3.55"/>
+<path d="M762 465 Q776 459 790 457 L815 456 Q831 449 845 452 L862 459 875 454 888 445 907 437" stroke-width="3.9"/>
+</g>
+<!-- the western entry really turns and has a wide court landing, not a corridor ending -->
+<path d="M677 417 Q684 430 695 433 L715 430 730 420" stroke="#3a3630" stroke-width="1.8" fill="none"/>
+<!-- South loggia: a contiguous place, with a broad two-step threshold opening toward the court -->
+<g fill="none" stroke="#23221f" stroke-width="3.5">
+<path d="M699 450 L699 483 M699 505 L699 555"/>
+<path d="M762 466 L762 488 M762 514 L762 555"/>
+<path d="M852 458 L852 481 M852 503 L852 555"/>
+<path d="M762 467 L787 467 M831 464 L853 461"/>
+<path d="M788 478 L826 478" stroke-width="1.9"/>
+<path d="M783 485 L831 485" stroke-width="1.2"/>
+</g>
+<!-- inhabited rooms have edges that support activities, not little glyphs -->
+<g fill="none" stroke="#59534a" stroke-width="1.25">
+<path d="M773 533 L773 520 798 520 M820 520 L842 520 842 536"/>
+<path d="M780 540 L836 540"/>
+<path d="M699 474 L727 474 M699 479 L725 479"/>
+<path d="M870 489 L895 489 895 523 875 523"/>
+</g>
+<!-- the source is a physical geological fissure that meets the central floor, not a floating emblem -->
+<g fill="none" stroke="#34312d" stroke-linecap="round">
+<path d="M884 380 Q870 376 860 385 L852 389 Q846 393 845 403 Q837 407 835 418" stroke-width="2.3"/>
+<path d="M878 385 Q865 385 856 393 L856 406 847 416" stroke-width="1.1"/>
+<!-- A spring is a gathering hollow, not a graphic circle -->
+<path d="M836 418 Q827 429 810 433 Q789 431 781 420 Q778 411 788 405 Q799 401 809 405 L821 412 835 418" stroke-width="2.65"/>
+<path d="M790 420 Q800 427 814 426 Q825 424 829 420" stroke-width="1.0"/>
+</g>
+<!-- human-scale detail at the sheltered threshold -->
+<g fill="none" stroke="#867d71" stroke-width=".8">
+<path d="M650 407 L668 407 M652 413 L667 413 M722 379 L733 376 M758 384 L770 385 M737 441 L750 438 M873 437 L885 435"/>
+</g>
+</g></svg>
