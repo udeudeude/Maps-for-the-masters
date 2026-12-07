@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-07 (experiment 162)
+
+## Current experiment: 162 | The Joint That Did Not Become a Place
+
+[**Direct viewable editable SVG**](experiments/162-the-joint-that-did-not-become-a-place/map.svg) · [Rejected near-wall ink](experiments/162-the-joint-that-did-not-become-a-place/rejected-fence-engraving.svg) · [Adversarial evaluation](experiments/162-the-joint-that-did-not-become-a-place/EVALUATION.md)
+
+**What changed:** Read state, decision 0003 and 161 evaluation; actually inspected 161's raster and source; inspected original 041/042 SVG sources and rendered/visually examined their architectural tracings (not their complete engravings), and compared published Dyson Logos map originals. Drew/inspected four uninked sanctuary/western-rock compositions (A/B/C/G), rejected the hooked-promontory and closed-pod variants. Drew/rendered two complete hatch treatments of C, rejected both as oversized crosses and tight fencing. Committed the **exact inspected uninked C SVG** (blob `8b7be8134bd0aeda3eb074e4480270a2e814fdb8`) and a separately inspected rejected ink engraving (blob `7d237dc0973f7ccd0dc416da4964f63677810117`). Neither Dyson Logos nor Christopher Alexander personally judged anything.
+
+**What failed:** The enlarged western hollow remains an empty widening passage; its upper ledge is line ornament, not an inhabitable center. Diagonal stair strokes between rock and masonry do not constitute a convincing shared threshold. The eastern court is vacant, and its spring crosses a constructed wall. Adding hatching either detached scratches from geology or made fence-like teeth. Both 041's changing fissure and 042's branching structure remain superior at the *rendered structural* level; their complete original detailed engravings were inspected as source only. **No promotion. Preserve 041 as strongest complete drawing, 042 as branching comparator.**
+
+**Next design move:** Try a genuinely different center hierarchy: put the spring court on the western natural-rock arrival and seek a sheltered rest *inside the eastern built sanctuary*. Compose the floors and thresholds together before ink; abandon the recurring west-cove/east-pool split when it keeps producing indifferent corridors. Return to the original full 041 structure rather than enlarging a weak portion. No geometry engines, hydraulic models, numerical optimization or test suites. Keep existing schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-07 (experiment 161)
 
 ## Current experiment: 161 | The Quarried Sill and Western Return
