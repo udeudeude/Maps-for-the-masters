@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="820" viewBox="523 276 410 205">
+<title>154 | The bay approached from within | sanctuary west wall study</title>
+<desc>Original editable hand-composed architectural and stone drawings. The resting bay is reached from inside the sanctuary, not from the western route; selective engraving follows shoulders and masonry. This is an exploratory portion of the 041 sanctuary, not the full map.</desc>
+<rect x="523" y="276" width="410" height="205" fill="#fff"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<!-- The inherited contours are kept visible in the croppped context -->
+<path d="M517 365 L531 348 542 328 551 312 561 298 573 294 589 292 601 293" stroke="#201e1c" stroke-width="2.25"/>
+<path d="M510 433 L525 436 542 438 555 436 575 439 593 441 608 443" stroke="#201e1c" stroke-width="2.2"/>
+<path d="M547 322 q11 -19 24 -24 M548 347 l12 10 18 -7 11 -12" stroke="#858079" stroke-width=".62"/>
+<path d="M556 490 l21 3 24 -5" stroke="#858079" stroke-width=".62"/>
+<!-- Upper and lower dependencies of the original whole sanctuary -->
+<path d="M603 278 L609 286 618 298" stroke="#1d1c1a" stroke-width="3.3"/>
+<path d="M608 483 L616 497" stroke="#1d1c1a" stroke-width="3.3"/>
+<path d="M906 273 L931 282 Q956 300 955 341 Q958 380 932 399 L907 407 L907 471" stroke="#1d1c1a" stroke-width="3.3"/>
+<path d="M778 297 L825 297 845 288 906 288 M740 468 L854 468 873 450 873 419 M873 385 L873 301" stroke="#1d1c1a" stroke-width="3.25"/>
+<path d="M700 450 L722 468 M774 468 L774 481" stroke="#1d1c1a" stroke-width="3.25"/>
+<path d="M754 267 L754 294 M827 267 L827 288" stroke="#1d1c1a" stroke-width="3.15"/>
+<!-- Original center still belongs to the larger nave -->
+<path d="M758 352 l15 -9 19 3 12 15 -2 17 -16 12 -22 -3 -12 -14 Z" stroke="#242523" stroke-width="1.4"/>
+<path d="M766 354 l12 -5 15 7 4 15 -12 12 -15 -4 -10 -12 Z M769 369 q9 -8 19 1" stroke="#77746e" stroke-width=".65"/>
+<path d="M715 320 h28 v9 h-28 Z M721 329 v4 M738 329 v4" stroke="#514e49" stroke-width=".75"/>
+<path d="M887 332 l22 0 6 14 -5 15 -23 0 Z" stroke="#45413b" stroke-width=".95"/>
+</g>
+<g stroke="#201d19" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- Western sanctuary wall, continuing from the original upper approach. -->
+<path d="M603 278 L609 286 618 298 618 365 Q619 370 625 371 L643 375 657 374 669 372 681 368" stroke-width="3.0"/>
+<!-- Broad opening across existing wall thickness: return to the main court to approach the niche. -->
+<path d="M620 310 L690 310 706 297 L745 297" stroke-width="3.25"/>
+<path d="M698 311 L698 331 691 339" stroke-width="3.35"/>
+<path d="M690 369 L698 378 698 391" stroke-width="3.35"/>
+<path d="M698 418 L700 450" stroke-width="3.35"/>
+<!-- Main western route reaches the southern doorway, not the bench. -->
+<path d="M608 407 Q607 418 608 430" stroke-width="3.2"/>
+<path d="M616 432 L680 432 691 447 691 480" stroke-width="3.15"/>
+<!-- The ledge is a rectangular stone cut directly into the northern load-bearing wall -->
+<path d="M637 310 L637 318 L634 322 635 330 L666 330 669 321 669 310" stroke-width="1.65"/>
+<path d="M639 322 L663 322 M635 330 L633 332 M666 330 L670 333" stroke="#6b645b" stroke-width=".65"/>
+<!-- A small carved peep slit toward the western approach is not a doorway -->
+<path d="M616 338 l4 -2 M616 344 l4 -2" stroke="#736b60" stroke-width=".63"/>
+</g>
+<g fill="none" stroke="#494641" stroke-linecap="round">
+<path d="M609 379 Q626 370 637 377 Q650 387 644 403 L626 412" stroke-width=".9"/>
+<path d="M615 386 Q628 381 637 389" stroke-width=".51"/>
+</g>
+</svg>
