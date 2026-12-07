@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 148)
+
+## Current experiment: 148 | The Refuge in the Shared Wall
+
+[**View the actual editable SVG**](experiments/148-the-refuge-in-the-shared-wall/map.svg) · [Uninked floor relationships](experiments/148-the-refuge-in-the-shared-wall/uninked.svg) · [Adversarial evaluation](experiments/148-the-refuge-in-the-shared-wall/EVALUATION.md)
+
+**What changed:** Read project state, decision 0003 and evaluation 147; inspected 147's actual raster and its broader rendered context; examined 041 and 042 original SVG sources and published Dyson Logos cave maps. At the original 041 coordinates, drew and inspected an inhabited-thickness west wall, a rock-only entry, a third exploratory joint, and an ultimately retained connected roof-to-masonry refuge. The north geological edge now ends in the chapel wall and a southern screen defines a genuine side entrance; the resting ledge is away from the through route. Composed ink around upper and lower rock shoulders, rendered and visually rejected long comb hatching and swollen black strips. Reduced and rebalanced the shadow and stroke fields, rendered the exact committed source and inspected it at whole view and close magnification. Stored the corresponding uninked architectural reading and evaluation. Neither artist personally judged the work.
+
+**What failed:** The cove still looks shallow against an oversized traffic approach; short hatches are less intrusive but continue to read as uniformly directed cuts instead of deep rock. Across the shared boundary, the sanctuary remains a large schematic field with no strong western inner place. The alternative rock-only scheme produced a geological snout, and the earlier thick-wall variant produced disconnected ears and stubs. The 041 and 042 originals were read as complete vector sources but not freshly rendered; do not claim a definitive whole-map improvement. **No promotion. 041 remains strongest complete artwork; 042 remains the branching comparator, both unchanged.**
+
+**Next design move:** Make the sanctuary western inner bay a genuinely inhabitable center which reciprocally strengthens the refuge. Consider a standing niche facing a meaningful spring/overlook instead of adding decorative contours. Draw two contrasting uninked proposals first; stop if neither changes the experience of entering and staying. Render full 041 and 042 comparators before making a whole-map quality claim. No geometric engineering, optimization, or new test suites. Existing hourly schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 147)
 
 ## Current experiment: 147 | The Quarried Shoulder, Still Not a Room
