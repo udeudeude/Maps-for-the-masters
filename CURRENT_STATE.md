@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-07 (experiment 153)
+
+## Current experiment: 153 | The Carved Niche That Still Does Not Rest
+
+[**View editable, inspected engraved fragment**](experiments/153-the-carved-niche-that-still-does-not-rest/map.svg) · [Adversarial visual evaluation](experiments/153-the-carved-niche-that-still-does-not-rest/EVALUATION.md)
+
+**What changed:** Read current state, governing design decision 0003, and evaluation 152. Inspected 152's actual raster and Dyson Logos's published cave maps. Transcribed the original main outline/masonry paths from 041 and 042 into **structural tracings** and actually rendered and examined both. These omitted the fine engravings, and are **not complete original renders**. Drew and inspected three substantially different uninked sanctuary-floor proposals; none became a strong room. Drew a focused western rock/porch fragment and inspected three engraved revisions, with D3 retaining deliberately localized hatching and removing detached scratch marks. Final source was rasterized and actually visually examined. Neither artist personally judged it.
+
+**What failed:** The hatching is slightly more disciplined, but the resting recess is still a stylized curled contour with a thin ledge rather than an inhabited place; the sanctuary-facing gateway still looks like a corridor with dangling wall ends. 041's actual structure proves the simplified later plans had been erasing important existing hierarchy. **No promotion. 041 remains strongest complete artwork and 042 the branching comparator, untouched.** Full 041 and 042 engraved sources still could not be freshly rasterized in the rendering environment; do not mistake structural tracings for complete renderings.
+
+**Next design move:** Discontinue the habitual external cove and decorative south hump. Work inside the actual 041 sanctuary, preserving its upper and lower adjacent rooms, by *removing* one part of the x620/x698 masonry and drawing one inhabitable, sheltered west bay in the combined sanctuary floor. Reject it uninked if still merely circulation. No engineering, new tests, optimization, or simulations. Existing hourly cadence and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-07 (experiment 152)
 
 ## Current experiment: 152 | The Sanctuary Is Still a Corridor

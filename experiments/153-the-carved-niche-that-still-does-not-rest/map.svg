@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1575" height="860" viewBox="455 262 350 192">
+<title>153D final ink revision | cut ledge, offset threshold, and localized chisel field</title>
+<desc>Western stone cove carved north into living rock; worked ledge, offset west gate, and interior sanctuary porch. Editable hand-composed path strokes.</desc>
+<rect x="455" y="262" width="350" height="192" fill="white"/>
+<defs>
+ <clipPath id="overstone"><path d="M455 262 H620 V309 L615 321 Q604 333 590 340 Q574 341 561 326 L555 315 Q550 294 533 292 Q512 290 502 308 Q497 317 501 332 Q497 347 482 351 L455 357 Z"/></clipPath>
+ <clipPath id="understone"><path d="M455 416 Q486 419 508 412 Q524 408 537 400 Q547 396 559 398 Q573 403 585 419 L604 438 620 446 V454 H455 Z"/></clipPath>
+</defs>
+<!-- Behind the lines, rock receives deliberately localized ink rather than a pattern fill -->
+<g clip-path="url(#overstone)" stroke-linecap="round" fill="none">
+<g stroke="#282522" stroke-width=".78">
+<!-- West reach: short split fans following the buried rim, not scattered diagonal weather -->
+<path d="M457 358l6 -8 M460 355l5 -7 M463 357l7 -9 M465 351l4 -6 M469 353l6 -7 M473 353l6 -7 M478 350l6 -8 M481 352l8 -9 M487 346l6 -8 M491 342l6 -8"/>
+<path d="M463 347l-7 -3 M467 342l-7 -3 M475 343l-7 -5 M483 337l-7 -3 M490 332l-5 -4 M499 321l-7 -4"/>
+<path d="M489 349l6 -8 M495 343l6 -7 M496 337l7 -9 M500 332l5 -8 M497 319l7 -10 M500 313l7 -9 M503 309l7 -10 M508 307l7 -9"/>
+<!-- Quarry folds around high north crown -->
+<path d="M508 295l5 -8 M513 296l6 -8 M520 295l4 -8 M525 295l6 -9 M532 292l6 -8 M539 297l6 -8 M544 303l6 -9 M548 311l6 -9 M553 315l6 -8"/>
+<path d="M505 302l-6 -4 M513 299l-6 -5 M521 292l-5 -4 M529 291l-5 -5 M537 291l-4 -7 M545 300l-5 -6 M550 310l-6 -5"/>
+<!-- Right-hand shoulder hatching deliberately follows stone depth, not the room -->
+<path d="M558 321l6 -9 M562 327l6 -8 M565 330l8 -9 M572 335l7 -8 M580 338l7 -9 M587 338l8 -9 M593 334l8 -9 M599 333l6 -10 M606 326l7 -9 M612 320l6 -9"/>
+<path d="M561 317l-6 -5 M568 320l-6 -5 M573 322l-6 -6 M581 328l-7 -6 M589 330l-6 -5 M597 323l-6 -5 M606 318l-7 -5 M612 313l-5 -5"/>
+<!-- A second, lighter layer: rock veins interrupted by open paper -->
+<path d="M483 337l4 -6 M503 313l5 -7 M540 301l4 -7 M561 321l4 -6 M584 333l4 -6"/>
+</g>
+<g stroke="#171715" stroke-width="1.12">
+<path d="M470 350l5 -7 M485 346l4 -7 M499 328l4 -9 M513 295l6 -6 M537 292l3 -8 M558 317l5 -8 M577 334l6 -7 M600 328l7 -7"/>
+</g>
+<g stroke="#6c665e" stroke-width=".44">
+<path d="M467 358l8 -5 M480 342l4 -7 M505 318l5 -5 M522 301l9 -5 M546 296l6 -4 M565 327l5 -5 M587 336l7 -6 M607 312l4 -4"/>
+</g>
+</g>
+<g clip-path="url(#understone)" stroke-linecap="round" fill="none">
+<g stroke="#292722" stroke-width=".87">
+<!-- The lower bank is a sequence of directional clumps, with gaps where stone turns -->
+<path d="M457 421l5 7 M464 420l5 8 M470 420l6 8 M476 420l7 9 M484 421l6 8 M491 417l7 8 M498 414l7 9 M506 414l7 8"/>
+<path d="M460 433l7 -5 M468 437l7 -5 M476 436l7 -6 M484 438l8 -6 M495 432l8 -6 M504 427l7 -6 M511 424l7 -6"/>
+<path d="M514 411l7 8 M523 408l7 9 M531 403l7 8 M538 398l7 7 M547 394l7 8 M556 396l7 8 M565 399l6 9"/>
+<path d="M523 421l8 -7 M532 418l8 -6 M540 410l8 -6 M547 413l8 -6 M557 411l8 -7 M566 415l8 -6"/>
+<path d="M573 409l8 11 M578 416l8 10 M585 420l7 10 M592 427l7 10 M598 433l7 10 M605 440l7 9"/>
+<path d="M579 429l8 -7 M586 435l7 -6 M593 442l7 -6 M603 447l8 -5 M610 449l6 -4"/>
+</g>
+<g stroke="#777168" stroke-width=".5">
+<path d="M455 429l5 6 M481 432l6 6 M506 437l7 -8 M525 437l6 -6 M551 438l7 -9 M570 435l6 -7 M599 449l8 -6"/>
+</g>
+</g>
+<!-- Contour is crooked, with local material changes; no c-shaped isolated pod -->
+<g stroke="#141411" fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M455 357 Q470 355 482 351 Q497 347 501 332 Q497 317 502 308 Q512 290 533 292 Q550 294 555 315 L561 326 Q574 341 590 340 Q604 333 615 321" stroke-width="2.45"/>
+ <path d="M455 416 Q486 419 508 412 Q524 408 537 400 Q547 396 559 398 Q573 403 585 419 L604 438" stroke-width="2.55"/>
+ <path d="M503 322 Q502 305 518 298 Q541 290 550 313" stroke="#554c43" stroke-width=".7"/>
+ <path d="M465 351 Q486 351 495 339 M564 334 Q577 347 593 343" stroke="#625a50" stroke-width=".72"/>
+ <!-- The cove seat: contact with north wall, two mitered ends, shaded vertical cut face -->
+ <path d="M503 324 L512 319 530 314 Q541 315 548 325" stroke-width="1.85"/>
+ <path d="M506 330 L514 326 531 322 544 326" stroke-width=".8"/>
+ <path d="M509 331 l3 7 7 0 M538 325 l5 7" stroke-width=".8"/>
+ <!-- South shoulder rises to occlude the bench from main route, but a bent opening remains -->
+ <path d="M520 410 Q537 400 547 397 Q565 397 574 407" stroke-width="2.1"/>
+ <path d="M533 407 Q548 402 558 404" stroke="#756c60" stroke-width=".65"/>
+ <!-- Worked wall with thick unequal quoin courses and a broad south entry -->
+ <path d="M621 301 L621 351 Q618 359 619 365" stroke-width="3.95"/>
+ <path d="M617 411 L617 432 627 440" stroke-width="3.95"/>
+ <path d="M628 307 L628 345 M624 424 l8 11" stroke="#77746b" stroke-width=".7"/>
+ <path d="M628 308 L699 308 708 296" stroke-width="3.5"/>
+ <path d="M632 442 L680 442 Q693 448 698 451" stroke-width="3.5"/>
+ <!-- east wall of the porch creates a shifted threshold, so the rest edge is not on axis with the hall -->
+ <path d="M700 308 L700 352" stroke-width="3.65"/>
+ <path d="M700 395 L700 448" stroke-width="3.65"/>
+ <!-- north pew belongs to masonry wall. Broad, genuinely occupiable and only two marks -->
+ <path d="M648 318 L680 318 M650 322 L684 322" stroke="#38342e" stroke-width="1.25"/>
+ <!-- sanctuary beyond, retaining the actual general x700/x873 room logic -->
+ <path d="M710 298 L752 298 M780 298 L828 298 846 289 804 289" stroke-width="2.5"/>
+ <path d="M700 448 Q711 456 716 459 L770 459" stroke-width="3.35"/>
+ <!-- north and south piers as solid masonry, not floor symbols -->
+ <path d="M742 300 l0 18 9 2 5 -4 0 -17 M749 444 l0 -17 8 -4 8 4 0 18" stroke-width="1.5"/>
+</g>
+<!-- Quiet floor, with a few buried flagstone chips at the western threshold -->
+<g fill="none" stroke="#989187" stroke-width=".52" stroke-linecap="round">
+<path d="M595 403 l7 -2 M636 402 l6 -2 M662 433 l8 -1"/>
+</g>
+</svg>
