@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-07 (experiment 152)
+
+## Current experiment: 152 | The Sanctuary Is Still a Corridor
+
+[**View the original editable sanctuary-scale drawing**](experiments/152-the-sanctuary-is-still-a-corridor/map.svg) · [Radical fork rejected](experiments/152-the-sanctuary-is-still-a-corridor/rejected-forked-nave.svg) · [Adversarial evaluation](experiments/152-the-sanctuary-is-still-a-corridor/EVALUATION.md)
+
+**What changed:** First read the current state, design decision 0003, and evaluation 151. Visually inspected the last real rendered artwork (151), read source SVGs for full 041 and 042, and examined Dyson Logos's original cave maps. Drew and actually rendered two different sanctuary-wide uninked proposals at 041's coordinate scale: an off-route western resting center linked across the real x620 and x698 thresholds to a southeast-anchored inner court, and an unconventional diagonal fork that removed the western cove partition. In addition, drew, rendered, and skeptically revised three source-scale stone/bench/masonry ink studies with different hatch vocabularies (long directional cuts, crosscuts, short irregular cuts). The latter studies showed why the room, not its engraving, is the immediate problem. Neither named artist personally judged any drawing.
+
+**What failed:** Both whole-sanctuary proposals still confuse passages and architectural symbols with positive inhabitable rooms. The first has a crab-claw west niche, disconnected jambs, a large empty court, and a secondary U-shaped stone lobe. The radical fork is a hook that bisects circulation but creates no actual rest. The engraving alternatives regress from comb teeth to scratches to confetti, with the blind shoulder resembling a shark fin. None is promoted. **041 remains the best complete map; 042 the branching comparator.** Their full vectors were fetched and examined, but **fresh rendering of their complete engravings remains unresolved** because they could not be transferred into the rendering environment. This repeated limitation must not be passed off as a true visual whole-map comparison.
+
+**Next design move:** Resolve the inability to visually inspect full 041/042 first, then draw one continuous asymmetrical sanctuary floor whose western threshold is a real subsidiary place. Judge room, route, and destination as a living sequence before drawing benches, hatching, or more decorative stone. Stop at a precise diagnosis if the floor remains residual space. No engineering or numeric optimization. Keep hourly schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-07 (experiment 151)
 
 ## Current experiment: 151 | The Bay That Would Not Become a Room
