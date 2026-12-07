@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-07 (experiment 158)
+
+## Current experiment: 158 | The Court and the Rock-Born Rest
+
+[**Direct editable focus SVG**](experiments/158-the-court-and-the-rock-born-rest/map.svg) · [Whole-context SVG](experiments/158-the-court-and-the-rock-born-rest/whole-context.svg) · [Adversarial evaluation](experiments/158-the-court-and-the-rock-born-rest/EVALUATION.md)
+
+**What changed:** Read the current state, decision 0003 and evaluation 157; retrieved 157's real SVG and rendered/inspected its vector geometry. Examined complete 041/042 source files and Dyson Logos original maps. Drew two architectural alternatives, discarded the transverse dogleg, and rendered/inspected four revisions of the court-and-bay hypothesis. Restored south-room boundaries, joined the quarried ledge to the actual rock shoulder, relocated the ink to the solid side of the contours, and connected the spring fissure to an enlarged water basin. Whole-context and enlarged views were actually inspected. Neither named artist personally judged the result.
+
+**What failed:** The western refuge is still little more than a passage alongside a stone bench; the water is too emblematic and does not sufficiently organize the positive floor. Even selectively placed hatching remains fringe-like and less assured than Logos's originals. No promotion; 041 remains best whole drawing, 042 branching comparator, unchanged. Complete fine engraving of 041/042 could not be freshly rasterized; that limits direct comparison.
+
+**Next design move:** Discard the familiar north-ledge/east-pond scheme. Make a large asymmetrical spring court whose most important raised edge is shared with an occupied southern room. Draw an entirely different positive floor without ink first. If the room still reads as transit, reject it. No engineering, simulations, optimization or tests. Existing schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-07 (experiment 157)
 
 ## Current experiment: 157 | The Spring Court Behind the Blind Stone
