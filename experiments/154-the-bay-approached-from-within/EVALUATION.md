@@ -1,6 +1,6 @@
 # 154 | The Bay Approached from Within
 
-[**Editable inspected drawing**](map.svg) · [Uninked architectural reading](uninked.svg) · [041 original strongest complete drawing](../041-the-wall-borrowed-from-the-hill/map.svg) · [042 branching comparator](../042-the-quiet-in-the-fold/map.svg)
+[**Editable inspected drawing**](map.svg) · [Uninked architectural reading](uninked.svg) · [Rejected full-opening hypothesis](rejected-open-bay.svg) · [041 original strongest complete drawing](../041-the-wall-borrowed-from-the-hill/map.svg) · [042 branching comparator](../042-the-quiet-in-the-fold/map.svg)
 
 **Verdict: an intelligible new approach sequence, but not better cartography than 041. No promotion.**
 
