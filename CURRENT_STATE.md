@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-07 (experiment 149)
+
+## Current experiment: 149 | Two Sides of the Same Threshold
+
+[**Direct editable SVG drawing**](experiments/149-two-sides-of-the-same-threshold/map.svg) · [Close inspection of the joint](experiments/149-two-sides-of-the-same-threshold/focus.svg) · [Uninked architecture](experiments/149-two-sides-of-the-same-threshold/uninked.svg) · [Rejected oblique gallery](experiments/149-two-sides-of-the-same-threshold/rejected-oblique-gallery.svg) · [Adversarial evaluation](experiments/149-two-sides-of-the-same-threshold/EVALUATION.md)
+
+**What changed:** Read governing decision 0003, current state, and evaluation 148 first. Examined the actual rendered 148 art and the original 041/042 SVG files; looked at Dyson Logos's published *Travellers Caves* and *Cold Caves*. Drew and rendered two uninked sanctuary plans in the 041 coordinate neighborhood: a spring-facing west bay opposing the protected cove, and a diagonal gallery. Rejected the second as a dividing slash. The first still looked like an unmoored U; revised it by drawing a southern curving return from the main entry and three descending treads, making a somewhat more definite inner vestibule. Rendered and critically inspected uninked and engraved revisions, then inspected a close crop of the exact committed SVG. Original editable SVG and the rejected variant are saved. The original 041 and 042 maps are unchanged. Neither artist personally judged the work.
+
+**What failed:** The shared wall still resolves into short disconnected line ends, the lower return resembles a decorative peninsula, the spring is too much a glyph, and the sanctuary's remaining floor is predominantly empty. The cove continues to be small and shallow. Sparse parallel hatch cuts are no substitute for convincing stone. Original 041/042 SVG sources were examined but their complete engravings were **not freshly rendered**, limiting direct whole-map visual comparison. **No promotion. 041 remains the strongest complete drawing; 042 remains the branching comparator.** The diagnostic is useful, but not a breakthrough.
+
+**Next design move:** Stop making simplified stand-alone replacement maps. Work directly within 041's complete engraved composition. Redraw a **continuous** west inner porch whose two sides actually enclose a usable place, in reciprocal relation to the cove. Judge its white floor and entry turn before engraving. If this still fails to form a coherent place, test a rock-carved sanctuary edge instead of more wall stubs. Keep all hatching subordinate to the architectural result. No engineering, new test suites, or numerical optimization. Existing hourly schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 148)
 
 ## Current experiment: 148 | The Refuge in the Shared Wall
