@@ -1,3 +1,17 @@
+# Current state: drawing apprenticeship | Ink study 001
+
+Updated: 2026-12-07
+
+**WHOLE-MAP PRODUCTION PAUSED.** The first 166 attempts have not shown convincing artistic improvement. The new priority is **learning actual linework**, not composing more maps. See [Decision 0004](decisions/0004-drawing-apprenticeship.md).
+
+[**Direct editable six-inch wall study SVG**](studies/ink/001-cavern-wall/study.svg) · [Adversarial practice evaluation](studies/ink/001-cavern-wall/EVALUATION.md)
+
+Three locally rendered ink treatments were made and visually compared. First: broad mechanically repeated strokes. Second: shorter patchy strokes, still disjoint. Third: increased contour-bound dark patches, still crossed sticks and mechanically smooth edge. **VERDICT: useful diagnostic baseline, NOT A GOOD DRAWING.** The third treatment is kept as an editable practice specimen, not as an improvement over the strongest earlier map.
+
+**NEXT:** magnify a one-inch region of this wall; work on contour-and-ink *anatomy* until strokes convincingly describe bedrock. No new maps, rooms, springs, architectural redesigns, algorithms, test suites, or documentation for its own sake. Preserve 041 and 042 unchanged. Neither Dyson Logos nor Christopher Alexander personally judged this work. Hourly timing/count/expiration unchanged.
+
+---
+
 # Current state: experiment 166 | The Unbuilt Cloister at the Stone Seam
 
 Updated: 2026-12-07
