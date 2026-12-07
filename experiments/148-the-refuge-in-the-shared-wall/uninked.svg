@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="940" viewBox="365 170 620 383"><title>148 | The Refuge in the Shared Wall | revised ink</title><desc>An original editable ink design drawing of a hidden rock rest and sanctuary sharing the same substantial wall.</desc><rect x="365" y="170" width="620" height="383" fill="#fff"/>
+<g id="two-rock-shoulders" fill="none" stroke="#242321" stroke-linejoin="round" stroke-linecap="round">
+<path d="M365 214 L399 214 422 210 444 213 465 208 491 209 Q510 213 523 222 L546 229 Q569 237 584 251 Q591 269 603 276 Q615 268 631 260 L656 261 Q680 257 699 250" stroke-width="2.8"/>
+<path d="M603 276 Q598 284 595 293 L598 305 594 311 Q608 330 625 331 L649 339" stroke-width="2.5"/>
+<path d="M365 414 L390 413 Q410 418 432 415 L453 418 Q479 410 496 408 Q522 397 535 382 Q543 365 552 351 Q557 344 567 346 L581 350 Q600 365 612 373 Q633 383 650 374 L660 368" stroke-width="3"/>
+<path d="M365 497 Q390 499 410 492 L430 494 Q447 489 461 492 Q485 484 505 484 L535 479" stroke-width="1.5"/>
+<!-- inner ledge hugging rock, deep in north recess -->
+<path d="M618 286 L633 279 646 282 658 279 670 283" stroke-width="1.5"/>
+<path d="M622 291 l11 -5 12 1 M640 296 l16 -7 10 2" stroke-width=".65"/>
+<!-- stone left shoulder of threshold stays rough, no ad hoc pod -->
+<path d="M649 339 L652 342" stroke-width="2"/>
+<path d="M660 368 Q681 373 693 387" stroke-width="2.4"/>
+</g>
+<g id="shared-masonry-thickness" fill="none" stroke="#252421" stroke-linejoin="round" stroke-linecap="round">
+<!-- outer face is simultaneously cove end wall and west sanctuary wall -->
+<path d="M699 250 L699 304 699 324 699 341 L679 340 M699 341 L718 344 718 360" stroke-width="3.8"/>
+<path d="M713 249 L713 305 L713 326 L731 333 732 358" stroke-width="2"/>
+<!-- widening in the wall permits a standing view, not a decorative slit -->
+<path d="M699 310 L713 304 M713 304 L729 300" stroke-width="1"/>
+<path d="M716 299 Q723 295 729 297 M721 303 l12 -4" stroke-width="1.1"/>
+<!-- turned principal entrance below cove, open width between north and south piers -->
+<path d="M718 405 L718 451 Q729 471 749 481 L779 486" stroke-width="3.8"/>
+<path d="M731 405 L731 449 Q744 463 758 469 L779 472" stroke-width="2"/>
+<path d="M693 387 Q701 391 710 392" stroke-width="1.4"/>
+<path d="M718 360 l-8 8 M731 358 l-8 10 M718 405 l-7 -7 M731 405 l-8 -8" stroke-width="1.15"/>
+</g>
+<g id="sanctuary-masonry-and-paired-centers" fill="none" stroke="#292824" stroke-linejoin="round" stroke-linecap="round">
+<!-- sanctuary roof, gatehouses, and asymmetrical east end -->
+<path d="M699 250 L735 233 L775 228 806 228 Q830 216 850 223 L885 238 919 238 935 250 941 270 941 320 Q964 335 969 360 Q970 398 942 412 L942 459 925 484 779 486" stroke-width="3.4"/>
+<!-- sanctuary north subsidiary center: ritual seat follows the wall -->
+<path d="M744 268 L744 302 Q751 314 768 316 L794 316 803 305 803 272" stroke-width="1.8"/>
+<path d="M751 274 L794 270 M751 284 L793 282" stroke-width="1.3"/>
+<!-- temple floor framed by two projecting piers, with a southern wandering gallery -->
+<path d="M812 315 L812 344 Q822 353 836 355" stroke-width="1.75"/>
+<path d="M809 412 Q811 432 825 439" stroke-width="1.75"/>
+<path d="M754 422 Q771 426 783 411 L794 403" stroke-width="1.3"/>
+<path d="M770 466 Q796 457 809 444" stroke-width="1.5"/>
+<!-- east apse has a raised floor bounded by an inhabited ambulatory -->
+<path d="M866 296 Q892 290 904 307 Q919 329 914 358 L914 391 Q909 418 883 429 Q871 434 854 429" stroke-width="1.7"/>
+<path d="M882 321 Q900 331 902 355 Q904 372 892 391 Q875 404 854 393" stroke-width="1.45"/>
+<path d="M862 340 Q876 338 886 350 L886 372 Q876 381 864 376" stroke-width="1.1"/>
+<path d="M929 340 Q915 344 914 354 M914 400 l15 -10" stroke-width=".9"/>
+<!-- irregular square central court rather than iconic mandala -->
+<path d="M831 373 L837 365 849 368 856 380 851 392 839 394 830 386 Z" stroke-width="1.25"/>
+<path d="M834 376 l13 1 M836 386 l11 -2" stroke-width=".7"/>
+</g>
+
+</svg>
