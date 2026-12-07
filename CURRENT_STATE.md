@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-07 (experiment 163)
+
+## Current experiment: 163 | The Spring Before the Gate
+
+[**Direct editable inspected SVG**](experiments/163-the-spring-before-the-gate/map.svg) · [Adversarial evaluation](experiments/163-the-spring-before-the-gate/EVALUATION.md)
+
+**What changed:** Read governing state, design decision and evaluation 162; inspected actual 162 image; read 041 and 042 original full SVG sources and examined published original Dyson Logos caves. Rendered and visually inspected five drawings across two white-floor hypotheses, revised headland/entry composition, and two engraving treatments. Retained the D ink treatment as an editable focused study; the E relocation of the refuge into an inherited upper room was visually tested and rejected because it made the main east hall more vacant. Neither artist personally judged the work.
+
+**What failed:** The northern spring still reads as nested ripples below a rock eyebrow; western dry floor remains largely circulation. The east refuge is made of nested U-shaped walls, not a genuinely inhabitable center. Shorter overlapping ink improves one local rhythm, but still resembles twigs more than geological weight. The east court has no central life; neither 041 nor 042 is surpassed. Complete fine 041/042 engravings were examined as source but not freshly rendered, limiting detailed comparative claims. **No promotion. 041 remains strongest complete map; 042 remains branching comparator.**
+
+**Next design move:** Discontinue the west-to-east straight procession. Try a broad **side-entered raised spring terrace** that must be visited rather than passed, with the sanctuary threshold at right angles to the water's approach. Judge the silhouette before engraving. Return to complete 041 spatial variety. Keep existing schedule and expiration unchanged. No geometry engines, hydraulic models, numerical optimization or tests.
+
+---
+
+# Current state
+
 Updated: 2026-12-07 (experiment 162)
 
 ## Current experiment: 162 | The Joint That Did Not Become a Place

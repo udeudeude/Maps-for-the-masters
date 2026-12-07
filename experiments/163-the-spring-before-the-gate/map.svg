@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="285 195 660 371"><title>163 | The Spring Before the Gate</title><desc>Original editable ink drawing exploring a western spring court and quiet eastern sanctuary.</desc><rect width="1000" height="640" fill="white"/><g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<g stroke="#24231f" stroke-width="2.45">
+<path d="M22 209 L48 207 65 210 87 203 105 208 129 207 149 201 165 205 190 201 209 204 229 208 249 208 267 217 288 220 306 224 328 232 342 238 358 247"/>
+<path d="M22 288 Q43 288 66 292 L87 287 Q105 296 128 288 L152 291 173 287 195 290 216 282 Q240 284 259 284 L283 289 Q300 287 316 297 L335 300 346 311"/>
+<path d="M22 454 L51 456 70 451 95 454 121 450 148 457 170 452 191 448 215 452 233 445 260 450 275 453 290 450 309 453 324 461 341 463 357 466"/>
+<path d="M22 522 L51 520 69 524 89 520 105 521 124 519 143 523 164 519 190 521 213 516 232 519 258 520 275 518 295 522 317 517 338 519 363 516"/>
+<!-- the connecting fissure runs through the thick rock spine, not in an empty rectangular court -->
+<path d="M287 287 Q275 301 283 313 L293 329 Q284 343 292 358 L308 374 Q299 388 308 402 L312 415 Q323 431 316 454"/>
+<path d="M319 298 Q309 314 315 328 L328 346 Q319 359 330 374 Q345 388 340 405 Q334 420 346 438 L357 466"/>
+</g>
+<g stroke="#8b857b" stroke-width=".9"><path d="M289 317 l12 -2 M301 337 l11 4 M305 359 l11 -3 M314 385 l14 2 M319 421 l13 -3"/></g>
+
+<g stroke="#26241f" stroke-width="2.5">
+<!-- upper shoulder grows inward, becomes a recess with a high dry ledge -->
+<path d="M358 247 Q374 248 384 260 L404 271 424 280 437 292 Q446 308 462 313 L478 310 488 319 499 336 Q508 344 518 343 L531 338 549 328 560 320 574 319 588 306 605 306 614 315"/>
+<!-- lower land slowly rises under court, then pinches the eastward threshold -->
+<path d="M357 466 L379 472 397 468 Q417 470 430 458 L445 449 454 434 Q459 421 470 415 L487 420 505 432 Q519 439 534 435 L550 438 563 430 582 441 596 444 611 438"/>
+<!-- cut in southern bank makes a broad sheltered observatory off spring court -->
+<path d="M378 470 Q385 446 403 438 L420 438 Q437 430 445 418"/>
+<path d="M598 303 L614 313 626 329"/>
+<path d="M611 438 L624 430 633 415"/>
+</g>
+
+<g fill="none" stroke="#1d1c19" stroke-width="3.4" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M634 302 L647 285 653 247 653 226 666 215 676 191 790 191 802 200 879 200 897 214 918 214 918 312"/>
+<path d="M634 417 L647 435 656 468 656 517 672 538 886 538 919 515 919 440"/>
+<path d="M918 312 Q941 325 945 352 L937 379 Q923 402 919 440"/>
+<!-- upper inhabited rooms and small stepped passage -->
+<path d="M749 191 V246 M749 274 V306 M832 201 V245 M832 274 V306"/>
+<path d="M653 306 H725 M752 306 H829 M851 306 H918"/>
+<!-- the western entry is a supported offset, with two rock shoulders directly around it -->
+<path d="M653 306 L663 323 662 349 M655 414 L662 436"/>
+<!-- south workshop & cells remain inhabited, not erased for the shrine -->
+<path d="M660 481 L727 481 M751 481 H839 M866 481 H917"/>
+<path d="M727 481 V510 M727 530 V538 M839 481 V505 M839 523 V537"/>
+</g>
+
+<!-- the water occupies a *notch of the rock*, with access and dry floor on the western side -->
+<g stroke="#2d2b27" fill="none" stroke-width="1.7">
+<path d="M419 285 Q410 304 419 317 L431 328 449 334 Q467 341 485 336 L501 338"/>
+<path d="M423 301 Q429 313 442 318 L458 324 Q473 331 488 325"/>
+</g>
+<g stroke="#777168" stroke-width=".95"><path d="M411 325 Q422 338 438 342 L456 348 482 343"/><path d="M404 333 L418 345 438 351 463 353 M421 359 L442 364 464 361"/></g>
+<!-- spring terrace and an overlook at a different level, approached from the crook of the north shoulder -->
+<g stroke="#46423b" stroke-width="1.2">
+<path d="M377 328 Q397 333 411 349 L423 367"/>
+<path d="M380 337 Q396 343 405 357" stroke="#928b80" stroke-width=".83"/>
+<path d="M417 403 Q429 390 450 387 L471 384 M422 410 Q445 395 466 393"/>
+</g>
+<!-- the sanctuary threshold bends around an embedded pier rather than looking down a straight tube -->
+<g stroke="#27251f" stroke-width="3.2">
+<path d="M648 345 L671 344 690 355 694 372"/>
+<path d="M649 415 L662 411 683 420 697 416"/>
+<path d="M717 320 L717 352 M717 380 L717 427 738 440"/>
+<!-- eastern quiet rest is behind an L-shaped wall, entered from the southern landing -->
+<path d="M764 328 L764 372"/>
+<path d="M764 411 L764 459 787 468 898 468 898 408 M898 384 L898 331"/>
+<path d="M797 348 L868 348 881 361 881 450 797 450"/>
+<path d="M797 348 L797 381 M797 416 L797 450"/>
+</g>
+<g stroke="#79746d" stroke-width="1.0">
+<path d="M646 359 L669 364 687 361 M646 367 L668 373 686 370 M646 375 L668 382 687 380 M646 383 L669 391 687 389"/>
+<!-- long low wall-backed resting step, deliberately below the screen, not an interior emblem -->
+<path d="M808 358 L866 358 M810 365 L861 365 M810 442 L869 442"/>
+<path d="M845 382 L868 382 868 414 846 414 M850 388 H864" stroke="#aaa39a" stroke-width=".7"/>
+</g>
+<!-- the water-centered terrace has a dry bench cut into the actual southern return -->
+<g stroke="#777269" stroke-width="1.0"><path d="M389 445 Q404 439 418 440 M389 452 L410 449"/></g>
+
+<!-- Ink is composed as bounded clusters of bites and cuts, never generated distributions. -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- 1. Northern rock shelf: weight gathers at corners, loosens over smooth chalk -->
+<g stroke="#211f1b" stroke-width="1.2">
+<path d="M351 237 l-6 -9 M355 240 l1 -12 M362 242 l8 -13 M368 245 l11 -11 M377 250 l9 -9"/>
+<path d="M399 267 l4 -11 M405 268 l10 -7 M412 274 l9 -7 M423 279 l-1 -13 M431 286 l6 -13"/>
+<path d="M438 295 l8 -12 M441 300 l13 -9 M450 307 l8 -12 M455 309 l11 -9 M465 309 l5 -13"/>
+<path d="M476 304 l4 -13 M485 312 l10 -8 M493 323 l9 -11 M498 331 l13 -9 M513 340 l3 -11"/>
+<path d="M539 331 l-5 -12 M547 326 l6 -12 M556 320 l10 -10 M573 317 l8 -11 M582 311 l6 -10 M590 303 l9 -11"/>
+</g>
+<g stroke="#292722" stroke-width=".85">
+<path d="M344 227 l11 3 M356 224 l9 5 M373 231 l8 5 M389 247 l8 3"/>
+<path d="M416 260 l9 5 M426 268 l11 5 M441 281 l10 5 M459 289 l12 6 M475 291 l9 6"/>
+<path d="M490 300 l11 4 M502 307 l10 4 M509 322 l11 5"/>
+<path d="M533 308 l13 7 M554 305 l8 4 M570 300 l13 5 M592 290 l9 3"/>
+</g>
+<g stroke="#454139" stroke-width=".62">
+<path d="M353 226 l9 -7 M361 224 l4 -8 M384 232 l10 -7 M409 248 l7 -5 M423 256 l12 -9 M435 264 l8 -10"/>
+<path d="M454 278 l7 -6 M465 281 l11 -8 M484 285 l10 -7 M501 294 l9 -7 M521 310 l8 -7 M544 304 l8 -11"/>
+<path d="M560 293 l9 -7 M578 288 l9 -7"/>
+</g>
+<!-- 2. Lower rock. Its hatch direction crosses the northern rhythm; one long gap preserves the terrace. -->
+<g stroke="#25221e" stroke-width="1.12">
+<path d="M354 479 l-7 10 M366 476 l-5 11 M379 475 l-5 12 M391 471 l1 13"/>
+<path d="M418 471 l7 12 M425 463 l12 10 M439 454 l5 12 M447 449 l10 15"/>
+<path d="M457 430 l-5 14 M466 421 l2 11 M473 422 l8 13 M486 424 l8 13"/>
+<path d="M504 435 l4 12 M514 439 l9 11 M532 439 l4 11 M544 441 l8 11"/>
+<path d="M565 435 l9 10 M576 441 l10 9 M601 447 l3 11"/>
+</g>
+<g stroke="#2e2a24" stroke-width=".82">
+<path d="M353 490 l10 -4 M368 492 l10 -5 M385 485 l10 -3 M405 477 l9 -6 M418 479 l12 -4 M439 470 l10 -4"/>
+<path d="M453 466 l11 -3 M463 443 l9 -4 M483 443 l10 -5 M502 447 l12 -3 M520 451 l11 -5 M546 451 l10 -3"/>
+<path d="M566 449 l10 -2 M586 452 l10 -2"/>
+</g>
+<g stroke="#655f55" stroke-width=".57">
+<path d="M371 496 l9 -7 M397 489 l12 -5 M432 482 l7 -8 M450 472 l8 -3 M482 451 l10 -4 M522 454 l9 -2 M563 458 l12 -6 M589 458 l9 -3"/>
+</g>
+<!-- 3. The two sides of the fissure are different strata: the west is fine chisel, the east blunt fractures. -->
+<g stroke="#37332c" stroke-width="1.12">
+<path d="M275 300 l-9 5 M275 312 l-12 5 M280 326 l-15 7 M285 343 l-13 6 M289 362 l-13 6 M301 385 l-11 4 M300 402 l-14 6 M306 421 l-11 8 M308 443 l-14 5"/>
+<path d="M319 305 l10 -8 M325 320 l13 -8 M333 341 l12 -7 M339 357 l13 -4 M343 380 l14 5 M351 399 l12 6 M355 427 l13 8"/>
+</g>
+<g stroke="#686359" stroke-width=".67">
+<path d="M269 309 l5 3 M266 336 l8 2 M277 377 l9 3 M294 417 l6 3 M325 313 l9 3 M343 356 l6 3 M355 408 l7 2"/>
+</g>
+<!-- 4. Joints between stone and built walls: very dark only where they pinch the entrance. -->
+<g stroke="#25221d" stroke-width="1.25">
+<path d="M609 301 l8 -8 M617 307 l11 -7 M621 319 l10 -5 M617 439 l11 11 M622 433 l11 7"/>
+<path d="M647 286 l-9 -5 M651 275 l-10 -7 M658 440 l-10 8 M665 448 l-10 11"/>
+</g>
+</g>
+</g></svg>
