@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-07 (experiment 157)
+
+## Current experiment: 157 | The Spring Court Behind the Blind Stone
+
+[**Direct editable SVG diagnostic**](experiments/157-the-spring-court-behind-the-blind-stone/map.svg) · [Adversarial evaluation](experiments/157-the-spring-court-behind-the-blind-stone/EVALUATION.md)
+
+**What changed:** Read current state, decision 0003 and evaluation 156. Retrieved the actual latest 156 SVG, rendered it and inspected the whole image. Examined original 041/042 source coordinates and published Dyson Logos cave maps. Drew, rendered, and critically examined five different treatments of the western cove, sanctuary edge and spring court, including uninked architecture and two opposing engraving strategies. The retained artifact is the uninked architectural C study. The critical discovery is that adding dense ink to an inadequate court makes the architecture harder to see, not better.
+
+**What failed:** The resting shelf still reads as a mark on circulation. The spring court still lacks independent positive floor. The hand-cut ink experiments yielded either mechanical X-hatching or two conspicuously self-contained rock capsules. This does **not** surpass 041. The full original engraved 041/042 maps could not be freshly rendered; no false claim of a complete visual comparison. Neither artist personally judged it. **No promotion. 041 best whole drawing, 042 branching alternative, unchanged.**
+
+**Next design move:** Begin in 041's intact sanctuary floor rather than at a miniature ledge. Draw the *full spring court* as a real destination with sufficient room, and arrange the west shelter as a subordinate quiet center. Evaluate the white floor before masonry details or engraving. If it still reads as a passage, reject it and reconsider the footprint rather than adding more strokes. Preserve the existing schedule and expiration.
+
+---
+
+# Current state
+
 Updated: 2026-12-07 (experiment 156)
 
 ## Current experiment: 156 | The Borrowed Bay Without a Second Wall
