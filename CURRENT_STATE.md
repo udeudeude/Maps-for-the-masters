@@ -1,3 +1,23 @@
+# Current state: experiment 165 | The Cove Cut into the Stone Island
+
+Updated: 2026-12-07
+
+[**Direct viewable editable SVG**](experiments/165-the-cove-cut-into-the-stone-island/map.svg) · [Adversarial evaluation](experiments/165-the-cove-cut-into-the-stone-island/EVALUATION.md)
+
+**Criticism before drawing:** Visually inspected the retained 162, 163, 164 artwork and their complete SVG sources, read all three evaluations, state and decision 0003, read 041/042 full SVG sources and evaluations, and studied actual Dyson Logos original published map imagery. The previous three recurrent failures were: a monotonous transit highway, cove/spring tokens instead of inhabited centers, and twig/fence hatching. The original 041/042 *full engravings were not freshly rasterized*, so detailed comparative claims are limited.
+
+**Specific drawing hypothesis:** A navigable rock island, set into the former oversized transit zone, could force an actual upper/lower loop with a spring room above, an inward-facing rest cove below and staggered sanctuary gates. This intentionally tests a substantially different composition rather than another corridor bench.
+
+**What was visibly revised:** Drew and inspected A (rejected dangling finger, balloon and lower capsule), B (created real alternate paths around a stone island, rejected the lower pouch and egg-like island), and C (carved a south-facing concavity into the island, removed the lower balloon, redirected ledge and locally interleaved hatch fields). Rendered and inspected the exact final compact SVG; its Git blob is `8a756633367a0b564ded1b127fb768e25625d872`, matching the render source byte-for-byte.
+
+**What genuinely improved:** Two paths around an obstacle are more legible than another western straight procession. The C cove is formed by excavating a contour rather than drawing a symbol on an unchanged floor.
+
+**What failed:** The island is still a too-neat outlined egg and its hatched interior looks like scribbling, not the geological weight of Logos's work. The spring remains an engraved token, the southern cove is too shallow to become a human place, and the sanctuary is still a large uninhabited diagram. The whole is not superior to 041; 042 retains stronger branching variety. **NO PROMOTION. Both best comparators untouched.** Neither named artist has personally judged this.
+
+**Next session:** Start with visual critiques of 163, 164, 165. Reject the isolated stone-island hypothesis. Return to the exact contact of rock and masonry in the 041 architecture, then draw a small, profoundly transformed *shared* landform and adjacent inhabited rooms, not another bean-shaped stone obstruction or oversized corridor. Judge negative space before ink. No geometry engines, numerical optimization, hydraulics or tests. Keep task cadence/expiration unchanged.
+
+---
+
 # Standing design sequence (revised 2026-12-07)
 
 **Criticism precedes drawing, in every session.** First visually inspect the actual SVGs and evaluations of the previous **three** attempts. Critique each through distinct Dyson Logos and Christopher Alexander lenses, identify the recurring and most consequential unresolved weaknesses, and compare with studies 041/042 and relevant original Logos maps. **Only then** state which exact criticisms the next drawing aims to overcome, make that drawing, render and inspect it, materially revise or reject it if the identified weaknesses persist. In the evaluation record **criticism -> drawing decision -> observed outcome**, not just end-of-session criticism. Preserve 041 as current strongest complete comparator unless a visible improvement proves otherwise. See [decision 0003](decisions/0003-design-not-engineering.md). The hourly task's schedule and expiration are unchanged.
