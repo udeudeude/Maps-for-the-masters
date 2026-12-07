@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1050" viewBox="445 180 500 350"><title>150 | The Threshold Is a Place</title><desc>Original editable pen-and-ink architectural drawing based on the sanctuary coordinates of map 041. Contrasting two nested spatial centers: a sheltering quarry cove beside a shared wall, and an inhabitable sanctuary porch. Every contour, geological mark and joint is an editable vector.</desc><rect x="445" y="180" width="500" height="350" fill="white"/>
+<defs><clipPath id="north-stone"><path d="M444 181 H670 V288 Q663 292 653 286 Q643 280 635 289 Q622 300 610 308 Q599 314 584 308 Q571 301 566 290 Q553 274 536 267 Q517 255 498 249 L444 252 Z"/></clipPath><clipPath id="south-stone"><path d="M444 408 Q477 408 500 401 Q527 396 543 379 Q557 364 570 368 Q582 375 590 387 Q600 398 614 395 Q630 390 639 402 Q649 418 664 427 L680 448 V531 H444 Z"/></clipPath></defs>
+<g id="contours-of-live-rock" fill="none" stroke="#211f1c" stroke-linejoin="round" stroke-linecap="round">
+<path d="M445 252 L472 249 486 251 500 247 513 253 529 258 Q547 265 558 281 Q562 294 573 300 Q584 313 599 310 Q612 309 624 298 Q637 281 648 283 Q660 288 669 281" stroke-width="2.65"/>
+<path d="M445 408 Q466 407 479 409 Q506 402 520 394 Q540 382 552 369 Q559 363 568 369 Q578 377 584 387 Q597 400 611 397 Q626 388 635 401 Q645 416 664 427" stroke-width="3.05"/>
+<path d="M453 241 Q470 242 482 235 M490 237 Q516 242 526 251 M540 252 Q558 265 565 274 M593 299 Q606 299 616 292 M629 281 Q640 272 655 275" stroke="#918c82" stroke-width=".66"/>
+<path d="M472 419 Q503 417 520 402 M529 402 Q546 391 557 383 M585 400 Q604 409 624 402 M637 417 Q651 428 671 435" stroke="#7b746b" stroke-width=".68"/>
+</g>
+<!-- Rock undercuts, not evenly distributed outlines. -->
+<g fill="#292722"><path d="M540 268 Q559 280 568 298 Q573 304 582 309 Q566 306 562 294 Q558 282 540 268 Z"/><path d="M584 308 Q601 314 616 301 L630 290 Q621 307 607 314 Q595 318 584 308 Z"/><path d="M642 282 Q659 279 669 280 L670 285 Q656 289 648 284 Z"/><path d="M535 386 Q547 374 555 367 Q560 361 567 368 Q555 369 549 384 Z"/><path d="M571 373 Q584 384 590 392 Q601 404 613 398 Q600 409 589 397 Q581 381 571 373 Z"/><path d="M622 395 Q633 389 638 403 Q647 419 661 427 Q636 419 634 402 Z"/></g>
+<g id="sanctuary-context" fill="none" stroke="#24211e" stroke-linejoin="round" stroke-linecap="round">
+<path d="M665 281 Q683 270 694 261 L716 257 731 246 L747 246 766 238 821 238 842 246 869 250 878 267 881 305 Q903 320 906 343 Q913 375 890 397 L883 403 883 469 871 483 752 483 729 471 716 450" stroke-width="2.75"/>
+<path d="M673 428 Q689 437 706 449 L716 450" stroke-width="2.75"/>
+<!-- The west porch is a continuous enclosure, not loose wall stubs. -->
+<path d="M665 281 L665 315 Q664 328 665 337 L665 352" stroke-width="4"/>
+<path d="M665 390 L665 428" stroke-width="4"/>
+<path d="M677 293 L677 338 M677 391 L677 417" stroke="#827c72" stroke-width="1.1"/>
+<path d="M665 315 Q691 310 714 323 Q729 336 731 353 L731 362" stroke-width="3.6"/>
+<path d="M665 428 Q701 432 721 410 Q731 395 731 385" stroke-width="3.6"/>
+<path d="M674 323 Q694 320 707 331 Q717 343 718 354 M676 416 Q699 417 712 402 Q718 390 718 383" stroke="#7b756c" stroke-width=".8"/>
+<!-- The actual eastern opening to the hall; a small worked threshold, not floating stairs. -->
+<path d="M729 357 L741 359 M729 379 L743 381" stroke="#27241f" stroke-width="2.2"/>
+<path d="M738 359 L739 381 M745 361 L746 379" stroke="#6c665b" stroke-width=".78"/>
+<!-- A windowed niche on northern wall belongs to the vestibule -->
+<path d="M685 312 Q691 303 705 306 Q716 308 719 320" stroke="#2a2723" stroke-width="2"/>
+<path d="M690 309 Q694 300 702 298 M708 301 l6 4" stroke="#777068" stroke-width=".72"/>
+</g>
+<!-- Cove is carved into stone just to the west of the sanctuary wall. Rest is out of the traffic line. -->
+<g id="quiet-resting-cove" fill="none" stroke-linejoin="round" stroke-linecap="round">
+<path d="M592 308 Q585 323 585 331 Q590 343 605 345 L622 347 Q637 347 649 334 L665 321" stroke="#25221e" stroke-width="2.65"/>
+<path d="M585 331 Q572 334 570 348 Q574 360 590 363 Q602 364 614 355 L627 354" stroke="#27241f" stroke-width="2"/>
+<path d="M579 332 L584 326 599 325 613 327 624 324" stroke="#26231f" stroke-width="2.5"/>
+<path d="M581 335 L596 337 614 337 626 333" stroke="#81786e" stroke-width=".9"/>
+<path d="M581 331 L581 337 M625 325 L625 333" stroke="#292520" stroke-width=".9"/>
+<path d="M598 343 l7 -3 M613 346 l7 -4 M589 358 l8 -4" stroke="#847d72" stroke-width=".55"/>
+<path d="M623 355 Q635 352 647 363 L660 368" stroke="#24211c" stroke-width="2.45"/>
+<path d="M629 363 Q644 364 651 372" stroke="#928b80" stroke-width=".7"/>
+<!-- Cut stone steps, actually adjoining masonry; entry swings to the north rather than running through rest. -->
+<path d="M660 354 L671 351 M660 363 L674 360 M662 372 L675 370 M663 381 L675 380 M662 390 L676 391" stroke="#302b25" stroke-width="1.55"/>
+<path d="M665 354 L665 390" stroke="#777167" stroke-width=".65"/>
+</g>
+<g id="within-the-sanctuary" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<!-- Three-step semicircular basin is seated in east wall of porch, not a lone circle. -->
+<path d="M827 295 Q844 302 851 321 Q857 341 844 358 Q833 371 817 368" stroke="#282621" stroke-width="2.5"/>
+<path d="M827 305 Q841 311 844 326 Q845 345 832 353 Q823 358 813 354" stroke="#6d685f" stroke-width=".85"/>
+<path d="M818 296 l10 -2 M813 305 l12 -2 M809 353 l10 3 M817 368 l9 5" stroke="#847a70" stroke-width=".66"/>
+<!-- A dry offset stone floor platform immediately beyond the west porch. -->
+<path d="M760 391 Q775 382 789 388 L803 402 799 420 778 430 761 423 Z" stroke="#33302b" stroke-width="1.5"/>
+<path d="M763 398 L781 393 795 402 M764 421 Q781 423 794 416" stroke="#898277" stroke-width=".7"/>
+<path d="M783 398 l3 6 m-9 5 l11 1" stroke="#7d776b" stroke-width=".66"/>
+</g></svg>
