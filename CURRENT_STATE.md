@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-06 (experiment 145)
+
+## Current experiment: 145 | The Stone That Swallowed the Room
+
+[**Direct editable SVG, diagnostic only**](experiments/145-the-stone-that-swallowed-the-room/map.svg) · [Rejected object-centered hall](experiments/145-the-stone-that-swallowed-the-room/rejected-object-in-hall.svg) · [Rejected two-room partition](experiments/145-the-stone-that-swallowed-the-room/rejected-two-rooms.svg) · [Rejected long rock tongue](experiments/145-the-stone-that-swallowed-the-room/rejected-long-promontory.svg) · [Adversarial criticism](experiments/145-the-stone-that-swallowed-the-room/EVALUATION.md)
+
+**What changed:** Read the governing design decision and evaluation 144; retrieved the complete 041/042 original vectors and actual 144 source, inspected the surviving rendered 144 artwork, and looked at Dyson Logos's *Travellers Caves* and *Cold Caves*. Drew and actually rendered five alternative source-scale architectural relationships, seeking a true inhabited sanctuary center: a frontal octagon, an irregular chapel, a four-piece arrangement, an offset cross-wall, and a radical stone promontory that joins the western rock to the sanctuary. Rejected A through D as floorless symbols, a bean, floating islands, or empty rooms divided by wall stubs. Redrew the stone promontory shorter, with a tighter recessed shoulder, and rendered and inspected that exact retained diagnostic. The active original 041/042 drawings are unchanged.
+
+**What failed:** The shortened geological tongue still overwhelms the chapel and leaves residual traffic space instead of an inhabitable central room; the supposed resting cove is a minor notch in the principal movement line. The uninked spatial proposition fails. **No hatching was added: more engraving would hide rather than repair this architectural failure. No promotion.** 041 remains strongest complete map, 042 the branching comparator. Complete detailed 041/042 sources were examined as SVG text but not freshly rasterized, so fine engraved comparisons remain limited. Neither Dyson Logos nor Christopher Alexander reviewed the artwork.
+
+**Next design move:** The repeated mistake is *object added to leftover room* versus *rock expanded until the room itself is leftover*. Begin at 041's original scale by drawing only **two inhabitable white floor figures**, the main sanctuary and an off-route sheltered resting place, without surrounding walls, rock or iconography. They must be convincing positive spaces before any contours or ink are drawn. Resume engraved rock only if that spatial idea survives direct inspection. Use drawings as judgment, not models or engineering. Keep the hourly schedule and its expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-06 (experiment 144)
 
 ## Current experiment: 144 | The Wall That Can Be Entered

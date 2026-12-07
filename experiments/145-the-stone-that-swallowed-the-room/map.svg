@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1488" height="1092" viewBox="365 125 620 455">
+<title>145 | The sanctuary with a turned geological shoulder</title>
+<rect x="365" y="125" width="620" height="455" fill="white"/>
+<g id="north-rock-face">
+<path d="M365 205 Q390 195 404 182 Q421 173 434 165 L447 157 Q466 152 478 161 L493 161 Q503 168 510 184 L522 191 538 202 Q551 207 562 214 L578 219 596 228" fill="none" stroke="#25231f" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M387 198 Q408 182 421 181 M449 162 Q467 159 482 168 M508 188 L527 207 Q543 217 557 224" fill="none" stroke="#716e67" stroke-width="0.83" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="lower-rock-face">
+<path d="M365 518 L388 519 405 516 Q416 513 435 517 L453 518 472 514 490 515 513 512 532 514 553 509 570 513 591 508 605 510" fill="none" stroke="#25231f" stroke-width="2.65" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M397 523 Q418 524 440 529 M485 523 L516 522 M558 521 L593 518" fill="none" stroke="#77716a" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="north-chambers">
+<path d="M621 227 L621 155 634 142 752 142 769 152 821 152 831 162 900 162 906 179 906 276" fill="none" stroke="#25231f" stroke-width="3.45" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M628 225 L628 159 638 149 750 149 M772 159 L822 159 832 169 898 169" fill="none" stroke="#7a746d" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M755 144 L755 206 M755 228 L755 264" fill="none" stroke="#25231f" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M827 159 L827 215 M827 242 L827 267" fill="none" stroke="#25231f" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M649 179 L649 164 672 163 680 177 672 184 653 184 Z" fill="none" stroke="#4a4540" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M655 176 L659 169 671 171 M711 192 l13 -3 7 8 -5 11 -10 -3 Z M789 192 l11 -2 9 7 -3 10 -12 -3 Z" fill="none" stroke="#8a8179" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="western-contours-until-junction">
+<path d="M365 337 Q386 357 407 374 Q431 392 448 400 Q465 404 480 396 Q500 384 513 363 Q527 346 541 318 Q554 296 571 294 L590 291" fill="none" stroke="#25231f" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M365 444 Q388 443 400 438 Q419 436 436 431 L454 434 477 432 493 435 509 433 528 438 543 437 562 440 587 440 L604 443" fill="none" stroke="#25231f" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="outer-sanctuary-and-approaches">
+<path d="M598 241 Q606 235 621 227 M598 277 Q610 286 621 307" fill="none" stroke="#25231f" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M621 227 L621 155 634 142 752 142 769 152 821 152 831 162 900 162 906 179 906 276" fill="none" stroke="#25231f" stroke-width="3.45" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M628 225 L628 159 638 149 750 149 M772 159 L822 159 832 169 898 169" fill="none" stroke="#7a746d" stroke-width="0.67" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M755 144 L755 206 M755 228 L755 265" fill="none" stroke="#25231f" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M827 159 L827 215 M827 242 L827 265" fill="none" stroke="#25231f" stroke-width="3.1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M620 306 L692 306 712 291 751 291 M799 291 L846 291 857 284 906 284" fill="none" stroke="#25231f" stroke-width="3.45" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M906 276 L932 284 Q957 305 956 340 Q956 380 931 397 L906 408" fill="none" stroke="#25231f" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M906 408 L906 540 887 556 631 556 616 542 616 497" fill="none" stroke="#25231f" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M604 443 L604 448 M598 479 L609 487 616 499" fill="none" stroke="#25231f" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M616 469 L691 469 M740 469 L815 469 846 469 859 458" fill="none" stroke="#25231f" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M692 469 L692 494 M692 519 L692 555 M774 469 L774 494 M774 520 L774 555 M852 471 L852 555" fill="none" stroke="#25231f" stroke-width="2.85" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M633 491 L665 491 669 534 M637 499 L667 499 M640 506 L670 506 M646 514 L670 514 M651 523 L672 523" fill="none" stroke="#79716b" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="rooted-sanctuary-stone-tongue">
+<path d="M590 291 Q607 288 617 302 L637 311 Q648 314 656 328 L666 347 Q670 357 680 357 L689 353 Q694 342 702 339 L714 344 Q729 358 737 367 L751 379 Q759 386 748 396 L734 403 Q721 409 704 407 Q680 418 657 428 L627 437 604 443" fill="none" stroke="#25231f" stroke-width="2.9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M635 317 Q658 319 670 339 M703 353 Q714 355 726 350 M747 361 Q760 366 765 376" fill="none" stroke="#77716c" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M736 412 Q750 415 763 398 M672 418 Q687 409 699 409 M613 433 Q634 424 648 426" fill="none" stroke="#8c8277" stroke-width="0.91" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<g id="east-choir-and-apse">
+<path d="M814 291 L814 323 M814 348 L822 355" fill="none" stroke="#25231f" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M811 466 L811 431 821 421 M865 421 L877 431 877 448" fill="none" stroke="#25231f" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M881 305 L881 348 M881 395 L881 438" fill="none" stroke="#25231f" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M888 332 L906 332 M884 342 L916 342 M884 352 L926 352" fill="none" stroke="#595650" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M886 385 L924 381 M891 394 L913 390" fill="none" stroke="#69635b" stroke-width="0.92" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M917 353 Q935 360 927 373 L918 380 900 376" fill="none" stroke="#25231f" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M827 318 Q841 312 856 322 M827 328 L854 330" fill="none" stroke="#25231f" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M829 441 L853 441 M830 450 L852 449" fill="none" stroke="#25231f" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M824 365 l7 -4 9 3 -1 10 -8 5 -8 -6 Z M851 387 l8 -6 9 6 -2 9 -9 2 -6 -6 Z" fill="none" stroke="#716d65" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M833 398 l15 2 M818 412 l8 1 M841 362 l9 -1" fill="none" stroke="#aaa49b" stroke-width="0.64" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+
+</svg>
