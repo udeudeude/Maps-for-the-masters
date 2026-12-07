@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="850" viewBox="315 190 605 357">
+<title>162 C | The stone return across the two courts</title><desc>A hand-composed original editably drawn study of the western sanctuary joint. Two asymmetrical positive floors separated by a quarried stone screen and linked through a turning shared landing.</desc>
+<rect x="315" y="190" width="605" height="357" fill="white"/>
+<defs>
+<clipPath id="north-stone"><path d="M314 189 H617 L616 345 593 345 583 330 573 321 561 322 553 307 535 293 525 289 502 277 486 275 460 289 443 304 420 314 408 321 390 326 371 319 346 322 314 322 Z"/></clipPath>
+<clipPath id="south-stone"><path d="M314 432 Q352 429 375 437 L406 436 425 451 443 454 466 449 Q486 442 506 451 L522 454 545 445 562 445 582 430 L606 422 618 548 H314 Z"/></clipPath>
+</defs>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<!-- natural western room: asymmetric widening, protected upper return, lower backed ledge -->
+<g stroke="#24221f" stroke-width="2.35">
+<path d="M315 320 L346 322 371 319 Q388 326 405 322 L423 313 Q442 302 461 291 L480 278 Q491 272 503 278 L524 289 542 299 Q557 309 563 321 L575 328 581 343"/>
+<path d="M315 433 L348 431 370 436 394 432 416 444 Q433 454 451 450 L469 446 Q485 439 501 448 L516 450 Q534 445 547 444 L564 437 Q575 432 586 433"/>
+<!-- stone shoulder cuts a blind western rest from the passing aisle, terminates instead of curling into a pod -->
+<path d="M418 311 Q412 327 421 336 L441 341 463 336 477 343"/>
+<path d="M376 437 Q392 420 406 417 L423 422 443 415"/>
+<!-- upper and lower masonry buttresses are rooted in natural rock -->
+<path d="M581 343 L592 338 603 348"/>
+<path d="M586 433 L603 421"/>
+</g>
+<!-- original study 041 room hierarchy, altered at western seam -->
+<g stroke="#191919" stroke-width="3.1" stroke-linecap="square">
+<path d="M617 208 L617 220 608 232 604 250 M604 279 L617 296 617 323 636 330 648 330"/>
+<path d="M613 416 L625 410 637 402 655 402"/>
+<path d="M615 420 L618 455 627 471 627 530 644 537 874 537 899 518 899 410"/>
+<path d="M617 220 L617 192 M617 192 H749 L763 201 820 201 834 209 H898 V278"/>
+<path d="M750 190 V260 M750 286 V294 M819 203 V253 M819 277 V291"/>
+<path d="M617 294 H696 L711 282 H748 M779 282 H818 L840 272 H899"/>
+<!-- masonry screen gives an actual usable deep landing: eastern wall is asymmetric, not a single slit -->
+<path d="M695 295 V343 M695 396 L695 438 717 457 M736 457 L839 457 859 438 V408 M859 377 V284"/>
+<path d="M898 278 Q923 292 924 322 L913 359 897 371 899 410"/>
+<!-- occupied southern rooms remain present -->
+<path d="M627 455 H675 L685 471 V498 M685 518 V536 M763 457 V491 M763 514 V536 M840 457 V536"/>
+</g>
+<!-- real L-shaped landing treads across a diagonal opening with two resting wings -->
+<g stroke="#6f6a62" stroke-width=".95">
+<path d="M607 347 L631 358 650 358 M605 356 L627 367 652 366 M602 364 L627 376 651 374"/>
+<path d="M615 397 L636 394 660 399 M614 405 L633 402 661 407 M610 413 L629 409 663 414"/>
+<!-- little coursed masonry lines do not intrude into open floor -->
+<path d="M619 302 L633 304 M621 311 L636 312 M625 322 L642 324 M624 441 L629 451 M628 469 L641 472"/>
+</g>
+<!-- stone ledge at the north cove opens toward the central western white floor -->
+<g fill="none" stroke="#615d57" stroke-width="1.05"><path d="M442 326 Q458 319 478 322 L499 318 Q516 319 527 326"/><path d="M456 331 Q479 327 495 328 L513 326"/><path d="M394 430 Q413 428 431 432"/></g>
+<!-- primary eastern court: southern room's inhabited edge makes a raised loggia -->
+<g fill="none" stroke="#3f3d37" stroke-width="1.2"><path d="M730 447 Q751 432 770 431 L788 429 Q811 432 831 419"/><path d="M743 450 Q771 440 789 440 L811 436" stroke="#858078" stroke-width=".78"/><path d="M742 439 L745 424 761 412 M767 412 L780 414" stroke="#77716a" stroke-width=".9"/></g>
+<!-- small spring cut in east stone, attached to wall, not ornamental pond -->
+<g fill="none" stroke="#48443e" stroke-width="1.1"><path d="M882 340 Q872 328 861 332 L843 335 830 346 827 360 838 374 856 370 872 380 893 370"/><path d="M842 345 Q855 343 865 350 L879 350 M839 358 Q857 353 870 361" stroke="#929087" stroke-width=".7"/></g>
+<!-- floor signs are quiet, distinct from geological ink -->
+<g fill="none" stroke="#a29c91" stroke-width=".55"><path d="M512 390 l9 -2 M530 403 l7 -2 M729 360 l10 -2 M781 386 l12 -3"/></g>
+</g>
+</svg>
