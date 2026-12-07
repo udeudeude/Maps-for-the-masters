@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-07 (experiment 154)
+
+## Current experiment: 154 | The Bay Approached from Within
+
+[**Editable inspected drawing**](experiments/154-the-bay-approached-from-within/map.svg) · [Uninked room study](experiments/154-the-bay-approached-from-within/uninked.svg) · [Adversarial visual evaluation](experiments/154-the-bay-approached-from-within/EVALUATION.md)
+
+**What changed:** Read current state, decision 0003, evaluation 153; examined the *actual* rendered 153 and the original 041/042 vectors and Dyson Logos's published cave maps. Retained 041's real x618/x698 sanctuary structure and its surrounding rooms in a source-coordinate focused drawing. Tested a northern resting bay entered *after* entering the sanctuary, rather than another external curled cove. Inspected the first uninked and inked proposals, redrew an insufficient southern screen and curly seat as a continuous west-wall protection and a wall-backed ledge, and rendered/inspected the exact final SVG. Also drew and visually rejected the radical partition-free alternative as too exposed. The artists did not personally judge any image.
+
+**What failed:** Although the reversal in arrival is more intelligible than another west-facing pod, the ledge still reads like attached furniture, the bay is an ordinary rectangular compartment, the north/south stone engraving is sparse and comb-like, and the central sanctuary remains predominantly empty. The complete original 041 and 042 engravings still have not been freshly rendered; source examination and cropped contextual tracing do not amount to a complete comparison. **No promotion: 041 remains strongest complete artwork, 042 the branching comparator; both unchanged.**
+
+**Next design move:** Explore a genuinely inhabitable wall-thickness refuge **between the upper adjacent room and the sanctuary**, not a bench attached to a straight wall. Begin with the positive floors of both rooms and their shared threshold, then decide if any engraving is earned. Work at the original 041 scale; if the sanctuary still remains leftover white space, diagnose it rather than repeating more U-shaped parts. No engineering, geometry engines, simulations, numerical optimization or test suites. Existing hourly schedule and expiration unchanged.
+
+---
+
+# Current state
+
 Updated: 2026-12-07 (experiment 153)
 
 ## Current experiment: 153 | The Carved Niche That Still Does Not Rest
