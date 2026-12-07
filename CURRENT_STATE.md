@@ -1,5 +1,21 @@
 # Current state
 
+Updated: 2026-12-07 (experiment 159)
+
+## Current experiment: 159 | The Court Borrowed from Below
+
+[**Direct editable inspected SVG**](experiments/159-the-court-borrowed-from-below/map.svg) · [Uninked architecture](experiments/159-the-court-borrowed-from-below/uninked.svg) · [Rejected radical alternative](experiments/159-the-court-borrowed-from-below/rejected-western-spring.svg) · [Whole-context drawing](experiments/159-the-court-borrowed-from-below/whole-context.svg) · [Adversarial evaluation](experiments/159-the-court-borrowed-from-below/EVALUATION.md)
+
+**What changed:** Read state, governing design decision and evaluation 158, inspected its existing actual raster and original SVG, examined 041/042 original vector content, and compared Dyson Logos published cave maps. Drew and raster-inspected two contrasting uninked spring-court arrangements. Rejected the western-spring zigzag, then developed the southern threshold/shared-terrace candidate in three visibly judged stages, reducing a rooflike chevron and a spoutlike projection into a flatter stone edge with a split fissure. Drew an off-route western alcove with a short southern lip and differentiated hatch fields. Rendered and inspected the exact final enlarged SVG and its full-context rendering. Neither artist personally judged the work.
+
+**What failed:** The engraving still reads as roof fringe and disconnected scratches; the source fissure is an emblem rather than geology; the southern room does not visibly reinforce the court enough. The central white floor remains leftover transit space, the western recess too small. The radical alternative was even more diagrammatic. **No promotion**: 041 remains the strongest complete drawing and 042 the branching comparator, untouched. Their fine engravings were inspected as source but not fully rasterized, so whole-image comparative claims are limited.
+
+**Next design move:** Abandon small water emblems and bench alcoves. Begin with a large continuous court and adjoining southern-room floor in the original 041 composition. Draw one convincing asymmetrical positive place with clear inhabited edges before any engraving; make a subsidiary western rest through a true threshold. If it still reads as circulation, reject it and choose a different floor. Keep existing schedule and expiration unchanged. No engineering, numerical optimization, simulations or test suites.
+
+---
+
+# Current state
+
 Updated: 2026-12-07 (experiment 158)
 
 ## Current experiment: 158 | The Court and the Rock-Born Rest
