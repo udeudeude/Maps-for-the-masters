@@ -1,3 +1,17 @@
+# Current state: drawing apprenticeship | Ink study 005
+
+Updated: 2026-12-07
+
+[**Direct editable SVG: Study 005, split bedding at a cave-wall contact**](studies/ink/005-split-bedding-contact/study.svg) · [Detailed first-hand visual evaluation](studies/ink/005-split-bedding-contact/EVALUATION.md)
+
+**Still no map production or promotion.** Reopened and visually studied original Dyson Logos *One Hour Dungeon Map* (2011), *Heart of Darkling: The Cold Caves* (2021), and *Index Card Dungeon: Tunnels 1* (2023); specifically distinguished the 2011 Photoshop-refined dark background field from 2021's sparse contact shading. Visually inspected the exact Study 004 rendering and then four versions of one small wall junction. A: rejected oversized linear fence. B: rejected regular three-stroke chevrons. C: reduced line weight, shifted short ink groups into a tighter local field near a broken contour; retained **as a diagnostic** after native and enlarged rendering. D: significantly thickened contact and drew fracture-following marks, but produced a heavy artificial blot; rejected. The source for retained C matches the actual GitHub blob SHA `56c6f9577103f264a98a5557d6c3376b1d0642bf` exactly.
+
+**Judgment:** The ink at the small cleft is marginally more continuous than Study 004, but the larger pattern still reads as two-angle hatch wallpaper with an unconvincing contour/stone relationship. **Not a persuasive artistic improvement, not a finished map.** No engineering or art-process metrics substitute for visual judgment.
+
+**Next:** Do not keep repeating short diagonal groups. Start with just two touching rock planes and a meaningful undercut/ink shadow; make the stone silhouette and crack physically persuasive *before any hatch strokes*. Work as an artist through direct SVG drawing and skeptical visual comparison. Preserve studies 041/042 and prior ink studies. Neither artist has judged the work. Hourly schedule/count/expiration unchanged.
+
+---
+
 # Current state: drawing apprenticeship | Ink study 004
 
 Updated: 2026-12-07
