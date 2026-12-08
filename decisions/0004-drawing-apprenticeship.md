@@ -22,3 +22,17 @@ Use the existing hourly schedule only as available; its cadence, count and expir
 **At the start of every drawing session, open and examine at least two contrasting published Dyson Logos maps, including an enlarged detail of natural-rock engraving; rotate references instead of relying on one favorite.** Compare their concrete visible features with the exact currently retained SVG. Record three specific observations and one clear difference between the originals before drawing. Use those observations to direct the next small fragment revision. Revisiting the same generic list of principles without reopening and looking at his maps does **not** count.
 
 Use [the original-map visual-language reference notebook](../research/DYSON_LOGOS_VISUAL_LANGUAGE.md), including the artist's own crosshatching instructions, as a guide to what to look for. The recurrent craft standard is an intelligible heavy wall edge, short *interlocking groups* of unequal marks that create credible rock, contrasting open floors and controlled irregularity. His published maps vary substantially; do not turn any single period's hatching into a rigid formula. Keep the work independent and editable, with no copied tracing or enlarged composition until fragment quality is visibly better.
+
+## Correction 2026-12-08: build stone from overlapping opaque shapes, not naked linework
+
+The user identified a concrete construction failure in [Study 006](../studies/ink/006-bedding-undercut/study.svg): the cave edge, bedding planes, cracks, and almost all engraving use `fill="none"` paths. The only real filled forms are the background and a small black contact shadow. We have been drawing outlines and hatching *as unrelated linework*, while rarely allowing one rock body to visibly cover another.
+
+**New priority for the next drawing: work from front/back relationships of surfaces.**
+
+1. Draw a small set of original, individually editable, **closed rock-face shapes with opaque white fills and confident black strokes**, intentionally layered back to front in SVG paint order. Let a near shelf hide the far shelf and erase intervening strokes by actual occlusion; do not construct all the rocks as transparent overlapping outlines.
+2. Give each visible face a coherent positive shape, edge, and relation to the open cave floor. The white fill is primarily a *mask and local plane*, not a claim that every white area is walkable floor. Keep the walkable floor unmistakable by continuous boundary and selective grain on the stone side.
+3. Judge **the unhatched overlapping shape composition** first. It must already read as two rock planes, a tucked undercut and a real foreground lip rather than as mountains, tokens, triangles or floating capsules.
+4. Only then add sparse, hand-composed hatching *inside/behind the relevant planes*, with the opaque foreground faces hiding unsuitable marks. Avoid uniform rakes and artificial black wedges. Black-filled cracks may be useful sparingly, but must be subordinate to convincing form.
+5. Render and compare with Study 006 **at the same apparent scale**. Specifically test whether real occlusion improves perceived depth and shape readability; reject it if the result is simply a stack of white stickers.
+
+This is a correction to the *drawing vocabulary*, not a technical feature request. No geometry engines, procedural illustration, optimization or test infrastructure. Continue original SVG drawing practice, not whole-map production.
