@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="425" viewBox="0 75 320 142">
+<title>Stone apprenticeship 006 E2: asymmetric stone contact with selective engraved masses</title>
+<rect width="320" height="220" fill="white"/>
+<!-- A single irregular cave wall shaped by one broad shelf and a local cleft, not a ridgeline of equal-sized peaks -->
+<path id="cave-edge" fill="none" stroke="#171717" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" d="M-7 148 Q10 147 21 149 C31 150 35 145 46 143 L52 141 Q58 137 65 140 C76 143 78 134 87 132 L94 131 Q103 127 109 130 C119 130 124 136 133 137 Q143 140 151 137 L157 139 163 141 169 134 L174 126 179 122 Q182 121 185 125 L193 129 C201 132 201 141 212 142 Q223 141 234 148 C242 152 254 153 263 157 Q277 158 285 163 C299 166 304 169 326 168"/>
+<!-- exposed edge of the upper plane. A discontinuous low shelf, not a silhouette parallelogram -->
+<path id="left-bedding" fill="none" stroke="#191919" stroke-width=".92" stroke-linecap="round" stroke-linejoin="round" d="M-4 136 Q16 139 27 137 C38 135 47 134 55 130 Q64 127 72 130 C80 131 83 120 91 120 Q106 118 114 121 L126 128 136 127"/>
+<!-- opposed fracture plane, which begins after the tucked gap -->
+<path id="right-bedding" fill="none" stroke="#191919" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M187 113 Q200 112 209 120 L220 127 227 129 Q239 132 246 141 C260 145 275 149 285 152"/>
+<path id="cleft" fill="none" stroke="#191919" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M155 110 159 115 158 121 163 126"/>
+<path id="shadow-under-shelf" fill="#151515" d="M154 137 160 132 165 127 173 124 179 122 175 125 169 135 163 141 159 140Z"/>
+<path id="lip-nick" d="M169 134 L174 126 179 122 Q182 121 185 125" fill="none" stroke="#121212" stroke-width="2.8" stroke-linecap="round"/>
+<!-- Deliberately asymmetric dark-plane clusters: dark stone gathering at two separated contacts -->
+<g id="west-plane-pencil-cuts" fill="none" stroke="#171717" stroke-linecap="round" stroke-linejoin="round">
+ <path stroke-width=".8" d="M17 128 l-5 11 M21 130 l-5 10 M25 131 l-4 7"/>
+ <path stroke-width=".75" d="M34 133 l7 4 M38 130 l7 5 M40 127 l6 5"/>
+ <path stroke-width=".74" d="M57 121 l-3 9 M61 120 l-3 9 M64 123 l-4 9"/>
+ <path stroke-width=".86" d="M63 132 l8 5 M67 130 l6 5 M70 128 l6 5"/>
+ <!-- LARGER rough shadow on central left bedding: clusters overlap at nonmatching angles -->
+ <path stroke-width=".94" d="M84 104 l-8 15 M88 104 l-7 14 M92 101 l-7 17 M97 101 l-6 12 M101 100 l-5 14"/>
+ <path stroke-width=".85" d="M81 117 l11 8 M84 115 l13 7 M89 113 l10 7 M93 111 l12 6"/>
+ <path stroke-width=".92" d="M98 116 l-7 14 M102 114 l-6 15 M107 112 l-5 15 M110 114 l-5 11"/>
+ <path stroke-width=".77" d="M104 124 l11 5 M108 121 l13 8 M112 119 l10 7 M117 119 l8 5"/>
+ <path stroke-width=".9" d="M120 116 l-5 11 M124 117 l-5 12 M127 118 l-4 13 M131 118 l-4 11"/>
+ <path stroke-width=".82" d="M129 128 l11 7 M133 126 l9 7 M137 125 l8 7"/>
+ <path stroke-width=".76" d="M141 128 l-4 8 M145 129 l-3 8"/>
+</g>
+<g id="stone-breaks-at-contact" fill="none" stroke="#181818" stroke-linecap="round" stroke-linejoin="round">
+ <path stroke-width="1.1" d="M149 110 l-5 15 M153 109 l-4 14 M157 112 l-3 14 M160 114 l-3 10"/>
+ <path stroke-width=".92" d="M147 126 l8 5 M150 122 l10 8 M155 122 l8 7"/>
+ <path stroke-width=".8" d="M164 104 l7 7 M167 103 l8 8"/>
+ <path stroke-width=".98" d="M174 116 l-4 10 M177 116 l-2 8 M181 117 l-2 7"/>
+</g>
+<g id="right-plane-pencil-cuts" fill="none" stroke="#171717" stroke-linecap="round" stroke-linejoin="round">
+ <path stroke-width=".78" d="M190 108 l11 5 M194 106 l9 6 M198 107 l8 5"/>
+ <!-- Strongest southern plane contact clustered near its inward bend -->
+ <path stroke-width=".9" d="M203 117 l-4 13 M207 116 l-5 14 M211 119 l-5 13 M216 119 l-6 14 M219 121 l-5 12"/>
+ <path stroke-width=".8" d="M209 126 l12 7 M213 124 l12 8 M216 123 l12 8 M222 123 l9 8"/>
+ <path stroke-width=".93" d="M225 125 l-6 14 M229 127 l-6 12 M233 129 l-5 14 M237 130 l-5 12"/>
+ <path stroke-width=".85" d="M233 134 l13 8 M236 132 l14 8 M242 134 l12 7"/>
+ <path stroke-width=".88" d="M251 139 l-6 12 M255 140 l-5 12 M260 142 l-5 11"/>
+ <path stroke-width=".67" d="M277 143 l8 6 M282 145 l7 4"/>
+ <path stroke-width=".73" d="M297 152 l-4 10 M302 153 l-4 9"/>
+</g>
+<!-- Two tiny fractured seams and chips above the shoulder, not a full-height lightning stroke. -->
+<g id="small-grain-faults" fill="none" stroke="#171717" stroke-width=".72" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M101 91 l3 -4 5 2 M155 101 l4 5 -2 5 4 4 M180 103 l3 -5 M222 109 l5 -2 2 4"/>
+ <path d="M68 138 l3 1 M111 133 l4 2 M239 146 l3 3"/>
+</g>
+</svg>
