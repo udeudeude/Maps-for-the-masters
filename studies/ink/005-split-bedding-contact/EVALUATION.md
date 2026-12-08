@@ -6,7 +6,7 @@
 
 ## Original-art observation before drawing
 
-This run reopened and visually examined actual map artwork (not only descriptions): **[Dyson Logos, *One Hour Dungeon Map* (2011)](https://dysonlogos.blog/2011/01/25/one-hour-dungeon-map/)**, **[ *Heart of Darkling – The Cold Caves* (2021)](https://dysonlogos.blog/2021/07/08/heart-of-darkling-the-cold-caves/)**, and the small card **[*Index Card Dungeon – Tunnels 1* (2023)](https://dysonlogos.blog/2023/10/04/index-card-dungeon-tunnels-1/)**. Enlarged views of their published imagery were examined at the available source/display resolution; do not mistake this for full-resolution 1200-dot-per-inch forensic examination.
+This run reopened and visually examined actual map artwork (not only descriptions): **[Dyson Logos, *One Hour Dungeon Map* (2011)](https://dysonlogos.blog/2011/01/25/one-hour-dungeon-map/)**, **[ *Heart of Darkling – The Cold Caves* (2021)](https://dysonlogos.blog/2021/07/08/heart-of-darkling-the-cold-caves/)**, and the small card **[*Index Card Dungeon – Tunnels 1* (2023)](https://dysonlogos.blog/2023/10/27/index-card-dungeon-tunnels-1/)**. Enlarged views of their published imagery were examined at the available source/display resolution; do not mistake this for full-resolution 1200-dot-per-inch forensic examination.
 
 Three visible observations:
 
