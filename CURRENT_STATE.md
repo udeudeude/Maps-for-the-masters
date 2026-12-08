@@ -1,3 +1,19 @@
+# Current state: drawing apprenticeship | Ink study 006
+
+Updated: 2026-12-07
+
+[**Direct editable SVG: Study 006, the shallow bedding undercut**](studies/ink/006-bedding-undercut/study.svg) · [Adversarial evaluation and original art references](studies/ink/006-bedding-undercut/EVALUATION.md)
+
+**WHOLE-MAP PRODUCTION REMAINS PAUSED. NO PROMOTION.** Reopened and visually compared the actual original Dyson Logos *Wygralak's Hole* (2016) and *Beneath the Claw of Sunsets Map 3* (2023), and the previous Study 005 native image. Three first-hand distinctions in their linework and the limit of web display resolution are recorded in the evaluation.
+
+The session created and actually raster-inspected seven original drawing states: A, B, C and D rejected for repeating mountains, a black tooth or disconnected rakes; E0 redrew the wall to be curvier and flatter before hatching; E1 added local groups but remained an even fringe; E2 substantially redistributed them into two concentrated fields and reduced the lightning-like crack. The final SVG was rendered in large and normal size, visually compared side-by-side with 005, and committed as blob `ececdbc219e53ed3eaa22106db503cbb608c910b`, verified against the rendered bytes.
+
+**Specific visual result:** the cave-wall outline is less mechanical and the black-white rhythm less uniformly tiled than 005. **The essential problem remains:** short hatch groups appear as adjacent rakes pasted to a heavy outline, and the black undercut remains pictographic, not credible stone. **NOT an artistic breakthrough.**
+
+**Next:** isolate the central few inches of the same section, and redraw the *negative space* of the undercut with the stone planes surrounding it. Eliminate the solid triangular contact wedge and prove the contour reads convincingly without strokes. Do not make any maps or engineering apparatus. Preserve all comparators and the existing hourly schedule, count and expiration; neither artist has personally judged the work.
+
+---
+
 # Current state: drawing apprenticeship | Ink study 005
 
 Updated: 2026-12-07
