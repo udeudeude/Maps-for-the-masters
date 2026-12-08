@@ -23,7 +23,7 @@ Actual previous Study 003 raster was inspected at enlarged scale before drawing.
 4. **D (retained as diagnostic):** complete, independently editable re-engraving of a narrower faulted lip. Redrew the contour with an asymmetrical break and undercut, sharply reduced wall and hatch weights, moved most ink nearer the actual edge, gave the left, central and right stone regions different hatch treatment and added hairline fractures. Rendered with Inkscape and **visually inspected the exact SVG**. Better local fineness and a cleaner wall/floor contrast than A–C; the repeated short parallel triplets remain transparent and disconnected. This is still not a convincing cave-wall drawing.
 5. **E/F (rejected):** further local contact lines and a restricted uneven hatch band, followed by magnified cropping. Both were actually rendered and inspected. The clipping cut the marks unnaturally and did not solve the three-line repetition; the crop only magnified the same failure. Returned to D.
 
-The final committed SVG was read back from GitHub, confirmed to exactly match the locally rendered source, blob `b6842e849ce8a4f184ed15a606ddf415a96e7805`.
+6. **G (rejected after the retained source was committed):** an even smaller independently drawn fault/contact swatch was rendered. Its relatively fine line weight still made a repeating succession of diagonal triplets, with a generic peaked contour. It proved the defect persists even when the fragment is drastically cropped, and it is therefore **not** adopted.\n\nThe final committed SVG was read back from GitHub, confirmed to exactly match the locally rendered source, blob `b6842e849ce8a4f184ed15a606ddf415a96e7805`.
 
 ## Artistic decision
 
