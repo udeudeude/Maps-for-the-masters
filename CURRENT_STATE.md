@@ -1,3 +1,9 @@
+# Construction correction: overlapping white-filled rock faces (2026-12-08)
+
+**New governing artistic insight from the user:** Study 006 is almost entirely transparent-stroke linework. The next wall exercise must test real *occlusion* instead: individually editable closed SVG rock-face shapes with opaque white fills and black outlines, arranged back to front so a nearer shelf conceals the rear bedding and selected hatchwork. Compose the legible unhatched shapes first; add selective surface ink only after convincing overlapping geology is visible. Compare against Study 006 at the same scale and reject the new treatment if it looks like stacked white stickers. See [Decision 0004, correction](decisions/0004-drawing-apprenticeship.md#correction-2026-12-08-build-stone-from-overlapping-opaque-shapes-not-naked-linework). No new maps; do not mistake documentation for artistic progress.
+
+---
+
 # Current state: drawing apprenticeship | Ink study 006
 
 Updated: 2026-12-07
