@@ -1,3 +1,19 @@
+# Current state: drawing apprenticeship | Ink study 004
+
+Updated: 2026-12-07
+
+[**Direct viewable editable SVG, Study 004: The Faulted Lip**](studies/ink/004-the-faulted-lip/study.svg) · [adversarial visual evaluation](studies/ink/004-the-faulted-lip/EVALUATION.md)
+
+**WHOLE-MAP PRODUCTION REMAINS PAUSED. NO PROMOTION.** Reopened and visually inspected the actual published original Dyson Logos maps *The Travellers Caves* (2018) and *Beneath the Dungeon!* (2017), studying the differences between dense cave stone fields and close, selective constructed-wall hatching. Reviewed the actual Study 003 raster. The repeated detached triplet geometry remained the key artistic defect.
+
+Five locally rendered treatments were actually inspected: A was a coarse fence; B was a new but scattered group composition; C linked local bundles but yielded obvious crossing Xs; D entirely redrew the smaller fractured contour with thinner hand-placed ink and is retained only as a diagnostic; E/F tried a tighter clipped band and a magnified crop, both rejected because the hatches remained disconnected or were unnaturally truncated.
+
+**Verdict:** D has a more delicate line weight and better floor/rock separation, but geological hatching remains too sparse, too uniformly diagonal and insufficiently woven. **No persuasive artistic improvement over Study 003.** Final GitHub SVG blob `b6842e849ce8a4f184ed15a606ddf415a96e7805` was fetched and matched exactly to the locally rendered original.
+
+**Next:** Stop engraving a long wall all at once. Compose ONE approximately 15–25-unit rock/junction closeup with a true fracture determining hatch directions, inspect it at realistic and enlarged scales, and do not extend until it actually convinces. Keep the original-map research active. Neither artist personally judged the studies. Prior maps 041/042 remain untouched. Existing hourly cadence, count, expiration and enablement remain unchanged.
+
+---
+
 # Current state: drawing apprenticeship | Ink study 003
 
 Updated: 2026-12-07
